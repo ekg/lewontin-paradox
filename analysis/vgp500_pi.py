@@ -170,12 +170,15 @@ def main(argv: list[str] | None = None) -> int:
             pair_id = f"{a}__{b}"
             done = (out_root / "pairs" / pair_id / ".complete.json").exists()
             direction_files: dict[str, Path] = {}
+            first = min(a, b)  # direction keys are pair-relative, not GCA/GCF-relative:
+            # GCA-vs-GCA pairs (half the wave) would otherwise collapse both
+            # files onto one key and silently drop a direction.
             for fname in files.split(";"):
                 local = raw_dir / fname
                 if not local.exists():
                     break
                 q = fname.split("_vs_")[0]
-                direction = "alt_as_query" if q.startswith("GCA") else "pri_as_query"
+                direction = "a_as_query" if q == first else "b_as_query"
                 direction_files[direction] = local
             if direction_files and not done:
                 tasks.append((pair_id, direction_files))
