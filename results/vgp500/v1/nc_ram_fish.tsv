@@ -1,0 +1,17 @@
+species	biomass_tonnes	n_stocks	latest_year	nc_est_from_biomass	method
+Scomber japonicus	6320100.0	3	2019	2.17934e+09	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Scomber scombrus	5698279.0	2	2018	1.67596e+09	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Gadus morhua	5135830.849	18	2020	5.34982e+07	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Sardina pilchardus	3309332.11	7	2020	2.95476e+10	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Thunnus albacares	2845000.0	2	2018	1.4225e+07	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Sprattus sprattus	1664000.0	1	2019	1.38667e+11	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Trachurus trachurus	1223000.0	2	2017	6.115e+08	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Pleuronectes platessa	1144349.96277	6	2019	1.63479e+08	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Thunnus maccoyii	1070000.0	1	2016	4.11538e+06	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Sebastes fasciatus	174600.0	2	2009	9.96575e+07	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Solea solea	117845.0	7	2019	3.92817e+07	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Hippoglossus hippoglossus	33100.0	2	2013	103438	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Scophthalmus maximus	13630.44643	1	2018	545218	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Centroberyx gerrardi	11900.0	1	2014	2.71814e+06	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Pagrus pagrus	2020.0	1	2011	262338	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
+Takifugu rubripes	961.0	2	2013	533889	RAM Legacy v4.63 total biomass summed across stocks; Nc = biomass_t / adult body mass
