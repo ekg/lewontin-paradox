@@ -1,0 +1,217 @@
+species	nc_value	nc_lower	nc_upper	source	year	confidence	notes
+acanthisitta chloris 1011749.0 9938.0 92232722.0 bird_Callaghan2021 NA compiled 
+acridotheres tristis 59142818.0 683341.0 4702674404.0 bird_Callaghan2021 NA compiled 
+aegotheles albertisi 37592.0 438.0 3166949.0 bird_Callaghan2021 NA compiled 
+alca torda 11239062.0 330768.0 381673492.0 bird_Callaghan2021 NA compiled 
+alosa sapidissima 1000000.0 1000000.0 None IUCN Red List 2013: e.T191206A1972641 (NatureServe) 2011 medium Verbatim: "Total adult population size is unknown but probably exceeds 1,000,000." Lower bound only; no upper bound given. FLAG: this is the superseded 2011/2013 assessment. The current 2019 global as
+amazona ochrocephala 5892270.0 66738.0 537273956.0 bird_Callaghan2021 NA compiled 
+amblyopsis spelaea 5600.0 5600.0 None IUCN Red List 2014: e.T1080A19034608 (NatureServe) 1995 high Verbatim IUCN Population section: "Population size has been estimated as at least 5,600 individuals in two states (Pearson and Boston 1995); this estimate is conservative." NT; trend Unknown. Provenan
+amblyraja radiata 63100000.0 63100000.0 None COSEWIC 2012 assessment and status report on the Thorny Skate (Amblyraja radiata) in Canada 2012 medium REGION = Canadian waters only (Baffin Bay to Georges Bank), NOT a global estimate. Verbatim: "The most recent minimum estimate of population size in all Canadian waters is approximately 188.5 million 
+ammospiza caudacuta 121215.0 1337.0 10775867.0 bird_Callaghan2021 NA compiled 
+ammospiza maritima 196702.0 5428.0 7262305.0 bird_Callaghan2021 NA compiled 
+ammospiza nelsoni 5880042.0 124261.0 299811236.0 bird_Callaghan2021 NA compiled 
+anas acuta 98587756.0 1297110.0 7858009235.0 bird_Callaghan2021 NA compiled 
+anas platyrhynchos 167717060.0 2617837.0 12554374607.0 bird_Callaghan2021 NA compiled 
+anser anser 64105549.0 1418063.0 2818113159.0 bird_Callaghan2021 NA compiled 
+anser brachyrhynchus 12602527.0 149617.0 1090376665.0 bird_Callaghan2021 NA compiled 
+apteryx mantelli 1833.0 21.0 179873.0 bird_Callaghan2021 NA compiled 
+apus apus 129654873.0 1612768.0 10278427691.0 bird_Callaghan2021 NA compiled 
+aquila chrysaetos 3515253.0 38942.0 356424476.0 bird_Callaghan2021 NA compiled 
+ara ararauna 8323679.0 100901.0 641553057.0 bird_Callaghan2021 NA compiled 
+archocentrus centrarchus 10000.0 10000.0 None IUCN Red List 2020: e.T150123428A152306166 (Lyons & Angulo) 2019 high Verbatim: "Total population size is unknown, but presumably exceeds 10,000 individuals given a relatively broad distribution." Lower bound only. NB: this is individuals, not mature individuals; popula
+arvicola amphibius 122241.5 58341.0 186142.0 National Water Vole Database Project, Part 1: project report 2013-2022 (The Wildlife Trusts) 2024 low GREAT BRITAIN ONLY - not a global figure. IUCN 2023 global assessment (10.2305/IUCN.UK.2023-1.RLTS.T219451656A219451755.en) states population size has not been quantified and is not thought to be belo
+aspidoscelis tigris 1000000.0 1000000.0 None NatureServe Explorer record for Aspidoscelis tigris (binomial fallback) NA low Binomial fallback: the figure refers to A. tigris as a whole, not to subspecies stejnegeri. NatureServe states total adult population unknown but probably exceeding 1,000,000, entered as a lower bound
+astur gentilis 1000000.0 1000000.0 2499999.0 BirdLife International DataZone species factsheet (Northern Goshawk Accipiter gentilis); IUCN Red List 2021 (10.2305/IUCN.UK.2021-3.RLTS.T22695683A198505113.en) 2021 medium BirdLife population size 1,000,000-2,499,999 mature individuals (estimate year 2021, data quality poor, trend unknown). CONTRADICTION: same factsheet also presents a very preliminary global estimate o
+athene noctua 3845030.0 41820.0 373793419.0 bird_Callaghan2021 NA compiled 
+aythya ferina 6271618.0 170969.0 207005669.0 bird_Callaghan2021 NA compiled 
+aythya fuligula 35898153.0 900666.0 1329567265.0 bird_Callaghan2021 NA compiled 
+aythya marila 23833080.0 319502.0 1748501135.0 bird_Callaghan2021 NA compiled 
+balaenoptera acutorostrata 200000.0 None None IUCN Red List (Cooke 2018), Common Minke Whale, LC 2018 medium IUCN 2018 global assessment reports 200,000 mature individuals; no bounds stated in the sources read. Figure obtained from a search-provider read of the IUCN assessment; the page itself could not be f
+balaenoptera borealis 50000.0 None None IUCN Red List (Cooke 2018), Sei Whale, EN A1abd 2018 medium IUCN 2018: global population estimated at 50,000 mature individuals, trend increasing; no bounds stated. Corroborated by secondary reporting of the same assessment. Page not directly fetchable (HTTP 4
+balaenoptera musculus 5000.0 5000.0 15000.0 IUCN Red List (Cooke 2018, errata version 2019), Blue Whale, EN A1abd 2018 medium IUCN 2018 assessment: 5,000-15,000 mature individuals globally. Secondary reporting of the same assessment also gives ~10,000-25,000 total individuals of all ages (not verified in the assessment text)
+balaenoptera physalus 100000.0 None None IUCN Red List (Cooke 2018), Fin Whale 2018 medium IUCN 2018: approximately 100,000 mature individuals globally; no bounds stated. Page not directly fetchable (HTTP 403).
+balaenoptera ricei 51.0 None None NOAA Fisheries, U.S. Atlantic and Gulf of Mexico Marine Mammal Stock Assessments 2022 (Rice's whale stock) 2022 medium NOAA best abundance estimate 51 individuals (2017-2018 surveys; CV 0.50; 95% CI reported ~20-130); this is all ages, not mature individuals. IUCN 2022 assessment (10.2305/IUCN.UK.2022-1.RLTS.T21582337
+balearica regulorum 1152401.0 12513.0 104099709.0 bird_Callaghan2021 NA compiled 
+branta canadensis 87184210.0 1059066.0 6021713165.0 bird_Callaghan2021 NA compiled 
+bucephala clangula 26171669.0 570168.0 1186706583.0 bird_Callaghan2021 NA compiled 
+bucorvus abyssinicus 362164.0 3976.0 34379441.0 bird_Callaghan2021 NA compiled 
+buteo buteo 34850094.0 504624.0 2584025628.0 bird_Callaghan2021 NA compiled 
+caloenas nicobarica 1236360.0 14853.0 111291387.0 bird_Callaghan2021 NA compiled 
+calonectris borealis 505500.0 504000.0 507000.0 BirdLife International IUCN factsheet / IUCN Red List 2018 (e.T22732244A132661794) 2018 high Factsheet states 'Population size: 504000-507000 mature individuals'; population trend unknown; global assessment 2018. The 2021 Europe-scope assessment lists the same 504000-507000 range.
+calypte anna 20616809.0 294666.0 1358826456.0 bird_Callaghan2021 NA compiled 
+canis lupus 223607.0 None None mammal_Greenspoon2023 NA compiled 
+caprimulgus europaeus 3583151.0 36469.0 304516565.0 bird_Callaghan2021 NA compiled 
+caretta caretta 51500.0 36000.0 67000.0 VKM 2021 report quoting Casale & Tucker 2017 (IUCN global assessment) 2017 medium IUCN global assessment lists number of mature individuals as unknown. Verified quoted method: ~200000 clutches laid annually by the 10 subpopulations divided by 3-5.5 clutches per female = ~36000-6700
+cariama cristata 1733231.0 17799.0 165590842.0 bird_Callaghan2021 NA compiled 
+catharus ustulatus 301610196.0 28089824.0 3042019134.0 bird_Callaghan2021 NA compiled 
+cervus elaphus 2435500.0 None None mammal_Greenspoon2023 NA compiled 
+chiroxiphia lanceolata 902067.0 10098.0 79296692.0 bird_Callaghan2021 NA compiled 
+chlamydotis macqueenii 3064183.0 31839.0 299163511.0 bird_Callaghan2021 NA compiled 
+chroicocephalus ridibundus 78878122.0 2537682.0 2386322004.0 bird_Callaghan2021 NA compiled 
+ciconia maguari 3257772.0 35463.0 291678988.0 bird_Callaghan2021 NA compiled 
+cinclus cinclus 3349892.0 35225.0 312693240.0 bird_Callaghan2021 NA compiled 
+clangula hyemalis 39986676.0 486728.0 3535926218.0 bird_Callaghan2021 NA compiled 
+colius striatus 10163858.0 120119.0 861029463.0 bird_Callaghan2021 NA compiled 
+coloeus monedula 61999999.5 39000000.0 84999999.0 BirdLife International IUCN factsheet (global assessment 2018) 2018 high Factsheet states 'Population size: 39000000-84999999 mature individuals'; trend stable; last assessed 2018. A search snippet attributing '20,000,000-49,999,999' to BirdLife was treated as an outdated 
+columba livia 285765338.0 122250173.0 661240316.0 bird_Callaghan2021 NA compiled 
+coregonus lavaretus 10000.0 10000.0 None IUCN Red List 2024 (Ford, M. 2024) 2024 high IUCN states population size is unknown but "is understood to exceed the minimum threshold for Red List criteria (< 10,000 mature individuals)"; listed VU D2. Note IUCN applies the name to the Lake Bou
+corvus hawaiiensis 110.0 None None Hawaii DLNR - Alala Project 2025 medium Extinct in the Wild. Page states "As of 2025, there are 110 birds in two breeding facilities"; 5 birds were released on Maui in 2024, so free-flying birds may not be counted. A 2025 Hawaii SWAP fact s
+corvus moneduloides 221690.0 2514.0 19817994.0 bird_Callaghan2021 NA compiled 
+cuculus canorus 27722550.0 347208.0 2623923850.0 bird_Callaghan2021 NA compiled 
+cyanocitta cristata 47457226.0 4336235.0 533648196.0 bird_Callaghan2021 NA compiled 
+cyclopterus lumpus 53000000.0 None 132000000.0 Eriksen, Durif & Prozorkevich 2014, ICES J. Mar. Sci. (lumpfish in the Barents Sea) 2014 medium Estimated mean annual abundance 53 million individuals for 1980-2012, maximum 132 million. Swept-area pelagic-trawl survey index; authors state catchability is unknown so values "should be interpreted
+cyclura pinguis 391.0 341.0 441.0 IUCN Red List 2020 (Bradley, K.A. & Grant, T.D. 2020) 2020 high IUCN states headstarting has brought "the estimated population of mature adults up to 341-441"; CR B1ab(iii). The older 1996 IUCN account gave 164 individuals on Anegada.
+cygnus columbianus 21449052.0 225944.0 1757426922.0 bird_Callaghan2021 NA compiled 
+cygnus olor 7234055.0 143674.0 376496762.0 bird_Callaghan2021 NA compiled 
+dermochelys coriacea 27906.0 23255.0 32557.0 IUCN Red List 2013 (Wallace, B.P., Tiwari, M. & Girondot, M. 2013) 2010 high IUCN: 2010 global nesting abundance corresponds to 7,752-10,852 nesting females/yr, i.e. 23,255-32,557 adult females; the authors state these are conservative because several rookeries (<10 yr data, i
+diceros bicornis 4880.0 None None mammal_Greenspoon2023 NA compiled 
+dromaius novaehollandiae 2128327.0 24355.0 195242855.0 bird_Callaghan2021 NA compiled 
+dryobates pubescens 28459924.0 4171675.0 190237758.0 bird_Callaghan2021 NA compiled 
+electrona antarctica 8830000000000.0 6460000000000.0 12320000000000.0 Yang et al. 2026, Proc. R. Soc. B 293:20252264, Table 2 (model-based Southern Ocean estimate) 2026 medium Read directly from Table 2: total abundance 8.83 trillion [95% CI 6.46-12.32 trillion] individuals; biomass 19.44 Mt [14.21-27.1]. Method: GAM/species-distribution-model extrapolation over 39.78 milli
+elephas maximus 46557.56 None None mammal_Greenspoon2023 NA compiled 
+elgaria multicarinata 100000.0 100000.0 None IUCN Red List 2007 (Least Concern), Hammerson & Hollingsworth 2007 medium Binomial fallback: chunk lists Elgaria multicarinata webbii. IUCN text verbatim: "The total adult population size is unknown but surely exceeds 100,000." Lower bound only; estimate left NA rather than
+equus caballus 56211908.0 None None FAO livestock statistics via Our World in Data (world stocks of live horses) 2024 medium Domestic species: FAO census of live horses worldwide ("stocks"), not a wildlife census. Value read directly from OWID FAO-sourced CSV: World 2024 = 56,211,908 (2023 = 56,710,676). Equus caballus is n
+eretmochelys imbricata 20000.0 15000.0 25000.0 IUCN Red List 2008 (Critically Endangered A2bd), citing Groombridge & Luxmoore (1989) 2008 low IUCN assessment text: 1989 CITES-commissioned review "estimated that the annual global nesting population was a minimum of 15,000-25,000 hawksbills". Annual nesting-female figure, not a total-populati
+erithacus rubecula 21261776.0 255728.0 1890421805.0 bird_Callaghan2021 NA compiled 
+eschrichtius robustus 19260.0 17400.0 21300.5 NOAA Southwest Fisheries Science Center, "Abundance of eastern North Pacific gray whales 2023/2024" 2024 medium IUCN 2018 (Least Concern) lists number of mature individuals as unknown, so a stock survey estimate was used. Verbatim from report: estimated total abundance during the 2023/2024 southbound migration 
+eubalaena glacialis 409.0 None None IUCN Red List 2020 (Critically Endangered); IUCN news release July 2020 2020 high Assessment estimated 409 whales alive at the end of 2018, with fewer than 250 mature individuals. 409 recorded as the total (all-ages) estimate; the mature-individual figure is an upper bound of 250. 
+eudromia elegans 1365122.0 15977.0 115545183.0 bird_Callaghan2021 NA compiled 
+falco biarmicus 2086180.0 22048.0 188689706.0 bird_Callaghan2021 NA compiled 
+falco cherrug 21000.0 12200.0 29800.0 IUCN Red List 2021 (Endangered A2bcde+3cde+4bcde), BirdLife International 2021 high Verified from IUCN assessment: "Number of mature individuals: 12,200-29,800". Population text: total of c.6,100-14,900 pairs (median c.10,500) equating to 12,200-29,800 mature individuals, from the Sa
+falco naumanni 13382449.0 157395.0 1188926038.0 bird_Callaghan2021 NA compiled 
+falco peregrinus 8922996.0 99104.0 754139949.0 bird_Callaghan2021 NA compiled 
+falco punctatus 618.0 6.0 54971.0 bird_Callaghan2021 NA compiled 
+falco rusticolus 33950.0 12600.0 55300.0 IUCN Red List 2021 (Least Concern), BirdLife International 2021 high Verified from IUCN assessment: "Number of mature individuals: 12,600-55,300". Population text: Partners in Flight (2020) c.83,000 mature individuals globally; Franke et al. (2019) 12,602-20,556; preli
+fringilla coelebs 48580457.0 681155.0 3017397029.0 bird_Callaghan2021 NA compiled 
+gallinula chloropus 39632507.0 488727.0 3617474465.0 bird_Callaghan2021 NA compiled 
+gallus gallus 6435471.0 75261.0 626172240.0 bird_Callaghan2021 NA compiled 
+gasterosteus aculeatus 1000000.0 1000000.0 None IUCN Red List (NatureServe and Ford, M. 2024) 2022 high Population section read directly: "To date there have been no dedicated surveys or range-wide population estimates. The overall population likely exceeds 1,000,000 individuals". Lower bound only and r
+gavia stellata 23610546.0 262079.0 2304102019.0 bird_Callaghan2021 NA compiled 
+gavialis gangeticus 650.0 300.0 900.0 IUCN Red List (Lang, Chowfin and Ross 2019) 2017 high Additional Data Fields state "Number of mature individuals: 300-900, 650". Justification: surveys and counts 2010-2017 give adult global metapopulation conservatively estimated at 650 (median), range 
+geothlypis trichas 73754462.0 12226977.0 440726226.0 bird_Callaghan2021 NA compiled 
+globicephala melas 1000000.0 None None IUCN Red List (Minton, Reeves and Braulik 2018) 2018 medium The total of all available abundance estimates for Long-finned Pilot Whales is approximately one million individuals - explicitly a SUM of partial-range survey estimates, not a global census, and "act
+gopherus flavomarginatus 2500.0 None None IUCN Red List (Kiester, Palomo-Ramos, Rios-Arana and Goode 2018) 2017 high Additional Data Fields: "Number of mature individuals: 2,500". Population section: "The total population is currently (2017) estimated to be 2,500 with approximately 2,000 within the Biosphere Reserve
+gorilla gorilla 320000.0 None None mammal_Greenspoon2023 NA compiled 
+grampus griseus 350000.0 None None IUCN Red List (Kiszka and Braulik 2025, amended version of 2018 assessment) 2018 medium The sum of the above abundance estimates is around 350,000, however, as these surveys covered only a small proportion of the total range of the species, total range-wide abundance is likely to be subs
+grus americana 446204.0 5558.0 42015826.0 bird_Callaghan2021 NA compiled 
+grus grus 32822521.0 409385.0 2534471599.0 bird_Callaghan2021 NA compiled 
+guaruba guarouba 426427.0 5447.0 40190324.0 bird_Callaghan2021 NA compiled 
+gypaetus barbatus 1986636.0 21472.0 206747683.0 bird_Callaghan2021 NA compiled 
+haemorhous mexicanus 82119779.0 12237847.0 550010621.0 bird_Callaghan2021 NA compiled 
+haliaeetus albicilla 6261559.0 72743.0 607351520.0 bird_Callaghan2021 NA compiled 
+halichoerus grypus 650000.0 None None NAMMCO grey seal species page (updated July 2023) 2023 high Verified verbatim: "There are estimated to be approximately 650,000 grey seals globally in the North Atlantic and Baltic". Consistent with regional figures on the same page: NW Atlantic 366,400 (2021)
+harpia harpyja 313789.0 3512.0 27629960.0 bird_Callaghan2021 NA compiled 
+heliangelus exortis 16937.0 224.0 1469256.0 bird_Callaghan2021 NA compiled 
+hemiprocne comata 1293314.0 15174.0 107552746.0 bird_Callaghan2021 NA compiled 
+hippopotamus amphibius 122270.0 None None mammal_Greenspoon2023 NA compiled 
+hirundo rustica 1076122004.0 368223376.0 3248000928.0 bird_Callaghan2021 NA compiled 
+hyperoodon ampullatus 20000.0 None None IUCN Red List 2021 global assessment (Whitehead, Reeves, Feyrer & Brownell Jr.) 2021 medium Stated verbatim: the current North Atlantic population is likely on the order of at least 20,000 whales; the same assessment states there is no estimate of current global abundance. Not a mature-indiv
+lagenorhynchus albirostris 300000.0 None None NAMMCO species factsheet (latest update March 2026); corroborated by IUCN Red List 2018 justification 2026 medium NAMMCO states the total North Atlantic population is likely well over 300,000 individuals. IUCN 2018 assessment (https://www.iucnredlist.org/species/11142/50361346) states only that the sum of availab
+lagopus muta 6439782.0 518650.0 78272000.0 bird_Callaghan2021 NA compiled 
+lampetra fluviatilis 10000.0 10000.0 None IUCN Red List 2024 (NT A2ce, assessed 8 Jun 2023) 2024 low Stated verbatim: population size is unknown but understood to far exceed the minimum threshold of 10,000 mature individuals; trend decreasing, past reduction 20-35%. The 10,000 is a Red List criterion
+larus argentatus 89542122.0 1228847.0 6897814263.0 bird_Callaghan2021 NA compiled 
+larus fuscus 58600962.0 775713.0 5723968709.0 bird_Callaghan2021 NA compiled 
+larus michahellis 32174330.0 380626.0 2667230188.0 bird_Callaghan2021 NA compiled 
+lathamus discolor 431791.0 4520.0 39870291.0 bird_Callaghan2021 NA compiled 
+latimeria chalumnae 500.0 None 500.0 IUCN Red List 2000 assessment (Musick), as summarised in Wikipedia 2000 low Secondary sources report the IUCN 2000 CR assessment as a total population size of 500 or fewer individuals; the 1998 Washington Post estimate is the same 500-or-fewer figure. Also reported: maximum 3
+lemur catta 2200.0 None None LaFleur et al. 2017 estimate, as reported in Murphy, Ferguson & Gardner 2017 (Int J Primatol) 2017 low IUCN 2020 assessment (EN A4cd) gives no total; it states only eight known populations exceed 100 individuals. LaFleur et al. 2017 estimated 2,200 individuals from 32 sites; Gould & Sauther 2016 estima
+lepidochelys kempii 22341.0 None None IUCN Red List 2019 (Wibbels & Bevan, errata version) 2019 high IUCN number of mature individuals field reads 22,341; population trend unknown; CR A2bd. Same figure repeated in the CBD 22 threatened species compilation (cbd.int/idb/activities/22items-threatened-an
+lepidochelys olivacea 841309.0 None None IUCN Red List 2008 (Abreu-Grobois & Plotkin), Supplementary Table 3 global totals 2005 low IUCN assesses olive ridley using annual nesting females as the abundance index (no direct count of mature individuals). Global totals across the 28 Index Sites: present (2005) 841,309 and past 1,226,7
+leptosomus discolor 552646.0 6286.0 46661169.0 bird_Callaghan2021 NA compiled 
+leuciscus leuciscus 10000.0 10000.0 None IUCN Red List 2024 (LC, assessed 17 Oct 2023) 2024 low Population size unknown but stated to far exceed 10,000 mature individuals; trend unknown. The 10,000 is a criterion threshold the species exceeds, not an estimate.
+leucopleurus acutus 225000.0 150000.0 300000.0 IUCN Red List 2019 (assessed as Lagenorhynchus acutus) 2019 medium IUCN states there is no credible estimate of total abundance but cites a rough estimate of 150,000-300,000 Atlantic white-sided dolphins across the North Atlantic. Recorded as bounds only. Two indepen
+lonchura striata 11204615.0 132272.0 1038207175.0 bird_Callaghan2021 NA compiled 
+loxodonta africana 441683.5 None None mammal_Greenspoon2023 NA compiled 
+lutra lutra 209510.0 57880.0 361140.0 IUCN Red List of Threatened Species (Loy et al. 2022, amended version of 2021 assessment; e.T12419A218069689) 2022 high IUCN gives "Number of mature individuals: 57880 - 361140" with no separate point estimate. Date assessed 31 January 2020; trend Decreasing. Population text cites partial figures: Russia 75,000-80,000 
+lycaon pictus 6600.0 None None mammal_Greenspoon2023 NA compiled 
+macrochelys suwanniensis 8500.0 7000.0 10000.0 IUCN Red List of Threatened Species (Thomas, Enge & Johnston 2025, e.T232768492A232768500) 2025 high IUCN field states "Number of mature individuals: 7,000-10,000" (date assessed 2 July 2023). Population text: CMR density ~7 turtles/river km gives 1,709 animals (1,205-2,694 95% CI) over ~259 river km
+melopsittacus undulatus 59367095.0 728051.0 4640575327.0 bird_Callaghan2021 NA compiled 
+melospiza georgiana 27350684.0 780066.0 773342922.0 bird_Callaghan2021 NA compiled 
+melospiza melodia 214266112.0 83148721.0 540228049.0 bird_Callaghan2021 NA compiled 
+mergus octosetaceus 14018.0 159.0 1365649.0 bird_Callaghan2021 NA compiled 
+merops nubicus 14274802.0 154038.0 1230786901.0 bird_Callaghan2021 NA compiled 
+mesoplodon bidens 1266.0 None None IUCN Red List of Threatened Species (Weir 2023, Europe assessment, e.T13241A221059186) 2023 medium Regional (Europe) figure, not global: fact sheet states "Number of mature individuals: 1,266". Derived by IUCN as 36% of a species-specific abundance estimate of 3,518 animals (CV 0.43; Rogan et al. 2
+micromesistius poutassou 5087028.0 3865695.0 6694232.0 ICES stock assessment whb.27.1-91214 (assessment year 2026) 2025 high SCOPE: Northeast Atlantic stock BIOMASS, not individuals. ICES SSB 2025 = 5,087,028 t (low/high bounds 3,865,695-6,694,232). No count of individuals is published; not converted (would require mean mas
+micromys minutus 566000.0 288000.0 934000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 low SCOPE: Britain only, NOT global. IUCN (2019) LC gives no number of mature individuals (trend stable). British estimate [566,000] (95% CI 288,000-934,000), reliability score 0 (very poor); habitat-area
+mixophyes fleayi 10000.0 None 10000.0 Australian Government DCCEEW listing assessment / consultation document for Mixophyes fleayi NA low Species is endemic to NE New South Wales / SE Queensland, so a species-wide figure is effectively a global one. Population size not known with certainty; the listing assessment suspects fewer than 10,
+morus bassanus 34544376.0 469289.0 2819824612.0 bird_Callaghan2021 NA compiled 
+muntiacus reevesi 128000.0 115000.0 147000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 medium SCOPE: Britain only (introduced population), NOT global. IUCN (Least Concern) gives no mature-individual figure. British estimate 128,000 (95% CI 115,000-147,000), reliability score 4; based on 1995-2
+mus musculus 5203000.0 None None Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 low SCOPE: Britain only, NOT global. IUCN (2021) LC with population trend unknown and no number of mature individuals; no credible global total exists (web figures such as ~2 billion are unsourced and wer
+muscardinus avellanarius 930000.0 389000.0 2640000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 medium SCOPE: Britain only, NOT global. IUCN (2021) LC gives no number of mature individuals. British estimate 930,000 (95% CI 389,000-2,640,000), reliability score 2; habitat-area x density method; GB regio
+mustela erminea 438000.0 None None Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 low SCOPE: Britain only, NOT global. IUCN (LC) gives no mature-individual figure. British estimate [438,000] (95% CI not available), reliability score 1; densities carried over from Harris et al. (1995) s
+mustela lutreola 5000.0 None 5000.0 WildCRU (University of Oxford) species account for European mink NA low Global upper bound only. WildCRU states the species persists in <3% of former range and "numbers no more than 5,000 individuals", with most extant populations <250. IUCN (2025, assessed 2024) Critical
+mustela nivalis 450000.0 None None Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 low SCOPE: Britain only, NOT global. IUCN (LC) describes the population as presumed large but gives no number. British estimate [450,000] (95% CI not available), reliability score 0, unchanged from Harris
+myotis daubentonii 1030000.0 27000.0 4440000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025 Technical Summary) 2018 low SCOPE: Britain only, NOT global. IUCN (2020) LC gives no mature-individual figure. British estimate [1,030,000] (plausible interval 27,000-4,440,000), reliability score 1; roost-density method, interv
+natator depressus 23000.0 7000.0 69000.0 SWOT15 FAQ table citing Wallace et al. 2011 PLoS ONE 6(9):e24510 2011 low Value is an ESTIMATE OF TOTAL ADULTS derived by the source from regional average annual nesting-abundance ranges (Wallace et al. 2011) combined with remigration-interval and 3:1 female:male assumption
+neofelis nebulosa 4640.0 3700.0 5580.0 IUCN Red List 2021 (assessed 1 November 2020); interpreted by IUCN SSC Cat Specialist Group 2020 medium IUCN/CatSG: global estimates span 1600-29000 mature individuals but the actual number is likely closer to 3700-5580; trend decreasing. Range endpoints recorded, no point estimate given by source.
+nesoenas mayeri 141068.0 1563.0 12323535.0 bird_Callaghan2021 NA compiled 
+netta rufina 13807326.0 145635.0 1203899242.0 bird_Callaghan2021 NA compiled 
+notamacropus eugenii 30000.0 10000.0 50000.0 IUCN Red List 2016 (e.T41512A21953803) as reported by secondary sources 2016 medium 10,000-50,000 mature individuals attributed to the 2016 IUCN assessment (Philadelphia Zoo species page; Wikipedia list of marsupials by population). Primary IUCN text could not be retrieved (403/login
+numenius arquata 26640376.0 720702.0 918393817.0 bird_Callaghan2021 NA compiled 
+nyctibius grandis 754622.0 9143.0 71205821.0 bird_Callaghan2021 NA compiled 
+opisthocomus hoazin 3615485.0 43403.0 293074995.0 bird_Callaghan2021 NA compiled 
+orcinus orca 50000.0 50000.0 None IUCN Red List global assessment 2013 (Taylor et al.), DD; 2017 global reassessment also DD 2013 low Widely cited minimum global abundance of "at least 50,000"; NOT stated as mature individuals and not a census. Verbatim IUCN wording could not be verified (403/login gated) - figure supported only by 
+ornithorhynchus anatinus 103308.705 None None mammal_Greenspoon2023 NA compiled 
+pan paniscus 15000.0 15000.0 20000.0 IUCN Red List (Fruth et al. 2016, errata 2016) 2016 medium IUCN "Number of mature individuals" field is blank; Population section states estimates from the four known strongholds "suggest a minimum population of 15,000-20,000 individuals" (IUCN & ICCN 2012; I
+pan troglodytes 402679.0 None None mammal_Greenspoon2023 NA compiled 
+passer domesticus 1618744682.0 691718494.0 3795135209.0 bird_Callaghan2021 NA compiled 
+passerculus sandwichensis 599661514.0 105545295.0 3327074417.0 bird_Callaghan2021 NA compiled 
+patagioenas fasciata 6237151.0 198989.0 191742896.0 bird_Callaghan2021 NA compiled 
+pelecanus crispus 4658889.0 52053.0 419272654.0 bird_Callaghan2021 NA compiled 
+phaethon aethereus 30177130.0 327638.0 2603272902.0 bird_Callaghan2021 NA compiled 
+phaethornis superciliosus 1585588.0 17474.0 142796868.0 bird_Callaghan2021 NA compiled 
+phalacrocorax aristotelis 7664287.0 80561.0 678173054.0 bird_Callaghan2021 NA compiled 
+phalacrocorax carbo 12865671.0 667311.0 273556176.0 bird_Callaghan2021 NA compiled 
+phocoena phocoena 645000.0 None None IUCN Red List Europe regional assessment (Sharpe & Berggren 2023) 2023 medium Europe only: "The sum of estimates currently available for harbour porpoise in European waters including P. p. relicta in the Black Sea is approximately 645,000 individuals, with 94,000 from the Black
+phocoena sinus 18.0 None None IUCN Red List (Rojas-Bracho, Taylor & Jaramillo-Legorreta 2022) 2022 high IUCN field "Number of mature individuals: 18"; assessment text states total population is "thought to number around 10". Supporting surveys: 1997 = 567 (95% CI 177-1,073); 2008 = 245 (68-884); 2015 = 
+phoenicopterus ruber 32497706.0 328261.0 2707291407.0 bird_Callaghan2021 NA compiled 
+pipistrellus pipistrellus 1000000.0 1000000.0 2000000.0 Ireland Red List No. 12: Terrestrial Mammals (Marnell, Looney & Lawton 2019, citing Aughney et al. 2018) 2019 low Ireland (all-island) national estimate: "The population in Ireland is increasing and is estimated to comprise 1-2 million mature individuals (Aughney et al., 2018)". Global IUCN assessment (2020) give
+pipistrellus pygmaeus 540000.0 540000.0 1200000.0 Ireland Red List No. 12: Terrestrial Mammals (Marnell, Looney & Lawton 2019, citing Roche et al. 2014) 2019 low Ireland (all-island) national estimate: "estimated to comprise 0.54-1.2 million mature individuals (Roche et al., 2014)". Global IUCN assessment gives no number of mature individuals. NOT a global fig
+platalea leucorodia 12989010.0 129369.0 1182904890.0 bird_Callaghan2021 NA compiled 
+plecotus auritus 70000.0 70000.0 130000.0 Ireland Red List No. 12: Terrestrial Mammals (Marnell, Looney & Lawton 2019, citing Roche et al. 2014; Aughney et al. 2018) 2019 low Ireland (all-island) national estimate: "estimated to comprise 70,000-130,000 mature individuals"; same account notes the Irish population "may constitute as much as 20-25% of global population" (Marn
+pluvialis apricaria 18894447.0 607584.0 601423160.0 bird_Callaghan2021 NA compiled 
+podarcis raffonei 2000.0 None None Gabrielli et al. 2023, J Hered 114:279-285 (citing Capula et al. 2002; Lo Cascio et al. 2014; Gippoliti et al. 2017; Ficetola et al. 2018, 2021) 2023 medium Direct quote: "the total population size is estimated at about 2,000 individuals". This is an approximate compilation of earlier sources, not a new census, so no bounds are stated. IUCN 2024 = EN B1ab
+podargus strigoides 721978.0 7453.0 67216173.0 bird_Callaghan2021 NA compiled 
+poecile atricapillus 112012778.0 13369586.0 964219149.0 bird_Callaghan2021 NA compiled 
+pogoniulus pusillus 1009991.0 11026.0 91260687.0 bird_Callaghan2021 NA compiled 
+pongo abelii 13846.0 None None mammal_Greenspoon2023 NA compiled 
+pongo pygmaeus 104700.0 None None mammal_Greenspoon2023 NA compiled 
+porphyrio hochstetteri 270.0 3.0 26074.0 bird_Callaghan2021 NA compiled 
+protomyctophum bolini 1030000000000.0 750000000000.0 1430000000000.0 Yang et al. 2026, Proc R Soc B 293:20252264, Table 2 (total abundance 1.03 trillion individuals, 95% CI 0.75-1.43) 2026 medium Model-based estimate: GAM fitted to 4,652 Myctobase trawls then extrapolated over 39.78 million km2 of the Southern Ocean (48-65 S, >=1000 m depth). NOT a direct census; the authors state net-based my
+pseudophryne corroboree 100.0 100.0 150.0 NSW Scientific Committee (2008) Southern Corroboree Frog: Review of Current Information in NSW 2008 high Direct quote: "Based on the number of males calling, the total population of mature individuals of Southern Corroboree Frog in the wild was estimated to be between 100 and 150 during surveys in Januar
+pseudorca crassidens 59157.0 None None IUCN Red List assessment, Baird 2018 (errata 2019), e.T18596A145357488 (NT) 2018 high Verbatim from IUCN assessment: 'The sum of existing abundance estimates is 59,157 animals, although the two largest estimates (accounting for approximately 94% of the total number) are more than 25 ye
+psittacula echo 450.0 None None World Parrot Trust species profile (Echo Parakeet) 2019 high WPT verbatim: 'Population: About 450 mature individuals (2019). Increasing.' Cross-check: IUCN news release Dec 2019 states 'There are now more than 750 Echo Parakeets in the wild' (total individuals,
+pterocles gutturalis 279013.0 3077.0 24094895.0 bird_Callaghan2021 NA compiled 
+rhea pennata 909831.0 10772.0 76374058.0 bird_Callaghan2021 NA compiled 
+rhynochetos jubatus 45613.0 483.0 4133272.0 bird_Callaghan2021 NA compiled 
+rissa tridactyla 815654031.0 15934990.0 44045847760.0 bird_Callaghan2021 NA compiled 
+saimiri boliviensis 10000.0 10000.0 None ICMBio national red list assessment (Calouro et al. 2015) 2015 medium Brazil national assessment states the number of mature individuals is greater than 10000 (threshold statement, national scope, not a global census). Global IUCN assessment (2021 amended version of 201
+sarcoramphus papa 1275167.0 13532.0 107799117.0 bird_Callaghan2021 NA compiled 
+sciurus carolinensis 2700000.0 1340000.0 3790000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025) 2018 high Verbatim: 'British population estimate 2,700,000 (95%CI = 1,340,000-3,790,000). Reliability score = 1.' Britain (GB), not UK, and not the global range: no estimate exists for the native North American
+sciurus vulgaris 287000.0 218000.0 553000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025) 2018 medium Verbatim: 'British population estimate 287,000 (95%CI = 218,000-553,000). Reliability score = 2.' Britain-only scope; the global IUCN assessment (Gazzard 2023, LC) does not quantify mature individuals
+sorex araneus 21100000.0 6520000.0 58500000.0 Mathews et al. 2018, A Review of the Population and Conservation Status of British Mammals (Natural England JP025) 2018 high Verbatim: 'British population estimate [21,100,000] (95%CI = 6,520,000-58,500,000). Reliability score = 1.' Britain-only scope, population status Stable. The global IUCN assessment (2016, LC) does not
+spheniscus humboldti 674833.0 8754.0 65057154.0 bird_Callaghan2021 NA compiled 
+stenella coeruleoalba 2000000.0 2000000.0 None Davison et al. 2024, The genome sequence of the striped dolphin, Stenella coeruleoalba (Wellcome Open Research data note) 2024 medium Direct quote: "Global abundance is estimated to be over 2 million, and it is the most abundant dolphin species in the Mediterranean Sea." 2,000,000 records the stated "over 2 million" threshold, not a
+sterna hirundo 27073614.0 528433.0 1143434102.0 bird_Callaghan2021 NA compiled 
+streptopelia decaocto 203977979.0 47870947.0 841621611.0 bird_Callaghan2021 NA compiled 
+streptopelia turtur 15583780.0 169860.0 1470592313.0 bird_Callaghan2021 NA compiled 
+strigops habroptila 164.0 2.0 15274.0 bird_Callaghan2021 NA compiled 
+strix aluco 552766.0 6516.0 50953163.0 bird_Callaghan2021 NA compiled 
+struthio camelus 1473534.0 16328.0 128266252.0 bird_Callaghan2021 NA compiled 
+sylvia atricapilla 25867223.0 286290.0 2178519979.0 bird_Callaghan2021 NA compiled 
+sylvia borin 13552732.0 147324.0 1159348259.0 bird_Callaghan2021 NA compiled 
+symphalangus syndactylus 60000.0 None None State of the Apes Volume 4, Table 7.5 (Gibbon Population Estimates and Status) NA medium Table 7.5 row: "Siamang Symphalangus syndactylus - 60,000 - Endangered". Table note: estimates based on number of duetting/singing adults and thus exclude subadults, juveniles and infants. Year of est
+tachyglossus aculeatus 27500000.0 5000000.0 50000000.0 San Diego Zoo Wildlife Alliance Library fact sheet, citing S.C. Nicol, pers. comm. 2017 2017 low Direct quote: "No scientific studies; possibly 5-50 million individuals in Australia (SC Nicol, personal communication, 2017, unreferenced)". Unreferenced personal communication and Australia only; no
+taeniopygia guttata 47805757.0 579190.0 4421919933.0 bird_Callaghan2021 NA compiled 
+talpa europaea 41400000.0 None None Mathews et al. 2018, Review of the Population and Conservation Status of British Mammals (Natural England JP025); Mammal Society Red List table 2018 medium Direct text: "European Mole Talpa europaea British population estimate [41,400,000] (95%CI not available)". Same table gives England 24,300,000 and Scotland 12,200,000 subsets. No global estimate; IUC
+tapirus indicus 3750.0 None None mammal_Greenspoon2023 NA compiled 
+tetrao urogallus 637262.0 7521.0 52289606.0 bird_Callaghan2021 NA compiled 
+thamnophis elegans 100000.0 100000.0 None IUCN Red List 2007: e.T63976A12732762 (Frost, Hammerson & Hollingsworth) 2007 high Verbatim Population section: "The total adult population size is unknown but certainly exceeds 100,000." LC, trend Stable, assessed 1 Mar 2007, annotation "Needs updating". Lower bound only, no upper 
+theristicus caerulescens 816777.0 9470.0 78495674.0 bird_Callaghan2021 NA compiled 
+trichosurus vulpecula 30000000.0 None None NZ Parliamentary Commissioner for the Environment (citing "a recent study") NA low Verbatim: "a recent study estimated there are around 30 million in total" - NEW ZEALAND ONLY (introduced population), no year given, Australian range not included. IUCN global assessment (e.T40585A219
+trogon surrucura 1060386.0 12952.0 95616215.0 bird_Callaghan2021 NA compiled 
+tursiops truncatus 750000.0 750000.0 None IUCN Red List 2019: e.T22563A156932432 (Wells, Natoli & Braulik) 2019 high Verbatim Population section: "Summing available estimates, a minimum world-wide abundance estimate would be 750,000, acknowledging that most of the range of the species has not been surveyed for abund
+vanellus vanellus 43487298.0 2058410.0 956234312.0 bird_Callaghan2021 NA compiled 
+zalophus californianus 387646.0 None None IUCN Red List 2015: e.T41666A45230310 (Aurioles-Gamboa & Hernandez-Camacho) 2015 high Verbatim: "Thus, the total population of California Sea Lions is approximately 387,646." That sum is IUCN's own: USA total 296,750 (2007, Carretta et al. 2014) + Pacific coast of Baja California 58,85
+zonotrichia albicollis 217096172.0 22648603.0 2006396246.0 bird_Callaghan2021 NA compiled 
+zosterops lateralis 19215046.0 211054.0 1440475609.0 bird_Callaghan2021 NA compiled 
