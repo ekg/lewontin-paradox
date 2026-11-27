@@ -232,21 +232,19 @@ ax.set_xlabel("log10 π (direction A as query)"); ax.set_ylabel("log10 π (direc
 ax.set_title(f"direction consistency, n={len(fx)} pairs (median |Δ| 3.5%)", fontsize=10)
 save(fig, "fig08_direction_consistency.png")
 
-# ---------------- fig 9: 1:1 collapse rate vs pi ----------------
+# ---------------- fig 9: base-level 1:1 coverage vs pi (corrected metric) ----------------
 fig, ax = plt.subplots(figsize=(7, 5))
+import csv as _csv
 xs, ys, cols = [], [], []
-for d in sorted(Path("/moosefs/erikg/vgp/pri_alt/results/pairs").iterdir()):
-    c = d / ".complete.json"
-    if not c.exists(): continue
-    p = json.load(open(c))
-    if p["pi_snv_mean"] is None: continue
-    nat = sum(v["native_records"] for v in p["per_direction"].values()) / max(len(p["per_direction"]), 1)
-    ret = sum(v["retained_records"] for v in p["per_direction"].values()) / max(len(p["per_direction"]), 1)
-    xs.append(ret / nat if nat else 0); ys.append(math.log10(p["pi_snv_mean"]))
+with open(DATA / "base_coverage_per_pair.tsv") as fh:
+    for r in _csv.DictReader(fh, delimiter="\t"):
+        if r["mean_target_frac"] in ("NA", "") or r["pi_snv_mean"] in ("NA", ""):
+            continue
+        xs.append(float(r["mean_target_frac"])); ys.append(math.log10(float(r["pi_snv_mean"])))
 ax.scatter(xs, ys, s=8, alpha=0.5, color="#ccbb44", edgecolors="none")
-ax.set_xlabel("fraction of raw alignments surviving exact 1:1")
+ax.set_xlabel("fraction of target assembly bases in the exact-1:1 alignment set")
 ax.set_ylabel("log10 π")
-ax.set_title("1:1 collapse rate vs π — structurality/paralog signal", fontsize=10)
+ax.set_title("base-level 1:1 coverage vs π (replaces record-count fraction)", fontsize=10)
 save(fig, "fig09_collapse_rate.png")
 
 # ---------------- fig 10: order-level bubble medians ----------------
