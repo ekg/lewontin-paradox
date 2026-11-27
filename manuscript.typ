@@ -391,6 +391,130 @@ mean that this run *does not establish gBGC saturation or a causal gBGC
 explanation of the high-population diversity plateau*. It leaves the formal
 mechanism as a testable hypothesis rather than an empirical conclusion.
 
+= VGP-500: a primary-data survey of within-individual diversity
+
+The compiled-data tests above rest on literature-curated $pi$ values and
+indirect census estimates. We therefore constructed a uniform primary-data
+survey across the vertebrate tree: within-individual heterozygosity measured
+by a single modality for every species --- phased diploid assemblies (haploid
+assembly 1 vs haploid assembly 2 of the same individual), aligned
+whole-genome and reduced to exact one-to-one syntenic blocks on both axes.
+The survey covers 527 primary/alternate assembly pairs spanning 515 species;
+523 pairs were processed in both alignment directions (median
+forward/reverse discrepancy 3.5%), with a median of 69.7% of each assembly's
+bases retained in the one-to-one set. Triage removed one non-heterozygosity
+comparison and set aside 52 species (segmental-duplication screen candidates,
+high-divergence pairs with unconfirmed biosample identity, and
+direction-inconsistent pairs) into a sensitivity set; 463 species remain in
+the primary set.
+
+== The body-mass axis
+
+Adult body mass, an inverse census-size proxy, spans eight orders of
+magnitude across the 434 primary species with mass data. In the mass-axis
+figure below, $pi$ declines significantly with mass only at the large-mass
+(low-$N_c$) end (two-segment slope $-0.041$, $p = 6 times 10^(-4)$) and is
+statistically flat at the small-mass (high-$N_c$) end (slope $+0.060$,
+$p = 0.34$), with the flat segment sitting at $pi approx 0.007$. The AIC
+comparison between a single power law and the saturating two-segment model
+is not decisive (weights 0.71 vs 0.29), as expected for a proxy axis
+treated ordinally.
+
+#figure(
+  image("results/vgp500/v1/figs/fig01_money_plot.png", width: 100%),
+  caption: [$pi$ vs adult body mass (inverse census-size proxy) for the 434
+  triage-passing species with mass data, colored by class. Black: two-segment
+  fit. Teal band: the theoretical floor $2 mu slash (u delta)$ under the
+  pre-declared scenario grid; dashed line: central value $approx 0.011$.],
+)
+
+The strongest single piece of evidence is class-internal. Within fishes
+($n = 134$), $pi$ is unrelated to mass ($rho = -0.015$, $p = 0.86$) across a
+$10^5$-fold mass range, with median $pi = 0.008$ --- exactly the pattern the
+floor predicts for a clade whose members are essentially all in the
+high-$N_c$ regime: once every member is past the selection-efficiency
+threshold, census-size differences stop translating into $pi$ differences.
+Within mammals ($n = 119$) the high-$N_c$ segment is flat ($p = 0.13$) with
+a weakly declining low-$N_c$ arm.
+
+== The census-size axis
+
+For 255 primary species we compiled actual census sizes from global
+abundance models (birds: Callaghan et al. 2021, $n = 122$; land mammals:
+Greenspoon et al. 2023, $n = 98$), stock-assessment biomasses converted to
+individuals via adult body mass (RAM Legacy v4.63; exploited fish spanning
+$N_c approx 10^5$ to $10^(11)$), and species-specific literature totals
+(mesopelagic lanternfish reaching $N_c approx 10^(12)$). Body mass and
+actual $N_c$ are strongly rank-correlated across the 255 species, and our
+$N_c$ values agree with the independent estimates of Buffalo et al. (2021)
+for the 20 shared species ($rho = 0.70$).
+
+#figure(
+  image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
+  caption: [$pi$ vs actual census size $N_c$ for the 255 primary species with
+  compiled $N_c$ values (model-based abundance estimates, stock assessments,
+  and literature totals; sub-global values excluded). Teal band: theoretical
+  floor $2 mu slash (u delta)$.],
+)
+
+On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
+$+0.053$, $p = 8 times 10^(-6)$). Within mammals ($n = 98$) the relationship
+is absent at every census size --- the floor seen as an absence, consistent
+with a clade sitting entirely inside the saturated regime. The counter-case
+is birds: within Aves ($n = 122$) $pi$ continues to rise at the highest
+census sizes (high-$N_c$ segment slope $+0.22$, $p = 4 times 10^(-4)$).
+Three readings compete: the most abundant birds have not yet reached the
+saturation point (their $pi approx 0.006$--$0.008$ remains below the
+central floor value $approx 0.011$); avian conversion parameters
+($u_"eff"$, $delta$) differ from the scenario grid; or the abundance
+estimates for extreme-$N_c$ birds (eBird-model total individuals, not
+mature individuals) misplace them on the axis. Phylogenetic generalized
+least squares on a dated tree, rather than class-internal analyses, is the
+correct instrument for adjudicating this, and is the immediate next step.
+
+== Magnitude: the pile against the floor
+
+Across both axes the high-$N_c$ $pi$ level is stable at $0.005$--$0.007$,
+inside the pre-declared floor band $[2 mu slash (u delta)]$ spanning
+$0.0007$--$0.27$ under the scenario grid ($mu in {5,10,20} times 10^(-9)$;
+$u_"eff" in {3 times 10^(-6), 10^(-5), 3 times 10^(-5)}$; $delta in
+{0.05, 0.18, 0.5}$), and within a factor of $approx 1.5$ of the central
+value $0.011$. The distribution of $pi$ for species with actual
+$N_c > 10^7$ concentrates inside that band.
+
+#figure(
+  image("results/vgp500/v1/figs/fig16_nc_floor_pileup.png", width: 90%),
+  caption: [Distribution of $pi$ among species with actual $N_c > 10^7$,
+  against the theoretical floor band.],
+)
+
+== The compression on actual census sizes
+
+Derived effective sizes $N_e = pi slash (4 mu)$ under the scenario grid
+span only $approx 3.3$ orders of magnitude while actual census sizes span
+$approx 8$; $N_e$ sits far below $N_c$ at every census size, with no
+approach to the diagonal.
+
+#figure(
+  image("results/vgp500/v1/figs/fig15_ne_vs_nc.png", width: 90%),
+  caption: [The Lewontin compression on actual census sizes: derived
+  $N_e = pi slash (4 mu)$ ($mu = 10^(-8)$) vs compiled $N_c$. The dashed
+  line is $N_e = N_c$.],
+)
+
+== What would settle it
+
+The vertebrate survey brackets the drift regime cleanly and places the
+high-$N_c$ pile inside the theoretical floor band, but the extreme
+abundance range where saturation must be visible if it is real ---
+$N_c > 10^(11)$ --- is reached only by exploited and mesopelagic fish. The
+obvious extension is a reference-anchor panel from taxa with vast census
+sizes and published diversity: drosophilids ($pi approx 0.05$ at
+$N_c approx 10^9$--$10^(12)$), culicids, wild-yeast isolates, and other
+microbial eukaryotes. If the floor is real, such taxa must sit at or below
+it, not above; if they instead continue the bird trend, the
+mutation--selection--drift floor is not the whole story.
+
 = Limits and open questions
 
 The saturation flattens *W/S-site* diversity; genome-wide flattening is
@@ -449,5 +573,9 @@ cd lean && lake build
   - Galtier N, Rousselle M (2020). How much does Ne vary among species? _Genetics_ 216: 559. \
   - Lewontin RC (1974). _The Genetic Basis of Evolutionary Change._ Columbia Univ. Press. \
   - Wiuf C, Hein J (2000). The coalescent with gene conversion. _Genetics_ 155: 451–462. \
+  - Callaghan CT, Nakagawa S, Cornwell WK (2021). Global abundance estimates for 9,700 bird species. _PNAS_ 118: e2023170118. \
+  - Greenspoon L, Krieger E, Sender R et al. (2023). The global biomass of wild mammals. _PNAS_ 120: e2204892120. \
+  - Ricard D, Minto C, Jensen OP, Baum JK (2012--2023). RAM Legacy Stock Assessment Database v4.63. _Zenodo_ 10357891. \
+  - Yang ZJ et al. (2026). Dynamics of daily vertical migration in mesopelagic fish communities across the Southern Ocean. _Proc. R. Soc. B_ 293: 20252264. \
   - Cole F, Jasin M, Keeney S (2012). Preaching about the converted. _DNA Repair_ 11: 617. \
 ]
