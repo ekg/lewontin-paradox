@@ -526,7 +526,7 @@ consistent with its published absence in _D. melanogaster_. Drosophilid
 and culicid literature $pi$ values ($0.001$--$0.033$) sit where the
 drift regime puts them, unconstrained by any floor. As a within-modality
 check we aligned the primary and alternate haplotype assemblies of a
-single $Anopheles coluzzii$ individual: $pi = 0.0128$, matching published
+single _Anopheles coluzzii_ individual: $pi = 0.0128$, matching published
 population estimates ($0.017$) for the same species.
 
 #figure(
