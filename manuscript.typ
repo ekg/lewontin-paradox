@@ -502,18 +502,46 @@ approach to the diagonal.
   line is $N_e = N_c$.],
 )
 
-== What would settle it
+== Reference anchors: yeast and insects live in different regimes
 
-The vertebrate survey brackets the drift regime cleanly and places the
-high-$N_c$ pile inside the theoretical floor band, but the extreme
-abundance range where saturation must be visible if it is real ---
-$N_c > 10^(11)$ --- is reached only by exploited and mesopelagic fish. The
-obvious extension is a reference-anchor panel from taxa with vast census
-sizes and published diversity: drosophilids ($pi approx 0.05$ at
-$N_c approx 10^9$--$10^(12)$), culicids, wild-yeast isolates, and other
-microbial eukaryotes. If the floor is real, such taxa must sit at or below
-it, not above; if they instead continue the bird trend, the
-mutation--selection--drift floor is not the whole story.
+The floor is not a universal number: $2 mu slash (u delta)$ is built from
+lineage-specific parameters, and the theory therefore predicts that taxa
+with very different conversion or mutation regimes should sit in visibly
+different places. We measured the yeast universe directly: 21 triploid
+isolates from a 235-genome panel, phased into three haplotypes each and
+aligned pairwise with the identical one-to-one pipeline. Within-individual
+$pi$ ranges from $2 times 10^(-4)$ to $3.2 times 10^(-3)$ (median $1.2
+times 10^(-3)$), internally consistent across the three pairwise
+comparisons per strain. In yeast, direct measurements place $u_"eff"
+approx 10^(-2)$ per site per meiosis --- conversion touches ~1% of the
+genome every meiosis --- so the gBGC floor collapses to $approx 3 times
+10^(-8)$: negligible. Yeast diversity is predicted to be drift- and
+admixture-dominated, and it is.
+
+The dipteran anchor is sharper still. Drosophila mutation rates ($approx
+2.8$--$5.5 times 10^(-9)$) against directly measured non-crossover
+conversion rates ($approx 2.1 times 10^(-8)$ per site) leave selection
+against weak alleles ineffective ($N_e u delta < 1$): gBGC never engages,
+consistent with its published absence in _D. melanogaster_. Drosophilid
+and culicid literature $pi$ values ($0.001$--$0.033$) sit where the
+drift regime puts them, unconstrained by any floor. As a within-modality
+check we aligned the primary and alternate haplotype assemblies of a
+single $Anopheles coluzzii$ individual: $pi = 0.0128$, matching published
+population estimates ($0.017$) for the same species.
+
+#figure(
+  image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
+  caption: [The three-regime canvas. Vertebrates (point cloud, colored by
+  class) sit at the floor; drosophilids (blue) have gBGC disengaged and sit
+  in the drift regime; yeast (magenta diamonds, our own measurements) has a
+  negligible floor and is drift/admixture-dominated. The vertebrate floor is
+  the dashed line. Each regime follows from cited, independently measured
+  lineage parameters, not from fitting.],
+)
+
+The vertebrate floor is thus a prediction about a parameter regime, not a
+universal constant --- and the taxa that live outside that regime land
+where the theory says they should.
 
 = Limits and open questions
 
