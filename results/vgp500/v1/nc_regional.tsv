@@ -1,26 +1,6 @@
 species	n_entries
-scomber japonicus	1
-scomber scombrus	1
-gadus morhua	1
-sardina pilchardus	1
-thunnus albacares	1
-sprattus sprattus	1
-trachurus trachurus	1
-pleuronectes platessa	1
-thunnus maccoyii	1
-sebastes fasciatus	1
-solea solea	1
-hippoglossus hippoglossus	1
-scophthalmus maximus	1
-centroberyx gerrardi	1
-pagrus pagrus	1
-takifugu rubripes	1
 arvicola amphibius	1
 corvus hawaiiensis	1
-equus caballus	1
-eschrichtius robustus	1
-halichoerus grypus	1
-mesoplodon bidens	1
 micromys minutus	1
 mixophyes fleayi	1
 muntiacus reevesi	1
@@ -29,7 +9,6 @@ muscardinus avellanarius	1
 mustela erminea	1
 mustela nivalis	1
 myotis daubentonii	1
-natator depressus	1
 phocoena phocoena	1
 pipistrellus pipistrellus	1
 pipistrellus pygmaeus	1
@@ -37,7 +16,6 @@ plecotus auritus	1
 tachyglossus aculeatus	1
 talpa europaea	1
 trichosurus vulpecula	1
-acipenser ruthenus	1
 apodemus sylvaticus	1
 bombina variegata	1
 bufo bufo	1
@@ -45,8 +23,6 @@ cnephaeus nilssonii	1
 dama dama	1
 dasypus novemcinctus	1
 dugong dugon	1
-emys orbicularis	1
-gymnoscopelus braueri	1
 hydrolagus colliei	1
 kogia breviceps	1
 manis pentadactyla	1

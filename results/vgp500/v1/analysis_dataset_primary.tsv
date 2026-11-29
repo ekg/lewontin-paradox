@@ -2,7 +2,7 @@ species	n_pairs	pi_snv	pi_total	class	order	body_mass_g	myhrvold_body_mass_g	iuc
 ?	1	0.004689	0.007308	NA	NA	NA	NA	NA	NA	PRIMARY	NA
 Abramis brama (common bream)	1	0.008464	0.019291	Teleostei	Cypriniformes	6000	NA	LC	NA	PRIMARY	NA
 Acanthisitta chloris (rifleman)	1	0.003357	0.006697	Aves	Passeriformes	NA	6.525	NA	NA	PRIMARY	1011749.0
-Acipenser ruthenus (sterlet)	1	0.008909	0.020076	Chondrostei	Acipenseriformes	16000	NA	EN	NA	PRIMARY	NA
+Acipenser ruthenus (sterlet)	1	0.008909	0.020076	Chondrostei	Acipenseriformes	16000	NA	EN	NA	PRIMARY	800000.0
 Acridotheres tristis (common myna)	1	0.013540	0.022230	Aves	Passeriformes	NA	113.5	NA	NA	PRIMARY	59142818.0
 Aegotheles albertisi (birds)	1	0.007297	0.010718	Aves	Apodiformes	NA	37.1	NA	NA	PRIMARY	37592.0
 Alca torda (razorbill)	1	0.003798	0.006334	Aves	Charadriiformes	NA	720	NA	NA	PRIMARY	11239062.0
@@ -78,7 +78,7 @@ Caprimulgus europaeus (Eurasian nightjar)	1	0.012172	0.018446	Aves	Caprimulgifor
 Caretta caretta (loggerhead turtle)	1	0.002280	0.003843	Reptilia	Testudines	NA	109150	NA	NA	PRIMARY	51500.0
 Cariama cristata (Red-legged seriema)	1	0.004131	0.007017	Aves	Cariamiformes	NA	1575	NA	NA	PRIMARY	1733231.0
 Catharus ustulatus (Swainson's thrush)	1	0.013139	0.021916	Aves	Passeriformes	NA	30.06666667	NA	NA	PRIMARY	301610196.0
-Centroberyx gerrardi (bight redfish)	1	0.006089	0.014928	Actinopterygii	Beryciformes	4378	NA	NE	NA	PRIMARY	NA
+Centroberyx gerrardi (bight redfish)	1	0.006089	0.014928	Actinopterygii	Beryciformes	4378	NA	NE	NA	PRIMARY	2718140.0
 Cervus elaphus (red deer)	1	0.005671	0.007148	Mammalia	Artiodactyla	NA	160166.665	NA	NA	PRIMARY	2435500.0
 Cetorhinus maximus (sharks & rays)	1	0.013528	0.019857	Elasmobranchii	Lamniformes	4000000	NA	EN	NA	PRIMARY	18200.0
 Chaetodon trifascialis (chevron butterflyfish)	1	0.003294	0.009042	Actinopterygii	Perciformes	110.4	NA	NT	NA	PRIMARY	NA
@@ -137,15 +137,15 @@ Electrona antarctica (ray-finned fishes)	1	0.014927	0.046583	Actinopterygii	Myct
 Elephas maximus indicus (Asiatic elephant)	3	0.003261	0.004954	Mammalia	Proboscidea	NA	3.22E+06	NA	NA	PRIMARY	46557.56
 Eleutherodactylus coqui (Puerto Rican coqui)	1	0.013373	0.022072	Amphibia	Anura	54-117	NA	LC	NA	PRIMARY	NA
 Elgaria multicarinata webbii (lizards & snakes)	1	0.009010	0.017183	Reptilia	Squamata	NA	31.5	NA	NA	PRIMARY	100000.0
-Emys orbicularis (European pond turtle)	1	0.002593	0.004548	Reptilia	Testudines	NA	-999	NA	8.844230766704396	PRIMARY	NA
+Emys orbicularis (European pond turtle)	1	0.002593	0.004548	Reptilia	Testudines	NA	-999	NA	8.844230766704396	PRIMARY	41600.0
 Enoplosus armatus (ray-finned fishes)	1	0.004454	0.012426	Actinopterygii	Perciformes	778	NA	LC	NA	PRIMARY	NA
 Epinephelus rankini (ray-finned fishes)	1	0.005254	0.010801	Actinopterygii	Perciformes	9000	NA	LC	NA	PRIMARY	NA
-Equus caballus (horse)	1	0.004674	0.006176	Mammalia	Perissodactyla	NA	250000	NA	7.606104473136917	PRIMARY	NA
+Equus caballus (horse)	1	0.004674	0.006176	Mammalia	Perissodactyla	NA	250000	NA	7.606104473136917	PRIMARY	56211908.0
 Erethizon dorsatum (North American porcupine)	1	0.003391	0.005906	Mammalia	Rodentia	3500-18000	NA	LC	NA	PRIMARY	6193363.909159101
 Eretmochelys imbricata (hawksbill sea turtle)	1	0.002997	0.004840	Reptilia	Testudines	NA	67000	NA	NA	PRIMARY	20000.0
 Erithacus rubecula (European robin)	1	0.006151	0.011101	Aves	Passeriformes	NA	17.55	NA	NA	PRIMARY	21261776.0
 Erpetoichthys calabaricus (reedfish)	1	0.006300	0.012572	Actinopterygii	Polypteriformes	60.4	NA	NT	NA	PRIMARY	NA
-Eschrichtius robustus (grey whale)	1	0.006092	0.008037	Mammalia	Cetacea	NA	2.73E+07	NA	5.470658213332275	PRIMARY	NA
+Eschrichtius robustus (grey whale)	1	0.006092	0.008037	Mammalia	Cetacea	NA	2.73E+07	NA	5.470658213332275	PRIMARY	19260.0
 Eubalaena glacialis (North Atlantic right whale)	1	0.003731	0.004705	Mammalia	Cetacea	NA	2.30E+07	NA	NA	PRIMARY	409.0
 Eudromia elegans (elegant crested-tinamou)	1	0.006468	0.009798	Aves	Tinamiformes	NA	678	NA	NA	PRIMARY	1365122.0
 Euleptes europaea (tarantolino)	1	0.002758	0.004874	Reptilia	Squamata	NA	-999	NA	NA	PRIMARY	NA
@@ -158,7 +158,7 @@ Falco peregrinus (peregrine falcon)	1	0.004499	0.007798	Aves	Falconiformes	NA	82
 Falco rusticolus (gyrfalcon)	1	0.001385	0.004758	Aves	Falconiformes	NA	1415.75	NA	NA	PRIMARY	33950.0
 Fringilla coelebs (chaffinch)	1	0.015845	0.024763	Aves	Passeriformes	NA	22.625	NA	NA	PRIMARY	48580457.0
 Fundulus diaphanus (banded killifish)	1	0.001919	0.003584	Actinopterygii	Cyprinodontiformes	8.2	NA	LC	NA	PRIMARY	1000000.0
-Gadus morhua (Atlantic cod)	1	0.008398	0.023198	Actinopterygii	Gadiformes	96000	NA	VU	7.902363019782372	PRIMARY	NA
+Gadus morhua (Atlantic cod)	1	0.008398	0.023198	Actinopterygii	Gadiformes	96000	NA	VU	7.902363019782372	PRIMARY	53498200.0
 Gallinula chloropus (common moorhen)	1	0.008229	0.012390	Aves	Gruiformes	NA	377	NA	NA	PRIMARY	39632507.0
 Gallus gallus (chicken)	1	0.005387	0.008443	Aves	Galliformes	NA	912.5	NA	8.233529026664666	PRIMARY	6435471.0
 Gasterosteus aculeatus (three-spined stickleback)	1	0.004978	0.011487	Actinopterygii	Gasterosteiformes	7.213	NA	LC	10.628375666705843	PRIMARY	1000000.0
@@ -179,19 +179,19 @@ Grampus griseus (Risso's dolphin)	1	0.003573	0.004920	Mammalia	Cetacea	NA	425000
 Grus americana (Whooping crane)	1	0.001247	0.002011	Aves	Gruiformes	NA	6850	NA	NA	PRIMARY	446204.0
 Grus grus (Eurasian crane)	1	0.006785	0.009694	Aves	Gruiformes	NA	5500	NA	NA	PRIMARY	32822521.0
 Guaruba guarouba (birds)	1	0.011617	0.014168	Aves	Psittaciformes	NA	249.62	NA	NA	PRIMARY	426427.0
-Gymnoscopelus braueri (bony fishes)	1	0.014131	0.040040	Teleostei	Myctophiformes	17.9	NA	LC	NA	PRIMARY	NA
+Gymnoscopelus braueri (bony fishes)	1	0.014131	0.040040	Teleostei	Myctophiformes	17.9	NA	LC	NA	PRIMARY	2070000000000.0
 Gymnoscopelus microlampas (minispotted lanternfish)	1	0.015567	0.042498	Teleostei	Myctophiformes	10.1	NA	LC	NA	PRIMARY	NA
 Gypaetus barbatus (lammergeier)	1	0.006639	0.009434	Aves	Accipitriformes	NA	5606.041667	NA	NA	PRIMARY	1986636.0
 Haemorhous mexicanus (house finch)	1	0.012189	0.019332	Aves	Passeriformes	NA	21.4	NA	NA	PRIMARY	82119779.0
 Haliaeetus albicilla (white-tailed eagle)	1	0.004057	0.005503	Aves	Accipitriformes	NA	4793	NA	NA	PRIMARY	6261559.0
-Halichoerus grypus (gray seal)	1	0.001246	0.002115	Mammalia	Carnivora	NA	197570.01	NA	NA	PRIMARY	NA
+Halichoerus grypus (gray seal)	1	0.001246	0.002115	Mammalia	Carnivora	NA	197570.01	NA	NA	PRIMARY	650000.0
 Harpia harpyja (harpy eagle)	1	0.004672	0.006452	Aves	Accipitriformes	NA	4800	NA	NA	PRIMARY	313789.0
 Heliangelus exortis (birds)	1	0.007418	0.012448	Aves	Apodiformes	NA	4.6	NA	NA	PRIMARY	16937.0
 Hemiprocne comata (birds)	1	0.004960	0.007739	Aves	Apodiformes	NA	20.7625	NA	NA	PRIMARY	1293314.0
 Hemiscyllium ocellatum (epaulette shark)	1	0.007217	0.010870	Elasmobranchii	Orectolobiformes	1025	NA	LC	NA	PRIMARY	NA
 Heptranchias perlo (sharpnose sevengill shark)	1	0.013738	0.021781	Elasmobranchii	Hexanchiformes	2300	NA	NT	NA	PRIMARY	NA
 Heterohyrax brucei (yellow-spotted hyrax)	1	0.007974	0.010662	Mammalia	Hyracoidea	NA	2000	NA	NA	PRIMARY	3416762.6109452443
-Hippoglossus hippoglossus (Atlantic halibut)	1	0.003687	0.010730	Teleostei	Pleuronectiformes	320000	NA	NT	7.073999124296172	PRIMARY	NA
+Hippoglossus hippoglossus (Atlantic halibut)	1	0.003687	0.010730	Teleostei	Pleuronectiformes	320000	NA	NT	7.073999124296172	PRIMARY	103438.0
 Hippopotamus amphibius kiboko (hippopotamus)	1	0.002963	0.004291	Mammalia	Artiodactyla	NA	2.64E+06	NA	NA	PRIMARY	122270.0
 Hipposideros larvatus (bats)	1	0.006527	0.010597	Mammalia	Chiroptera	NA	19.95	NA	NA	PRIMARY	128129803.90166745
 Hirundo rustica (Barn swallow)	1	0.008885	0.014575	Aves	Passeriformes	NA	19	NA	NA	PRIMARY	1076122004.0
@@ -248,7 +248,7 @@ Melospiza georgiana (birds)	1	0.014489	0.022694	Aves	Passeriformes	NA	16.575	NA	
 Melospiza melodia melodia (song sparrow)	1	0.013241	0.019214	Aves	Passeriformes	NA	23.35	NA	9.625972436351269	PRIMARY	214266112.0
 Mergus octosetaceus (Brazilian merganser)	1	0.003262	0.005427	Aves	Anseriformes	NA	983	NA	NA	PRIMARY	14018.0
 Merops nubicus (carmine bee-eater)	1	0.006107	0.010490	Aves	Coraciiformes	NA	43	NA	NA	PRIMARY	14274802.0
-Mesoplodon bidens (Sowerby's beaked whale)	1	0.008433	0.011237	Mammalia	Cetacea	NA	2.35E+06	NA	NA	PRIMARY	NA
+Mesoplodon bidens (Sowerby's beaked whale)	1	0.008433	0.011237	Mammalia	Cetacea	NA	2.35E+06	NA	NA	PRIMARY	1266.0
 Mesoplodon densirostris (Blainville's beaked whale)	1	0.006346	0.008957	Mammalia	Cetacea	NA	1.07E+06	NA	NA	PRIMARY	NA
 Mesoplodon mirus (True's beaked whale)	1	0.008352	0.011261	Mammalia	Cetacea	NA	2.10E+06	NA	NA	PRIMARY	NA
 Microcaecilia unicolor (caecilians)	1	0.006523	0.014800	Amphibia	Gymnophiona	NA	NA	LC	NA	PRIMARY	NA
@@ -277,7 +277,7 @@ Myxine glutinosa (Atlantic hagfish)	1	0.018797	0.030819	Myxini	Myxiniformes	80	N
 Nannobrachium achirus (lantern fish)	1	0.018280	0.050116	Actinopterygii	Myctophiformes	31.6	NA	LC	NA	PRIMARY	NA
 Nansenia antarctica (bony fishes)	1	0.013406	0.037973	Actinopterygii	Osmeriformes	60	NA	NE	NA	PRIMARY	NA
 Narcine bancroftii (Caribbean electric ray)	1	0.017333	0.024043	Elasmobranchii	Torpediniformes	650	NA	LC	NA	PRIMARY	NA
-Natator depressus (flatback sea turtle)	1	0.001605	0.002582	Reptilia	Testudines	NA	74400	NA	NA	PRIMARY	NA
+Natator depressus (flatback sea turtle)	1	0.001605	0.002582	Reptilia	Testudines	NA	74400	NA	NA	PRIMARY	23000.0
 Natrix helvetica (snakes)	1	0.005067	0.008961	Reptilia	Squamata	240	NA	LC	NA	PRIMARY	NA
 Neoarius graeffei (lesser salmon catfish)	1	0.006515	0.012723	Actinopterygii	Siluriformes	2380	NA	LC	NA	PRIMARY	NA
 Neogale vison (American mink)	1	0.002006	0.003362	Mammalia	Carnivora	400-1580	NA	LC	NA	PRIMARY	NA
@@ -299,7 +299,7 @@ Ornithorhynchus anatinus (platypus)	1	0.003457	0.006622	Mammalia	Monotremata	NA	
 Oryctolagus cuniculus (rabbit)	1	0.007403	0.012818	Mammalia	Lagomorpha	NA	1900	NA	8.654371179051394	PRIMARY	248012.24249886023
 Osmerus eperlanus (European smelt)	1	0.003915	0.010449	Actinopterygii	Osmeriformes	178	NA	LC	NA	PRIMARY	NA
 Osmerus mordax (rainbow smelt)	1	0.003690	0.008735	Actinopterygii	Osmeriformes	85	NA	LC	NA	PRIMARY	1000000.0
-Pagrus pagrus (common seabream)	1	0.008833	0.018717	Actinopterygii	Perciformes	7700	NA	LC	NA	PRIMARY	NA
+Pagrus pagrus (common seabream)	1	0.008833	0.018717	Actinopterygii	Perciformes	7700	NA	LC	NA	PRIMARY	262338.0
 Pan paniscus (pygmy chimpanzee)	1	0.007225	0.009765	Mammalia	Primates	NA	35119.95	NA	6.259587900227891	PRIMARY	15000.0
 Pan troglodytes (chimpanzee)	1	0.015353	0.019695	Mammalia	Primates	NA	44983.5	NA	7.479862944539208	PRIMARY	402679.0
 Pangasianodon hypophthalmus (striped catfish)	1	0.005637	0.013915	Actinopterygii	Siluriformes	44000	NA	EN	NA	PRIMARY	NA
@@ -329,7 +329,7 @@ Pipistrellus pygmaeus (soprano pipistrelle)	1	0.004306	0.007591	Mammalia	Chiropt
 Platalea leucorodia (Eurasian spoonbill)	1	0.004463	0.006428	Aves	Pelecaniformes	NA	1868	NA	NA	PRIMARY	12989010.0
 Platichthys flesus (European flounder)	1	0.007199	0.015395	Actinopterygii	Pleuronectiformes	2900	NA	LC	NA	PRIMARY	NA
 Plecotus auritus (brown big-eared bat)	1	0.007451	0.013149	Mammalia	Chiroptera	NA	9.195	NA	NA	PRIMARY	113673213.65556894
-Pleuronectes platessa (European plaice)	1	0.010942	0.022689	Actinopterygii	Pleuronectiformes	7000	NA	LC	NA	PRIMARY	NA
+Pleuronectes platessa (European plaice)	1	0.010942	0.022689	Actinopterygii	Pleuronectiformes	7000	NA	LC	NA	PRIMARY	163479000.0
 Pluvialis apricaria (birds)	1	0.004043	0.006356	Aves	Charadriiformes	NA	213.25	NA	NA	PRIMARY	18894447.0
 Podarcis bocagei (lizards & snakes)	1	0.010472	0.018783	Reptilia	Squamata	NA	4.11	NA	NA	PRIMARY	NA
 Podarcis cretensis (lizards & snakes)	1	0.007400	0.014208	Reptilia	Squamata	NA	3.1	NA	NA	PRIMARY	NA
@@ -386,20 +386,20 @@ Saimiri boliviensis (Bolivian squirrel monkey)	1	0.003221	0.004878	Mammalia	Prim
 Salarias fasciatus (jewelled blenny)	1	0.010463	0.022373	Actinopterygii	Perciformes	23.4	NA	LC	NA	PRIMARY	NA
 Salminus brasiliensis (dorado)	1	0.009776	0.021025	Actinopterygii	Characiformes	31400	NA	LC	NA	PRIMARY	NA
 Sarcoramphus papa (king vulture)	1	0.014355	0.020900	Aves	Accipitriformes	NA	3402.5	NA	NA	PRIMARY	1275167.0
-Sardina pilchardus (European sardine)	1	0.015765	0.043889	Actinopterygii	Clupeiformes	112	NA	LC	NA	PRIMARY	NA
+Sardina pilchardus (European sardine)	1	0.015765	0.043889	Actinopterygii	Clupeiformes	112	NA	LC	NA	PRIMARY	29547600000.0
 Scardinius erythrophthalmus (rudd)	1	0.005331	0.011148	Actinopterygii	Cypriniformes	3700	NA	LC	NA	PRIMARY	NA
 Scatophagus argus (ray-finned fishes)	1	0.006461	0.015304	Actinopterygii	Perciformes	260.54	NA	LC	NA	PRIMARY	NA
 Sciurus carolinensis (gray squirrel)	1	0.008037	0.013445	Mammalia	Rodentia	NA	540.33	NA	NA	PRIMARY	2700000.0
 Sciurus vulgaris (Eurasian red squirrel)	1	0.004748	0.009676	Mammalia	Rodentia	NA	328.875	NA	NA	PRIMARY	287000.0
 Scleropages formosus (Asian bonytongue)	1	0.003686	0.008365	Actinopterygii	Osteoglossiformes	4767	NA	EN	6.174527349114103	PRIMARY	NA
-Scomber japonicus (chub mackerel)	1	0.015420	0.035321	Actinopterygii	Perciformes	2900	NA	LC	NA	PRIMARY	NA
-Scomber scombrus (Atlantic mackerel)	1	0.009258	0.021541	Actinopterygii	Perciformes	3400	NA	LC	NA	PRIMARY	NA
-Scophthalmus maximus (turbot)	1	0.005604	0.013870	Actinopterygii	Pleuronectiformes	25000	NA	LC	8.033947402550341	PRIMARY	NA
+Scomber japonicus (chub mackerel)	1	0.015420	0.035321	Actinopterygii	Perciformes	2900	NA	LC	NA	PRIMARY	2179340000.0
+Scomber scombrus (Atlantic mackerel)	1	0.009258	0.021541	Actinopterygii	Perciformes	3400	NA	LC	NA	PRIMARY	1675960000.0
+Scophthalmus maximus (turbot)	1	0.005604	0.013870	Actinopterygii	Pleuronectiformes	25000	NA	LC	8.033947402550341	PRIMARY	545218.0
 Scyliorhinus canicula (smaller spotted catshark)	1	0.011712	0.020688	Elasmobranchii	Carcharhiniformes	3700	NA	LC	NA	PRIMARY	NA
-Sebastes fasciatus (Acadian redfish)	1	0.004770	0.009528	Actinopterygii	Scorpaeniformes	1752	NA	EN	NA	PRIMARY	NA
+Sebastes fasciatus (Acadian redfish)	1	0.004770	0.009528	Actinopterygii	Scorpaeniformes	1752	NA	EN	NA	PRIMARY	99657500.0
 Sebastes umbrosus (honeycomb rockfish)	1	0.006470	0.013642	Actinopterygii	Scorpaeniformes	570	NA	NE	NA	PRIMARY	NA
 Silurus aristotelis (Aristotle's catfish)	1	0.004640	0.011568	Actinopterygii	Siluriformes	547	NA	EN	NA	PRIMARY	NA
-Solea solea (common sole)	1	0.011501	0.027241	Actinopterygii	Pleuronectiformes	3000	NA	DD	NA	PRIMARY	NA
+Solea solea (common sole)	1	0.011501	0.027241	Actinopterygii	Pleuronectiformes	3000	NA	DD	NA	PRIMARY	39281700.0
 Sorex araneus (European shrew)	1	0.009116	0.015871	Mammalia	Soricomorpha	NA	8.195	NA	NA	PRIMARY	21100000.0
 Sparus aurata (gilthead seabream)	1	0.006057	0.012049	Actinopterygii	Perciformes	17200	NA	LC	8.331403151000035	PRIMARY	NA
 Spea bombifrons (plains spadefoot toad)	1	0.018126	0.040319	Amphibia	Anura	30	NA	LC	NA	PRIMARY	550000.0
@@ -407,7 +407,7 @@ Spermophilus citellus (European ground squirrel)	1	0.007112	0.010270	Mammalia	Ro
 Sphaeramia orbicularis (orbiculate cardinalfish)	1	0.005341	0.013277	Actinopterygii	Perciformes	24.28	NA	LC	NA	PRIMARY	NA
 Spheniscus humboldti (Humboldt's penguin)	1	0.003814	0.005315	Aves	Sphenisciformes	NA	4379	NA	NA	PRIMARY	674833.0
 Spinachia spinachia (sea stickleback)	1	0.005124	0.009263	Actinopterygii	Gasterosteiformes	4.6	NA	LC	NA	PRIMARY	NA
-Sprattus sprattus (European sprat)	1	0.013603	0.036000	Teleostei	Clupeiformes	12	NA	LC	NA	PRIMARY	NA
+Sprattus sprattus (European sprat)	1	0.013603	0.036000	Teleostei	Clupeiformes	12	NA	LC	NA	PRIMARY	138667000000.0
 Squalius cephalus (European chub)	1	0.009032	0.020257	Teleostei	Cypriniformes	8000	NA	LC	NA	PRIMARY	NA
 Stegostoma tigrinum (sharks & rays)	1	0.010167	0.015714	Elasmobranchii	Orectolobiformes	49000	NA	EN	NA	PRIMARY	NA
 Stenella coeruleoalba (striped dolphin)	1	0.007315	0.010221	Mammalia	Cetacea	NA	122950	NA	NA	PRIMARY	2000000.0
@@ -427,7 +427,7 @@ Syngnathus typhle (broad-nosed pipefish)	1	0.004962	0.010341	Teleostei	Syngnathi
 Tachyglossus aculeatus (Australian echidna)	1	0.016133	0.026590	Mammalia	Monotremata	NA	3169.5	NA	NA	PRIMARY	2299996.1785246613
 Tadarida brasiliensis (Brazilian free-tailed bat)	1	0.009533	0.015673	Mammalia	Chiroptera	NA	12.5	NA	NA	PRIMARY	9000000.0
 Taeniopygia guttata (zebra finch)	1	0.013288	0.021393	Aves	Passeriformes	NA	11.93333333	NA	8.400281024388732	PRIMARY	47805757.0
-Takifugu rubripes (torafugu)	1	0.004520	0.012361	Teleostei	Tetraodontiformes	1800	NA	NT	7.838544858313497	PRIMARY	NA
+Takifugu rubripes (torafugu)	1	0.004520	0.012361	Teleostei	Tetraodontiformes	1800	NA	NT	7.838544858313497	PRIMARY	533889.0
 Talpa europaea (European mole)	1	0.001351	0.002285	Mammalia	Soricomorpha	NA	110.415	NA	NA	PRIMARY	23564393.703622986
 Tamandua tetradactyla (southern tamandua)	1	0.007925	0.011665	Mammalia	Pilosa	NA	4500	NA	NA	PRIMARY	3603643.209680649
 Tapirus indicus (Asiatic tapir)	1	0.002291	0.003269	Mammalia	Perissodactyla	NA	296250	NA	NA	PRIMARY	3750.0
@@ -438,12 +438,12 @@ Telmatherina bonti (bony fishes)	1	0.018666	0.029545	Teleostei	Atheriniformes	3.
 Tetrao urogallus (western capercaillie)	1	0.002017	0.003375	Aves	Galliformes	NA	2942.5	NA	NA	PRIMARY	637262.0
 Thamnophis elegans (Western terrestrial garter snake)	1	0.006944	0.015282	Reptilia	Squamata	NA	400	NA	NA	PRIMARY	100000.0
 Theristicus caerulescens (plumbeous ibis)	1	0.002357	0.003932	Aves	Pelecaniformes	NA	1500	NA	NA	PRIMARY	816777.0
-Thunnus albacares (yellowfin tuna)	1	0.008168	0.017929	Teleostei	Perciformes	200000	NA	LC	NA	PRIMARY	NA
-Thunnus maccoyii (southern bluefin tuna)	1	0.008255	0.017385	Teleostei	Perciformes	260000	NA	EN	NA	PRIMARY	NA
+Thunnus albacares (yellowfin tuna)	1	0.008168	0.017929	Teleostei	Perciformes	200000	NA	LC	NA	PRIMARY	14225000.0
+Thunnus maccoyii (southern bluefin tuna)	1	0.008255	0.017385	Teleostei	Perciformes	260000	NA	EN	NA	PRIMARY	4115380.0
 Thunnus thynnus (Atlantic bluefin tuna)	1	0.009421	0.018849	Teleostei	Perciformes	684000	NA	LC	NA	PRIMARY	NA
 Tiliqua scincoides (lizards & snakes)	1	0.004355	0.007909	Reptilia	Squamata	NA	496.4	NA	NA	PRIMARY	NA
 Toxotes jaculatrix (banded archerfish)	1	0.007730	0.015121	Teleostei	Perciformes	132.8	NA	LC	NA	PRIMARY	NA
-Trachurus trachurus (Atlantic horse mackerel)	1	0.014810	0.038830	Teleostei	Perciformes	2000	NA	VU	NA	PRIMARY	NA
+Trachurus trachurus (Atlantic horse mackerel)	1	0.014810	0.038830	Teleostei	Perciformes	2000	NA	VU	NA	PRIMARY	611500000.0
 Trichomycterus rosablanca (ray-finned fishes)	1	0.001796	0.003321	Teleostei	Siluriformes	9.3	NA	VU	NA	PRIMARY	NA
 Trichosurus vulpecula (common brushtail)	1	0.006722	0.012102	Mammalia	Diprotodontia	NA	2005	NA	NA	PRIMARY	3021486.386395398
 Trididemnum clinides (tunicates)	1	0.014604	0.020449	Ascidiacea	Aplousobranchia	NA	NA	NE	NA	PRIMARY	NA

@@ -39,7 +39,8 @@
   (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); across 172
   metazoan taxa the $pi$–$N_c$ slope is only $~0.11$ (vs. 1 under
   neutrality). We argue that the standard mutation–selection–drift balance at W/S sites
-  under GC-biased gene conversion (gBGC) is a candidate contribution to the flattening:
+  under GC-biased gene conversion (gBGC) is a candidate contribution to the
+flattening (Galtier et al. 2018):
   in large populations it saturates to an $N_e$-independent floor
   $2 mu \/ (u delta)$, where $u$ is the per-site conversion-coverage rate
   and $delta$ the per-conversion GC bias. The bias is always present
@@ -73,7 +74,7 @@ from sparse sweeps gives a sub-linear but not flat scaling
 (#link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023]).
 
 A recurring but under-developed alternative appeals to non-crossover gene
-conversion. The intuition: gene conversion is a *copying* mechanism (it
+conversion (Cole et al. 2012). The intuition: gene conversion is a *copying* mechanism (it
 copies a donor sequence onto a recipient), and copies between
 identical-by-descent (IBD) sequences are molecularly silent, so the
 observable conversion rate scales with standing heterozygosity — a
@@ -407,9 +408,9 @@ assembly 1 vs haploid assembly 2 of the same individual), aligned
 whole-genome and reduced to exact one-to-one syntenic blocks on both axes.
 The survey covers 527 primary/alternate assembly pairs spanning 515 species;
 523 pairs were processed in both alignment directions (median
-forward/reverse discrepancy 3.5%), with a median of 69.7% of each assembly's
+forward/reverse discrepancy 2.9%), with a median of 69.7% of each assembly's
 bases retained in the one-to-one set. Triage removed one non-heterozygosity
-comparison and set aside 52 species (segmental-duplication screen candidates,
+comparison and set aside 53 species (segmental-duplication screen candidates,
 high-divergence pairs with unconfirmed biosample identity, and
 direction-inconsistent pairs) into a sensitivity set; 463 species remain in
 the primary set.
@@ -436,7 +437,7 @@ treated ordinally.
 
 The strongest single piece of evidence is class-internal. Within fishes
 ($n = 134$), $pi$ is unrelated to mass ($rho = -0.015$, $p = 0.86$) across a
-$10^5$-fold mass range, with median $pi = 0.008$ --- exactly the pattern the
+$10^6$-fold mass range, with median $pi = 0.008$ --- exactly the pattern the
 floor predicts for a clade whose members are essentially all in the
 high-$N_c$ regime: once every member is past the selection-efficiency
 threshold, census-size differences stop translating into $pi$ differences.
@@ -445,19 +446,21 @@ a weakly declining low-$N_c$ arm.
 
 == The census-size axis
 
-For 255 primary species we compiled actual census sizes from global
+For 279 primary species we compiled actual census sizes from global
 abundance models (birds: Callaghan et al. 2021, $n = 122$; land mammals:
 Greenspoon et al. 2023, $n = 98$), stock-assessment biomasses converted to
 individuals via adult body mass (RAM Legacy v4.63; exploited fish spanning
 $N_c approx 10^5$ to $10^(11)$), and species-specific literature totals
-(mesopelagic lanternfish reaching $N_c approx 10^(12)$). Body mass and
-actual $N_c$ are strongly rank-correlated across the 255 species, and our
-$N_c$ values agree with the independent estimates of Buffalo et al. (2021)
-for the 20 shared species ($rho = 0.70$).
+(mesopelagic lanternfish reaching $N_c approx 10^(12)$; Yang et al. 2026).
+Body mass and actual $N_c$ are inversely rank-correlated across the
+279-species census subset ($rho = -0.26$, $p = 2 times 10^(-5)$), as a
+census proxy must be, and our $N_c$ values agree with the independent
+estimates of Buffalo et al. (2021) for the 27 shared species ($rho = 0.60$,
+$p = 0.001$).
 
 #figure(
   image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
-  caption: [$pi$ vs actual census size $N_c$ for the 255 primary species with
+  caption: [$pi$ vs actual census size $N_c$ for the 279 primary species with
   compiled $N_c$ values (model-based abundance estimates, stock assessments,
   and literature totals; sub-global values excluded). Teal band: theoretical
   floor $2 mu slash (u delta)$.],
@@ -465,43 +468,55 @@ for the 20 shared species ($rho = 0.70$).
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
 $+0.053$, $p = 8 times 10^(-6)$). Because class membership is
-phylogenetically clumped, we re-estimated every within-class relationship
-by independent contrasts on dated species-level trees (mammals: Upham et
-al. 2019; birds: McTavish et al. 2025; ray-finned fishes: Rabosky et
-al. 2018).
+phylogenetically clumped, we re-estimated the relationships by
+independent contrasts on the official VGP Phase 1 species tree (ROADIES
+v1.1.16b; 123,141 sampled gene trees, ASTRAL-Pro3 constrained search,
+581 vertebrate tips; substitution-unit branch lengths), pruned to the 512
+of our species it contains (99.8% name match after synonym
+reconciliation).
 
 #figure(
   table(
-    columns: (auto, auto, auto, auto, auto),
+    columns: (auto, auto, auto, auto),
     align: center,
-    table.header([*class*], [*n*], [*PGLS slope*], [*p*], [*raw OLS slope*]),
-    [birds ($log N_c$)], [119], [$+0.122$], [$7 times 10^(-8)$], [$+0.072$],
-    [birds (log mass)], [117], [$-0.362$], [$4 times 10^(-5)$], [$-0.096$],
-    [mammals ($log N_c$)], [95], [$+0.099$], [$7 times 10^(-5)$], [$+0.027$ (n.s.)],
-    [mammals (log mass)], [106], [$-0.039$ (n.s.)], [$0.30$], [$-0.008$ (n.s.)],
-    [fishes (log mass)], [110], [$-0.027$ (n.s.)], [$0.13$], [$-0.003$ (n.s.)],
+    table.header([*group*], [*n*], [*PGLS slope*], [*p*]),
+    [all vertebrates ($log N_c$)], [278], [$+0.132$], [$3.5 times 10^(-13)$],
+    [all vertebrates (log mass)], [432], [$-0.017$ (n.s.)], [$0.16$],
+    [birds ($log N_c$)], [121], [$+0.190$], [$6 times 10^(-8)$],
+    [birds (log mass)], [124], [$-0.528$], [$8 times 10^(-4)$],
+    [mammals ($log N_c$)], [102], [$+0.090$], [$4 times 10^(-5)$],
+    [mammals (log mass)], [119], [$-0.009$ (n.s.)], [$0.44$],
+    [ray-finned fishes ($log N_c$)], [31], [$+0.077$], [$1.2 times 10^(-5)$],
+    [ray-finned fishes (log mass)], [122], [$-0.055$], [$8 times 10^(-4)$],
   ),
-  caption: [Independent-contrasts (PGLS) and raw within-class regressions of
-  $log_(10) pi$ on the actual-$N_c$ and body-mass axes, from dated class
-  trees pruned to the primary set.],
+  caption: [Independent-contrasts (PGLS) regressions of $log_(10) pi$ on the
+  actual-$N_c$ and body-mass axes, on the official VGP Phase 1 tree pruned
+  to the primary set.],
 )
 
-The correction sharpens rather than softens the structure. The bird rise
-is phylogenetically robust --- stronger under contrasts ($+0.122$) than
-raw ($+0.072$). Mammals flip from a raw null to a significant
-phylogenetic $pi ~ N_c$ relationship ($+0.099$, $p = 7 times 10^(-5)$):
-the apparent mammal flatness was shared ancestry hiding the climb. Only
-fishes remain flat --- and their flatness survives the correction at
-$n = 110$. The synthesis is that the floor behaves as a ceiling approached
-from below: no taxon exceeds the central level $approx 0.011$; the
-ectotherm lineage with the floor-engaging parameter regime (fishes) sits
-at it, class-wide; the endotherms are still on the rising arm, with
-$pi approx 0.006$--$0.008$ below the ceiling and the theoretical level
-ahead of them; and the most extreme census sizes in our data (lanternfish,
-$N_c approx 10^(12)$--$10^(13)$) arrive at $0.011$--$0.015$, i.e. at the
-floor. The saturation point is thus not yet reached for endotherms at
-their sampled census sizes --- a prediction about their future, testable
-where census sizes run to $10^(12)$ and beyond.
+The correction sharpens rather than softens the structure. On a single
+tree spanning the vertebrates, $pi$ rises with actual census size at
+$+0.132$ per decade ($p = 3.5 times 10^(-13)$, $n = 278$), and every
+major class shows the same significant rise --- birds ($+0.190$),
+mammals ($+0.090$; the raw null was shared ancestry hiding the climb),
+ray-finned fishes ($+0.077$, $n = 31$). The mass axis shows no positive
+slope anywhere: pooled it is flat ($-0.017$, $p = 0.16$), and within
+fishes it is significantly negative ($-0.055$), the signature of the
+inverse mass--$N_c$ correlation. Dated class-level trees (Upham et al.
+2019; McTavish et al. 2025; Rabosky et al. 2018) give concordant
+results (birds $+0.122$, $p = 7 times 10^(-8)$; mammals $+0.089$,
+$p = 7 times 10^(-5)$; fishes $+0.072$, $n = 30$). Every corrected slope
+sits one to two orders of magnitude below the neutral expectation of
+unity: the compression of $N_e$ relative to $N_c$ is phylogenetically
+real, in every class, on both trees. About
+18% of species exceed the central floor value $approx 0.011$, none
+exceeds twice it (maximum $pi = 0.020$), and the taxa with the most
+extreme census sizes (lanternfish, $N_c approx 10^(12)$--$10^(13)$)
+arrive at $0.011$--$0.015$. The reading consistent with all of this is
+the floor as an asymptote approached from below: clades on the rising
+arm (endotherms at $pi approx 0.005$--$0.008$; fishes on the census
+axis), a pile that concentrates under the theoretical level, and arrival
+at the level precisely at the census extremes.
 
 == Magnitude: the pile against the floor
 
@@ -522,8 +537,8 @@ $N_c > 10^7$ concentrates inside that band.
 == The compression on actual census sizes
 
 Derived effective sizes $N_e = pi slash (4 mu)$ under the scenario grid
-span only $approx 3.3$ orders of magnitude while actual census sizes span
-$approx 8$; $N_e$ sits far below $N_c$ at every census size, with no
+span only $approx 3.3$ orders of magnitude while the compiled census sizes
+span $approx 11$ (from $10^(1)$ to $9 times 10^(12)$); $N_e$ sits far below $N_c$ at every census size, with no
 approach to the diagonal.
 
 #figure(
@@ -539,14 +554,14 @@ The floor is not a universal number: $2 mu slash (u delta)$ is built from
 lineage-specific parameters, and the theory therefore predicts that taxa
 with very different conversion or mutation regimes should sit in visibly
 different places. We measured the yeast universe directly: 21 triploid
-isolates from a 235-genome panel, phased into three haplotypes each and
-aligned pairwise with the identical one-to-one pipeline. Within-individual
-$pi$ ranges from $2 times 10^(-4)$ to $3.2 times 10^(-3)$ (median $1.2
-times 10^(-3)$), internally consistent across the three pairwise
-comparisons per strain. In yeast, direct measurements place $u_"eff"
+isolates from the 167-isolate / 235-haplotype panel, phased into three
+haplotypes each and aligned pairwise with the identical one-to-one
+pipeline. Within-individual $pi$ ranges from $2 times 10^(-4)$ to
+$3.2 times 10^(-3)$ (median $1.4 times 10^(-3)$), with per-strain values
+reproducible to within a few-fold across the three pairwise comparisons. In yeast, direct measurements place $u_"eff"
 approx 10^(-2)$ per site per meiosis --- conversion touches ~1% of the
-genome every meiosis --- so the gBGC floor collapses to $approx 3 times
-10^(-8)$: negligible. Yeast diversity is predicted to be drift- and
+genome every meiosis --- so the gBGC floor collapses to $3.3 times 10^(-8) slash delta$
+($approx 2 times 10^(-7)$ at $delta = 0.18$): negligible. Yeast diversity is predicted to be drift- and
 admixture-dominated, and it is.
 
 The dipteran anchor is sharper still. Drosophila mutation rates ($approx
@@ -668,11 +683,21 @@ the axis and retained separately. Body mass comes from Myhrvold et al.
 source; derived conversions are flagged. Compilation and merges:
 #link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1")[results/vgp500/v1].
 
-== Phylogenetic correction. Within-class independent contrasts use dated
-species-level trees (mammals: Upham et al. 2019; birds: McTavish et al.
-2025; ray-finned fishes: Rabosky et al. 2018), pruned to the primary set
-with binomial name reconciliation; regressions through contrasts are
-forced through the origin. Script and per-class results:
+== Phylogenetic correction. The primary phylogeny is the official VGP
+Phase 1 species tree (ROADIES v1.1.16b from the
+#link("https://github.com/VGP/vgp-trees")[VGP/vgp-trees] repository:
+123,141 gene trees sampled by ROADIES deep mode over the Phase 1 data
+freeze, reconciled by a constrained ASTRAL-Pro3 search; 581 tips,
+branch lengths in expected substitutions per site), matching 512 of our
+514 species after synonym reconciliation (99.8%; the name map ships with
+the results). Independent contrasts use these branch lengths directly ---
+substitution-unit lengths are the natural scale for normalizing
+contrasts in $pi$, itself a substitution-scale quantity; regressions
+through contrasts are forced through the origin. As a sensitivity check
+we repeat every regression on dated class-level trees (mammals: Upham et
+al. 2019; birds: McTavish et al. 2025; ray-finned fishes: Rabosky et
+al. 2018) pruned to the primary set with binomial name reconciliation.
+Scripts and results:
 #link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1/pgls")[results/vgp500/v1/pgls].
 
 == Yeast and dipteran anchors. The 235-genome yeast panel's phased
@@ -703,19 +728,17 @@ the analyses.
   - Corbett-Detig R et al. (2015). Natural selection constrains neutral diversity across a wide range of species. _PLOS Biol_ 13: e1002112. \
   - Ahuja JS et al. (2021). Repeated strand invasion and extensive branch migration are hallmarks of meiotic recombination. _Mol Cell_ 81: 4258. \
   - Buffalo V (2021). Quantifying the relationship between genetic diversity and population size suggests natural selection cannot explain Lewontin's Paradox. _eLife_ 10: e67509. \
-  - Barton HJ, Zeng K (2021). The effective population size modulates the strength of GC biased gene conversion in two passerines. _bioRxiv_ 2021.04.20.440602. \
-  - Tisdale et al. (2024). Previously unmeasured genetic diversity explains part of Lewontin's paradox in a k-mer-based meta-analysis of 112 plant species. _Evol Lett_. \
   - Leffler EM et al. (2012). Revisiting an old riddle: what determines intraspecific variation? _PLOS Biology_ 10: e1001388. \
   - Romiguier J et al. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. _Nature_ 515: 261--263. \
-  - Weber CC et al. (2014). Evidence for GC-biased gene conversion as a driver of between-lineage differences in avian base composition. _Genome Biol_ 15: 549. \
   - Galtier N et al. (2018). Codon usage bias in animals: disentangling the effects of natural selection, effective population size, and GC-biased gene conversion. _Mol Biol Evol_ 35: 1092. \
-  - Galtier N, Rousselle M (2020). How much does Ne vary among species? _Genetics_ 216: 559. \
   - Lewontin RC (1974). _The Genetic Basis of Evolutionary Change._ Columbia Univ. Press. \
   - Wiuf C, Hein J (2000). The coalescent with gene conversion. _Genetics_ 155: 451–462. \
   - Callaghan CT, Nakagawa S, Cornwell WK (2021). Global abundance estimates for 9,700 bird species. _PNAS_ 118: e2023170118. \
   - Greenspoon L, Krieger E, Sender R et al. (2023). The global biomass of wild mammals. _PNAS_ 120: e2204892120. \
   - Ricard D, Minto C, Jensen OP, Baum JK (2012--2023). RAM Legacy Stock Assessment Database v4.63. _Zenodo_ 10357891. \
   - Yang ZJ et al. (2026). Dynamics of daily vertical migration in mesopelagic fish communities across the Southern Ocean. _Proc. R. Soc. B_ 293: 20252264. \
+  - Formenti G et al. (2026). The Vertebrate Genomes Project Phase I: a global reference genome resource. _bioRxiv_ 2026.06.24.732306. \
+  - VGP (2025). vgp-trees: trees related to VGP (ROADIES v1.1.16b). #link("https://github.com/VGP/vgp-trees")[github.com/VGP/vgp-trees]. \
   - Upham NS, Esselstyn JA, Jetz W (2019). Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation. _PLOS Biology_ 17: e3000494. \
   - McTavish EJ et al. (2025). A complete and dynamic tree of birds. _PNAS_ 122: e2409658122. \
   - Rabosky DL et al. (2018). An inverse clade-age--richness effect suffices to slow the diversification of ray-finned fishes. _Nat. Ecol. Evol._ 2: 1312. \

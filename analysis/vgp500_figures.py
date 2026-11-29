@@ -229,7 +229,10 @@ ax.scatter(fx, fy, s=8, alpha=0.5, color="#4477aa", edgecolors="none")
 lim = [min(min(fx), min(fy)) - 0.2, max(max(fx), max(fy)) + 0.2]
 ax.plot(lim, lim, "k-", lw=1)
 ax.set_xlabel("log10 π (direction A as query)"); ax.set_ylabel("log10 π (direction B as query)")
-ax.set_title(f"direction consistency, n={len(fx)} pairs (median |Δ| 3.5%)", fontsize=10)
+import numpy as np
+axx, ayy = 10 ** np.array(fx), 10 ** np.array(fy)
+med = float(np.median(100 * np.abs(axx - ayy) / ((axx + ayy) / 2)))
+ax.set_title(f"direction consistency, n={len(fx)} pairs (median |Δ| {med:.1f}%)", fontsize=10)
 save(fig, "fig08_direction_consistency.png")
 
 # ---------------- fig 9: base-level 1:1 coverage vs pi (corrected metric) ----------------
