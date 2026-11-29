@@ -470,10 +470,10 @@ al. 2018).
     align: center,
     table.header([*class*], [*n*], [*PGLS slope*], [*p*], [*raw OLS slope*]),
     [birds ($log N_c$)], [119], [$+0.122$], [$7 times 10^(-8)$], [$+0.072$],
-    [birds ($log mass$)], [117], [$-0.362$], [$4 times 10^(-5)$], [$-0.096$],
+    [birds (log mass)], [117], [$-0.362$], [$4 times 10^(-5)$], [$-0.096$],
     [mammals ($log N_c$)], [95], [$+0.099$], [$7 times 10^(-5)$], [$+0.027$ (n.s.)],
-    [mammals ($log mass$)], [106], [$-0.039$ (n.s.)], [$0.30$], [$-0.008$ (n.s.)],
-    [fishes ($log mass$)], [110], [$-0.027$ (n.s.)], [$0.13$], [$-0.003$ (n.s.)],
+    [mammals (log mass)], [106], [$-0.039$ (n.s.)], [$0.30$], [$-0.008$ (n.s.)],
+    [fishes (log mass)], [110], [$-0.027$ (n.s.)], [$0.13$], [$-0.003$ (n.s.)],
   ),
   caption: [Independent-contrasts (PGLS) and raw within-class regressions of
   $log_(10) pi$ on the actual-$N_c$ and body-mass axes, from dated class
