@@ -577,13 +577,13 @@ population estimates ($0.017$) for the same species.
 
 #figure(
   image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
-  caption: [The three-regime canvas. Fishes (green) sit at the floor;
-  endotherms (blue, red) are on the rising arm below the ceiling; yeast
-  (magenta diamonds, our own measurements) has a negligible floor and is
-  drift/admixture-dominated; drosophilids (light blue) have gBGC disengaged
-  and sit in the drift regime. The vertebrate floor is the dashed line.
-  Each regime follows from cited, independently measured lineage
-  parameters, not from fitting.],
+  caption: [The three-regime canvas. Fishes (green) converge on the floor;
+  endotherms (blue, red) are on the rising arm, approaching the floor from
+  below; yeast (magenta diamonds, our own measurements) has a negligible
+  floor and is drift/admixture-dominated; drosophilids (light blue) have
+  gBGC disengaged and sit in the drift regime. The vertebrate floor is the
+  dashed line. Each regime follows from cited, independently measured
+  lineage parameters, not from fitting.],
 )
 
 The vertebrate floor is thus a prediction about a parameter regime, not a
