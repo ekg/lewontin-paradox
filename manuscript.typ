@@ -191,7 +191,12 @@ $delta$) the form $mu \/ (c dot L)$ sought by the homogenization argument
 *not* by the flawed "IBD homogenization" drain. The saturation is
 $N_e$-independent and is always on (since $delta > 0$); for $N_e$ past the
 crossover it pins W/S diversity at the floor, below the neutral
-expectation. (Lean:
+expectation. Below the crossover the floor does *not* bind: conversion is
+disengaged in the drift regime and $pi$ can lie well below $pi"floor"$.
+Species rise toward the floor as census size carries them across the
+crossover into the conversion regime — the floor is the level the $pi$
+curve converges to from below as the regime changes, not a barrier it
+collides with. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
 
