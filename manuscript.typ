@@ -17,7 +17,7 @@
     and Lewontin's paradox of variation
   ]
   #v(0.5em)
-  #text(size: 11pt)[Erik Garrison, Shuo [SURNAME-TO-CONFIRM], Farnaz Salehi]
+  #text(size: 11pt)[Erik Garrison, Shuo Cao, Farnaz Salehi]
   #v(0.2em)
   #text(size: 9pt, fill: luma(90))[
     Department of Genetics, Genomics and Informatics, University of Tennessee
@@ -716,7 +716,7 @@ U01HG013760, U01DA057530, U41HG010972, and R01HG013017; computational
 resources were supported by the UTHSC Center for Integrative and
 Translational Genomics. We thank the Vertebrate Genomes Project and the
 G10K consortium for producing the assemblies and the alignment resource
-surveyed here. S.W. developed the census-size compilation; F.S.
+surveyed here. S.C. developed the census-size compilation; F.S.
 contributed the segmental-duplication exclusion methodology; E.G.
 developed the theory, the formalization, the measurement pipeline, and
 the analyses.
