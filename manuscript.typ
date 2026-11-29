@@ -458,19 +458,44 @@ for the 20 shared species ($rho = 0.70$).
 )
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
-$+0.053$, $p = 8 times 10^(-6)$). Within mammals ($n = 98$) the relationship
-is absent at every census size --- the floor seen as an absence, consistent
-with a clade sitting entirely inside the saturated regime. The counter-case
-is birds: within Aves ($n = 122$) $pi$ continues to rise at the highest
-census sizes (high-$N_c$ segment slope $+0.22$, $p = 4 times 10^(-4)$).
-Three readings compete: the most abundant birds have not yet reached the
-saturation point (their $pi approx 0.006$--$0.008$ remains below the
-central floor value $approx 0.011$); avian conversion parameters
-($u_"eff"$, $delta$) differ from the scenario grid; or the abundance
-estimates for extreme-$N_c$ birds (eBird-model total individuals, not
-mature individuals) misplace them on the axis. Phylogenetic generalized
-least squares on a dated tree, rather than class-internal analyses, is the
-correct instrument for adjudicating this, and is the immediate next step.
+$+0.053$, $p = 8 times 10^(-6)$). Because class membership is
+phylogenetically clumped, we re-estimated every within-class relationship
+by independent contrasts on dated species-level trees (mammals: Upham et
+al. 2019; birds: McTavish et al. 2025; ray-finned fishes: Rabosky et
+al. 2018).
+
+#figure(
+  table(
+    columns: (auto, auto, auto, auto, auto),
+    align: center,
+    table.header([*class*], [*n*], [*PGLS slope*], [*p*], [*raw OLS slope*]),
+    [birds ($log N_c$)], [119], [$+0.122$], [$7 times 10^(-8)$], [$+0.072$],
+    [birds ($log mass$)], [117], [$-0.362$], [$4 times 10^(-5)$], [$-0.096$],
+    [mammals ($log N_c$)], [95], [$+0.099$], [$7 times 10^(-5)$], [$+0.027$ (n.s.)],
+    [mammals ($log mass$)], [106], [$-0.039$ (n.s.)], [$0.30$], [$-0.008$ (n.s.)],
+    [fishes ($log mass$)], [110], [$-0.027$ (n.s.)], [$0.13$], [$-0.003$ (n.s.)],
+  ),
+  caption: [Independent-contrasts (PGLS) and raw within-class regressions of
+  $log_(10) pi$ on the actual-$N_c$ and body-mass axes, from dated class
+  trees pruned to the primary set.],
+)
+
+The correction sharpens rather than softens the structure. The bird rise
+is phylogenetically robust --- stronger under contrasts ($+0.122$) than
+raw ($+0.072$). Mammals flip from a raw null to a significant
+phylogenetic $pi ~ N_c$ relationship ($+0.099$, $p = 7 times 10^(-5)$):
+the apparent mammal flatness was shared ancestry hiding the climb. Only
+fishes remain flat --- and their flatness survives the correction at
+$n = 110$. The synthesis is that the floor behaves as a ceiling approached
+from below: no taxon exceeds the central level $approx 0.011$; the
+ectotherm lineage with the floor-engaging parameter regime (fishes) sits
+at it, class-wide; the endotherms are still on the rising arm, with
+$pi approx 0.006$--$0.008$ below the ceiling and the theoretical level
+ahead of them; and the most extreme census sizes in our data (lanternfish,
+$N_c approx 10^(12)$--$10^(13)$) arrive at $0.011$--$0.015$, i.e. at the
+floor. The saturation point is thus not yet reached for endotherms at
+their sampled census sizes --- a prediction about their future, testable
+where census sizes run to $10^(12)$ and beyond.
 
 == Magnitude: the pile against the floor
 
@@ -531,12 +556,13 @@ population estimates ($0.017$) for the same species.
 
 #figure(
   image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
-  caption: [The three-regime canvas. Vertebrates (point cloud, colored by
-  class) sit at the floor; drosophilids (blue) have gBGC disengaged and sit
-  in the drift regime; yeast (magenta diamonds, our own measurements) has a
-  negligible floor and is drift/admixture-dominated. The vertebrate floor is
-  the dashed line. Each regime follows from cited, independently measured
-  lineage parameters, not from fitting.],
+  caption: [The three-regime canvas. Fishes (green) sit at the floor;
+  endotherms (blue, red) are on the rising arm below the ceiling; yeast
+  (magenta diamonds, our own measurements) has a negligible floor and is
+  drift/admixture-dominated; drosophilids (light blue) have gBGC disengaged
+  and sit in the drift regime. The vertebrate floor is the dashed line.
+  Each regime follows from cited, independently measured lineage
+  parameters, not from fitting.],
 )
 
 The vertebrate floor is thus a prediction about a parameter regime, not a
@@ -605,5 +631,8 @@ cd lean && lake build
   - Greenspoon L, Krieger E, Sender R et al. (2023). The global biomass of wild mammals. _PNAS_ 120: e2204892120. \
   - Ricard D, Minto C, Jensen OP, Baum JK (2012--2023). RAM Legacy Stock Assessment Database v4.63. _Zenodo_ 10357891. \
   - Yang ZJ et al. (2026). Dynamics of daily vertical migration in mesopelagic fish communities across the Southern Ocean. _Proc. R. Soc. B_ 293: 20252264. \
+  - Upham NS, Esselstyn JA, Jetz W (2019). Inferring the mammal tree: species-level sets of phylogenies for questions in ecology, evolution, and conservation. _PLOS Biology_ 17: e3000494. \
+  - McTavish EJ et al. (2025). A complete and dynamic tree of birds. _PNAS_ 122: e2409658122. \
+  - Rabosky DL et al. (2018). An inverse clade-age--richness effect suffices to slow the diversification of ray-finned fishes. _Nat. Ecol. Evol._ 2: 1312. \
   - Cole F, Jasin M, Keeney S (2012). Preaching about the converted. _DNA Repair_ 11: 617. \
 ]
