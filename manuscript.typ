@@ -17,10 +17,16 @@
     and Lewontin's paradox of variation
   ]
   #v(0.5em)
-  #text(size: 11pt)[Erik Garrison]
+  #text(size: 11pt)[Erik Garrison, Shuo [SURNAME-TO-CONFIRM], Farnaz Salehi]
   #v(0.2em)
   #text(size: 9pt, fill: luma(90))[
-    Draft. Lean 4 formalization: #link("https://github.com/ekg/lewontin-paradox")[github.com/ekg/lewontin-paradox]
+    Department of Genetics, Genomics and Informatics, University of Tennessee
+    Health Science Center, Memphis, TN, USA
+  ]
+  #v(0.2em)
+  #text(size: 9pt, fill: luma(90))[
+    Correspondence: E. Garrison (ORCID 0000-0003-3821-631X), egarris5\@uthsc.edu.
+    Lean 4 formalization: #link("https://github.com/livingcodeslab/lewontin-paradox")[github.com/livingcodeslab/lewontin-paradox]
   ]
 ]
 #v(0.6em)
@@ -612,6 +618,84 @@ everything else is proven. The build is reproducible:
 cd lean && lake build
 ```
 
+= Methods
+
+== Tier 1: compiled-data fits. We extend the regression framework of Buffalo
+(2021) on the combined dataset of 172 metazoan taxa (census sizes $N_c$
+estimated from body mass and range; $pi$ from Leffler et al. 2012,
+Corbett-Detig et al. 2015, Romiguier et al. 2014): a single log-log power
+law, a saturating two-segment model, and a Michaelis--Menten form, compared
+by AIC; class-fixed slopes and bootstrap CIs as in the source. The
+recombination-residual sign test partials out $N_c$ before testing the gBGC
+direction. Data and fitting code: #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/extend_buffalo.py")[analysis/extend\_buffalo.py].
+
+== Tier 3: composition and gated diversity. NCBI assembly discovery, staged
+freezing, and checksum-validated composition computation follow the tier3c
+pipeline (fail-closed stage runner; atomic markers; 135 assemblies, 90 with
+native GC3). Class-fixed OLS slopes with bootstrap CIs; the pre-declared
+concavity diagnostic is reported as it came out (convex). Coding-panel
+diversity (Tier 3A) and the population-level check (Tier 3B) run through
+the same fail-closed runner with per-stage digests; headline numbers are
+independently recomputed at $10^(-12)$ tolerance. All artifacts:
+#link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/tier3")[results/tier3].
+
+== VGP-500: within-individual diversity from phased assemblies. For each
+species we take the two haploid (primary/alternate) assemblies of the same
+individual and the precomputed whole-genome alignments
+(#link("https://genomeark.org")[GenomeArk] pri/alt wave; dv/cg
+PAFs), one file per direction. Each direction is reduced to exact
+bidirectional one-to-one syntenic blocks by a deterministic
+log-length-ANI-ranked greedy disjointness filter; the retained cg CIGARs
+are censused for matches, mismatches, and indels, and $pi$ is computed on
+target-consuming columns. Runs of $>= 20$ consecutive mismatches are
+masked from both numerator and denominator (counted, never silent); the
+median retained base coverage of each assembly is 69.7%. Both directions
+are processed and averaged; the per-pair forward/reverse discrepancy
+(median 3.5%) is reported as QC. Triage removes non-heterozygosity
+comparisons and sets aside segmental-duplication-screen candidates,
+biosample-unconfirmed pairs, and direction-inconsistent pairs to a
+sensitivity set. Pipeline:
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/vgp500_pi.py")[analysis/vgp500\_pi.py];
+all per-pair artifacts carry SHA-256 provenance.
+
+== Census sizes. Actual $N_c$ values are compiled from global abundance
+models (birds: Callaghan et al. 2021; land mammals: Greenspoon et al.
+2023), stock-assessment total biomass (RAM Legacy v4.63) converted to
+individuals by adult body mass, and species-specific literature totals
+extracted from IUCN assessment text; sub-global values are excluded from
+the axis and retained separately. Body mass comes from Myhrvold et al.
+(2015), FishBase, GBIF, and targeted literature. Every value carries its
+source; derived conversions are flagged. Compilation and merges:
+#link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1")[results/vgp500/v1].
+
+== Phylogenetic correction. Within-class independent contrasts use dated
+species-level trees (mammals: Upham et al. 2019; birds: McTavish et al.
+2025; ray-finned fishes: Rabosky et al. 2018), pruned to the primary set
+with binomial name reconciliation; regressions through contrasts are
+forced through the origin. Script and per-class results:
+#link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1/pgls")[results/vgp500/v1/pgls].
+
+== Yeast and dipteran anchors. The 235-genome yeast panel's phased
+haplotype sequences are extracted per sample and aligned pairwise with the
+identical pipeline (21 triploid isolates, three pairwise comparisons
+each). The _Anopheles coluzzii_ primary/alternate pair was downloaded from
+ENA/NCBI and processed identically. Dipteran literature $pi$ and
+per-lineage floor parameters ($mu$, conversion rates, gBGC bias) are
+compiled with per-value citations. All anchor artifacts:
+#link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1")[results/vgp500/v1].
+
+= Funding, acknowledgments, contributions
+
+E.G. is funded by NSF PPoSS Award #2118709, NIH R01HG013618,
+U01HG013760, U01DA057530, U41HG010972, and R01HG013017; computational
+resources were supported by the UTHSC Center for Integrative and
+Translational Genomics. We thank the Vertebrate Genomes Project and the
+G10K consortium for producing the assemblies and the alignment resource
+surveyed here. S.W. developed the census-size compilation; F.S.
+contributed the segmental-duplication exclusion methodology; E.G.
+developed the theory, the formalization, the measurement pipeline, and
+the analyses.
+
 = References
 
 #text(size: 9pt)[
@@ -621,7 +705,8 @@ cd lean && lake build
   - Buffalo V (2021). Quantifying the relationship between genetic diversity and population size suggests natural selection cannot explain Lewontin's Paradox. _eLife_ 10: e67509. \
   - Barton HJ, Zeng K (2021). The effective population size modulates the strength of GC biased gene conversion in two passerines. _bioRxiv_ 2021.04.20.440602. \
   - Tisdale et al. (2024). Previously unmeasured genetic diversity explains part of Lewontin's paradox in a k-mer-based meta-analysis of 112 plant species. _Evol Lett_. \
-  - Romiguier J et al. (2010). Contrasting GC-content dynamics across 33 mammalian genomes: relationship with life-history traits and chromosome sizes. _Genome Res_ 20: 1001. \
+  - Leffler EM et al. (2012). Revisiting an old riddle: what determines intraspecific variation? _PLOS Biology_ 10: e1001388. \
+  - Romiguier J et al. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. _Nature_ 515: 261--263. \
   - Weber CC et al. (2014). Evidence for GC-biased gene conversion as a driver of between-lineage differences in avian base composition. _Genome Biol_ 15: 549. \
   - Galtier N et al. (2018). Codon usage bias in animals: disentangling the effects of natural selection, effective population size, and GC-biased gene conversion. _Mol Biol Evol_ 35: 1092. \
   - Galtier N, Rousselle M (2020). How much does Ne vary among species? _Genetics_ 216: 559. \

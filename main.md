@@ -1,3 +1,10 @@
+> *Status note (2026-11-29): this document is superseded. The unbiased
+> gene-conversion homogenization mechanism proposed here is refuted (a
+> martingale; see the Lean 4 formalization and the manuscript), and the
+> corrected model --- gBGC plus mutation--selection--drift balance at W/S
+> sites --- is in `manuscript.typ`. This file is retained as the historical
+> motivation for the project.*
+
 # Gene Conversion Homogenization and Lewontin's Paradox of Variation
 
 ## A Comprehensive Research Document
