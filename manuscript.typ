@@ -191,12 +191,11 @@ $delta$) the form $mu \/ (c dot L)$ sought by the homogenization argument
 *not* by the flawed "IBD homogenization" drain. The saturation is
 $N_e$-independent and is always on (since $delta > 0$); for $N_e$ past the
 crossover it pins W/S diversity at the floor, below the neutral
-expectation. Below the crossover the floor does *not* bind: conversion is
-disengaged in the drift regime and $pi$ can lie well below $pi"floor"$.
-Species rise toward the floor as census size carries them across the
-crossover into the conversion regime — the floor is the level the $pi$
-curve converges to from below as the regime changes, not a barrier it
-collides with. (Lean:
+expectation. Below the crossover, the floor is not in effect. In the drift
+regime, conversion is disengaged, so $pi$ can sit well below $pi"floor"$.
+As census size grows, a species crosses into the conversion regime, and
+its $pi$ rises to the floor — the level at which conversion then holds it.
+The rise is the transition between regimes, not an approach to a limit. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
 
@@ -582,13 +581,13 @@ population estimates ($0.017$) for the same species.
 
 #figure(
   image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
-  caption: [The three-regime canvas. Fishes (green) converge on the floor;
-  endotherms (blue, red) are on the rising arm, approaching the floor from
-  below; yeast (magenta diamonds, our own measurements) has a negligible
-  floor and is drift/admixture-dominated; drosophilids (light blue) have
-  gBGC disengaged and sit in the drift regime. The vertebrate floor is the
-  dashed line. Each regime follows from cited, independently measured
-  lineage parameters, not from fitting.],
+  caption: [The three-regime canvas. Fishes (green) sit at the floor;
+  endotherms (blue, red) are still climbing toward it; yeast (magenta
+  diamonds, our own measurements) has a negligible floor and is drift- and
+  admixture-dominated; drosophilids (light blue) have gBGC disengaged and
+  sit in the drift regime. The vertebrate floor is the dashed line. Each
+  regime follows from cited, independently measured lineage parameters,
+  not from fitting.],
 )
 
 The vertebrate floor is thus a prediction about a parameter regime, not a
