@@ -202,7 +202,6 @@ specifically the one that *creates* the disfavoured allele. Writing
 $mu_(S arrow W)$ for the GC → AT rate and $mu_(W arrow S)$ for AT → GC,
 the equilibrium frequency of the disfavoured W allele is
 $q^*_W = mu_(S arrow W) \/ (u delta)$, so
-
 $ pi"floor" = 2 mu_(S arrow W) \/ (u delta). $
 
 The symmetric form above is the special case
