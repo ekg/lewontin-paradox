@@ -13,6 +13,15 @@ So `df/dt = (1−f)·(μ − u·δ·f)`, and the nonzero equilibrium is
 
     f* = μ / (u·δ) = μ / (c·L·δ)      (`Nₑ`-independent)
 
+**Note on `μ`.** This model has mutation in one direction only, so its `μ` is
+specifically the **GC → AT** rate, not a symmetric total. That single-rate
+model is the extreme case of the general two-rate dynamics, and the
+identification is what the floor depends on: the equilibrium is set by the rate
+*creating* the disfavoured AT allele, and the AT → GC rate lowers it but does
+not enter the level. `AsymmetricMutation.lean` makes this explicit and proves
+the symmetric model is a special case (`dAT_asym_eq_dAT`) together with the
+bound `H ≤ 2·μ(GC→AT)/(u·δ)` (`heterozygosity_le_floor`).
+
 This is the real, observed phenomenon — gBGC-driven GC content / isochores
 (Duret & Galtier 2009). It is an equilibrium of **composition** (which
 allele), **not** of **diversity** (heterozygosity `π`); Lewontin's paradox
@@ -38,7 +47,9 @@ open LewontinParadox.GBGC (selectionCoeff bias)
 `δ` = GC bias. `df/dt = (1−f)·(μ − u·δ·f)`. -/
 def dAT (f μ u δ : ℝ) : ℝ := (1 - f) * (μ - selectionCoeff u δ * f)
 
-/-- The nonzero equilibrium AT frequency under gBGC: `f* = μ/(u·δ)`. -/
+/-- The nonzero equilibrium AT frequency under gBGC: `f* = μ/(u·δ)`.
+This `μ` is the **GC → AT** mutation rate (mutation here runs in one
+direction); see `AsymmetricMutation.lean` for the two-rate case. -/
 noncomputable def equilibriumAT (μ u δ : ℝ) : ℝ := μ / (u * δ)
 
 /-- At the equilibrium, `dAT = 0` (for `u, δ ≠ 0`). -/

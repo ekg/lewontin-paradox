@@ -216,6 +216,11 @@ that gBGC may raise or lower *total* diversity depending on mutational
 bias (Boman et al. 2021), which concerns the summed diversity across all
 site classes rather than the equilibrium heterozygosity at a single W/S
 site. (Lean:
+#link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/AsymmetricMutation.lean")[`AsymmetricMutation.lean`]
+proves the symmetric model is a special case (`dAT_asym_eq_dAT`), that above
+the level the AT frequency is always falling (`above_level_decreasing`), and
+hence that heterozygosity is bounded by $2 mu_(S arrow W) \/ (u delta)$
+(`heterozygosity_le_floor`); see also
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
 
@@ -652,14 +657,16 @@ partial:
 
 = The formalization
 
-The argument is machine-checked in a 16-module Lean 4 library (depending
+The argument is machine-checked in a 17-module Lean 4 library (depending
 on Mathlib) at #link("https://github.com/ekg/lewontin-paradox/tree/main/lean/src/LewontinParadox")[`lean/src/LewontinParadox`].
 It contains, with no `sorry`, the marginal-coalescent invariance and the
 master refutation of the unbiased "homogenization" claim, the gBGC
 strength and its $N_e$-linearity, the composition equilibrium, the
 self-limiting saturation, the mutation–selection–drift crossover, the
-linkage-based distinction between repeat and single-copy diversity, the
-genome-mix flatness theorem, and the recombination-homology feedback. The
+asymmetric-mutation case showing that the floor is set by the GC → AT rate
+alone, the linkage-based distinction between repeat and single-copy
+diversity, the genome-mix flatness theorem, and the recombination-homology
+feedback. The
 single imported hypothesis is the Kingman mean $E[T_"MRCA"] = 2 N_e$;
 everything else is proven. The build is reproducible from two committed lock
 files (`lean-toolchain` for the Lean release, `lake-manifest.json` for the

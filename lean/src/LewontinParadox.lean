@@ -11,6 +11,7 @@ import LewontinParadox.Saturation
 import LewontinParadox.Bounds
 import LewontinParadox.Drift
 import LewontinParadox.MutationSelectionDrift
+import LewontinParadox.AsymmetricMutation
 import LewontinParadox.RecombinationHomology
 import LewontinParadox.Repeats
 import LewontinParadox.GenomeMix
