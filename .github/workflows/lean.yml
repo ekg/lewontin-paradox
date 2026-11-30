@@ -1,0 +1,67 @@
+name: Lean
+
+# Enforces the claim the manuscript makes: the formalization builds, and it
+# contains no `sorry`/`admit` and no `axiom` declarations. Before this workflow
+# existed, nothing ever ran `lake build` in CI, so that claim rested on a
+# build performed by hand in one environment.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean/**"
+      - ".github/workflows/lean.yml"
+  pull_request:
+    paths:
+      - "lean/**"
+      - ".github/workflows/lean.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Cheap guards first: fail fast on a `sorry` without waiting for Mathlib.
+  no-sorry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject sorry / admit
+        run: |
+          if grep -rnE '\b(sorry|admit)\b' lean/src; then
+            echo "::error::formalization contains sorry/admit"
+            exit 1
+          fi
+          echo "no sorry/admit found"
+      - name: Reject axiom declarations
+        run: |
+          if grep -rnE '^\s*(noncomputable\s+)?axiom\s' lean/src; then
+            echo "::error::formalization introduces an axiom"
+            exit 1
+          fi
+          echo "no axiom declarations found"
+
+  build:
+    runs-on: ubuntu-latest
+    needs: no-sorry
+    steps:
+      - uses: actions/checkout@v4
+
+      # Resolves the Lean toolchain pinned in lean/lean-toolchain (elan) and the
+      # dependency commits locked in lean/lake-manifest.json, and restores the
+      # matching prebuilt Mathlib oleans from cache.
+      - name: Build the formalization
+        uses: leanprover/lean-action@v1
+        with:
+          build: true
+          test: false
+          lint: false
+          auto-config: true
+          use-github-cache: true
+
+      - name: Report artifact
+        run: |
+          echo "Lean toolchain: $(cat lean/lean-toolchain)"
+          echo "Modules: $(find lean/src/LewontinParadox -name '*.olean' | wc -l)"
+          find lean/src -name '*.lean' | sort

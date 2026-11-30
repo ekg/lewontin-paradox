@@ -661,10 +661,14 @@ self-limiting saturation, the mutation–selection–drift crossover, the
 linkage-based distinction between repeat and single-copy diversity, the
 genome-mix flatness theorem, and the recombination-homology feedback. The
 single imported hypothesis is the Kingman mean $E[T_"MRCA"] = 2 N_e$;
-everything else is proven. The build is reproducible:
+everything else is proven. The build is reproducible from two committed lock
+files (`lean-toolchain` for the Lean release, `lake-manifest.json` for the
+exact Mathlib commit) and is enforced rather than asserted: CI runs the same
+guards and build on every push, rejecting any `sorry`, `admit`, or `axiom`
+declaration.
 
 ```sh
-cd lean && lake build
+cd lean && ./ci.sh
 ```
 
 = Methods
