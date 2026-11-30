@@ -195,28 +195,59 @@ expectation. Below the crossover, the floor is not in effect. In the drift
 regime, conversion is disengaged, so $pi$ can sit well below $pi"floor"$.
 As census size grows, a species crosses into the conversion regime, and
 its $pi$ rises to the floor — the level at which conversion then holds it.
-The rise is the transition between regimes, not an approach to a limit. (Lean:
+The rise is the transition between regimes, not an approach to a limit.
+
+Because mutation is not symmetric, the rate that enters the balance is
+specifically the one that *creates* the disfavoured allele. Writing
+$mu_(S arrow W)$ for the GC → AT rate and $mu_(W arrow S)$ for AT → GC,
+the equilibrium frequency of the disfavoured W allele is
+$q^*_W = mu_(S arrow W) \/ (u delta)$, so
+
+$ pi"floor" = 2 mu_(S arrow W) \/ (u delta). $
+
+The symmetric form above is the special case
+$mu_(S arrow W) = mu_(W arrow S) = mu$. This distinction is not cosmetic:
+mutation is GC → AT biased in many clades, because deamination of
+methylated CpG makes GC → AT transitions hypermutable. The floor is
+accordingly a *family* of levels indexed by the mutation spectrum rather
+than one universal number, and the appropriate test for a given clade
+specifies its GC → AT rate. The claim is directional and restricted to
+W/S sites: it is compatible with, and does not contradict, the finding
+that gBGC may raise or lower *total* diversity depending on mutational
+bias (Boman et al. 2021), which concerns the summed diversity across all
+site classes rather than the equilibrium heterozygosity at a single W/S
+site. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
 
 = Magnitude and the effective conversion rate
 
 For the floor to address the paradox, it must lie at the observed
-diversity magnitude in large-$N_e$ species. With an effective per-site
-coverage $u_"eff" approx 10^(-5)$ (a typical, non-hotspot rate — note the
-genome-wide average $approx 1.8 times 10^(-3)$ is dominated by hotspots),
-$mu approx 10^(-8)$ and $delta approx 0.18$,
+diversity magnitude in large-$N_e$ species. Three of the four parameters
+in $2 mu_(S arrow W) \/ (u delta)$ are now measured directly rather than
+assumed. Genome-wide non-crossover conversion rates are
+$7.0 times 10^(-6)$ per base pair per generation from 3,176 SNP conversion
+tracts (Halldorsson et al. 2016) and $8.75 times 10^(-6)$ from autozygous
+segments in 3,222 individuals (Narasimhan et al. 2017). The per-conversion
+GC bias is measured as a 67.6–68% transmission rate of the GC allele
+(Williams et al. 2015, 95% CI 58–78%; Halldorsson et al. 2016), i.e.
+$delta = 0.176$–$0.18$. With a GC → AT mutation rate of
+$approx 0.6 times (1.2$–$1.45) times 10^(-8)$ per site per generation,
 
-$ 2 mu \/ (u_"eff" delta) approx 2 times 10^(-8) \/ (10^(-5) times 0.18) approx 0.01, $
+$ 2 mu_(S arrow W) \/ (u delta) approx 0.010 quad [0.007, 0.018], $
 
-matching observed $pi$ in large-$N_e$ species. The floor is sensitive to
-$u_"eff"$, which is precisely the quantity left uncertain by the
-"silent-conversion" measurement problem: most conversion tracts fall in
-IBD sequence and leave no molecular footprint, so published genome-wide
-rates are lower bounds on the true rate and overstate the average effect.
-Quantifying $u_"eff"$ across the genome (from, e.g., UK Biobank
-local-heterozygosity versus detected-tract-rate regressions) is the key
-empirical input. (Lean:
+where the bracket propagates the measurement ranges. The pre-declared
+scenario-grid band $[0.0007, 0.27]$ is retained as the primary, deliberately
+conservative test; this measured-parameter band is a refinement of it,
+0.42 orders wide against 2.6, and it places the predicted level at the
+observed high-$N_e$ pile ($pi approx 0.011$–$0.020$). The floor remains
+sensitive to $u$, the one parameter not directly measured: most conversion
+tracts fall in IBD sequence and leave no molecular footprint, so published
+rates are lower bounds on the true per-site coverage and the bias in the
+floor runs downward. Quantifying $u$ across the genome (from, e.g., UK
+Biobank local-heterozygosity versus detected-tract-rate regressions, or
+the multi-individual IBD inference of Browning & Browning 2025) is the key
+remaining empirical input. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/ObservableFraction.lean")[`ObservableFraction.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Bounds.lean")[`Bounds.lean`].)
 
@@ -747,4 +778,9 @@ the analyses.
   - McTavish EJ et al. (2025). A complete and dynamic tree of birds. _PNAS_ 122: e2409658122. \
   - Rabosky DL et al. (2018). An inverse clade-age--richness effect suffices to slow the diversification of ray-finned fishes. _Nat. Ecol. Evol._ 2: 1312. \
   - Cole F, Jasin M, Keeney S (2012). Preaching about the converted. _DNA Repair_ 11: 617. \
+  - Halldorsson BV et al. (2016). The rate of meiotic gene conversion varies by sex and age. _Nat Genet_ 48: 1377--1384. \
+  - Williams AL et al. (2015). Non-crossover gene conversions show strong GC bias and unexpected clustering in humans. _eLife_ 4: e04637. \
+  - Narasimhan VM et al. (2017). Estimating the human mutation rate from autozygous segments reveals population differences in human mutational processes. _Nat Commun_ 8: 303. \
+  - Boman J, Mugal CF, Backström N (2021). The effects of GC-biased gene conversion on patterns of genetic diversity among and across butterfly genomes. _Genome Biol Evol_ 13: evab064. \
+  - Browning SR, Browning BL (2025). Estimating gene conversion rates from population data using multi-individual identity by descent. _Am J Hum Genet_. \
 ]
