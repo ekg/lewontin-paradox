@@ -18,7 +18,7 @@ PAIR_ROOT=/moosefs/erikg/vgp/pri_alt/results/pairs
 SHUO=/mnt/nvme2n1/shuoc/alt_genomes_copy
 CACHE=/moosefs/erikg/vgp/pri_alt/asm_ncbi
 
-FIELDS=$'pair_id\tspecies\tdirection\tasm_query\tasm_target\tmatches\tmismatches\ttarget_cols\tpi_snv\tgc_changing\tgc_conserving\tclassified\tunclassified\tcpg_mismatches\tn_AC\tn_AG\tn_AT\tn_CG\tn_CT\tn_GT\tf_gc_changing\tpi_gc_changing\tpi_gc_conserving\tmasked_runs\tvalidated'
+FIELDS=$'pair_id\tspecies\tdirection\tasm_query\tasm_target\tmatches\tmismatches\ttarget_cols\tpi_snv\tgc_changing\tgc_conserving\tclassified\tunclassified\tcpg_mismatches\tn_AC\tn_AG\tn_AT\tn_CG\tn_CT\tn_GT\tf_gc_changing\tpi_gc_changing\tpi_gc_conserving\tmasked_runs\tcpg_AC\tcpg_AG\tcpg_AT\tcpg_CG\tcpg_CT\tcpg_GT\tnoncpg_classified\tnoncpg_gc_changing\tnoncpg_gc_conserving\tf_gc_changing_noncpg\tpi_gc_changing_noncpg\tpi_gc_conserving_noncpg\tvalidated'
 
 find_asm() {
   local acc=$1 p
@@ -75,7 +75,11 @@ do_one() {
               v["pi_snv"], v["gc_changing"], v["gc_conserving"], v["classified"],
               v["unclassified"], v["cpg_mismatches"], v["n_AC"], v["n_AG"], v["n_AT"],
               v["n_CG"], v["n_CT"], v["n_GT"], v["f_gc_changing"], v["pi_gc_changing"],
-              v["pi_gc_conserving"], v["masked_runs"], val
+              v["pi_gc_conserving"], v["masked_runs"],
+              v["cpg_AC"], v["cpg_AG"], v["cpg_AT"], v["cpg_CG"], v["cpg_CT"], v["cpg_GT"],
+              v["noncpg_classified"], v["noncpg_gc_changing"], v["noncpg_gc_conserving"],
+              v["f_gc_changing_noncpg"], v["pi_gc_changing_noncpg"],
+              v["pi_gc_conserving_noncpg"], val
       }' "$q"
     rm -f "$q"
   done <<< "$dirs"
@@ -104,4 +108,4 @@ cat "$TODO" | xargs -P "$JOBS" -n1 bash "$SELF" --one "$PAIRS" >> "$OUT"
 rm -f "$DONE" "$TODO"
 
 echo "rows: $(( $(wc -l < "$OUT") - 1 ))" >&2
-echo "validated: $(tail -n +2 "$OUT" | cut -f25 | sort | uniq -c | tr '\n' ' ')" >&2
+echo "validated: $(tail -n +2 "$OUT" | rev | cut -f1 | rev | sort | uniq -c | tr '\n' ' ')" >&2
