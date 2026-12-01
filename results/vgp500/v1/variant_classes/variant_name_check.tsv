@@ -1,0 +1,528 @@
+pair_id	species	status	names	verbatim	bare	missing	detail
+GCA_004011185.1__GCF_004027225.2	Strigops habroptila (Kakapo)	OK	7132	6987	145	0	
+GCA_009651025.1__GCF_009650955.1	Corvus moneduloides (New Caledonian crow)	OK	1949	1771	178	0	
+GCA_008692045.1__GCF_008692025.1	Phocoena sinus (vaquita)	OK	18409	18301	108	0	
+GCA_003957575.1__GCF_003957555.1	Calypte anna (Anna's hummingbird)	OK	5538	5261	277	0	
+GCA_009762295.2__GCF_009762305.2	Zalophus californianus (California sea lion)	OK	6163	6079	84	0	
+GCA_007474575.2__GCF_007474595.2	Lynx canadensis (Canada lynx)	OK	26563	26490	73	0	
+GCA_004115175.2__GCF_004115215.2	Ornithorhynchus anatinus (platypus)	OK	9643	9050	593	0	
+GCA_008658355.1__GCA_008658365.1	Alca torda (razorbill)	OK	6708	6455	253	0	
+GCA_007364235.1__GCF_007364275.1	Archocentrus centrarchus (flier cichlid)	OK	14309	13945	364	0	
+GCA_004115295.1__GCF_004115265.2	Rhinolophus ferrumequinum (greater horseshoe bat)	OK	21797	21591	206	0	
+GCA_009769485.2__GCF_009769625.2	Cygnus olor (mute swan)	OK	9481	9278	203	0	
+GCA_008658375.2__GCF_009873245.2	Balaenoptera musculus (blue whale)	OK	21717	21555	162	0	
+GCA_009769515.1__GCF_009769545.1	Cyclopterus lumpus (lumpfish)	OK	3764	3686	78	0	
+GCA_009762595.2__GCF_009764565.3	Dermochelys coriacea (leatherback sea turtle)	OK	17965	17885	80	0	
+GCA_009769505.1__GCA_009769525.1	Pterocles gutturalis (yellow-throated sandgrouse)	OK	5907	5688	219	0	
+GCA_009764485.1__GCF_009764475.1	Pristis pectinata (smalltooth sawfish)	OK	21109	20770	339	0	
+GCA_004115245.2__GCF_004126475.2	Phyllostomus discolor (pale spear-nosed bat)	OK	13816	13687	129	0	
+GCA_009764505.1__GCA_009769465.1	Tauraco erythrolophus (red-crested turaco)	OK	8594	8207	387	0	
+GCA_009762545.1__GCF_009762535.1	Notolabrus celidotus (New Zealand spotty)	OK	7300	6508	792	0	
+GCA_009769595.1__GCA_009769605.1	Bucorvus abyssinicus (Abyssinian ground-hornbill)	OK	8256	7966	290	0	
+GCA_009819485.1__GCA_009819825.1	Cariama cristata (Red-legged seriema)	OK	6884	6574	310	0	
+GCA_007399395.1__GCF_007399415.2	Gopherus evgoodei (Goodes thornscrub tortoise)	OK	16799	16057	742	0	
+GCA_009819745.1__GCF_009819705.1	Hippoglossus hippoglossus (Atlantic halibut)	OK	5592	5487	105	0	
+GCA_009819845.1__GCF_009819795.1	Aythya fuligula (tufted duck)	OK	1703	1532	171	0	
+GCA_009819715.1__GCF_009819655.1	Sylvia atricapilla (blackcap)	OK	5600	5246	354	0	
+GCA_009829205.1__GCF_009829145.1	Chiroxiphia lanceolata (lance-tailed manakin)	OK	6082	5915	167	0	
+GCA_009764545.1__GCA_009764595.1	Geothlypis trichas (common yellowthroat)	OK	12703	11924	779	0	
+GCA_009819585.1__GCA_009819595.1	Merops nubicus (carmine bee-eater)	OK	7581	7280	301	0	
+GCA_009819775.1__GCA_009819805.1	Phoenicopterus ruber ruber (American Flamingo)	OK	7777	7546	231	0	
+GCA_009819505.2__GCF_009819885.2	Catharus ustulatus (Swainson's thrush)	OK	6465	6160	305	0	
+GCA_009819605.1__GCA_009819645.1	Sterna hirundo (Common tern)	OK	4944	4628	316	0	
+GCA_011762535.1__GCF_011762595.1	Tursiops truncatus (common bottlenose dolphin)	OK	1476	763	713	0	
+GCA_011762505.3__GCA_011762545.1	Arvicanthis niloticus (Nile rat)	OK	9923	5153	4770	0	
+GCA_012275265.1__GCF_012275295.1	Melopsittacus undulatus (budgerigar)	OK	3544	1816	1728	0	
+GCA_009829135.1__GCF_009829125.3	Periophthalmus magnuspinnatus (ray-finned fishes)	OK	5761	5546	215	0	
+GCA_009829165.1__GCF_009829155.1	Mustela erminea (ermine)	OK	6756	6593	163	0	
+GCA_011762515.1__GCF_011762595.1	Tursiops truncatus (common bottlenose dolphin)	OK	2150	1585	565	0	
+GCA_011004865.1__GCA_011004875.1	Balearica regulorum gibbericeps (East African grey crowned-crane)	OK	3146	2880	266	0	
+GCA_009769695.1__GCF_009769535.1	Thamnophis elegans (Western terrestrial garter snake)	OK	25293	24589	704	0	
+GCA_011004835.1__GCF_011004845.1	Esox lucius (northern pike)	OK	7720	7617	103	0	
+GCA_013347815.1__GCA_013358685.1	Antennarius maculatus (warty frogfish)	OK	7283	6854	429	0	
+GCA_009819545.1__GCF_009819535.1	Lacerta agilis (Sand lizard)	OK	23417	23359	58	0	
+GCA_012275275.1__GCF_012275295.1	Melopsittacus undulatus (budgerigar)	OK	1320	582	738	0	
+GCA_014839685.1__GCA_014839705.1	Anableps anableps (largescale foureyes)	OK	15350	15254	96	0	
+GCA_015220065.1__GCF_015220715.1	Pygocentrus nattereri (red-bellied piranha)	OK	3599	3498	101	0	
+GCA_013368575.1__GCF_013368585.1	Megalops cyprinoides (Indo-Pacific tarpon)	OK	8897	8641	256	0	
+GCA_013368595.1__GCF_013368605.1	Nyctibius grandis (birds)	OK	3045	2755	290	0	
+GCA_011750645.1__GCA_011762505.3	Arvicanthis niloticus (Nile rat)	OK	7748	3966	3782	0	
+GCA_015220155.1__GCF_015220075.1	Falco rusticolus (gyrfalcon)	OK	16915	16726	189	0	
+GCA_015244455.1__GCF_015227675.2	Rattus norvegicus (Norway rat)	OK	6620	6310	310	0	
+GCA_015220095.1__GCF_015220745.1	Sebastes umbrosus (honeycomb rockfish)	OK	4496	4237	259	0	
+GCA_014839825.1__GCF_014839835.1	Dryobates pubescens (Downy woodpecker)	OK	2967	2653	314	0	
+GCA_013347865.1__GCF_013347855.1	Anguilla anguilla (European eel)	OK	4758	4655	103	0	
+GCA_014839755.1__GCA_014839765.1	Sylvia borin (garden warbler)	OK	2756	2295	461	0	
+GCA_017639455.1__GCF_017639515.1	Carcharodon carcharias (great white shark)	OK	301	77	224	0	
+GCA_011100645.1__GCF_011100635.1	Trichosurus vulpecula (common brushtail)	OK	21856	21570	286	0	
+GCA_014839645.1__GCA_014839995.1	Xenentodon cancila (freshwater garfish)	OK	16635	15433	1202	0	
+GCA_015227815.3__GCF_015227805.1	Hirundo rustica (Barn swallow)	OK	5788	4879	909	0	
+GCA_016880875.1__GCA_016904835.1	Acanthisitta chloris (rifleman)	OK	7287	6750	537	0	
+GCA_016699485.1__GCF_016700215.2	Gallus gallus (chicken)	OK	858	374	484	0	
+GCA_015220175.1__GCF_015220805.1	Pogoniulus pusillus (Red-fronted tinkerbird)	OK	5905	5456	449	0	
+GCA_015220195.2__GCF_015237465.2	Chelonia mydas (Green sea turtle)	OK	13575	13393	182	0	
+GCA_017976315.1__GCF_017976325.1	Chelmon rostratus (copperband butterflyfish)	OK	4288	4232	56	0	
+GCA_017639555.1__GCA_017639665.1	Ciconia maguari (birds)	OK	12639	12293	346	0	
+GCA_017639645.1__GCF_017639655.2	Falco naumanni (lesser kestrel)	OK	1436	922	514	0	
+GCA_017639475.1__GCA_017639485.1	Pluvialis apricaria (birds)	OK	3644	3399	245	0	
+GCA_017976295.1__GCF_017976425.1	Toxotes jaculatrix (banded archerfish)	OK	4471	4327	144	0	
+GCA_017639675.1__GCA_017639685.1	Aplochiton taeniatus (ray-finned fishes)	OK	14544	14424	120	0	
+GCA_017639755.1__GCF_017639745.1	Melanotaenia boesemani (Boeseman's rainbowfish)	OK	6532	6358	174	0	
+GCA_020740675.1__GCF_020740725.1	Corvus hawaiiensis (hawaiian crow)	OK	5328	5065	263	0	
+GCA_017976305.1__GCF_017976375.1	Cuculus canorus (common cuckoo)	OK	2247	1976	271	0	
+GCA_020382915.1__GCF_020382885.2	Scatophagus argus (ray-finned fishes)	OK	3266	3172	94	0	
+GCA_020740585.1__GCF_020740795.1	Apus apus (common swift)	OK	3560	3348	212	0	
+GCA_010909745.1__GCF_010909765.2	Amblyraja radiata (thorny skate)	OK	45698	43882	1816	0	
+GCA_020745775.1__GCA_020745805.1	Theristicus caerulescens (plumbeous ibis)	OK	2450	2218	232	0	
+GCA_018492705.1__GCF_018492685.1	Alosa sapidissima (American shad)	OK	10675	10547	128	0	
+GCA_019395325.1__GCF_019393635.1	Dromiciops gliroides (monito del monte)	OK	19772	19738	34	0	
+GCA_020745675.1__GCA_020745685.1	Tautogolabrus adspersus (cunner)	OK	4588	4414	174	0	
+GCA_020745695.1__GCA_020745705.1	Hemiprocne comata (birds)	OK	6460	6110	350	0	
+GCA_020800305.1__GCA_020801775.1	Porphyrio hochstetteri (South Island takahe)	OK	983	522	461	0	
+GCA_020746095.1__GCA_020746105.1	Trogon surrucura (Suruca trogon)	OK	4996	4528	468	0	
+GCA_020740595.1__GCF_020740605.2	Lemur catta (Ring-tailed lemur)	OK	889	583	306	0	
+GCA_015220265.1__GCF_015220235.1	Choloepus didactylus (southern two-toed sloth)	OK	24046	23769	277	0	
+GCA_020740715.1__GCF_020740685.1	Jaculus jaculus (lesser Egyptian jerboa)	OK	1019	800	219	0	
+GCA_023344045.1__GCF_023343835.1	Lagopus muta (rock ptarmigan)	OK	5623	5361	262	0	
+GCA_023634115.1__GCF_023634085.1	Falco cherrug (Saker falcon)	OK	5715	5304	411	0	
+GCA_023634185.1__GCF_023634155.1	Falco peregrinus (peregrine falcon)	OK	4109	3920	189	0	
+GCA_020826835.1__GCF_020826845.1	Diceros bicornis minor (black rhinoceros)	OK	3326	1722	1604	0	
+GCA_023637925.2__GCA_023637945.2	Phaethornis superciliosus (long-tailed hermit)	OK	859	687	172	0	
+GCA_015852515.1__GCF_015852505.1	Tachyglossus aculeatus (Australian echidna)	OK	7551	6943	608	0	
+GCA_023634305.1__GCF_023638135.1	Falco biarmicus (lanner falcon)	OK	4636	4079	557	0	
+GCA_022682395.2__GCA_022682495.2	Desmodus rotundus (common vampire bat)	OK	2440	1156	1284	0	
+GCA_024140225.1__GCF_024139225.1	Suncus etruscus (white-toothed pygmy shrew)	OK	29566	29295	271	0	
+GCA_020745765.1__GCF_020745735.1	Hemiscyllium ocellatum (epaulette shark)	OK	10524	7014	3510	0	
+GCA_023333525.2__GCA_023333555.2	Aspidoscelis tigris stejnegeri (lizards & snakes)	OK	536	218	318	0	
+GCA_023053675.2__GCF_023053635.1	Elgaria multicarinata webbii (lizards & snakes)	OK	884	823	61	0	
+GCA_025201965.1__GCF_025201925.1	Gopherus flavomarginatus (Mexican gopher tortoise)	OK	5847	4863	984	0	
+GCA_024166345.1__GCF_024166365.1	Elephas maximus indicus (Asiatic elephant)	OK	11450	11339	111	0	
+GCA_027172095.1__GCF_027172205.1	Podarcis raffonei (Aeolian wall lizard)	OK	9550	9508	42	0	
+GCA_025094165.1__GCF_025265405.1	Mesoplodon densirostris (Blainville's beaked whale)	OK	8682	8538	144	0	
+GCA_026419925.1__GCF_026419915.1	Harpia harpyja (harpy eagle)	OK	9086	8738	348	0	
+GCA_027382375.1__GCF_027358585.1	Pangasianodon hypophthalmus (striped catfish)	OK	6302	6202	100	0	
+GCA_026230045.2__GCA_026230055.1	Corynorhinus townsendii (Townsend's big-eared bat)	OK	995	398	597	0	
+GCA_027406555.1__GCF_027477595.1	Haemorhous mexicanus (house finch)	OK	2144	1799	345	0	
+GCA_024294585.1__GCA_024294605.1	Vipera latastei (snakes)	OK	19447	19301	146	0	
+GCA_024256435.1__GCA_024256465.1	Clarias gariepinus (North African catfish)	OK	636	288	348	0	
+GCA_027406535.1__GCF_027406575.1	Nycticebus coucang (slow loris)	OK	11866	11699	167	0	
+GCA_026419985.1__GCF_026419965.1	Kogia breviceps (pygmy sperm whale)	OK	1298	546	752	0	
+GCA_027382365.2__GCF_027358695.1	Spea bombifrons (plains spadefoot toad)	OK	2841	2809	32	0	
+GCA_027474245.1__GCA_027474345.1	Spheniscus humboldti (Humboldt's penguin)	OK	11396	11047	349	0	
+GCA_023851605.1__GCA_023853755.1	Tamandua tetradactyla (southern tamandua)	OK	24052	23502	550	0	
+GCA_027409165.1__GCF_027409185.1	Cynocephalus volans (Philippine flying lemur)	OK	3402	3221	181	0	
+GCA_027409835.1__GCF_027409825.1	Scomber japonicus (chub mackerel)	OK	4958	4299	659	0	
+GCA_020510965.1__GCA_020510985.1	Pholidichthys leucotaenia (ray-finned fishes)	OK	65481	64161	1320	0	
+GCA_027574665.1__GCA_027595965.1	Rhynochetos jubatus (kagu)	OK	8194	7843	351	0	
+GCA_027579665.1__GCF_027579445.1	Ammospiza nelsoni (birds)	OK	5124	4973	151	0	
+GCA_027559525.1__GCA_027559615.1	Acridotheres tristis (common myna)	OK	7361	6305	1056	0	
+GCA_027887205.1__GCF_027887155.1	Malaclemys terrapin pileata (diamondback terrapin)	OK	223	108	115	0	
+GCA_027887135.1__GCF_027887145.1	Ammospiza caudacuta (birds)	OK	5825	5430	395	0	
+GCA_027563665.1__GCA_027595915.1	Antrozous pallidus (pallid bat)	OK	5730	5508	222	0	
+GCA_028017155.1__GCA_028022735.1	Gypaetus barbatus (lammergeier)	OK	8153	7837	316	0	
+GCA_028017845.1__GCF_028017835.1	Emys orbicularis (European pond turtle)	OK	439	264	175	0	
+GCA_028017805.1__GCF_028023285.1	Balaenoptera ricei (Rice's whale)	OK	2825	1475	1350	0	
+GCA_027579805.1__GCF_027579695.1	Neoarius graeffei (lesser salmon catfish)	OK	13100	13031	69	0	
+GCA_027595995.1__GCF_027595985.1	Sorex araneus (European shrew)	OK	10893	10776	117	0	
+GCA_028018655.1__GCF_028018385.1	Neofelis nebulosa (Clouded leopard)	OK	17550	17487	63	0	
+GCA_027917375.1__GCF_027887165.1	Monodelphis domestica (gray short-tailed opossum)	OK	15406	15380	26	0	
+GCA_027942865.1__GCA_027942885.1	Odontesthes bonariensis (pejerrey)	OK	1258	834	424	0	
+GCA_027579415.1__GCF_027579735.1	Bombina bombina (fire-bellied toad)	OK	29611	27498	2113	0	
+GCA_028389885.1__GCF_028389875.1	Rhea pennata (lesser rhea)	OK	1886	1612	274	0	
+GCA_028021495.1__GCA_028022725.1	Lycodopsis pacificus (blackbelly eelpout)	OK	1227	942	285	0	
+GCA_028019105.1__GCF_028018845.1	Melospiza georgiana (birds)	OK	1591	1511	80	0	
+GCA_028021475.1__GCF_028021215.1	Eschrichtius robustus (grey whale)	OK	21117	19927	1190	0	
+GCA_026167925.2__GCA_026229955.1	Peromyscus maniculatus sonoriensis (North American deer mouse)	OK	5275	1857	3418	0	
+GCA_028389975.1__GCF_028372415.1	Notamacropus eugenii (tammar wallaby)	OK	25663	25160	503	0	
+GCA_028501385.1__GCF_028500815.1	Rissa tridactyla (black-legged kittiwake)	OK	2214	1137	1077	0	
+GCA_028020675.1__GCA_028020825.1	Podargus strigoides (tawny frogmouth)	OK	3420	2535	885	0	
+GCA_028858595.1__GCF_028858705.1	Grus americana (Whooping crane)	OK	1355	658	697	0	
+GCA_028858625.2__GCF_028858725.1	Colius striatus (speckled mousebird)	OK	729	424	305	0	
+GCA_028571275.2__GCF_028564815.1	Eubalaena glacialis (North Atlantic right whale)	OK	2234	1223	1011	0	
+GCA_028451465.1__GCA_028500835.1	Erethizon dorsatum (North American porcupine)	OK	15297	15108	189	0	
+GCA_027789725.1__GCF_027789765.1	Dendropsophus ebraccatus (hourglass treefrog)	OK	8669	4801	3868	0	
+GCA_028858555.1__GCA_028858755.1	Ara ararauna (blue-and-yellow macaw)	OK	1376	747	629	0	
+GCA_028858845.2__GCF_029289425.2	Pan paniscus (pygmy chimpanzee)	OK	102	49	53	0	
+GCA_028858825.2__GCF_029289425.2	Pan paniscus (pygmy chimpanzee)	OK	120	58	62	0	
+GCA_028885475.2__GCF_029281585.2	Gorilla gorilla gorilla (western lowland gorilla)	OK	99	48	51	0	
+GCA_029215775.1__GCA_051312515.2	Anniella stebbinsi (lizards & snakes)	OK	382	121	261	0	
+GCA_028571665.1__GCA_028571685.1	Heterohyrax brucei (yellow-spotted hyrax)	OK	11267	11124	143	0	
+GCA_029215775.1__GCA_051312545.2	Anniella stebbinsi (lizards & snakes)	OK	339	82	257	0	
+GCA_029215775.1__GCA_029215795.1	Anniella stebbinsi (lizards & snakes)	OK	512	222	290	0	
+GCA_028885525.2__GCF_028885625.2	Pongo pygmaeus (Bornean orangutan)	OK	100	48	52	0	
+GCA_028858805.2__GCF_028858775.2	Pan troglodytes (chimpanzee)	OK	98	46	52	0	
+GCA_030015355.1__GCF_030014385.1	Trichomycterus rosablanca (ray-finned fishes)	OK	1100	568	532	0	
+GCA_028885685.2__GCF_028885655.2	Pongo abelii (Sumatran orangutan)	OK	108	48	60	0	
+GCA_027410445.1__GCA_027410455.1	Discoglossus pictus (painted frog)	OK	14831	12003	2828	0	
+GCA_028878085.3__GCF_028878055.3	Symphalangus syndactylus (siamang)	OK	111	57	54	0	
+GCA_029633875.2__GCF_029633855.1	Hoplias malabaricus (trahira)	OK	1701	799	902	0	
+GCA_029931755.1__GCF_029931775.1	Euleptes europaea (tarantolino)	OK	925	350	575	0	
+GCA_030020945.1__GCF_030020395.1	Manis pentadactyla (Chinese pangolin)	OK	2002	1087	915	0	
+GCA_030020295.1__GCA_030020385.1	Gavialis gangeticus (Gharial)	OK	936	575	361	0	
+GCA_030028035.1__GCF_030028045.1	Hippopotamus amphibius kiboko (hippopotamus)	OK	1294	798	496	0	
+GCA_030035715.1__GCF_030035675.1	Rhineura floridana (Florida worm lizard)	OK	1031	893	138	0	
+GCA_030020305.1__GCF_030014295.1	Loxodonta africana (African savanna elephant)	OK	3188	1623	1565	0	
+GCA_030412085.1__GCA_030412105.1	Cyclura pinguis (lizards & snakes)	OK	153	78	75	0	
+GCA_030020955.1__GCA_030035585.1	Dugong dugon (dugong)	OK	849	412	437	0	
+GCA_029633845.1__GCF_029633865.1	Lampris incognitus (smalleye Pacific opah)	OK	2521	1612	909	0	
+GCA_030435785.1__GCF_030435805.1	Mustela lutreola (European mink)	OK	20593	20544	49	0	
+GCA_028885495.2__GCF_029281585.2	Gorilla gorilla gorilla (western lowland gorilla)	OK	146	94	52	0	
+GCA_030449815.1__GCA_030463565.1	Pelecanus crispus (Dalmatian pelican)	OK	17406	16718	688	0	
+GCA_030445055.2__GCF_030445035.2	Dasypus novemcinctus (nine-banded armadillo)	OK	1841	990	851	0	
+GCA_030490855.1__GCF_030490865.1	Poecile atricapillus (Black-capped chickadee)	OK	685	250	435	0	
+GCA_030448965.1__GCF_030463535.1	Salminus brasiliensis (dorado)	OK	566	364	202	0	
+GCA_030867085.1__GCA_030867105.1	Liasis olivaceus (snakes)	OK	261	166	95	0	
+GCA_030435715.1__GCF_030435755.1	Ochotona princeps (American pika)	OK	15678	7637	8041	0	
+GCA_030035685.1__GCF_030028105.1	Mobula birostris (giant manta)	OK	6496	2853	3643	0	
+GCA_030936125.1__GCF_030936135.1	Gavia stellata (red-throated loon)	OK	4553	2386	2167	0	
+GCA_031468805.1__GCA_031468815.1	Morus bassanus (northern gannet)	OK	2622	1425	1197	0	
+GCA_028390055.1__GCF_028390025.1	Pseudophryne corroboree (corroboree frog)	OK	11335	5772	5563	0	
+GCA_031877785.1__GCA_031877795.1	Strix aluco (Tawny owl)	OK	1042	547	495	0	
+GCA_030867145.1__GCA_030867165.1	Opisthocomus hoazin (hoatzin)	OK	1669	773	896	0	
+GCA_030684295.1__GCF_030684315.1	Stegostoma tigrinum (sharks & rays)	OK	3141	1647	1494	0	
+GCA_032164215.2__GCA_032164245.1	Sternotherus odoratus (turtles)	OK	1296	648	648	0	
+GCA_032442605.1__GCF_032444005.1	Ranitomeya imitator (mimic poison frog)	OK	56	4	52	0	
+GCA_031878655.1__GCA_031878705.1	Tapirus indicus (Asiatic tapir)	OK	1111	593	518	0	
+GCA_030848815.1__GCA_030848825.1	Tadarida brasiliensis (Brazilian free-tailed bat)	OK	6401	6029	372	0	
+GCA_033296515.1__GCA_033349115.1	Macrochelys suwanniensis (Suwannee snapping turtle)	OK	1165	601	564	0	
+GCA_031876335.1__GCA_031878685.1	Hipposideros larvatus (bats)	OK	18751	18580	171	0	
+GCA_030144785.1__GCF_030144855.1	Hypanus sabinus (Atlantic stingray)	OK	7214	2655	4559	0	
+GCA_031876245.1__GCA_031885435.1	Passerculus sandwichensis (Savannah sparrow)	OK	3284	2981	303	0	
+GCA_029493135.1__GCF_029499605.1	Hyla sarda (Sardinian treefrog)	OK	10666	5060	5606	0	
+GCA_031878665.1__GCA_031878675.1	Megascapheus bottae (Botta's pocket gopher)	OK	2272	928	1344	0	
+GCA_035125265.1__GCF_035149785.1	Candoia aspera (snakes)	OK	506	289	217	0	
+GCA_035046495.1__GCA_035046505.1	Tiliqua scincoides (lizards & snakes)	OK	1916	1391	525	0	
+GCA_035084065.1__GCA_035084275.1	Hydrolagus colliei (spotted ratfish)	OK	3838	2347	1491	0	
+GCA_034619455.1__GCA_034619465.1	Leptosomus discolor (cuckoo roller)	OK	1560	811	749	0	
+GCA_036010745.1__GCF_036013445.1	Caloenas nicobarica (Nicobar pigeon)	OK	1067	442	625	0	
+GCA_036172335.1__GCF_036169615.1	Heliangelus exortis (birds)	OK	549	301	248	0	
+GCA_031893025.1__GCA_031893055.1	Leptodactylus fuscus (rufous frog)	OK	7519	4145	3374	0	
+GCA_035771015.1__GCF_035770615.1	Melospiza melodia melodia (song sparrow)	OK	3897	3427	470	0	
+GCA_027917415.1__GCA_027917425.1	Gastrophryne carolinensis (eastern narrow-mouthed toad)	OK	4213	1615	2598	0	
+GCA_036010775.2__GCF_036013475.1	Columba livia (rock pigeon)	OK	2419	1193	1226	0	
+GCA_036010685.1__GCA_036010785.1	Ammospiza maritima maritima (birds)	OK	11987	10806	1181	0	
+GCA_036365475.1__GCF_036373705.1	Amia ocellicauda (ray-finned fishes)	OK	1017	503	514	0	
+GCA_036250135.1__GCF_036250125.1	Pseudopipra pipra (birds)	OK	1892	994	898	0	
+GCA_031021085.1__GCF_031021105.1	Erythrolamprus reginae (royal ground snake)	OK	2998	2246	752	0	
+GCA_035083965.1__GCA_035149815.1	Branchiostoma lanceolatum (amphioxus)	OK	269	176	93	0	
+GCA_031001685.1__GCF_031021105.1	Erythrolamprus reginae (royal ground snake)	OK	7353	6601	752	0	
+GCA_035084135.2__GCF_035084215.1	Heptranchias perlo (sharpnose sevengill shark)	OK	5356	2137	3219	0	
+GCA_036321565.1__GCF_036321535.1	Camelus dromedarius (Arabian camel)	OK	610	320	290	0	
+GCA_036172775.1__GCA_036172795.1	Pelodytes ibericus (Iberian parsley frog)	OK	950	684	266	0	
+GCA_036172765.1__GCA_036172795.1	Pelodytes ibericus (Iberian parsley frog)	OK	998	716	282	0	
+GCA_036417535.1__GCA_036418225.1	Chlamydotis macqueenii (Macqueen's bustard)	OK	1777	936	841	0	
+GCA_036417515.1__GCF_036370855.1	Dromaius novaehollandiae (emu)	OK	916	447	469	0	
+GCA_036172575.1__GCF_036172605.1	Pelobates fuscus (common spadefoot toad)	OK	475	208	267	0	
+GCA_036850655.1__GCA_036873955.1	Mergus octosetaceus (Brazilian merganser)	OK	2988	1525	1463	0	
+GCA_036417435.1__GCA_036417475.1	Inia geoffrensis (Amazon river dolphin)	OK	3944	2047	1897	0	
+GCA_036172585.1__GCF_036172605.1	Pelobates fuscus (common spadefoot toad)	OK	772	484	288	0	
+GCA_036417975.1__GCF_036417845.1	Apteryx mantelli (North Island brown kiwi)	OK	1369	645	724	0	
+GCA_036417895.1__GCF_036417665.1	Passer domesticus (house sparrow)	OK	1362	743	619	0	
+GCA_036850925.1__GCF_036850765.1	Saccopteryx bilineata (greater sac-winged bat)	OK	4764	4334	430	0	
+GCA_035609135.1__GCF_035609145.1	Eleutherodactylus coqui (Puerto Rican coqui)	OK	2574	1275	1299	0	
+GCA_036418255.1__GCA_036426135.1	Equus caballus (horse)	OK	3922	2218	1704	0	
+GCA_036971685.2__GCF_037038585.1	Patagioenas fasciata (band-tailed pigeon)	OK	1102	646	456	0	
+GCA_037038625.1__GCA_037039145.1	Fundulus diaphanus (banded killifish)	OK	1280	539	741	0	
+GCA_036851165.1__GCF_036850995.1	Saccopteryx leptura (lesser sac-winged bat)	OK	9716	9426	290	0	
+GCA_037157625.1__GCF_037157495.1	Lathamus discolor (Swift parrot)	OK	1389	746	643	0	
+GCA_037038545.1__GCA_037038555.1	Rhynchonycteris naso (proboscis bat)	OK	165	86	79	0	
+GCA_037157525.1__GCA_037176705.1	Molossus alvarezi (Alvarez's mastiff bat)	OK	1450	710	740	0	
+GCA_036784925.1__GCA_036784965.1	Salvelinus alpinus oquassa (Arctic char)	OK	3752	1155	2597	0	
+GCA_038355195.1__GCA_038355625.1	Osmerus mordax (rainbow smelt)	OK	19045	18426	619	0	
+GCA_037215105.1__GCF_037176945.1	Latimeria chalumnae (coelacanth)	OK	65585	65319	266	0	
+GCA_037950955.1__GCA_037962945.1	Sarcoramphus papa (king vulture)	OK	671	355	316	0	
+GCA_037038515.1__GCA_037039175.1	Microtus pennsylvanicus (meadow vole)	OK	792	359	433	0	
+GCA_036971175.1__GCF_036971445.1	Narcine bancroftii (Caribbean electric ray)	OK	1774	823	951	0	
+GCA_039655065.1__GCA_039656995.1	Glossophaga mutica (Merriam's long-tongued bat)	OK	278	139	139	0	
+GCA_038021265.1__GCA_038024135.1	Cyprinella venusta (blacktail shiner)	OK	1928	975	953	0	
+GCA_039877575.1__GCF_039877785.1	Chaetodon trifascialis (chevron butterflyfish)	OK	156	93	63	0	
+GCA_039720425.1__GCA_039720435.1	Amazona ochrocephala (yellow-crowned parrot)	OK	6424	3379	3045	0	
+GCA_038363145.1__GCA_038363225.1	Artibeus intermedius (bats)	OK	1237	460	777	0	
+GCA_038363095.2__GCA_038363175.3	Artibeus lituratus (great fruit-eating bat)	OK	1585	723	862	0	
+GCA_039906525.1__GCF_039906515.1	Pseudorca crassidens (false killer whale)	OK	1316	632	684	0	
+GCA_039878515.1__GCA_039878825.1	Excalfactoria chinensis (blue-breasted quail)	OK	1368	851	517	0	
+GCA_039906465.1__GCA_039906565.1	Aegotheles albertisi (birds)	OK	2423	1132	1291	0	
+GCA_037176775.1__GCF_037176765.1	Anolis sagrei (brown anole)	OK	137	82	55	0	
+GCA_040807015.1__GCF_040807025.1	Struthio camelus (African ostrich)	OK	796	410	386	0	
+GCA_040954845.1__GCF_040954835.1	Lepisosteus oculatus (spotted gar)	OK	1865	919	946	0	
+GCA_040955645.1__GCA_040955705.1	Lycaon pictus (African hunting dog)	OK	386	209	177	0	
+GCA_039880925.1__GCA_039880945.1	Molossus nigricans (northern black mastiff bat)	OK	1538	716	822	0	
+GCA_040954595.2__GCA_040954625.2	Balanoglossus misakiensis (hemichordates)	OK	428	191	237	0	
+GCA_042242125.1__GCF_042242105.1	Pempheris klunzingeri (ray-finned fishes)	OK	332	143	189	0	
+GCA_042242115.1__GCA_042242135.1	Arripis georgiana (Australian ruff)	OK	2728	1420	1308	0	
+GCA_038048845.1__GCA_038048865.1	Mixophyes fleayi (Fleay's barred frog)	OK	5772	2336	3436	0	
+GCA_043640875.1__GCF_043641665.1	Enoplosus armatus (ray-finned fishes)	OK	343	151	192	0	
+GCA_036365495.1__GCF_036365525.1	Heterodontus francisci (horn shark)	OK	6574	2793	3781	0	
+GCA_043250585.1__GCA_043250625.1	Sebastes fasciatus (Acadian redfish)	OK	29855	29302	553	0	
+GCA_037306005.1__GCA_037306015.1	Rhinophrynus dorsalis (Mexican burrowing toad)	OK	3273	1948	1325	0	
+GCA_043727795.1__GCA_043727835.1	Aselliscus stoliczkanus (Stoliczka's trident bat)	OK	6099	5906	193	0	
+GCA_043161795.1__GCF_043159975.1	Macaca nemestrina (pig-tailed macaque)	OK	943	417	526	0	
+GCA_043290065.1__GCA_043290085.1	Rhynchocyon petersi (black and rufous elephant shrew)	OK	1790	752	1038	0	
+GCA_043727925.1__GCA_043728065.1	Rhinolophus affinis (intermediate horseshoe bat)	OK	8571	5784	2787	0	
+GCA_040894015.1__GCF_040894005.1	Engystomops pustulosus (Tungara frog)	OK	2853	1476	1377	0	
+GCA_043728055.1__GCA_043728145.1	Rhinolophus trifoliatus (Trefoil horseshoe bat)	OK	6956	6632	324	0	
+GCA_043748575.1__GCA_043748905.1	Rhinolophus perniger lanosus (northern woolly horseshoe bat)	OK	3689	3521	168	0	
+GCA_043748605.1__GCA_043748645.1	Mops condylurus (Angolan free-tailed bat)	OK	4861	4763	98	0	
+GCA_044231645.1__GCA_044231665.1	Neosynchiropus ocellatus (ocellated dragonet)	OK	537	283	254	0	
+GCA_043880535.1__GCA_043880595.1	Megaderma spasma (lesser false vampire bat)	OK	8805	7683	1122	0	
+GCA_043880225.1__GCA_043880285.1	Doryrhina cyclops (cyclops roundleaf bat)	OK	4180	3990	190	0	
+GCA_043880455.1__GCA_043880545.1	Rhinopoma microphyllum (Greater mouse-tailed bat)	OK	23199	22911	288	0	
+GCA_043880365.1__GCA_043880425.1	Rhinolophus yonghoiseni (Yong Hoi Sen's woolly horseshoe bat)	OK	26229	23023	3206	0	
+GCA_045363885.1__GCA_045363895.1	Pristipomoides typus (sharptooth jobfish)	OK	904	424	480	0	
+GCA_045345405.1__GCA_045519325.1	Guaruba guarouba (birds)	OK	1158	676	482	0	
+GCA_045781085.1__GCA_045781095.1	Pangshura tecta (Indian roofed turtle)	OK	2206	1170	1036	0	
+GCA_046129645.1__GCA_046129655.1	Cyanocitta cristata (blue jay)	OK	1568	818	750	0	
+GCA_038501915.1__GCA_038501925.1	Xenopus petersii (Peter's clawed frog)	OK	5445	3190	2255	0	
+GCA_046129695.1__GCA_046129705.1	Lonchura striata (white-rumped munia)	OK	998	551	447	0	
+GCA_045362485.1__GCA_045362495.1	Lethrinus nebulosus (spangled emperor)	OK	953	413	540	0	
+GCA_047511565.1__GCA_047511595.1	Polymixia lowei (beardfish)	OK	1353	544	809	0	
+GCA_046255685.1__GCA_046255725.1	Amblyopsis spelaea (northern cavefish)	OK	2937	1481	1456	0	
+GCA_047512175.1__GCF_047511675.1	Marmota flaviventris (yellow-bellied marmot)	OK	1795	624	1171	0	
+GCA_046126795.1__GCA_046126825.1	Dibamus cf. smithi (lizards & snakes)	OK	1837	1136	701	0	
+GCA_048126635.1__GCA_048127205.1	Spinachia spinachia (sea stickleback)	OK	234	135	99	0	
+GCA_047922975.1__GCA_047922985.1	Eudromia elegans (elegant crested-tinamou)	OK	1813	922	891	0	
+GCA_045843765.1__GCA_045843805.1	Urocitellus parryii (Arctic ground squirrel)	OK	11283	5689	5594	0	
+GCA_048301445.1__GCA_048301605.1	Syngnathus typhle (broad-nosed pipefish)	OK	774	351	423	0	
+GCA_048164845.1__GCF_048164855.1	Canis lupus baileyi (Mexican gray wolf)	OK	641	281	360	0	
+GCA_048128805.1__GCA_048129085.1	Centroberyx gerrardi (bight redfish)	OK	1289	587	702	0	
+GCA_048126745.1__GCA_048127045.1	Dama dama (fallow deer)	OK	2559	920	1639	0	
+GCA_048129065.1__GCA_048129235.1	Epinephelus rankini (ray-finned fishes)	OK	1206	540	666	0	
+GCA_047774235.1__GCA_047830755.1	Zonotrichia albicollis (white-throated sparrow)	OK	907	425	482	0	
+GCA_048771865.1__GCA_048771875.1	Ctenodactylus gundi (northern gundi)	OK	3061	1600	1461	0	
+GCA_048565385.1__GCA_048565415.1	Saimiri boliviensis (Bolivian squirrel monkey)	OK	42535	42359	176	0	
+GCA_040206675.1__GCA_040206685.1	Ascaphus truei (coastal tailed frog)	OK	17795	7872	9923	0	
+GCA_048771995.1__GCA_048772025.1	Taeniopygia guttata (zebra finch)	OK	240	117	123	0	
+GCA_048544215.1__GCA_048544225.1	Coilia mystus (Osbeck's grenadier anchovy)	OK	987	479	508	0	
+GCA_051911805.1__GCF_024166365.1	Elephas maximus indicus (Asiatic elephant)	OK	270	168	102	0	
+GCA_047715955.2__GCA_047715975.1	Bradypodion pumilum (lizards & snakes)	OK	381	214	167	0	
+GCA_049354655.1__GCA_049354715.1	Callithrix jacchus (white-tufted-ear marmoset)	OK	138	66	72	0	
+GCA_900634435.1__GCF_900634415.1	Cottoperca gobio (ray-finned fishes)	OK	17721	17097	624	0	
+GCA_900650485.1__GCF_900324465.2	Anabas testudineus (climbing perch)	OK	3878	3784	94	0	
+GCA_040937895.1__GCF_040937935.1	Hyperolius riggenbachi (Riggenbach's reed frog)	OK	23814	22890	924	0	
+GCA_900700395.1__GCF_900324485.2	Mastacembelus armatus (zig-zag eel)	OK	3038	2851	187	0	
+GCA_051911825.1__GCF_024166365.1	Elephas maximus indicus (Asiatic elephant)	OK	308	196	112	0	
+GCA_048772815.1__GCA_048772825.1	?	OK	16357	8298	8059	0	
+GCA_900700345.2__GCF_900700375.1	Denticeps clupeoides (denticle herring)	OK	4623	3920	703	0	
+GCA_900651605.2__GCF_900634795.4	Betta splendens (Siamese fighting fish)	OK	5872	5801	71	0	
+GCA_900651595.1__GCF_900634625.1	Parambassis ranga (Indian glassy fish)	OK	4645	4349	296	0	
+GCA_900963505.1__GCF_900963305.1	Echeneis naucrates (live sharksucker)	OK	2818	2744	74	0	
+GCA_901000745.3__GCF_901000725.2	Takifugu rubripes (torafugu)	OK	4097	3877	220	0	
+GCA_900964985.2__GCF_900964775.1	Scleropages formosus (Asian bonytongue)	OK	4085	3950	135	0	
+GCA_901709685.1__GCF_901709675.1	Syngnathus acus (greater pipefish)	OK	3823	3663	160	0	
+GCA_900650505.1__GCF_900634775.1	Gouania willdenowi (blunt-snouted clingfish)	OK	15564	14702	862	0	
+GCA_900880695.1__GCF_900880675.1	Sparus aurata (gilthead seabream)	OK	14732	14404	328	0	
+GCA_901699155.2__GCA_901699165.2	Streptopelia turtur (birds)	OK	10624	9877	747	0	
+GCA_902153765.2__GCF_900496995.4	Aquila chrysaetos chrysaetos (golden eagle)	OK	6697	6462	235	0	
+GCA_902148825.1__GCF_902148855.1	Sphaeramia orbicularis (orbiculate cardinalfish)	OK	14411	13762	649	0	
+GCA_902148815.1__GCF_902150065.1	Myripristis murdjan (pinecone soldierfish)	OK	4514	4345	169	0	
+GCA_902148835.1__GCF_902148845.1	Salarias fasciatus (jewelled blenny)	OK	8925	8524	401	0	
+GCA_048934315.1__GCA_048941845.1	Petromyzon marinus (sea lamprey)	OK	21290	18210	3080	0	
+GCA_902167395.1__GCF_902167405.1	Gadus morhua (Atlantic cod)	OK	7554	7147	407	0	
+GCA_902362175.1__GCF_902362185.1	Chanos chanos (milkfish)	OK	3891	3832	59	0	
+GCA_902459445.1__GCF_902459465.1	Asterias rubens (European starfish)	OK	8197	7912	285	0	
+GCA_902653095.1__GCF_902655055.1	Lutra lutra (Eurasian river otter)	OK	16984	16896	88	0	
+GCA_900700845.3__GCF_900747795.2	Erpetoichthys calabaricus (reedfish)	OK	34417	34107	310	0	
+GCA_048569125.1__GCA_048569135.1	Diretmus argenteus (silver spinyfin)	OK	26977	12507	14470	0	
+GCA_902500245.1__GCF_902500255.1	Thalassophryne amazonica (ray-finned fishes)	OK	39961	39122	839	0	
+GCA_903797565.2__GCA_903797595.2	Erithacus rubecula (European robin)	OK	13542	10928	2614	0	
+GCA_902685485.1__GCA_902686455.2	Sciurus vulgaris (Eurasian red squirrel)	OK	33627	31883	1744	0	
+GCA_902685475.1__GCF_902686445.1	Sciurus carolinensis (gray squirrel)	OK	20422	18952	1470	0	
+GCA_904848175.1__GCF_904848185.1	Acanthopagrus latus (yellowfin seabream)	OK	821	695	126	0	
+GCA_902713435.2__GCF_902713425.1	Acipenser ruthenus (sterlet)	OK	5500	2611	2889	0	
+GCA_903992525.1__GCF_903992535.2	Arvicola amphibius (Eurasian water vole)	OK	32806	32425	381	0	
+GCA_901001175.1__GCF_901001135.1	Rhinatrema bivittatum (two-lined caecilian)	OK	56905	54400	2505	0	
+GCA_903992515.1__GCA_903992545.1	Pipistrellus pipistrellus (common pipistrelle)	OK	31996	31147	849	0	
+GCA_048565335.1__GCA_048565345.1	Mantella aurantiaca (frogs & toads)	OK	13983	6395	7588	0	
+GCA_905319845.1__GCA_905319855.2	Canis lupus (wolf)	OK	15468	15237	231	0	
+GCA_910589325.1__GCA_910589615.1	Taurulus bubalis (ray-finned fishes)	OK	4959	4881	78	0	
+GCA_910591455.2__GCA_910591705.2	Pholis gunnellus (rock gunnel)	OK	6206	6066	140	0	
+GCA_902459495.1__GCF_902459505.1	Geotrypetes seraphini (Gabon caecilian)	OK	19595	19293	302	0	
+GCA_905171655.2__GCA_905171665.2	Trachurus trachurus (Atlantic horse mackerel)	OK	3555	3117	438	0	
+GCA_907165065.1__GCA_907165095.1	Caprimulgus europaeus (Eurasian nightjar)	OK	7716	7408	308	0	
+GCA_910596085.1__GCF_910596095.1	Thunnus maccoyii (southern bluefin tuna)	OK	1759	1669	90	0	
+GCA_914744365.3__GCF_914725855.1	Thunnus albacares (yellowfin tuna)	OK	1347	1223	124	0	
+GCA_922990625.1__GCF_922984935.1	Meles meles (Eurasian badger)	OK	2050	1114	936	0	
+GCA_910593805.2__GCF_910594005.1	Cervus elaphus (red deer)	OK	820	566	254	0	
+GCA_929447715.1__GCF_929443795.1	Astur gentilis (Northern goshawk)	OK	7896	7355	541	0	
+GCA_901765095.2__GCA_901765105.1	Microcaecilia unicolor (caecilians)	OK	74682	71515	3167	0	
+GCA_902713625.2__GCF_902713615.1	Scyliorhinus canicula (smaller spotted catshark)	OK	54386	53161	1225	0	
+GCA_937001455.1__GCF_937001465.1	Orcinus orca (killer whale)	OK	22839	22085	754	0	
+GCA_946807865.1__GCA_946808225.1	Silurus aristotelis (Aristotle's catfish)	OK	20612	20080	532	0	
+GCA_918807975.1__GCA_918843895.1	Aplidium turbinatum (tunicates)	OK	7157	7097	60	0	
+GCA_933228915.1__GCA_933228925.1	Telmatherina bonti (bony fishes)	OK	13641	13327	314	0	
+GCA_947034865.1__GCA_947034905.1	Barbatula barbatula (stone loach)	OK	6802	6589	213	0	
+GCA_947461935.1__GCF_947461875.1	Haliaeetus albicilla (white-tailed eagle)	OK	8554	8286	268	0	
+GCA_947347695.1__GCF_947347685.1	Pleuronectes platessa (European plaice)	OK	6515	6094	421	0	
+GCA_947623165.1__GCA_947623445.1	Clavelina lepadiformis (light-bulb sea squirt)	OK	1520	1459	61	0	
+GCA_944039255.1__GCA_944039275.1	Danio rerio (zebrafish)	OK	14086	13904	182	0	
+GCA_947561685.1__GCA_947561715.1	Ascidia mentula (tunicates)	OK	818	710	108	0	
+GCA_949316245.1__GCF_949316345.1	Pungitius pungitius (ninespine stickleback)	OK	3925	3718	207	0	
+GCA_949316195.1__GCF_949316205.1	Platichthys flesus (European flounder)	OK	3681	3502	179	0	
+GCA_947650265.1__GCA_947650305.1	Symphodus melops (corkwing wrasse)	OK	12448	11583	865	0	
+GCA_947247025.1__GCA_947247035.1	Vipera ursinii (snakes)	OK	29073	28149	924	0	
+GCA_947179525.1__GCF_947179515.1	Apodemus sylvaticus (European woodmouse)	OK	20051	19257	794	0	
+GCA_949316305.1__GCA_949316315.1	Mus musculus (house mouse)	OK	5662	5310	352	0	
+GCA_936440315.1__GCA_936446605.1	Barbus barbus (barbel)	OK	24293	24043	250	0	
+GCA_905171715.1__GCF_905171765.1	Bufo bufo (common toad)	OK	50613	48349	2264	0	
+GCA_949628205.1__GCA_949628215.1	Phalacrocorax aristotelis (European shag)	OK	25147	24321	826	0	
+GCA_949357725.1__GCA_949358355.1	Hyperoplus immaculatus (greater sand-eel)	OK	18392	14400	3992	0	
+GCA_949774935.1__GCF_949774975.1	Lagenorhynchus albirostris (white-beaked dolphin)	OK	44052	43399	653	0	
+GCA_949748265.1__GCA_949748355.1	Melanostigma gelatinosum (limp eelpout)	OK	7906	7332	574	0	
+GCA_048569465.1__GCA_048569485.1	Anomaloglossus baeobatrachus (frogs & toads)	OK	13642	6045	7597	0	
+GCA_949987525.2__GCF_949987515.2	Delphinus delphis (saddleback dolphin)	OK	13483	12445	1038	0	
+GCA_949606865.1__GCA_949606895.1	Notothenia rossii (marbled rockcod)	OK	27911	25681	2230	0	
+GCA_949752795.1__GCA_949752845.1	Hyperoodon ampullatus (northern bottlenose whale)	OK	61730	59886	1844	0	
+GCA_949987605.1__GCA_949987615.1	Pollachius pollachius (pollack)	OK	14055	12972	1083	0	
+GCA_949152265.1__GCA_949152275.1	Phoxinus phoxinus (Eurasian minnow)	OK	15044	14700	344	0	
+GCA_949987585.1__GCA_949987765.2	Pipistrellus pygmaeus (soprano pipistrelle)	OK	1308	718	590	0	
+GCA_949319135.1__GCA_949319155.1	Squalius cephalus (European chub)	OK	22218	21929	289	0	
+GCA_951394355.1__GCA_951394365.1	Tetrao urogallus (western capercaillie)	OK	14540	13965	575	0	
+GCA_950005055.1__GCF_949987535.1	Balaenoptera acutorostrata (minke whale)	OK	37896	35642	2254	0	
+GCA_950295305.1__GCF_950295315.1	Erinaceus europaeus (western European hedgehog)	OK	50832	48929	1903	0	
+GCA_950005115.1__GCF_950005125.1	Chionomys nivalis (European snow vole)	OK	8129	7859	270	0	
+GCA_949357685.1__GCA_949357705.1	Gobio gobio (gudgeon)	OK	22115	21506	609	0	
+GCA_951799395.1__GCA_951799415.1	Argentina silus (greater argentine)	OK	15177	13062	2115	0	
+GCA_949987685.1__GCA_950004245.1	Ammodytes marinus (lesser sand-eel)	OK	12294	10606	1688	0	
+GCA_949987545.1__GCA_949987555.1	Borostomias antarcticus (large-eye snaggletooth)	OK	20512	17179	3333	0	
+GCA_905171725.1__GCF_905171775.1	Rana temporaria (common frog)	OK	25055	24021	1034	0	
+GCA_963082865.1__GCA_963082875.1	Corella eumyota (tunicates)	OK	243	210	33	0	
+GCA_958295035.1__GCF_958295425.1	Solea solea (common sole)	OK	2735	2538	197	0	
+GCA_963082795.1__GCF_963082965.1	Carassius carassius (crucian carp)	OK	7745	7416	329	0	
+GCA_951394435.1__GCA_951394445.1	Stenella coeruleoalba (striped dolphin)	OK	10457	8918	1539	0	
+GCA_963210275.1__GCA_963210335.1	Falco punctatus (birds)	OK	6593	5963	630	0	
+GCA_960530785.2__GCA_960531495.1	Zeus faber (John dory)	OK	14166	13808	358	0	
+GCA_963082445.1__GCA_963082525.1	Nesoenas mayeri (pink pigeon)	OK	4079	3698	381	0	
+GCA_963243765.1__GCA_963264785.1	Psittacula echo (Mauritius parakeet)	OK	5991	5549	442	0	
+GCA_963242275.2__GCF_963259705.1	Myotis daubentonii (Daubenton's bat)	OK	494	311	183	0	
+GCA_963383615.1__GCA_963383635.2	Lipophrys pholis (shanny)	OK	12058	10775	1283	0	
+GCA_963383645.1__GCA_963383665.1	Muscardinus avellanarius (hazel dormouse)	OK	79291	79043	248	0	
+GCA_951804945.1__GCA_951804955.1	Podarcis cretensis (lizards & snakes)	OK	5767	5631	136	0	
+GCA_951640355.1__GCA_951640545.1	Cnephaeus nilssonii (northern bat)	OK	14632	14156	476	0	
+GCA_963422475.1__GCA_963422515.1	Blennius ocellaris (butterfly blenny)	OK	17524	16225	1299	0	
+GCA_963455335.1__GCA_963455355.1	Martes martes (European pine marten)	OK	27048	26213	835	0	
+GCA_951799965.1__GCA_951799975.1	Gobius niger (black goby)	OK	10969	10222	747	0	
+GCA_963455345.2__GCF_963455315.2	Globicephala melas (long-finned pilot whale)	OK	46549	45271	1278	0	
+GCA_951802655.1__GCA_951802725.1	Rutilus rutilus (roach minnow)	OK	13884	13677	207	0	
+GCA_963457635.1__GCA_963457655.1	Microchirus variegatus (thickback sole)	OK	6246	5879	367	0	
+GCA_963506595.1__GCF_963506605.1	Zootoca vivipara (common lizard)	OK	15307	15221	86	0	
+GCA_963455305.1__GCA_963455325.1	Plecotus auritus (brown big-eared bat)	OK	15734	15586	148	0	
+GCA_963514085.1__GCA_963514105.1	Chelon labrosus (thicklip grey mullet)	OK	5817	4890	927	0	
+GCA_963514095.1__GCA_963514115.1	Eutrigla gurnardus (grey gurnard)	OK	7714	7031	683	0	
+GCA_963576525.1__GCF_963576545.1	Limanda limanda (common dab)	OK	5197	4844	353	0	
+GCA_963583885.1__GCF_963584025.1	Labrus mixtus (cuckoo wrasse)	OK	5225	4690	535	0	
+GCA_963662415.1__GCF_963662255.1	Cinclus cinclus (white-throated dipper)	OK	8311	7887	424	0	
+GCA_963513975.1__GCA_963513985.1	Fringilla coelebs (chaffinch)	OK	5984	5061	923	0	
+GCA_963457685.1__GCA_963457725.1	Sprattus sprattus (European sprat)	OK	15681	14701	980	0	
+GCA_963692645.1__GCF_963692335.1	Osmerus eperlanus (European smelt)	OK	12523	11438	1085	0	
+GCA_951214905.1__GCA_951216825.1	Electrona antarctica (ray-finned fishes)	OK	38150	33668	4482	0	
+GCA_963921815.1__GCF_963921805.1	Phalacrocorax carbo (great cormorant)	MISSING_ASM					GCF_963921805.1
+GCA_963514125.1__GCF_963514075.1	Conger conger (European conger)	OK	7952	7394	558	0	
+GCA_963854745.1__GCA_963854755.1	Scophthalmus maximus (turbot)	OK	7808	7613	195	0	
+GCA_963691945.1__GCF_963691925.1	Scomber scombrus (Atlantic mackerel)	OK	10342	9278	1064	0	
+GCA_963924255.1__GCF_963924245.1	Chroicocephalus ridibundus (black-headed gull)	OK	4492	3608	884	0	
+GCA_963513955.1__GCA_963514005.1	Raja brachyura (blonde ray)	OK	35746	31270	4476	0	
+GCA_963854175.1__GCF_963854185.1	Sardina pilchardus (European sardine)	OK	5765	5379	386	0	
+GCA_963924565.1__GCA_963924595.2	Ascidiella aspersa (tunicates)	OK	5700	5624	76	0	
+GCA_963691805.1__GCA_963691815.1	Echiichthys vipera (lesser weever)	OK	9569	9198	371	0	
+GCA_963675345.1__GCA_963675475.2	Trididemnum clinides (tunicates)	OK	25222	24820	402	0	
+GCA_963932075.1__GCF_963932015.1	Anas acuta (northern pintail)	MISSING_ASM					GCF_963932015.1
+GCA_963932225.1__GCA_963932325.2	Larus fuscus (lesser black-backed gull)	MISSING_ASM					GCA_963932225.1
+GCA_963924655.1__GCF_963924715.1	Thunnus thynnus (Atlantic bluefin tuna)	OK	6094	5867	227	0	
+GCA_963454915.1__GCA_963454925.1	Gymnoscopelus microlampas (minispotted lanternfish)	OK	23539	22779	760	0	
+GCA_963930765.1__GCF_963930695.1	Labrus bergylta (ballan wrasse)	OK	5549	5318	231	0	
+GCA_963924725.1__GCF_963924675.1	Phocoena phocoena (harbor porpoise)	OK	10954	10148	806	0	
+GCA_963280865.1__GCA_963281105.1	Gymnoscopelus braueri (bony fishes)	OK	33470	31811	1659	0	
+GCA_963969265.1__GCA_963969275.1	Rhamphochromis sp. 'chilingali' (bony fishes)	OK	6838	6640	198	0	
+GCA_963930665.2__GCF_963930625.1	Muntiacus reevesi (Reeves' muntjac)	OK	5589	5071	518	0	
+GCA_963924515.1__GCA_963924695.2	Vespertilio murinus (particolored bat)	OK	1037	600	437	0	
+GCA_963989315.1__GCA_963989345.1	Clangula hyemalis (long-tailed duck)	OK	5838	5256	582	0	
+GCA_963924645.1__GCA_963924665.1	Micromys minutus (European harvest mouse)	OK	13959	12208	1751	0	
+GCA_964035535.1__GCA_964035555.1	Netta rufina (red-crested pochard)	OK	7776	7445	331	0	
+GCA_964030755.1__GCA_964030765.1	Micromesistius poutassou (blue whiting)	OK	34350	24682	9668	0	
+GCA_964059295.1__GCA_964106895.1	Numenius arquata (Eurasian curlew)	OK	5618	2306	3312	0	
+GCA_964034845.1__GCA_964034855.1	Anser brachyrhynchus (Pink-footed goose)	OK	13132	11505	1627	0	
+GCA_963923985.1__GCA_963924005.1	Protomyctophum bolini (ray-finned fishes)	OK	42554	40491	2063	0	
+GCA_964059595.1__GCA_964059605.1	Bucephala clangula (common goldeneye)	OK	7444	6434	1010	0	
+GCA_964059345.1__GCA_964106855.1	Grus grus (Eurasian crane)	OK	2193	837	1356	0	
+GCA_964106205.1__GCA_964106545.1	Neogale vison (American mink)	OK	1726	853	873	0	
+GCA_964145185.2__GCA_964146895.2	Miniopterus schreibersii (Schreibers' long-fingered bat)	OK	827	438	389	0	
+GCA_964106785.1__GCA_964106915.2	Podarcis gaigeae (Skyros wall lizard)	OK	836	353	483	0	
+GCA_964106825.2__GCA_964106925.2	Vulpes vulpes (red fox)	OK	2042	936	1106	0	
+GCA_964106635.3__GCA_964106645.2	Podarcis pityusensis (lizards & snakes)	OK	1187	495	692	0	
+GCA_963993115.1__GCA_963993125.1	Abramis brama (common bream)	OK	21967	21379	588	0	
+GCA_963989245.1__GCA_963989255.1	Nansenia antarctica (bony fishes)	OK	29429	26420	3009	0	
+GCA_964094495.2__GCA_964195625.1	Myotis mystacinus (whiskered bat)	OK	1938	809	1129	0	
+GCA_964188355.1__GCA_964188375.1	Buteo buteo (common buzzard)	OK	2172	1029	1143	0	
+GCA_964194135.1__GCA_964194205.1	Talpa europaea (European mole)	OK	1937	870	1067	0	
+GCA_964148845.1__GCA_964165515.1	Mesoplodon bidens (Sowerby's beaked whale)	OK	6797	3181	3616	0	
+GCA_964188335.1__GCA_964188345.1	Anas platyrhynchos (mallard)	OK	3166	1361	1805	0	
+GCA_964188175.1__GCA_964188395.1	Podarcis siculus (Italian wall lizard)	OK	1060	416	644	0	
+GCA_964194185.1__GCA_964194215.2	Rhinolophus hipposideros (lesser horseshoe bat)	OK	4017	2240	1777	0	
+GCA_964188305.1__GCA_964188325.1	Podarcis bocagei (lizards & snakes)	OK	2537	1409	1128	0	
+GCA_964195595.2__GCA_964196065.2	Calonectris borealis (Cory's shearwater)	OK	1654	786	868	0	
+GCA_964199725.2__GCA_964199755.1	Larus michahellis (yellow-legged gull)	MISSING_ASM					GCA_964199755.1
+GCA_964194095.1__GCA_964194105.1	Spermophilus citellus (European ground squirrel)	OK	65253	63959	1294	0	
+GCA_964194405.1__GCA_964194415.1	Vipera berus (adder)	OK	1867	912	955	0	
+GCA_964188315.1__GCA_964188365.1	Podarcis muralis (Common wall lizard)	OK	582	224	358	0	
+GCA_964188405.1__GCA_964188415.1	Protomyctophum parallelum (parallel lanternfish)	OK	141	69	72	0	
+GCA_964197995.1__GCA_964198005.2	Scardinius erythrophthalmus (rudd)	OK	3112	1250	1862	0	
+GCA_963921795.1__GCA_963921835.1	Nannobrachium achirus (lantern fish)	OK	31676	29866	1810	0	
+GCA_964211785.1__GCA_964211835.1	Anser anser (Domestic goose)	OK	2572	1035	1537	0	
+GCA_964204865.1__GCA_964204955.2	Styela clava (tunicates)	OK	1032	459	573	0	
+GCA_964211795.1__GCA_964211825.1	Aythya ferina (common pochard)	OK	2533	1001	1532	0	
+GCA_964198585.1__GCA_964198595.1	Lampetra fluviatilis (European river lamprey)	OK	20754	16746	4008	0	
+GCA_964237395.1__GCA_964237585.1	Gallinula chloropus (common moorhen)	OK	2639	1118	1521	0	
+GCA_964212025.2__GCA_964212035.2	Myotis nattereri (Natterer's bat)	OK	853	469	384	0	
+GCA_964234715.1__GCA_964234825.1	Podarcis melisellensis (lizards & snakes)	OK	1167	525	642	0	
+GCA_964237575.1__GCF_964237555.1	Oryctolagus cuniculus (rabbit)	OK	19324	18993	331	0	
+GCA_963971485.1__GCA_963971535.1	Notolepis coatsorum (Antarctic jonasfish)	OK	123060	108094	14966	0	
+GCA_964251985.2__GCA_964252035.1	Podarcis erhardii (lizards & snakes)	OK	706	357	349	0	
+GCA_964194155.1__GCA_964194165.1	Cetorhinus maximus (sharks & rays)	OK	22274	10150	12124	0	
+GCA_964187825.1__GCA_964187855.1	Myxine glutinosa (Atlantic hagfish)	OK	80721	72003	8718	0	
+GCA_964266705.1__GCA_964266715.1	Microstomus kitt (lemon sole)	OK	13556	11486	2070	0	
+GCA_964270905.1__GCA_964270935.1	Leucopleurus acutus (Atlantic white-sided dolphin)	OK	4146	2289	1857	0	
+GCA_964213995.1__GCA_964214025.1	Mustelus asterias (starry smooth-hound)	OK	26179	12029	14150	0	
+GCA_964276385.1__GCA_964276395.1	Gasterosteus aculeatus (three-spined stickleback)	OK	636	338	298	0	
+GCA_964273445.1__GCA_964273585.1	Streptopelia decaocto (Eurasian collared-dove)	OK	3704	1526	2178	0	
+GCA_964289735.1__GCA_964289755.1	Phaethon aethereus (birds)	OK	2661	1248	1413	0	
+GCA_964273705.1__GCA_964273795.1	Natrix helvetica (snakes)	OK	2392	1377	1015	0	
+GCA_964270875.1__GCA_964270895.1	Podarcis filfolensis (Filfola wall lizard)	OK	1044	396	648	0	
+GCA_964264875.2__GCA_964264895.2	Nyctalus leisleri (lesser noctule)	OK	3452	1867	1585	0	
+GCA_964263835.1__GCA_964263955.1	Coregonus lavaretus (common whitefish)	OK	38609	11016	27593	0	
+GCA_964374135.1__GCA_964374185.1	Grampus griseus (Risso's dolphin)	OK	4931	2539	2392	0	
+GCA_964656075.2__GCA_964656225.1	Pipistrellus nathusii (Nathusius's pipistrelle)	OK	2825	1180	1645	0	
+GCA_964656455.1__GCA_964656465.1	Halichoerus grypus (gray seal)	OK	601	281	320	0	
+GCA_964417125.1__GCA_964417175.1	Larus argentatus (herring gull)	OK	2051	1058	993	0	
+GCA_964374285.1__GCA_964374335.1	Astatotilapia calliptera (eastern happy)	OK	5081	4993	88	0	
+GCA_965115925.1__GCA_965115945.2	Myotis emarginatus (Geoffroy's bat)	OK	2118	1101	1017	0	
+GCA_964341445.1__GCA_964341485.2	Mesoplodon mirus (True's beaked whale)	OK	7839	3594	4245	0	
+GCA_965140185.1__GCA_965140245.1	Athene noctua (little owl)	OK	2405	1196	1209	0	
+GCA_964662095.1__GCA_964662115.1	Mustela nivalis (least weasel)	OK	13455	6265	7190	0	
+GCA_965113305.1__GCA_965113315.1	Podarcis vaucheri (lizards & snakes)	OK	1067	411	656	0	
+GCA_965113295.1__GCA_965113325.1	Leuciscus leuciscus (common dace)	OK	3560	1403	2157	0	
+GCA_965140235.1__GCA_965140275.1	Caretta caretta (loggerhead turtle)	OK	207	99	108	0	
+GCA_965140255.1__GCA_965140295.1	Lepidochelys olivacea (Pacific ridley)	OK	244	118	126	0	
+GCA_965151595.1__GCA_965151615.1	Cygnus columbianus (tundra swan)	OK	3606	1800	1806	0	
+GCA_965140265.1__GCA_965140285.1	Lepidochelys kempii (Atlantic ridley)	OK	411	252	159	0	
+GCA_965140915.1__GCA_965140925.1	Aythya marila (greater scaup)	OK	3112	1282	1830	0	
+GCA_965152195.1__GCA_965152275.1	Natator depressus (flatback sea turtle)	OK	302	183	119	0	
+GCA_965112155.1__GCA_965178375.1	Podarcis liolepis (Columbretes wall lizard)	OK	993	363	630	0	
+GCA_965178535.1__GCA_965178545.1	Coloeus monedula (jackdaw)	OK	3450	1860	1590	0	
+GCA_965152235.1__GCA_965152285.1	Eretmochelys imbricata (hawksbill sea turtle)	OK	286	122	164	0	
+GCA_964638095.1__GCA_964638665.1	Poromitra crassiceps (crested bigscale)	OK	9773	3701	6072	0	
+GCA_965183785.1__GCA_965183815.1	Platalea leucorodia (Eurasian spoonbill)	OK	2810	1148	1662	0	
+GCA_965226115.1__GCA_965226735.1	Aulonocara stuartgranti (flavescent peacock cichlid)	OK	4112	4046	66	0	
+GCA_965225695.1__GCA_965226575.1	Pagrus pagrus (common seabream)	OK	1776	660	1116	0	
+GCA_965194725.1__GCA_965194805.1	Balaenoptera borealis (sei whale)	OK	9149	4612	4537	0	
+GCA_964205295.1__GCA_964205305.1	Bombina variegata (yellow-bellied toad)	OK	23010	10109	12901	0	
+GCA_965231255.1__GCA_965231265.1	Vanellus vanellus (northern lapwing)	OK	4695	1964	2731	0	
+GCA_965231245.1__GCA_965231275.1	Zosterops lateralis (silver-eye)	OK	2553	1472	1081	0	
+GCA_965194765.1__GCA_965194825.1	Balaenoptera physalus (Fin whale)	OK	11693	6283	5410	0	
+GCA_965153285.1__GCA_965153305.2	Podarcis tiliguerta (lizards & snakes)	OK	1286	656	630	0	
+GCA_965202575.1__GCA_965202585.1	Thalia democratica (tunicates)	OK	7933	3267	4666	0	
+GCA_965231325.1__GCA_965231335.1	Branta canadensis (Canada goose)	OK	10753	9592	1161	0	
+GCA_965119305.1__GCA_965119315.1	Pelophylax lessonae (pool frog)	OK	6031	2745	3286	0	
+GCA_964204655.1__GCA_964204665.1	Triturus cristatus (warty newt)	OK	521591	518633	2958	0	
+GCA_040939495.1__GCA_040939525.1	Protopterus annectens (West African lungfish)	OK	216081	196880	19201	0	
+GCA_964258895.1__GCA_964261635.1	Lissotriton helveticus (palmate newt)	OK	663914	662623	1291	0	
+GCA_964261385.2__GCA_964263255.1	Lissotriton vulgaris (common newt)	OK	569463	528151	41312	0	
