@@ -26,13 +26,15 @@ import shutil
 import subprocess
 import sys
 import urllib.request
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from vgp500_variant_classes import classify_direction  # noqa: E402
+from vgp500_variant_fetch import resolve_local  # noqa: E402
 
 ASM_ROOT = Path("/moosefs/erikg/vgp/pri_alt/asm_ncbi")
+PLAIN_ROOT = Path("/moosefs/erikg/vgp/pri_alt/asm_plain")
 PAIR_ROOT = Path("/moosefs/erikg/vgp/pri_alt/results/pairs")
 FIELDS = [
     "pair_id", "species", "direction", "asm_query", "asm_target",
@@ -59,23 +61,43 @@ def ncbi_dir(acc: str) -> str:
     return parent + hits[0] + "/"
 
 
-def fetch_assembly(acc: str) -> Path:
-    """Download + index the genomic FASTA for `acc`; return the .fna path."""
-    ASM_ROOT.mkdir(parents=True, exist_ok=True)
-    dest = ASM_ROOT / f"{acc}.genomic.fna"
-    if dest.exists() and Path(str(dest) + ".fai").exists():
-        return dest
-    d = ncbi_dir(acc)
-    name = d.rstrip("/").rsplit("/", 1)[-1]
-    url = f"{d}{name}_genomic.fna.gz"
-    gz = ASM_ROOT / f"{acc}.genomic.fna.gz"
-    if not gz.exists():
-        subprocess.run(["curl", "-sSL", "-o", str(gz), url], check=True)
-    with gzip.open(gz, "rb") as src, open(dest, "wb") as out:
+def ensure_plain(path: Path) -> Path:
+    """Return a plain, faidx'd FASTA for `path`, decompressing if necessary.
+
+    pyfaidx (via Biopython's bgzf reader) cannot reliably seek within these BGZF
+    assemblies -- random access past the first block raises "A BGZF block should
+    start with ...". Plain FASTA + .fai works, so bgzipped inputs are expanded
+    once into PLAIN_ROOT and cached there.
+    """
+    if path.suffix != ".gz":
+        return path
+    PLAIN_ROOT.mkdir(parents=True, exist_ok=True)
+    plain = PLAIN_ROOT / (path.name[: -len(".gz")] if path.name.endswith(".fna.gz")
+                          else path.name[: -len(".gz")])
+    if plain.exists() and Path(str(plain) + ".fai").exists():
+        return plain
+    tmp = Path(str(plain) + ".part")
+    with gzip.open(path, "rb") as src, open(tmp, "wb") as out:
         shutil.copyfileobj(src, out, length=1 << 22)
-    gz.unlink(missing_ok=True)
-    subprocess.run(["samtools", "faidx", str(dest)], check=True)
-    return dest
+    tmp.rename(plain)
+    subprocess.run(["samtools", "faidx", str(plain)], check=True)
+    return plain
+
+
+def fetch_assembly(acc: str) -> Path:
+    """Locate an indexed, plain FASTA for `acc`, fetching from NCBI if needed.
+
+    Prefers a locally available copy (Shuo's alt-haplotype directory, then our
+    cache); bgzipped sources are expanded to plain FASTA for random access.
+    """
+    hit = resolve_local(acc)
+    if hit is None:
+        from vgp500_variant_fetch import ensure_one
+        acc2, status = ensure_one(acc)
+        hit = resolve_local(acc2)
+        if hit is None:
+            raise RuntimeError(f"could not obtain an indexed assembly for {acc} (status={status})")
+    return ensure_plain(hit)
 
 
 def asm_from_paf(paf_gz: Path) -> str:
@@ -172,11 +194,23 @@ def main(argv=None) -> int:
                 print(f"[{i}/{len(todo)}] {p['species']}: {v}", flush=True)
         else:
             with ProcessPoolExecutor(max_workers=args.workers) as ex:
-                for i, rows in enumerate(ex.map(run_pair, todo), 1):
+                futs = {ex.submit(run_pair, p): p for p in todo}
+                errors = []
+                for i, fut in enumerate(as_completed(futs), 1):
+                    p = futs[fut]
+                    try:
+                        rows = fut.result()
+                    except Exception as exc:  # noqa: BLE001
+                        errors.append(f"{p['pair_id']}: {exc}")
+                        print(f"[{i}/{len(todo)}] FAIL {p['pair_id']}: {exc}", flush=True)
+                        continue
                     for r in rows:
                         w.writerow(r)
                     fh.flush()
-                    print(f"[{i}/{len(todo)}] {todo[i-1]['species']}", flush=True)
+                    print(f"[{i}/{len(todo)}] {p['species']} ({len(rows)} dirs)", flush=True)
+                print(f"errors: {len(errors)}", flush=True)
+                for e in errors[:20]:
+                    print("  ", e, flush=True)
     return 0
 
 
