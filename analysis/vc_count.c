@@ -41,12 +41,20 @@ typedef struct {
     int64_t masked_cols, masked_runs;
     int64_t cpg_mism;
     int64_t cpg_n[6];    /* CpG-context mismatches per class */
+    int64_t ord[4][4];   /* ordered: [target(ancestral)][query(derived)] */
+    int64_t ord_cpg[4][4];
 } counts_t;
 
 /* index order must match the CLASS[] table below */
 enum { C_AC = 0, C_AG, C_AT, C_CG, C_CT, C_GT };
 
 static inline char up(char c) { return (c >= 'a' && c <= 'z') ? (char)(c - 32) : c; }
+
+static inline int bidx(char c)
+{
+    switch (up(c)) { case 'A': return 0; case 'C': return 1; case 'G': return 2; case 'T': return 3; }
+    return -1;
+}
 
 static int pair_index(char a, char b)
 {
@@ -119,9 +127,12 @@ static void walk_chunk(counts_t *c, const tok_t *toks, int nt,
                 int64_t li = t_off + tp - 1, ri = t_off + tp + 1;
                 char left  = (li >= 0 && li < tlen_ext) ? up(tseq_ext[li]) : 0;
                 char right = (ri >= 0 && ri < tlen_ext) ? up(tseq_ext[ri]) : 0;
+                int ta = bidx(a), qa = bidx(b);
+                if (ta >= 0 && qa >= 0) c->ord[ta][qa]++;
                 if ((a == 'C' && right == 'G') || (a == 'G' && left == 'C')) {
                     c->cpg_mism++;
                     c->cpg_n[idx]++;
+                    if (ta >= 0 && qa >= 0) c->ord_cpg[ta][qa]++;
                 }
             }
             c->mism += n;
@@ -357,6 +368,25 @@ int main(int argc, char **argv)
         printf("pi_gc_conserving\t%.10f\n", (double)gc_con / (double)target_cols);
     }
     if (classified > 0) printf("f_gc_changing\t%.8f\n", (double)gc_chg / (double)classified);
+    /* ---- polarized counts: ord[ancestral][derived], outgroup supplied as target ---- */
+    static const char *BN = "ACGT";
+    int64_t up_all = 0, dn_all = 0, up_nc = 0, dn_nc = 0;
+    for (int i = 0; i < 4; i++) for (int j = 0; j < 4; j++) {
+        if (i == j) continue;
+        printf("ord_%c_to_%c\t%" PRId64 "\n", BN[i], BN[j], c.ord[i][j]);
+        printf("ordcpg_%c_to_%c\t%" PRId64 "\n", BN[i], BN[j], c.ord_cpg[i][j]);
+        int weak_i = (i == 0 || i == 3), weak_j = (j == 0 || j == 3);
+        if (weak_i && !weak_j) { up_all += c.ord[i][j]; up_nc += c.ord[i][j] - c.ord_cpg[i][j]; }
+        if (!weak_i && weak_j) { dn_all += c.ord[i][j]; dn_nc += c.ord[i][j] - c.ord_cpg[i][j]; }
+    }
+    printf("gc_up\t%" PRId64 "\n", up_all);
+    printf("gc_down\t%" PRId64 "\n", dn_all);
+    printf("gc_up_noncpg\t%" PRId64 "\n", up_nc);
+    printf("gc_down_noncpg\t%" PRId64 "\n", dn_nc);
+    if (up_all + dn_all > 0)
+        printf("asym\t%.8f\n", (double)(up_all - dn_all) / (double)(up_all + dn_all));
+    if (up_nc + dn_nc > 0)
+        printf("asym_noncpg\t%.8f\n", (double)(up_nc - dn_nc) / (double)(up_nc + dn_nc));
     /* CpG-excluded: methylated-CpG deamination is hypermutable and strongly
      * GC->AT biased, so those sites must be removed before the GC-changing
      * fraction can be read as a gBGC signal. */
