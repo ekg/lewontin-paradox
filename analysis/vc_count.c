@@ -215,9 +215,13 @@ int main(int argc, char **argv)
 
     while (bgzf_getline(fp, '\n', &line) >= 0) {
         if (line.l == 0 || line.s[0] == '#') continue;
-        char *f[16]; int nf = 0;
+        /* PAF records here carry up to 17 fields (dv/df/cg/st and friends),
+         * and cg:Z is not always within the first 16, so keep a generous
+         * cap. Splitting is destructive, so the strstr fallback below only
+         * works when the cap is high enough to reach the tag. */
+        char *f[64]; int nf = 0;
         char *p = line.s;
-        while (nf < 16 && p && *p) {
+        while (nf < 64 && p && *p) {
             f[nf++] = p;
             char *tab = strchr(p, '\t');
             if (tab) { *tab = '\0'; p = tab + 1; } else break;

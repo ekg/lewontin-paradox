@@ -15,6 +15,10 @@ set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 BIN="${BIN:-$HERE/../bin/vc_count}"
 S3=s3://genomeark/downstream_analyses/all_vs_all_alignments/FastGA
+# the flat staging directory is the comprehensive copy: it holds both
+# directions for a pair, whereas the per-accession FastGA/ dirs only hold each
+# pair once and cover roughly half the accessions as query
+FLAT=s3://genomeark/working/staging/all-vs-all-alignment
 WORK="${WORK:-/moosefs/erikg/vgp/pri_alt/divergence}"
 MASK="${MASK:-20}"
 
@@ -27,65 +31,77 @@ print(resolve_local('$1') or '')"; }
 
 do_one() {
   local tab=$1 out=$2 idx=$3
-  local row species key asm_q asm_o out_key dist
+  local row species key asm_q
+  local c1_asm c1_key c1_dist c2_asm c2_key c2_dist c3_asm c3_key c3_dist
   row=$(sed -n "${idx}p" "$tab")
-  IFS=$'\t' read -r species key asm_q asm_o out_key dist <<< "$row"
-  [[ -n "${asm_q:-}" && -n "${asm_o:-}" ]] || { echo "FAIL idx=$idx: bad row" >&2; return 1; }
+  IFS=$'\t' read -r species key asm_q c1_asm c1_key c1_dist c2_asm c2_key c2_dist \
+                   c3_asm c3_key c3_dist <<< "$row"
+  [[ -n "${asm_q:-}" ]] || { echo "FAIL idx=$idx: bad row" >&2; return 1; }
 
-  local fa_q fa_o
-  fa_q=$(fa_of "$asm_q"); fa_o=$(fa_of "$asm_o")
-  [[ -n "$fa_q" && -n "$fa_o" ]] || { echo "FAIL $key: missing FASTA" >&2; return 1; }
+  local fa_q; fa_q=$(fa_of "$asm_q")
+  [[ -n "$fa_q" ]] || { echo "FAIL $key: missing FASTA for $asm_q" >&2; return 1; }
 
-  local d="$WORK/$asm_q"; mkdir -p "$d"
-  # each unordered pair is stored in exactly ONE direction, under one of the two
-  # accessions' directories, so try forward then reverse
-  local paf="$d/${asm_q}_vs_${asm_o}.paf.gz" en="$d/${asm_q}_vs_${asm_o}.1to1.paf"
-  if [[ ! -s "$paf" ]]; then
-    if ! aws s3 cp --no-sign-request --only-show-errors \
-         "$S3/$asm_q/${asm_q}_vs_${asm_o}.paf.gz" "$paf" 2>/dev/null; then
-      if ! aws s3 cp --no-sign-request --only-show-errors \
-           "$S3/$asm_o/${asm_o}_vs_${asm_q}.paf.gz" "$paf" 2>/dev/null; then
-        echo "FAIL $key: no PAF either direction ($asm_q vs $asm_o)" >&2; return 1
+  # walk the ranked candidates; the nearest relative sometimes has no usable
+  # cross-species alignment (FastGA writes an empty PAF)
+  local i asm_o out_key dist fa_o d paf en got
+  for i in 1 2 3; do
+    asm_o=$(eval echo \$c${i}_asm); out_key=$(eval echo \$c${i}_key); dist=$(eval echo \$c${i}_dist)
+    [[ -n "${asm_o:-}" && -n "${out_key:-}" ]] || continue
+    fa_o=$(fa_of "$asm_o"); [[ -n "$fa_o" ]] || continue
+
+    d="$WORK/$asm_q"; mkdir -p "$d"
+    paf="$d/${asm_q}_vs_${asm_o}.paf.gz"; en="$d/${asm_q}_vs_${asm_o}.1to1.paf"
+    got=0
+    if [[ -s "$paf" ]]; then got=1; else
+      local u
+      for u in "$FLAT/${asm_q}_${asm_o}.ani50-2.aln.paf.gz" \
+               "$FLAT/${asm_o}_${asm_q}.ani50-2.aln.paf.gz" \
+               "$S3/$asm_q/${asm_q}_vs_${asm_o}.paf.gz" \
+               "$S3/$asm_o/${asm_o}_vs_${asm_q}.paf.gz"; do
+        if aws s3 cp --no-sign-request --only-show-errors "$u" "$paf" 2>/dev/null; then got=1; break; fi
+      done
+    fi
+    [[ $got -eq 1 ]] || { rm -f "$paf"; continue; }
+
+    if [[ ! -s "$en" ]]; then
+      if ! python3 "$HERE/paf_1to1.py" "$paf" "$en" > "$en.stats" 2>/dev/null; then
+        rm -f "$en"; continue          # empty alignment: try next candidate
       fi
     fi
-  fi
-  # whichever orientation we got, find out which assembly is the PAF query
-  local qacc flip
-  qacc=$(zcat "$paf" | head -1 | cut -f1 | grep -oE '^GC[AF]_[0-9]+\.[0-9]+')
-  if [[ "$qacc" == "$asm_q" ]]; then flip=0; else flip=1; fi
-  local stats
-  if [[ ! -s "$en" ]]; then
-    stats=$(python3 "$HERE/paf_1to1.py" "$paf" "$en") || { echo "FAIL $key: 1to1" >&2; return 1; }
-    printf '%s\n' "$stats" > "$en.stats"
-  fi
-  [[ -s "$en" ]] || { echo "FAIL $key: empty 1to1" >&2; return 1; }
+    [[ -s "$en" ]] || { rm -f "$en"; continue; }
 
-  local fq fo
-  if [[ $flip -eq 0 ]]; then fq=$fa_q; fo=$fa_o; else fq=$fa_o; fo=$fa_q; fi
-  local q; q=$(mktemp)
-  "$BIN" "$en" "$fq" "$fo" "$MASK" > "$q" 2>"$q.err" \
-    || { echo "FAIL $key: vc_count $(head -1 "$q.err")" >&2; rm -f "$q" "$q.err"; return 1; }
-  rm -f "$q.err"
+    local q flip qacc fq fo
+    qacc=$(zcat "$paf" | head -1 | cut -f1 | grep -oE '^GC[AF]_[0-9]+\.[0-9]+')
+    if [[ "$qacc" == "$asm_q" ]]; then flip=0; else flip=1; fi
+    if [[ $flip -eq 0 ]]; then fq=$fa_q; fo=$fa_o; else fq=$fa_o; fo=$fa_q; fi
 
-  awk -F'\t' -v OFS='\t' -v sp="$species" -v k="$key" -v aq="$asm_q" -v ao="$asm_o" \
-      -v ok="$out_key" -v di="$dist" -v flip="$flip" '
-    { v[$1]=$2 }
-    END {
-      # when the PAF ran outgroup-as-query, its target is the study species, so
-      # gc_up/gc_down are measured outside-in and must be swapped back
-      if (flip + 0 == 1) {
-        t = v["gc_up"]; v["gc_up"] = v["gc_down"]; v["gc_down"] = t
-        t = v["gc_up_noncpg"]; v["gc_up_noncpg"] = v["gc_down_noncpg"]; v["gc_down_noncpg"] = t
-        v["asym"] = -v["asym"] + 0; v["asym_noncpg"] = -v["asym_noncpg"] + 0
-      }
-      tot_up = v["gc_up"] + 0; tot_dn = v["gc_down"] + 0
-      val = (v["unclassified"] + 0 == 0 && tot_up + tot_dn > 0) ? "yes" : "NO"
-      printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n",
-        sp,k,aq,ao,ok,di, v["native_records"], v["retained_records"], v["target_cols"],
-        v["matches"], v["mismatches"], v["pi_snv"], v["gc_up"], v["gc_down"], v["asym"],
-        v["gc_up_noncpg"], v["gc_down_noncpg"], v["asym_noncpg"], v["cpg_mismatches"], val
-    }' "$q" >> "$out"
-  rm -f "$q"
+    q=$(mktemp)
+    if ! "$BIN" "$en" "$fq" "$fo" "$MASK" > "$q" 2>"$q.err"; then
+      rm -f "$q" "$q.err"; continue
+    fi
+    rm -f "$q.err"
+
+    awk -F'\t' -v OFS='\t' -v sp="$species" -v k="$key" -v aq="$asm_q" -v ao="$asm_o" \
+        -v ok="$out_key" -v di="$dist" -v flip="$flip" '
+      { v[$1]=$2 }
+      END {
+        if (v["target_cols"] + 0 == 0) exit 1
+        if (flip + 0 == 1) {
+          t = v["gc_up"]; v["gc_up"] = v["gc_down"]; v["gc_down"] = t
+          t = v["gc_up_noncpg"]; v["gc_up_noncpg"] = v["gc_down_noncpg"]; v["gc_down_noncpg"] = t
+          v["asym"] = -v["asym"] + 0; v["asym_noncpg"] = -v["asym_noncpg"] + 0
+        }
+        tot_up = v["gc_up"] + 0; tot_dn = v["gc_down"] + 0
+        val = (tot_up + tot_dn > 0) ? "yes" : "NO"
+        printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n",
+          sp,k,aq,ao,ok,di, v["native_records"], v["retained_records"], v["target_cols"],
+          v["matches"], v["mismatches"], v["pi_snv"], v["gc_up"], v["gc_down"], v["asym"],
+          v["gc_up_noncpg"], v["gc_down_noncpg"], v["asym_noncpg"], v["cpg_mismatches"], val
+      }' "$q" >> "$out" && { rm -f "$q"; return 0; }
+    rm -f "$q"
+  done
+  echo "FAIL $key: no usable alignment for any of 3 candidates" >&2
+  return 1
 }
 
 if [[ "${1:-}" == "--one" ]]; then
@@ -98,13 +114,19 @@ JOBS="${3:-12}"
 mkdir -p "$WORK"
 [[ -x "$BIN" ]] || { echo "error: $BIN not built" >&2; exit 1; }
 
-if [[ ! -s "$OUT" ]]; then printf '%s\n' "$FIELDS" > "$OUT"; else
-  # resumable: drop rows already present
-  tail -n +2 "$OUT" | cut -f1 | sort -u > /tmp/done_div.txt
-  awk -F'\t' 'NR==1 || !($1 in d)' d=/dev/null "$TAB" > /dev/null 2>&1 || true
-fi
+[[ -s "$OUT" ]] || printf '%s\n' "$FIELDS" > "$OUT"
 
-TASK=$(mktemp); tail -n +2 "$TAB" > "$TASK"; N=$(wc -l < "$TASK"); TAB="$TASK"
+TASK=$(mktemp)
+tail -n +2 "$TAB" > "$TASK.all"
+if [[ $(wc -l < "$OUT") -gt 1 ]]; then
+  tail -n +2 "$OUT" | cut -f2 | sort -u > /tmp/done_div.txt
+  echo "resuming: $(wc -l < /tmp/done_div.txt) already done" >&2
+  awk -F'\t' -v OFS='\t' 'NR==FNR{d[$1]=1; next} !($2 in d)' /tmp/done_div.txt "$TASK.all" > "$TASK"
+else
+  cp "$TASK.all" "$TASK"
+fi
+rm -f "$TASK.all"
+N=$(wc -l < "$TASK"); TAB="$TASK"
 echo "species to process: $N" >&2
 seq 1 "$N" | xargs -P "$JOBS" -n1 bash "${BASH_SOURCE[0]}" --one "$TAB" "$OUT" >> "$OUT"
 echo "rows: $(( $(wc -l < "$OUT") - 1 ))" >&2

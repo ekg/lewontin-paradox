@@ -53,26 +53,33 @@ cat(sprintf("of those, on the tree: %d\n", length(keep)))
 
 D <- cophenetic(tr)
 diag(D) <- Inf
-best <- apply(D, 1, function(row) which.min(row))
 
-res <- data.frame(
-  species    = cd$species[match(keep, cd$key)],
-  key        = keep,
-  asm_query  = cd$asm[match(keep, cd$key)],
-  out_key    = colnames(D)[best],
-  dist       = as.numeric(D[cbind(seq_along(best), best)]),
-  stringsAsFactors = FALSE)
-res$asm_outgroup <- cd$asm[match(res$out_key, cd$key)]
-res <- res[!is.na(res$asm_outgroup) & res$asm_query != res$asm_outgroup, ]
+# top-3 nearest candidates per species: the closest relative may have no usable
+# cross-species alignment (FastGA emits an empty PAF when genomes do not align),
+# so the driver needs somewhere to fall back to.
+K <- 3
+cand_mat <- t(apply(D, 1, function(row) order(row)[seq_len(K)]))
+res <- data.frame(species = cd$species[match(keep, cd$key)],
+                  key = keep,
+                  asm_query = cd$asm[match(keep, cd$key)],
+                  stringsAsFactors = FALSE)
+for (i in seq_len(K)) {
+  idx <- cand_mat[, i]
+  res[[paste0("c", i, "_key")]]  <- colnames(D)[idx]
+  res[[paste0("c", i, "_asm")]]  <- cd$asm[match(colnames(D)[idx], cd$key)]
+  res[[paste0("c", i, "_dist")]] <- as.numeric(D[cbind(seq_len(nrow(D)), idx)])
+}
+# drop self-matches and duplicates
+for (i in seq_len(K)) res <- res[res[[paste0("c", i, "_key")]] != res$key, ]
+res <- res[!is.na(res$c1_asm) & res$asm_query != res$c1_asm, ]
 
-cat(sprintf("outgroups assigned: %d\n", nrow(res)))
-cat(sprintf("  same genus: %d (%.0f%%)\n",
-            sum(sub("_.*", "", res$key) == sub("_.*", "", res$out_key)),
-            100 * mean(sub("_.*", "", res$key) == sub("_.*", "", res$out_key))))
-cat("  patristic distance quantiles:\n")
-print(round(quantile(res$dist, c(0, .1, .5, .9, 1)), 4))
-cat(sprintf("  saturated (dist > 0.20): %d\n", sum(res$dist > 0.20)))
+cat(sprintf("outgroup rankings built: %d species x %d candidates\n", nrow(res), K))
+cat(sprintf("  nearest candidate same genus: %d (%.0f%%)\n",
+            sum(sub("_.*", "", res$key) == sub("_.*", "", res$c1_key)),
+            100 * mean(sub("_.*", "", res$key) == sub("_.*", "", res$c1_key))))
+cat("  nearest patristic distance:\n"); print(round(quantile(res$c1_dist, c(0, .1, .5, .9, 1)), 4))
 
-write.table(res[, c("species", "key", "asm_query", "asm_outgroup", "out_key", "dist")],
-            out_file, sep = "\t", row.names = FALSE, quote = FALSE)
+ord <- c("species", "key", "asm_query",
+         paste0("c", rep(seq_len(K), each = 3), c("_asm", "_key", "_dist")))
+write.table(res[, ord], out_file, sep = "\t", row.names = FALSE, quote = FALSE)
 cat(sprintf("wrote %s\n", out_file))
