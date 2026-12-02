@@ -50,65 +50,83 @@ asymmetry (+0.02928930 / −0.02928930).
 | on the phylogeny | 276 |
 | failed | 22 — 3 whose own assembly is suppressed at NCBI; 19 with no usable alignment among 3 nearest relatives |
 
-## Result
+## Result — and its subsequent failure
 
-Asymmetry is negative at baseline — **median −0.112, mean −0.077, sd 0.123**, only
-22.5% of species positive. That is expected: vertebrate mutation is AT-biased, so
-GC→AT exceeds AT→GC before any conversion bias. gBGC shifts the distribution up.
+**Superseded. The headline below did not survive stratification; see "Why it
+fails" immediately after.**
 
-**gBGC intensity rises with census size:**
+Initial result: gBGC intensity appeared to rise with census size.
 
 | model | log Nc slope | p |
 |---|---|---|
-| PGLS-IC, Nc alone (n=281) | **+0.0103** | **0.0031** |
-| PGLS-IC, Nc + distance (n=281) | **+0.0090** | **0.0098** |
-| PGLS-IC, rank-1 outgroups only (n=276) | **+0.0084** | **0.016** |
-| PGLS-IC, congeners only, distance near-constant (n=63) | **+0.0117** | **0.013** |
+| PGLS-IC, Nc alone (n=281) | +0.0103 | 0.0031 |
+| PGLS-IC, Nc + distance (n=281) | +0.0090 | 0.0098 |
+| PGLS-IC, rank-1 outgroups only (n=276) | +0.0084 | 0.016 |
 | raw OLS, Nc + distance | +0.0000 | 0.97 |
 
-Effect size: +0.0090 per decade × ~8 decades of census size = **+0.072**, moving a
-typical species from −0.112 to about −0.040. Not marginal.
+Contrast diagnostics looked reassuring: 0 sign flips across 280 leave-one-out
+fits, slope confined to +0.0059..+0.0144, so no single contrast carried it.
 
-## The confounder that had to be controlled
+### Why it fails
 
-Asymmetry also rises with **outgroup divergence distance** (+0.055/decade,
-p = 0.0013), and distance dominates the raw OLS (p = 1.5×10⁻¹⁶). Mechanically:
-distant outgroups accumulate more substitutions, more multiple hits, and a larger
-contribution from the outgroup's own spectrum. Nc and distance are uncorrelated
-(ρ = +0.06), so this is a genuine control, not collinearity masking one effect
-with another. Nc survives it (p = 0.0098).
+Decomposing by clade removed the effect everywhere it was checked:
 
-Two independent framings agree: the joint model with distance controlled, and the
-congener-only subset where distance is held nearly constant (0.0004–0.038,
-median 0.0058).
+| stratum | n | slope | p |
+|---|---|---|---|
+| mammalia, all | 93 | +0.0156 | 0.0060 |
+| birds, shallow half | 58 | +0.0027 | 0.77 |
+| birds, deep half | 56 | −0.0062 | 0.56 |
+| **mammals, shallow half** | 45 | +0.0036 | **0.55** |
+| **mammals, deep half** | 48 | +0.0050 | **0.69** |
+| mammals, congeners only | 25 | +0.0030 | 0.46 |
+| birds, congeners only | 21 | +0.0056 | 0.19 |
 
-## Honest limitations
+The root cause is a confound that the global control could not see:
 
-1. **The signal lives in the phylogenetic contrasts.** Raw OLS is null. That is
-   where a real effect should appear if it is a within-clade phenomenon, but it
-   means the uncorrected cross-species pattern is dominated by the distance
-   artifact. A skeptic can reasonably ask for a design that does not depend on
-   PGLS to surface the effect.
-2. **Significance is modest** (p ≈ 0.01–0.016), not overwhelming.
-3. **Pairwise spectra average two lineages.** A species-vs-outgroup spectrum
-   contains changes on both branches since their split, not the study species'
-   branch alone. With close outgroups this is small; the congener subset tests it.
-4. **22 species (4.5%) are missing**, 3 of them irrecoverably (their assembly was
-   suppressed at NCBI after a contamination screen).
-5. **Coverage improvement did not drive the result** — the 15 fallback-outgroup
-   species change the joint slope from +0.0084 to +0.0090, i.e. essentially nothing.
+| subset | rho(log Nc, outgroup distance) | rho(distance, asymmetry) |
+|---|---|---|
+| all (n=281) | +0.062 (p=0.30) | +0.589 |
+| mammalia (n=93) | **+0.312 (p=0.0023)** | **+0.684** |
+| aves (n=114) | −0.132 (p=0.16) | +0.622 |
 
-## What this establishes
+Globally Nc and outgroup distance are uncorrelated, so the joint model passed.
+**Within mammals they correlate at p=0.002**, and outgroup distance drives
+asymmetry at rho=0.68. The mammal signal was distance leaking through a
+within-clade correlation, not an Nc effect. Birds show nothing because their Nc
+is not correlated with distance (rho=-0.13) — there is no confound to exploit.
 
-The one test with a clean null, calibrated against mutation spectrum, and immune
-to linked selection comes out **in the predicted direction on the theoretically
-correct axis**: more GC-biased conversion in larger populations. This is the
-first result in the project that does so, after three candidate signals
-dissolved (the 10-species pilot's `f`, the full composition test, and the
-unpolarized transversion ratio `R`).
+This is a Simpson's-paradox failure: a global collinearity check does not
+license a global control when the collinearity is clade-specific.
 
-It should be reported as **supportive but not conclusive**, and paired with the
-explicit null from the composition analysis rather than replacing it.
+### Ruled out: rapid avian radiation
+
+A plausible alternative was that birds' explosive radiation leaves shallow
+internal branches and incomplete lineage sorting, randomizing polarization. The
+data rules this out as a power problem: birds have comparable contrast variation
+in census size (x-sd 12.8 vs 15.2) and **larger** variation in asymmetry
+(y-sd 0.88 vs 0.67) than mammals, yet no slope. Internal branch lengths are
+similar (median 0.0064 birds vs 0.0079 mammals). The bird null reflects the
+absence of an Nc-distance confound, not weak signal.
+
+## What the statistic is still good for
+
+The design remains correct in principle — polarized spectra have a clean null of
+zero, are immune to linked selection, and are calibrated against mutation
+spectrum differences. What it lacks is a comparison design in which outgroup
+distance is not correlated with census size. Possible fixes:
+
+1. **Fixed-distance design.** Compare every species to outgroups at a matched
+   divergence (e.g. 1-2% only), or use contrasts between pairs binned by
+   distance.
+2. **Three-taxon polarization.** Use two outgroups to polarize substitutions on
+   the study species' terminal branch alone, removing the two-lineage averaging
+   and reducing sensitivity to how distant the outgroup is.
+3. **Multiple alignment (MSA).** VGP's 577-way Cactus alignment gives
+   branch-specific spectra directly, which is exactly the quantity wanted and
+   does not require choosing an outgroup per species.
+
+Until then this analysis provides **no evidence** for the gBGC prediction on the
+census-size axis.
 
 ## Provenance
 
