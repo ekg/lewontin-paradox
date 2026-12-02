@@ -133,3 +133,84 @@ census-size axis.
 - `results/vgp500/v1/divergence.tsv` — 472 rows, all `validated=yes`
 - outgroup rankings: `/tmp/outgroups3.tsv` (regenerate with `select_outgroups.R`)
 - cached PAFs and 1:1 files: `/moosefs/erikg/vgp/pri_alt/divergence/`
+
+---
+
+# Second correction: a CpG-context orientation bug invalidated all of the above
+
+## The bug
+
+`vc_count` tested CpG context on the **target** sequence, but the driver passed the
+PAF's own query/target. Polarity was handled (gc_up/gc_down swapped when the
+outgroup was the query), but *which molecule defined CpG* therefore depended on
+which direction the pair happened to be stored in. Only 94 of 472 species had CpG
+evaluated on the outgroup; **378 had it evaluated on the study species**.
+
+That is not a cosmetic difference. Recomputing with CpG always taken from the
+ancestral molecule (`vc_count` now takes an explicit ancestral side and emits
+`ord[ancestral][derived]` directly, with no post-hoc flipping):
+
+| quantity | before | after |
+|---|---|---|
+| median asym_noncpg | −0.112 | **+0.0185** |
+| fraction of species positive | 22.5% | **68.2%** |
+| sign flipped | — | **216 of 472 (46%)** |
+| rho(outgroup distance, asym) | +0.589 | **+0.227** |
+
+Half the dataset changed direction. Every number in the sections above, and the
+depletion analysis built on `divergence.tsv`, was computed on corrupted CpG masks
+and is superseded by `divergence_v2.tsv`.
+
+## Corrected result: still no reliable evidence
+
+The corrected level is now in the predicted direction and the distance confound is
+much weaker, which looked encouraging. It does not survive scrutiny.
+
+| group | n | rho (p) | PGLS slope (p) | PGLS + distance (p) |
+|---|---|---|---|---|
+| all | 281 | +0.085 (0.157) | **+0.0089 (1.8×10⁻⁵)** | +0.0086 (3.4×10⁻⁵) |
+| mammalia | 93 | +0.223 (0.032) | +0.0039 (0.195) | +0.0037 (0.223) |
+| aves | 114 | −0.180 (0.055) | +0.0034 (0.328) | +0.0025 (0.499) |
+| actinopterygii | 17 | −0.256 (0.322) | −0.0060 (0.515) | −0.0047 (0.644) |
+
+Aggregate p = 1.8×10⁻⁵, but **no clade reproduces it**, and birds trend negative.
+
+The aggregate is a small-number-of-contrasts artifact, which leave-one-out cannot
+detect because it only measures single-point influence:
+
+| | slope | p |
+|---|---|---|
+| full (n=280) | +0.00886 | 1.8×10⁻⁵ |
+| drop 5 largest |x| contrasts | +0.01075 | 7.9×10⁻⁵ |
+| **drop 10 largest** | **+0.00358** | **0.24** |
+| drop 20 largest | +0.00349 | 0.35 |
+| drop 50 largest | −0.00829 | 0.10 |
+
+Top 10 contrasts carry 65% of the squared signal, top 20 carry 78%. These are the
+deep between-clade contrasts. LOO reports 0 sign flips across 280 fits, which is
+technically true and substantively misleading.
+
+## Final verdict
+
+**No reliable evidence that gBGC intensity scales with census size in this
+dataset.** Two independent analyses (pairwise polarized spectra; polymorphism vs
+divergence depletion) agree on that, and both fail the same way: an aggregate
+signal carried by a handful of deep contrasts, with no clade reproducing it and
+outgroup distance entangled with Nc within clades.
+
+What *is* consistently observed is a **level effect**: with the CpG mask fixed,
+68% of species show GC-increasing substitution excess (median +0.019). The
+mechanism appears present; its scaling with population size does not.
+
+## Remaining valid options
+
+1. **Branch-specific spectra from a multiple alignment.** The pairwise design
+   cannot avoid averaging two lineages or choosing an outgroup, and both leak
+   into the statistic. The all-to-all PAFs do support three-taxon polarization
+   (join A-B and A-C on A's coordinates), which removes the averaging but not
+   saturation.
+2. **Within-genome recombination test.** The only design with no outgroup and no
+   Nc proxy. Needs published linkage maps; limited species but no cross-species
+   confound.
+3. **Report the level effect only**, with an explicit statement that the Nc
+   scaling is undetected, and state the power limitation honestly.

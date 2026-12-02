@@ -101,7 +101,7 @@ static int is_gc_changing(int idx) { return idx == C_AG || idx == C_CT || idx ==
 static void walk_chunk(counts_t *c, const tok_t *toks, int nt,
                        const char *qseq, int64_t qlen,
                        const char *tseq_ext, int64_t tlen_ext, int64_t t_off,
-                       int mask_x_run, int64_t *run_x)
+                       int mask_x_run, int64_t *run_x, int anc_is_query)
 {
     int64_t qi = 0, ti = 0;
     for (int k = 0; k < nt; k++) {
@@ -119,20 +119,33 @@ static void walk_chunk(counts_t *c, const tok_t *toks, int nt,
             for (int64_t i = 0; i < n; i++) {
                 int64_t qp = qi + i, tp = ti + i;
                 if (qp >= qlen || t_off + tp >= tlen_ext) break;
-                char a = up(tseq_ext[t_off + tp]);   /* reference base */
-                char b = up(qseq[qp]);               /* alternate haplotype */
-                int idx = pair_index(a, b);
+                char tb = up(tseq_ext[t_off + tp]);   /* target base */
+                char qb = up(qseq[qp]);               /* query base */
+                int idx = pair_index(tb, qb);
                 if (idx < 0) continue;              /* bases agree or non-ACGT */
                 c->n[idx]++;
-                int64_t li = t_off + tp - 1, ri = t_off + tp + 1;
-                char left  = (li >= 0 && li < tlen_ext) ? up(tseq_ext[li]) : 0;
-                char right = (ri >= 0 && ri < tlen_ext) ? up(tseq_ext[ri]) : 0;
-                int ta = bidx(a), qa = bidx(b);
-                if (ta >= 0 && qa >= 0) c->ord[ta][qa]++;
-                if ((a == 'C' && right == 'G') || (a == 'G' && left == 'C')) {
+                /* order the pair so ord[ancestral][derived] regardless of which
+                 * molecule the PAF calls query */
+                char anc = anc_is_query ? qb : tb;
+                char der = anc_is_query ? tb : qb;
+                int ai = bidx(anc), di = bidx(der);
+                if (ai >= 0 && di >= 0) c->ord[ai][di]++;
+                /* CpG context from the ANCESTRAL sequence, using its flanking
+                 * bases; for an ancestral query the walk runs 3'->5'. */
+                char left, right;
+                if (anc_is_query) {
+                    int64_t l2 = qp + 1, r2 = qp - 1;
+                    right = (l2 < qlen) ? up(qseq[l2]) : 0;
+                    left  = (r2 >= 0)    ? up(qseq[r2]) : 0;
+                } else {
+                    int64_t l2 = t_off + tp - 1, r2 = t_off + tp + 1;
+                    left  = (l2 >= 0 && l2 < tlen_ext) ? up(tseq_ext[l2]) : 0;
+                    right = (r2 >= 0 && r2 < tlen_ext) ? up(tseq_ext[r2]) : 0;
+                }
+                if ((anc == 'C' && right == 'G') || (anc == 'G' && left == 'C')) {
                     c->cpg_mism++;
                     c->cpg_n[idx]++;
-                    if (ta >= 0 && qa >= 0) c->ord_cpg[ta][qa]++;
+                    if (ai >= 0 && di >= 0) c->ord_cpg[ai][di]++;
                 }
             }
             c->mism += n;
@@ -197,6 +210,12 @@ int main(int argc, char **argv)
     const char *t_path   = argv[3];
     int mask_x_run = (argc > 4) ? atoi(argv[4]) : DEF_MASK_RUN;
     int64_t chunk  = (argc > 5) ? atoll(argv[5]) : DEF_CHUNK;
+    /* which side is the ANCESTRAL sequence: "target" (default) or "query".
+     * CpG context must always be evaluated on the ancestral molecule, otherwise
+     * the CpG mask silently depends on which direction the PAF happens to be
+     * stored -- an inconsistency that affected 80% of species in practice. */
+    int anc_is_query = 0;
+    if (argc > 6) anc_is_query = (strcmp(argv[6], "query") == 0);
 
     faidx_t *qfai = fai_load3(q_path, NULL, NULL, FAI_CREATE);
     if (!qfai) { fprintf(stderr, "ERROR: cannot load %s\n", q_path); return 1; }
@@ -320,7 +339,7 @@ int main(int argc, char **argv)
                     if (tgot < 0) return 1;
                     int64_t t_off = t_fwd - tlo;
 
-                    walk_chunk(&c, toks, nt, qs, qgot, ts, tgot, t_off, mask_x_run, &run_x);
+                    walk_chunk(&c, toks, nt, qs, qgot, ts, tgot, t_off, mask_x_run, &run_x, anc_is_query);
                     free(qs); free(ts);
                     if (rev) q_fwd = qlo; else q_fwd = qhi;
                     t_fwd += chunk_t;

@@ -70,13 +70,18 @@ do_one() {
     fi
     [[ -s "$en" ]] || { rm -f "$en"; continue; }
 
-    local q flip qacc fq fo
+    # Pass the FASTAs in the PAF's OWN order and tell vc_count which side is
+    # ancestral. CpG context is then always evaluated on the ancestral molecule,
+    # which is orientation-invariant; no post-hoc sign flipping is needed because
+    # vc_count orders the 12-class counts as [ancestral][derived] itself.
+    local q flip qacc fq fo anc_side
     qacc=$(zcat "$paf" | head -1 | cut -f1 | grep -oE '^GC[AF]_[0-9]+\.[0-9]+')
-    if [[ "$qacc" == "$asm_q" ]]; then flip=0; else flip=1; fi
-    if [[ $flip -eq 0 ]]; then fq=$fa_q; fo=$fa_o; else fq=$fa_o; fo=$fa_q; fi
+    if [[ "$qacc" == "$asm_q" ]]; then fq=$fa_q; fo=$fa_o; anc_side=target
+    else                           fq=$fa_o; fo=$fa_q; anc_side=query; fi
+    flip=0
 
     q=$(mktemp)
-    if ! "$BIN" "$en" "$fq" "$fo" "$MASK" > "$q" 2>"$q.err"; then
+    if ! "$BIN" "$en" "$fq" "$fo" "$MASK" 8000000 "$anc_side" > "$q" 2>"$q.err"; then
       rm -f "$q" "$q.err"; continue
     fi
     rm -f "$q.err"
