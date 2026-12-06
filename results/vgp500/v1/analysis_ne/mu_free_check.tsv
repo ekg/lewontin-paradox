@@ -1,0 +1,6 @@
+clade	n	pgls_Rgc_slope	pgls_Rgc_p	pgls_constMu_slope	pgls_constMu_p
+fish	128	0.09929	0.000592	0.1918	5.2e-08
+mammalia	110	0.01794	0.0928	0.03445	0.00286
+aves	117	0.003754	0.678	0.00702	0.454
+amphibia	19	8.411e-05	0.999	0.08345	0.471
+reptilia	37	-0.003534	0.902	0.009107	0.841
