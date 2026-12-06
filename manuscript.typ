@@ -1,4 +1,5 @@
-// GC-biased gene conversion, the recombination requirement, and Lewontin's paradox
+// A floor on neutral diversity: regime structure, a 515-species primary
+// survey, and a within-clade test of GC-biased gene conversion
 // Draft manuscript.  Math is inlined where feasible; the full machine-checked
 // argument is in the Lean 4 library at lean/src/LewontinParadox/.
 
@@ -13,8 +14,9 @@
 
 #align(center)[
   #text(size: 16pt, weight: "bold")[
-    GC-biased gene conversion, the recombination requirement,\
-    and Lewontin's paradox of variation
+    A floor on neutral diversity: regime structure,\
+    a 515-species primary survey, and a within-clade\
+    test of GC-biased gene conversion
   ]
   #v(0.5em)
   #text(size: 11pt)[Erik Garrison, Shuo Cao, Farnaz Salehi]
@@ -34,30 +36,49 @@
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
   *Abstract.* Lewontin's paradox — that neutral nucleotide diversity $pi$
   varies by only ~2 orders of magnitude across metazoans whose census
-  population sizes span ~7 — is unresolved; current linked-selection models
-  do not fully flatten the diversity–size relationship
+  population sizes span ~7 — is unresolved; linked-selection models do not
+  fully flatten the diversity–size relationship
   (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); across 172
   metazoan taxa the $pi$–$N_c$ slope is only $~0.11$ (vs. 1 under
-  neutrality). We argue that the standard mutation–selection–drift balance at W/S sites
-  under GC-biased gene conversion (gBGC) is a candidate contribution to the
-flattening (Galtier et al. 2018):
-  in large populations it saturates to an $N_e$-independent floor
-  $2 mu \/ (u delta)$, where $u$ is the per-site conversion-coverage rate
-  and $delta$ the per-conversion GC bias. The bias is always present
-  ($delta > 0$, inherent to mismatch repair) and is maintained by selection
-  for the sequence homology that meiotic recombination requires. The
-  resulting floor is the form previously (and incorrectly) reached via
-  "gene-conversion homogenization" arguments; here it is derived by the
-  correct mutation–selection–drift route. The argument — including the
-  marginal-coalescent refutation of the unbiased case and the
-  self-limiting saturation — is formalized and machine-checked in a Lean 4
-  library. A new exact-species Tier-3 analysis does not establish the predicted
-  saturation or a causal gBGC effect: the across-class GC3 interval includes
-  zero and class-specific directions conflict. Biological recovery nevertheless
-  yielded three alignment-conditioned H1/H2 coding-panel assembly pairs and two
-  population cohorts with explicit callable denominators and genomic
-  uncertainty. These assembly, population, and composition modalities are
-  reported separately and are insufficient for a cross-species diversity trend.
+  neutrality). We ask what sets the *level* of diversity rather than its
+  slope. The standard mutation–selection–drift balance at W/S sites under
+  GC-biased gene conversion (gBGC) saturates in large populations to an
+  $N_e$-independent floor $2 mu \/ (u delta)$, where $u$ is the per-site
+  conversion-coverage rate and $delta$ the per-conversion GC bias. The bias
+  is always present ($delta > 0$, inherent to mismatch repair) and is
+  maintained by selection for the sequence homology that meiotic
+  recombination requires. The resulting floor is the form previously (and
+  incorrectly) reached via "gene-conversion homogenization" arguments; here
+  it is derived by the correct mutation–selection–drift route, and the
+  argument — including the marginal-coalescent refutation of the unbiased
+  case and the self-limiting saturation — is formalized and machine-checked
+  in a 17-module Lean 4 library. We report what the evidence supports, which
+  is narrower than a resolution of Lewontin's paradox. (i) *A level exists:*
+  a uniform within-individual survey of 527 phased assembly pairs spanning
+  515 vertebrate species (VGP-500) gives, on the official VGP Phase 1 tree,
+  a phylogenetic slope of $pi$ on actual census size of $+0.132$ per decade
+  ($p = 3.5 times 10^(-13)$, $n = 278$), far below the neutral expectation
+  of unity, with the high-census species piling up inside the
+  pre-declared floor band. (ii) *The level is regime-structured:*
+  yeast and _Drosophila_ sit where their lineage parameters place them,
+  outside the saturated regime, and an _Anopheles coluzzii_ assembly pair
+  sits at the predicted floor level. (iii) *Conversion intensity scales with
+  an unbiased $N_e$ in fishes only:* on an $N_e$ axis built from
+  GC-conserving heterozygosity, immune to gBGC by construction, intensity
+  rises with $N_e$ in fishes ($n = 140$; PGLS $+0.158$ per decade,
+  $p = 1.1 times 10^(-6)$; robust to leverage and to a mutation-free proxy)
+  and not robustly elsewhere (mammals $+0.034$, $p = 0.0029$ but
+  leverage-fragile; birds, amphibians and reptiles null; clade interaction
+  $p = 0.13$). The pooled relationship is null ($+0.010$ per decade,
+  $p = 0.35$) — which is the signature saturation predicts when most
+  sampled species already sit at the floor. We do not conclude that gBGC
+  explains Lewontin's paradox; the contribution is a formally derived,
+  empirically anchored level, its regime structure, a new primary dataset,
+  and a clade-scoped association between conversion intensity and unbiased
+  $N_e$. The exact-species composition test (Tier 3) remains
+  under-identified: the across-class GC3 interval includes zero and
+  class-specific directions conflict, so it does not establish a causal
+  gBGC effect.
 ]
 
 = Introduction
@@ -80,12 +101,64 @@ identical-by-descent (IBD) sequences are molecularly silent, so the
 observable conversion rate scales with standing heterozygosity — a
 "self-regulating homogenization" that, it is claimed, drives an
 equilibrium $pi = mu \/ (c dot L)$ decoupled from $N_e$ (with $c$ the
-conversion-initiation rate, $L$ the tract length). We show here that this
-specific argument is mathematically unsound, but that the destination it
-seeks — an $N_e$-independent diversity floor in large populations — is
-nonetheless *correct*, reached instead by the standard mutation–selection–
-drift balance at W/S sites under gBGC, with the recombination requirement
-supplying the evolutionary reason the relevant parameters are maintained.
+conversion-initiation rate, $L$ the tract length). This specific argument
+is mathematically unsound. The destination it seeks — an $N_e$-independent
+diversity floor in large populations — is what the standard
+mutation–selection–drift balance at W/S sites under gBGC produces, with the
+recombination requirement supplying the evolutionary reason the relevant
+parameters are maintained. What the evidence assembled here shows is
+narrower than that derivation, and we state the difference at the outset.
+
+== What this paper does and does not establish
+
+Four commitments organize the paper, and each is stated at the strength the
+evidence gives it.
+
++ *A level, not a gradient.* Neutral diversity in large populations
+  converges on a computable, $N_e$-independent value. The observed
+  high-census pile sits in the pre-declared floor band, and the
+  primary-data survey measures the compression of effective against census
+  size directly on the official vertebrate tree ($+0.132$ per decade,
+  $p = 3.5 times 10^(-13)$).
+
++ *A regime structure.* The floor is not a universal constant but a
+  family of levels indexed by lineage parameters, so taxa outside the
+  saturated regime should fall outside it. Yeast (conversion so frequent
+  that the floor is negligible) and _Drosophila_ ($N_e u delta < 1$,
+  conversion disengaged) behave as the framework says; _Anopheles
+  coluzzii_ sits at the predicted level.
+
++ *A primary dataset.* VGP-500 measures within-individual diversity from
+  phased primary/alternate assemblies of the same individual under one
+  pipeline and one alignment modality, so that numerator and denominator
+  come from the same alignment for every species, in place of
+  literature-curated $pi$ values.
+
++ *A clade-scoped association.* Conversion intensity rises with an
+  unbiased, conversion-immune estimate of effective population size in
+  fishes — PGLS $+0.158$ per decade, $p = 1.1 times 10^(-6)$, robust to
+  leverage and to removing the mutation rate from the axis. The same sign
+  appears in mammals and is not robust there; birds, amphibians and
+  reptiles show nothing. The clades do not differ significantly from one
+  another ($p = 0.126$), so this is a best-supported example, not a claim
+  that one clade is qualitatively different.
+
+The last commitment needs the most care, because it is where the argument
+can be mistaken for a different claim. Conversion intensity and unbiased
+$N_e$ are associated *within* clades and not *across* them: the pooled
+relationship over the vertebrate tree is null. That is expected rather than
+anomalous. If saturation is what sets the level, then most sampled species
+already sit at or near it, and a floor — by construction — has no slope to
+detect. Flatness with $N_e$ is therefore weak evidence *for* the floor, not
+evidence against conversion. What would count against the framework is a
+level that moved with $N_e$, or a floor that lay outside the
+measured-parameter band; neither is seen.
+
+We accordingly do not claim that gBGC explains Lewontin's paradox. We claim
+that the level, its regime structure, the primary dataset, and the
+fish-only within-clade association are what these data support, and that
+the formal mechanism remains a hypothesis these data are consistent with
+rather than a hypothesis they establish.
 
 = Unbiased gene conversion is a martingale: the marginal coalescent
 
@@ -377,7 +450,11 @@ _Drosophila_ ($+0.00088$; $n=13/17$; interval
 $[-0.00634, 0.01317]$; $q=0.839$). Thus these data do not support a uniform
 positive within-clade pattern. Leave-one-species and leave-one-class ranges
 are retained in the result table; they do not hide the negative mammal or null
-_Drosophila_ results.
+_Drosophila_ results. These class-fixed estimates also inherit the unpooled
+source class labels, which split ray-finned fishes across Actinopterygii,
+Teleostei, Chondrostei, Holostei and Actinopteri and split reptiles across
+Reptilia, Squamata and Testudines; they are therefore not pooled-clade
+estimates and have not been recomputed on pooled clades here.
 
 *Saturation shape.* A centered quadratic class-fixed diagnostic gave a
 positive, not negative, quadratic coefficient ($+0.00226$; $n=90$;
@@ -587,6 +664,123 @@ approach to the diagonal.
   line is $N_e = N_c$.],
 )
 
+== Conversion intensity against an unbiased effective size
+
+The model's own prediction here is a *scaling* prediction: where conversion
+engages, GC-biased conversion intensity should rise with $N_e$. Testing it
+requires an $N_e$ axis that conversion cannot bias. An $N_e$ built from
+sites where gBGC acts is circular by construction, because conversion
+suppresses heterozygosity exactly where conversion is strongest. We
+therefore used heterozygosity at GC-conserving sites only,
+$pi_"gc" = (n_"AT" + n_"CG") \/ n_"aligned"$, where $n_"aligned"$ counts
+aligned bases, and set
+$N_e = pi_"gc" \/ (4 mu_"gc")$ with the transversion rate $mu_"gc"$; a
+constant placeholder ($mu = 10^(-8)$) enters as a log-scale offset and
+cancels from every slope. This yields an unbiased $N_e$ scale for 510
+species without a population-size trajectory. Intensity is the CpG-excluded
+terminal-branch substitution asymmetry
+$ "asym" = (n_"GCinc" - n_"GCdec") \/ (n_"GCinc" + n_"GCdec") $
+from polarized divergence against a per-species outgroup (472 species),
+where $"asym" = 0$ is the no-conversion-bias null. The two axes are not
+confounded within clades: $rho(log N_e, "outgroup distance") = -0.11$
+(mammalia, $p = 0.24$), $+0.02$ (aves, $p = 0.85$), $-0.14$
+(actinopterygians, $p = 0.23$). This is a different endpoint from the Tier-3
+GC3 composition test above: there the question is whether GC content tracks
+a census-size proxy, here it is whether conversion intensity tracks an
+unbiased $N_e$.
+
+Class labels from the source tables split single clades — ray-finned fishes
+arrive as Actinopterygii, Teleostei, Chondrostei, Holostei and
+Actinopteri, reptiles as Reptilia, Squamata and Testudines — and with
+unpooled labels a "clade" regression is fitted to a handful of tips while
+the fish signal is diluted across four labels. We pooled before fitting
+(fish = ray-finned + cartilaginous + jawless; reptilia = reptile labels;
+mammalia, aves and amphibia kept): 423 species enter the analysis, and 49
+are excluded for no class match or no divergence record (stated, not
+silently dropped).
+
+#figure(
+  table(
+    columns: (auto, auto, auto, auto, auto, auto, auto),
+    align: center,
+    table.header(
+      [*clade*], [*n*], [*PGLS slope*], [*$p$*],
+      [*top-1 contrast*], [*drop-5 $p$*], [*mu-free $p$*],
+    ),
+    [fish], [140], [$+0.158$], [$1.1 times 10^(-6)$], [18%], [0.0096], [0.00059],
+    [mammalia], [110], [$+0.034$], [0.0029], [57%], [0.083], [0.093],
+    [aves], [117], [$+0.007$], [0.45], [63%], [0.158], [0.68],
+    [amphibia], [19], [$+0.084$], [0.47], [38%], [0.88], [0.999],
+    [reptilia], [37], [$+0.009$], [0.84], [41%], [0.33], [0.90],
+  ),
+  caption: [Within-clade phylogenetic regressions (PGLS) of conversion
+  intensity on $log_(10) N_e$ from GC-conserving heterozygosity, on the
+  official VGP Phase 1 tree; slopes are per decade of $N_e$. *top-1
+  contrast* is the share of the squared signal carried by the single
+  largest contrast; *drop-5 $p$* refits after removing the five
+  highest-leverage points; *mu-free $p$* replaces
+  $N_e = pi_"gc" \/ (4 mu)$ with the divergence-anchored proxy
+  $R_"gc" = pi_"gc" \/ d_"gc"$ (fish $n = 128$ under this proxy), which
+  removes the constant mutation rate from the axis.],
+) <tab_intensity>
+
+The interaction test settles what the per-clade $p$ values cannot. Fitting
+$ "asym" \~ log_(10) N_e times "clade" $ gives $F(4,413) = 1.81$,
+$p = 0.126$: no clade's slope differs from any other's. Comparing
+*significance* across clades is therefore not meaningful, and a claim that
+one clade is qualitatively different from another is not supported. The
+association is modest in standardized terms as well: even the significant
+clades shift by about $0.06$ (mammals) to $0.10$ (fishes) in asymmetry
+across the $approx 1.5$ orders of $N_e$ actually sampled, against a median
+asymmetry of $+0.019$ and a cross-species standard deviation of $0.075$ — a
+signal at the edge of what this design resolves, not a clean law.
+
+*The pooled relationship is null while the within-clade relationships are
+positive.* Across all 428 species with both quantities, the pooled raw fit
+is $+0.010$ per decade ($p = 0.35$, @fig_gbgc_ne), and no single clade
+pulls the pooled line. Four of the five clade point estimates are positive.
+The one that survives every check applied is fish: PGLS $+0.158$ per decade
+($p = 1.1 times 10^(-6)$), top contrast carrying only 18% of the signal,
+drop-5 $p = 0.0096$, and $p = 0.00059$ once $N_e$ is replaced by the
+mutation-free proxy. The mammal association has the same sign and is
+significant under a constant mutation rate, but 57% of its signal sits in a
+single contrast, it does not survive dropping the five largest
+($p = 0.083$), and it falls to $p = 0.093$ when $mu$ is allowed to vary.
+Birds, amphibians and reptiles show nothing. Because the clades do not
+differ significantly, this is a best-supported-example claim — conversion
+intensity rises with unbiased $N_e$ in fishes — not a claim that fishes are
+qualitatively different.
+
+#figure(
+  image("results/vgp500/v1/figs/fig20_ne_vs_gbgc.png", width: 100%),
+  caption: [Conversion intensity against an unbiased $N_e$. Points are
+  species under a single modality: terminal-branch GC-increasing minus
+  GC-decreasing substitution asymmetry (CpG excluded) against $N_e$
+  derived from GC-conserving heterozygosity. The pooled raw fit (black,
+  95% interval) is *null*: $+0.010$ per decade, $p = 0.35$, $n = 428$; the
+  dashed line is the no-bias null $"asym" = 0$. Colored lines are
+  within-clade least-squares fits over each clade's observed range. Fishes
+  (blue; the ray-finned species carrying both axes, $n = 128$) rise,
+  mammals (red) weakly, birds (pink) not at all; the pooled
+  fish PGLS quoted in the text, which also includes cartilaginous and
+  jawless fishes, is $+0.158$ per decade $(p = 1.1 times 10^(-6))$. The
+  flat pooled line is what saturation predicts when most sampled species
+  already sit at the floor, not a failure of the mechanism.],
+) <fig_gbgc_ne>
+
+*A null pooled scaling result is the expected signature of saturation.*
+Read as a test of scaling, @fig_gbgc_ne is null: there is no relationship
+across the vertebrate tree as a whole. Read as a test of a ceiling, that
+flatness is what saturation produces. If most sampled species already sit
+at or near the floor, differences among them cannot translate into
+asymmetry differences, and the pooled slope has nothing to detect. The
+result is therefore weak evidence *for* the floor, not evidence against
+conversion, and the honest summary of this test is the one the whole body
+of evidence gives: a level exists, the level is regime-structured, and the
+gradient toward it is visible only where within-clade variation and
+leverage allow it to be seen — robustly in fishes, suggestively in mammals,
+not at all in birds.
+
 == Reference anchors: yeast and insects live in different regimes
 
 The floor is not a universal number: $2 mu slash (u delta)$ is built from
@@ -631,8 +825,8 @@ where the theory says they should.
 
 = Limits and open questions
 
-The saturation flattens *W/S-site* diversity; genome-wide flattening is
-partial:
+The model's saturation flattens *W/S-site* diversity; genome-wide
+flattening is partial:
 
 - *W/S fraction.* Only sites that are (or recently were) W/S
   polymorphisms feel gBGC directly. A partial W/S fraction with an
@@ -654,6 +848,16 @@ partial:
   (#link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023]) and reassessed linked
   selection (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]) is an open empirical
   question.
+
+- *The scaling evidence is clade-scoped.* The association between
+  conversion intensity and unbiased $N_e$ is robust in fishes, fragile in
+  mammals, and absent in birds, amphibians and reptiles, and the clades are
+  not separable (interaction $p = 0.126$). Its standardized size is a shift
+  comparable to the cross-species scatter, the class labels were pooled
+  after the fact, and the clade point estimates are the outcome of a
+  leverage-sensitive design. The gradient is therefore a best-supported
+  example, not a measured law; the level and the regime structure do not
+  depend on it.
 
 = The formalization
 
@@ -744,6 +948,30 @@ al. 2019; birds: McTavish et al. 2025; ray-finned fishes: Rabosky et
 al. 2018) pruned to the primary set with binomial name reconciliation.
 Scripts and results:
 #link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/vgp500/v1/pgls")[results/vgp500/v1/pgls].
+
+== Conversion intensity and unbiased effective size. $N_e$ is estimated from
+heterozygosity at GC-conserving sites only,
+$N_e = pi_"gc" \/ (4 mu_"gc")$, with $mu_"gc" = 10^(-8)$ a constant
+placeholder that cancels from every log-scale slope. A per-window PSMC
+variant was attempted on the same sites and abandoned: over half of 5 Mb
+windows failed to converge and per-window estimates within one species
+spanned four orders of magnitude, because GC-conserving sites carry too
+little polymorphism for the coalescent HMM to resolve window by window;
+the closed-form estimator needs only a scale and is used instead. Intensity
+is the CpG-excluded terminal-branch substitution asymmetry from polarized
+divergence against a per-species outgroup. Class labels are pooled before
+fitting (ray-finned, cartilaginous and jawless fishes to *fish*; Reptilia,
+Squamata and Testudines to *reptilia*; mammalia, aves and amphibia kept).
+Within-clade OLS and PGLS fits use the official VGP Phase 1 tree; the
+leverage check refits after removing the five highest-leverage points and
+reports the share of squared signal carried by the largest single contrast;
+the mutation-free sensitivity replaces $N_e$ with
+$R_"gc" = pi_"gc" \/ d_"gc"$; the clade interaction is a single
+$ "asym" \~ log_(10) N_e times "clade" $ F-test. Inputs and results:
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/results/vgp500/v1/ne_gccons.tsv")[results/vgp500/v1/ne_gccons.tsv],
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/results/vgp500/v1/divergence_v2.tsv")[results/vgp500/v1/divergence_v2.tsv];
+figure script:
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/fig20_ne_vs_gbgc.R")[analysis/fig20_ne_vs_gbgc.R].
 
 == Yeast and dipteran anchors. The 235-genome yeast panel's phased
 haplotype sequences are extracted per sample and aligned pairwise with the
