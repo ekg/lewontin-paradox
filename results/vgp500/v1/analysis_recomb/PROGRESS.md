@@ -98,3 +98,12 @@ heterozygosity), and the real map finds what the chromosome-size proxy missed
 (the proxy gave +0.034 n.s. for this species). Caveat: the signal is in the male
 map only; the female map is null. Not yet covariate-controlled (window GC
 content), so treat as suggestive, not decisive.
+
+## CORRECTION (supersedes the stickleback section above)
+
+The male-map rho=-0.133, p=0.00028 recorded above was computed on the raw
+window_classes output, which is per-PAF-record FRAGMENTS, not windows
+(7,461 rows = 140 true windows). The p-value was pseudo-replicated. At true
+window level (n=56) the stickleback signal is not demonstrable (male marginal
+p=0.42; partial given window GC p=0.43). See WITHIN_GENOME_RESULTS.md for the
+final numbers of all three species.
