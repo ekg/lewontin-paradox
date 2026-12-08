@@ -650,6 +650,21 @@ $N_c > 10^7$ concentrates inside that band.
   against the theoretical floor band.],
 )
 
+*An artifact screen protects the pile.* Four species sit above the band with
+substitution spectra that polymorphism cannot produce: the house mouse
+(_Mus musculus_), the European harvest mouse (_Micromys minutus_), a mimic
+poison frog (_Ranitomeya imitator_), and a horn shark (_Heterodontus
+francisci_). Real mammalian segregating variation is transition-rich (60%
+transitions in a clean woodmouse control assembled by the identical
+pipeline); these four are transversion-heavy (39–41%), and the excess is
+concentrated in windows whose mismatch density ($pi$ up to $0.17$ locally)
+is paralog divergence, not heterozygosity — the signature of collapsed
+retained haplotypes. Their clean windows show ordinary diversity
+($pi approx 0.004$–$0.011$) with ordinary spectra. All four are
+quarantined as computational artifacts; the in-band pile is unaffected
+because all four sit above the band, and four apparent above-floor
+exceptions are explained rather than left for the floor to absorb.
+
 == The compression on actual census sizes
 
 Derived effective sizes $N_e = pi slash (4 mu)$ under the scenario grid
@@ -780,6 +795,52 @@ of evidence gives: a level exists, the level is regime-structured, and the
 gradient toward it is visible only where within-clade variation and
 leverage allow it to be seen — robustly in fishes, suggestively in mammals,
 not at all in birds.
+
+== Within-genome recombination gradients
+
+The conversion mechanism makes one prediction that survives every
+between-species confound by construction: within a single genome, windows
+that recombine more should carry a *lower* GC-class-changing share of
+within-individual heterozygosity, because biased repair erases
+GC-changing heterozygotes locally. We tested this in the three species for
+which a recombination map could be joined to our assemblies: zebra finch
+(_Taeniopygia guttata_; population LDhelmet maps), three-spined
+stickleback (_Gasterosteus aculeatus_; a dense linkage map), and chicken
+(_Gallus gallus_; pedigree linkage maps). Each map was lifted onto the same
+assembly our windows are keyed on by whole-genome alignment (the
+stickleback reference was verified to be the map's exact build), and the
+statistic is the GC-changing to GC-conserving substitution ratio per 10 Mb
+window, CpG-heavy windows excluded.
+
+Two cautions turned out to matter as much as the test itself. First,
+chromosome-level composition gradients run *opposite* to the local effect
+and can cancel it at the pooled scale: in the finch, microchromosomes are
+both recombination-rich and GC-rich, so the between-chromosome component of
+the correlation is positive while the within-chromosome component is
+negative, and a naive pooled statistic is exactly zero. Any comparison that
+does not remove chromosome identity is measuring composition, not
+conversion. Second, the density of exact one-to-one aligned sequence limits
+resolution: only $approx 90$ kb of every 10 Mb window carries countable
+one-to-one bases, so windows must be large, and a small genome then yields
+few of them.
+
+The results are heterogeneous, and we report them as such. The zebra finch
+shows the predicted local signature: with windows and rates centered within
+chromosomes, the association between recombination rate and the GC-changing
+ratio is $rho = -0.45$ ($p = 6.5 times 10^(-4)$; 54 windows on the six
+largest chromosomes), holds at $rho = -0.28$ ($p = 0.043$) after
+controlling window GC content, and is insensitive to the map's block
+penalty. Five of those six chromosomes give negative point estimates. The
+chicken shows nothing or the opposite sign ($rho = +0.14$, $p = 0.28$,
+within-chromosome), and the stickleback cannot be tested at all: its
+chromosome-level assembly yields only $approx 140$ windows genome-wide, too
+few for a within-chromosome gradient. The honest summary is that the local
+conversion footprint is detectable where a fine-scale population map exists
+and undetectable elsewhere in this design. It does not generalize across
+the three species we can test, and we do not present it as a universal
+signature — it is exactly the strength of evidence the reframed claim
+requires. Conversion is a real, locally detectable force, not a mechanism
+whose fingerprint appears wherever one looks.
 
 == Reference anchors: yeast and insects live in different regimes
 
@@ -913,7 +974,16 @@ log-length-ANI-ranked greedy disjointness filter; the retained cg CIGARs
 are censused for matches, mismatches, and indels, and $pi$ is computed on
 target-consuming columns. Runs of $>= 20$ consecutive mismatches are
 masked from both numerator and denominator (counted, never silent); the
-median retained base coverage of each assembly is 69.7%. Both directions
+median retained base coverage of each assembly is 69.7%. As a screen
+independent of that mask, every species' aggregate substitution spectrum
+is tested for retained-haplotig collapse: a low transition fraction, its
+concentration in high-mismatch-density windows (the two taken together
+distinguish saturated paralog divergence from lineage-specific spectra),
+and the $pi$ of spectrally clean windows. Species failing the screen are
+quarantined before any cross-species analysis (_Mus musculus_,
+_Micromys minutus_, _Ranitomeya imitator_, _Heterodontus francisci_;
+clean-window $pi$ 0.004–0.011, transition fraction 0.39–0.41 against 0.60
+in a clean muroid control). Both directions
 are processed and averaged; the per-pair forward/reverse discrepancy
 (median 3.5%) is reported as QC. Triage removes non-heterozygosity
 comparisons and sets aside segmental-duplication-screen candidates,
@@ -1004,6 +1074,10 @@ the analyses.
   - Leffler EM et al. (2012). Revisiting an old riddle: what determines intraspecific variation? _PLOS Biology_ 10: e1001388. \
   - Romiguier J et al. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. _Nature_ 515: 261--263. \
   - Galtier N et al. (2018). Codon usage bias in animals: disentangling the effects of natural selection, effective population size, and GC-biased gene conversion. _Mol Biol Evol_ 35: 1092. \
+  - Singhal S, Leffler EM et al. (2015). Stable recombination hotspots in birds. _Science_ 350: 928–932. \
+  - Kivikoski M, Rastas P, Peichel CL et al. (2022). Predicting recombination frequency from map distance. _Heredity_ 129: 227–238. \
+  - Elferink MG, van As P, Veenendaal T, Crooijmans RP, Groenen MAM (2010). Regional differences in recombination hotspots between two chicken populations. _BMC Genet_ 11: 11. \
+  - Peichel CL, Sullivan ST, Liachko I, White MA (2017). Improvement of the threespine stickleback genome using a Hi-C-based proximity-guided assembly. _J Hered_ 108: 693–700. \
   - Lewontin RC (1974). _The Genetic Basis of Evolutionary Change._ Columbia Univ. Press. \
   - Wiuf C, Hein J (2000). The coalescent with gene conversion. _Genetics_ 155: 451–462. \
   - Callaghan CT, Nakagawa S, Cornwell WK (2021). Global abundance estimates for 9,700 bird species. _PNAS_ 118: e2023170118. \
