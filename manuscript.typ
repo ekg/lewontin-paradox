@@ -954,13 +954,14 @@ flattening is partial:
   selection (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]) is an open empirical
   question.
 
-- *The scaling evidence is clade-scoped.* The association between
-  conversion intensity and unbiased $N_e$ is robust in fishes, fragile in
-  mammals, and absent in birds, amphibians and reptiles, and the clades are
-  not separable (interaction $p = 0.126$). Its standardized size is a shift
-  comparable to the cross-species scatter, the class labels were pooled
-  after the fact, and the clade point estimates are the outcome of a
-  leverage-sensitive design. The gradient is therefore a best-supported
+- *The scaling evidence is heterogeneous across clades.* The association
+  between conversion intensity and unbiased $N_e$ is robust in fishes
+  (top-1 contrast 17%, drop-5 $p = 0.047$, confirmed by the mutation-free
+  proxy), positive but not confirmed by that proxy in mammals (top-1
+  contrast 55%, though drop-5-robust) and birds, and null in amphibians
+  and reptiles; the clades differ significantly (interaction $p = 0.002$),
+  so the association is distributed rather than uniform. The class labels
+  were pooled after the fact. The gradient is therefore a supported
   example, not a measured law; the level and the regime structure do not
   depend on it.
 
