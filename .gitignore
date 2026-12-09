@@ -14,7 +14,8 @@
 .vscode/
 
 # typst build output (optional; uncomment to ignore)
-# manuscript.pdf
+manuscript.pdf
+main.pdf
 .wg
 .wg-worktrees/
 analysis/data/
