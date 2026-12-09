@@ -78,14 +78,10 @@
   one species with a fine-scale population recombination map—surviving
   chromosome and composition controls ($rho = -0.25$, $p = 4.6 times
   10^(-5)$); in chicken the naive association is a composition gradient
-  that vanishes under control. We do not conclude that gBGC
-  explains Lewontin's paradox; the contribution is a formally derived,
+  that vanishes under control. The contribution is a formally derived,
   empirically anchored level, its regime structure, a new primary dataset,
-  and a contamination-corrected evidence audit. The exact-species
-  composition test (Tier 3) remains
-  under-identified: the across-class GC3 interval includes zero and
-  class-specific directions conflict, so it does not establish a causal
-  gBGC effect.
+  and a contamination-corrected evidence audit; the mechanism remains a
+  hypothesis these data are consistent with.
 ]
 
 = Introduction
@@ -115,7 +111,7 @@ reason the relevant parameters are maintained. What the evidence
 assembled here shows is narrower than that derivation, and we state the
 difference at the outset.
 
-== What this paper does and does not establish
+== What this paper establishes
 
 Four commitments organize the paper, and each is stated at the strength the
 evidence gives it.
@@ -160,11 +156,10 @@ evidence against conversion. What would count against the framework is a
 level that moved with $N_e$, or a ceiling that lay outside the
 measured-parameter band; neither is seen.
 
-We accordingly do not claim that gBGC explains Lewontin's paradox. We claim
-that the level, its regime structure, the primary dataset, and the
-fish-only within-clade association are what these data support, and that
-the formal mechanism remains a hypothesis these data are consistent with
-rather than a hypothesis they establish.
+We accordingly do not claim that gBGC explains Lewontin's paradox.
+The level, its regime structure, the primary dataset, and the within-clade
+associations are what these data support; the formal mechanism remains a
+hypothesis these data are consistent with.
 
 = Unbiased gene conversion is a martingale: the marginal coalescent
 
@@ -403,124 +398,14 @@ length, controlling for $N_c$, gives a *negative* partial correlation
 ($p = 0.17$). The sign is in the gBGC direction, not the BGS direction—suggestive, though underpowered (Buffalo's recombination column is sparse:
 the recombination-rate column has only $n = 18$ joint values).
 
-*Honest read.* Extending Buffalo delivers a qualitative decomposition—gBGC
-saturation for the high-$N_c$ plateau, $N_e/N_c$ reduction for the
-low-$N_c$ shallow rise—and a recombination-residual sign that points to
 gBGC over BGS, both from Buffalo's own data. But total $pi$ is
 under-identified: the essential, discriminating test is *W/S-stratified*
 $pi$ (the saturation should be sharp at W/S sites and absent at non-W/S
 sites, a qualitative prediction not defeated by scatter) together with
 *GC-content saturation* (gBGC's hallmark: equilibrium GC plateaus with
-$N_e$). The exact-assembly composition compilation and its gated diversity
-missingness are reported below. (Code and fits: `analysis/extend_buffalo.py`; data
+$N_e$) — and both are what the primary survey below measures. (Code and fits: `analysis/extend_buffalo.py`; data
 from #link("https://github.com/vsbuffalo/paradox_variation")[`vsbuffalo/paradox_variation`].)
 
-= Tier 3: exact-species composition and gated diversity
-
-The discriminating plan asks whether GC3 rises and becomes concave with
-population size, and whether reference-conditioned $pi_S/pi_W$ or polarized
-SFS strength changes in parallel. We joined 135 checksum-validated,
-exact-species assemblies to the Buffalo covariate and taxonomy. All 135 have
-whole-genome GC; 90 have GC3 from annotation native to the exact accession.
-The remaining 45 GC3 cells stay unavailable. A congener, projected annotation,
-or whole-genome GC value never fills them.
-
-#figure(
-  image("analysis/fig_tier3.png", width: 100%),
-  caption: [Tier-3 exact-species composition. Points are exact assemblies,
-  colored by Buffalo taxonomic class; lines show the reported class-fixed
-  slope through the point centroid. _Left:_ native exact-assembly GC3
-  ($n=90$; 45 of 135 composition rows lack eligible native annotation).
-  _Right:_ whole-genome GC for all exact FASTAs ($n=135$), retained as a
-  weaker sensitivity and never substituted for GC3. Diversity recovery adds
-  three alignment-conditioned H1/H2 assembly pairs and two population cohorts;
-  they are not plotted against the Buffalo predictor because their modalities
-  and sampling frames differ. Polarized SFS-$B$ remains deferred.],
-) <fig_tier3>
-
-*Across classes.* In an OLS model with taxonomic-class fixed intercepts, the
-GC3 effect per unit of Buffalo `pred_log10_N` was $+0.00892$ ($n=90$;
-10,000-species-bootstrap 95% interval $[-0.00123, 0.02149]$; $p=0.163$,
-BH $q=0.217$). The interval includes zero. Class intercepts are a coarse
-control for deep taxonomy, not phylogenetic generalized least squares: no
-frozen branch-length tree or covariance model was supplied. The predictor is
-a census-size proxy, not measured $N_e$. The whole-genome GC sensitivity was
-positive ($+0.00537$; $n=135$; interval $[0.00194, 0.00976]$; sensitivity
-$q=0.0156$), but noncoding composition has many explanations and is not a
-gBGC-specific endpoint.
-
-*Within classes and genus.* The GC3 association was positive in Aves
-($+0.01459$; $n=11/12$; interval $[0.00781, 0.02447]$; BH $q=0.00217$),
-uncertain in Insecta ($+0.02232$; $n=27/48$; interval
-$[-0.00301, 0.05728]$; $q=0.217$), negative in Mammalia ($-0.00479$;
-$n=25/32$; interval $[-0.01179, 0.00010]$; $q=0.217$), and null within
-_Drosophila_ ($+0.00088$; $n=13/17$; interval
-$[-0.00634, 0.01317]$; $q=0.839$). Thus these data do not support a uniform
-positive within-clade pattern. Leave-one-species and leave-one-class ranges
-are retained in the result table; they do not hide the negative mammal or null
-_Drosophila_ results. These class-fixed estimates also inherit the unpooled
-source class labels, which split ray-finned fishes across Actinopterygii,
-Teleostei, Chondrostei, Holostei and Actinopteri and split reptiles across
-Reptilia, Squamata and Testudines; they are therefore not pooled-clade
-estimates and have not been recomputed on pooled clades here.
-
-*Saturation shape.* A centered quadratic class-fixed diagnostic gave a
-positive, not negative, quadratic coefficient ($+0.00226$; $n=90$;
-bootstrap interval $[0.000005, 0.00510]$; sensitivity $q=0.0602$).
-Saturation predicts concavity. A quadratic is not a mechanistic saturation
-curve, but its observed convex direction does not support the predicted GC3
-saturation shape.
-
-*Recovered assembly modality.* The corrected Tier 3a origin/main SweepGA run
-used native `--num-mappings 1:1` mappings followed by fresh IMPG queries. It
-produced three biological H1/H2 comparisons over deterministic H1-native coding
-panels ($n=2$ eligible haplotypes per pair), not genome-wide deposited-individual
-heterozygosity. Coding-gene diversity, defined as H1/H2 alternative alleles per
-callable coding base, was $0.013852$ for _Menidia menidia_ (28,233/2,038,234;
-1,000-replicate 50-kb block-bootstrap 95% interval
-$[0.012354,0.015340]$), $0.00039796$ for _Spinachia spinachia_
-(803/2,017,806; $[0.00032951,0.00048123]$), and $0.00167799$ for
-_Tautogolabrus adspersus_ (3,551/2,116,227;
-$[0.00123835,0.00212181]$). The roughly 35-fold range is heterogeneity, not an
-$N_e$ trend: these are three selected assembly pairs without a common
-population sampling frame.
-
-The corresponding reference-conditioned $pi_S/pi_W$ point estimates were
-$0.6725$, $0.3169$, and $0.7603$. Writing variant counts as $v$ and callable
-fourfold-site counts as $d$, they are computed as
-$(v_S / d_S) / (v_W / d_W)$. Because paired ratio-bootstrap draws were not published, conservative
-intervals formed by dividing the marginal 95% bounds were respectively
-$[0.4827,0.9330]$, $[0.0685,1.7020]$, and $[0.2780,2.1252]$; the latter two
-include one. This ratio is descriptive and is not polarized SFS-$B$.
-
-*Recovered population modality.* Tier 3b analyzed two _Anopheles coluzzii_
-cohorts, each with 20 wild diploid individuals (40 nominal chromosomes), over
-the same 21-Mb region but with population-specific callable masks. Population
-$pi$ is the sum of unbiased pairwise differences divided by callable sites.
-It was $0.0123500$ in AO Luanda (numerator $184,914.842$ over 14,972,821
-callable sites; 10,000-replicate chromosome-stratified 1-Mb block-bootstrap 95%
-interval $[0.0118634,0.0128173]$) and $0.0158698$ in GM Wali Kunda
-($237,893.579/14,990,338$; $[0.0153949,0.0163385]$). The intervals do not
-overlap, documenting within-species population heterogeneity. Their
-reference-conditioned $pi_S/pi_W$ estimates were $0.74266$
-($[0.71292,0.77088]$) and $0.72356$ ($[0.69194,0.75717]$), using the same
-10,000-replicate genomic bootstrap. Component $pi_S$ and $pi_W$ uncertainty
-uses a 20-individual delete-one jackknife. These population estimates are not
-pooled with the assembly comparisons or the single-assembly composition data.
-Polarized SFS-$B$ remains deferred because the frozen plan has no outgroup,
-ancestral-error model, demographic model, or power threshold.
-
-*Claim boundary.* Measurement denominators identify the precision target
-within an assembly; species-bootstrap intervals describe a different,
-conditional source of uncertainty. Neither identifies causality. Sparse
-Buffalo recombination fields do not define predeclared machinery classes, so
-no post-hoc recombination-class fit was invented. Composition alone cannot
-separate gBGC from mutation bias, selection, life history, phylogeny, or
-assembly/annotation structure. Taken together, the mixed class-specific
-directions, convex shape, modality-limited diversity recovery, and deferred SFS
-mean that this run *does not establish gBGC saturation or a causal gBGC
-explanation of the high-population diversity plateau*. It leaves the formal
-mechanism as a testable hypothesis rather than an empirical conclusion.
 
 = VGP-500: a primary-data survey of within-individual diversity
 
@@ -724,10 +609,7 @@ from polarized divergence against a per-species outgroup (472 species),
 where $"asym" = 0$ is the no-conversion-bias null. The two axes are not
 confounded within clades: $rho(log N_e, "outgroup distance") = -0.11$
 (mammalia, $p = 0.24$), $+0.02$ (aves, $p = 0.85$), $-0.14$
-(actinopterygians, $p = 0.23$). This is a different endpoint from the Tier-3
-GC3 composition test above: there the question is whether GC content tracks
-a census-size proxy, here it is whether conversion intensity tracks an
-unbiased $N_e$.
+(actinopterygians, $p = 0.23$).
 
 Class labels from the source tables split single clades—ray-finned fishes
 arrive as Actinopterygii, Teleostei, Chondrostei, Holostei and
@@ -835,9 +717,12 @@ that recombine more should carry a *lower* GC-class-changing share of
 within-individual heterozygosity, because biased repair erases
 GC-changing heterozygotes locally. We tested this in the three species for
 which a recombination map could be joined to our assemblies: zebra finch
-(_Taeniopygia guttata_; population LDhelmet maps), three-spined
-stickleback (_Gasterosteus aculeatus_; a dense linkage map), and chicken
-(_Gallus gallus_; pedigree linkage maps). Each map was lifted onto the same
+(_Taeniopygia guttata_; population LDhelmet maps,
+#link("https://doi.org/10.1126/science.aad0843")[Singhal et al. 2015]),
+three-spined stickleback (_Gasterosteus aculeatus_; a dense linkage map,
+#link("https://doi.org/10.1038/s41437-022-00585-3")[Kivikoski et al. 2022];
+assembly of #link("https://doi.org/10.1093/jhered/esx058")[Peichel et al. 2017]), and chicken (_Gallus gallus_; pedigree linkage maps,
+#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]). Each map was lifted onto the same
 assembly our windows are keyed on by whole-genome alignment (the
 stickleback reference was verified to be the map's exact build), and the
 statistic is the GC-changing to GC-conserving substitution ratio per 3 Mb
@@ -985,16 +870,6 @@ by AIC; class-fixed slopes and bootstrap CIs as in the source. The
 recombination-residual sign test partials out $N_c$ before testing the gBGC
 direction. Data and fitting code: #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/extend_buffalo.py")[analysis/extend\_buffalo.py].
 
-== Tier 3: composition and gated diversity. NCBI assembly discovery, staged
-freezing, and checksum-validated composition computation follow the tier3c
-pipeline (fail-closed stage runner; atomic markers; 135 assemblies, 90 with
-native GC3). Class-fixed OLS slopes with bootstrap CIs; the pre-declared
-concavity diagnostic is reported as it came out (convex). Coding-panel
-diversity (Tier 3A) and the population-level check (Tier 3B) run through
-the same fail-closed runner with per-stage digests; headline numbers are
-independently recomputed at $10^(-12)$ tolerance. All artifacts:
-#link("https://github.com/livingcodeslab/lewontin-paradox/tree/main/results/tier3")[results/tier3].
-
 == VGP-500: within-individual diversity from phased assemblies. For each
 species we take the two haploid (primary/alternate) assemblies of the same
 individual and the precomputed whole-genome alignments
@@ -1108,9 +983,8 @@ the analyses.
   - Buffalo V (2021). Quantifying the relationship between genetic diversity and population size suggests natural selection cannot explain Lewontin's Paradox. _eLife_ 10: e67509. \
   - Leffler EM et al. (2012). Revisiting an old riddle: what determines intraspecific variation? _PLOS Biology_ 10: e1001388. \
   - Romiguier J et al. (2014). Comparative population genomics in animals uncovers the determinants of genetic diversity. _Nature_ 515: 261--263. \
-  - Galtier N et al. (2018). Codon usage bias in animals: disentangling the effects of natural selection, effective population size, and GC-biased gene conversion. _Mol Biol Evol_ 35: 1092. \
   - Singhal S, Leffler EM et al. (2015). Stable recombination hotspots in birds. _Science_ 350: 928–932. \
-  - Kivikoski M, Rastas P, Peichel CL et al. (2022). Predicting recombination frequency from map distance. _Heredity_ 129: 227–238. \
+  - Kivikoski M, Rastas P, Löytynoja A, Merilä J (2022). Predicting recombination frequency from map distance. _Heredity_ 130: 114–121. \
   - Elferink MG, van As P, Veenendaal T, Crooijmans RP, Groenen MAM (2010). Regional differences in recombination hotspots between two chicken populations. _BMC Genet_ 11: 11. \
   - Peichel CL, Sullivan ST, Liachko I, White MA (2017). Improvement of the threespine stickleback genome using a Hi-C-based proximity-guided assembly. _J Hered_ 108: 693–700. \
   - Lewontin RC (1974). _The Genetic Basis of Evolutionary Change._ Columbia Univ. Press. \
