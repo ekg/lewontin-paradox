@@ -32,9 +32,9 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox — that neutral nucleotide diversity $pi$
+  *Abstract.* Lewontin's paradox—that neutral nucleotide diversity $pi$
   varies by only ~2 orders of magnitude across metazoans whose census
-  population sizes span ~7 — is unresolved; linked-selection models do not
+  population sizes span ~7—is unresolved; linked-selection models do not
   fully flatten the diversity–size relationship
   (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); across 172
   metazoan taxa the $pi$–$N_c$ slope is only $~0.11$ (vs. 1 under
@@ -46,17 +46,17 @@
   is always present ($delta > 0$, inherent to mismatch repair) and is
   maintained by selection for the sequence homology that meiotic
   recombination requires. The ceiling is derived by the standard
-  mutation–selection–drift route — unbiased conversion alone is
+  mutation–selection–drift route—unbiased conversion alone is
   diversity-neutral, so the ceiling exists only because of the repair bias
-  — and the argument, including the self-limiting saturation, is
+ —and the argument, including the self-limiting saturation, is
   formalized and machine-checked
   in a 17-module Lean 4 library. We report what the evidence supports, which
   is narrower than a resolution of Lewontin's paradox. (i) *A level exists:*
   a uniform within-individual survey of 527 phased assembly pairs spanning
-  515 vertebrate species (VGP-500) — aligned by a one-to-one plane-sweep
+  515 vertebrate species (VGP-500)—aligned by a one-to-one plane-sweep
   filter and screened window-by-window for collapsed-assembly artifacts,
   with 106 species corrected to clean-core values that reproduce published
-  population estimates — gives, on the official VGP Phase 1 tree,
+  population estimates—gives, on the official VGP Phase 1 tree,
   a phylogenetic slope of $pi$ on actual census size of $+0.097$ per decade
   ($p = 3.2 times 10^(-16)$, $n = 275$), an order of magnitude below the
   neutral expectation, with 95.9% of species at or below the pre-declared
@@ -74,8 +74,8 @@
   ($n = 117$; $+0.045$, $p = 0.015$), with significant between-clade
   heterogeneity (interaction $p = 0.002$). Within single genomes, the
   predicted local depletion of class-changing heterozygosity in
-  high-recombination windows is present and robust in the zebra finch — the
-  one species with a fine-scale population recombination map — surviving
+  high-recombination windows is present and robust in the zebra finch—the
+  one species with a fine-scale population recombination map—surviving
   chromosome and composition controls ($rho = -0.25$, $p = 4.6 times
   10^(-5)$); in chicken the naive association is a composition gradient
   that vanishes under control. We do not conclude that gBGC
@@ -93,7 +93,7 @@
 Neutral theory predicts equilibrium diversity $pi = 4 N_e mu$ at a neutral
 site, scaling linearly with effective population size $N_e$. Yet across
 metazoans, while census sizes $N$ span roughly $10^2$ to $10^(10)$,
-within-species $pi$ ranges only ~$10^(-4)$ to $10^(-2)$ — the
+within-species $pi$ ranges only ~$10^(-4)$ to $10^(-2)$—the
 "paradox of variation" first noted by #link("https://doi.org/10.1086/419073")[Lewontin (1974)]. The leading
 candidate resolution, selection at linked sites (hitchhiking and background
 selection), has recently been shown quantitatively insufficient to flatten
@@ -143,19 +143,18 @@ evidence gives it.
 
 + *A heterogeneous positive association.* Conversion intensity rises with
   an unbiased, conversion-immune estimate of effective population size in
-  fishes — PGLS $+0.075$ per decade, $p = 0.0049$ — and with the same sign
+  fishes—PGLS $+0.075$ per decade, $p = 0.0049$—and with the same sign
   in mammals ($+0.039$, $p = 0.0024$) and birds ($+0.045$, $p = 0.015$),
   with the clades differing significantly from one
   another (interaction $p = 0.002$), so this is a distributed, heterogeneous
   association, not a single-clade claim
   that one clade is qualitatively different.
 
-The last commitment needs the most care, because it is where the argument
-can be mistaken for a different claim. Conversion intensity and unbiased
+The last commitment requires care. Conversion intensity and unbiased
 $N_e$ are associated *within* clades and not *across* them: the pooled
 relationship over the vertebrate tree is null. That is expected rather than
 anomalous. If saturation is what sets the level, then most sampled species
-already sit at or near it, and a ceiling — by construction — has no slope to
+already sit at or near it, and a ceiling—by construction—has no slope to
 detect. Flatness with $N_e$ is therefore weak evidence *for* the ceiling, not
 evidence against conversion. What would count against the framework is a
 level that moved with $N_e$, or a ceiling that lay outside the
@@ -193,7 +192,7 @@ Conversion therefore changes the *gamete*, not the *population* allele
 frequency: a copying event across a heterozygous site reshuffles which
 copy lands in which gamete, and the binomial sampling of gametes
 re-averages it away in the next generation. The diversity ceiling derived
-below cannot come from conversion alone — it exists only because the
+below cannot come from conversion alone—it exists only because the
 repair bias $delta > 0$ breaks this neutrality. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Transmission.lean")[`Transmission.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Coalescent.lean")[`Coalescent.lean`].)
@@ -215,7 +214,7 @@ $ s_"eff" = u dot delta, quad gamma = 4 N_e u delta, $
 
 where $u = c dot L$ is the per-site conversion-coverage rate (the
 probability a site lies in a conversion tract per generation). This is
-*linear in* $N_e$ — selection-like — so gBGC compresses the large-$N_e$
+*linear in* $N_e$—selection-like—so gBGC compresses the large-$N_e$
 end of the diversity–size relationship (the right direction for the
 paradox), in contrast to classic background selection, which for strong
 deleterious selection is $N_e$-*independent* and thus does not compress
@@ -227,7 +226,7 @@ $delta approx 0.18$ gives enormous $gamma$ in every species (e.g. $gamma
 approx 13$ in humans, $approx 1.3 times 10^3$ in _Drosophila_), which
 would crush $pi$ far below observation. That this does not occur is the
 self-limitation of gBGC: its rate is proportional to the W/S heterozygosity
-$2 f (1-f)$ and vanishes at fixation — gBGC "wins" by depleting AT, at
+$2 f (1-f)$ and vanishes at fixation—gBGC "wins" by depleting AT, at
 which point it has no substrate and stops. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Saturation.lean")[`Saturation.lean`].)
 
@@ -243,8 +242,8 @@ synthesis-dependent strand annealing, with multiple rounds of strand
 invasion and template switching; CO-specific double-Holliday-junction
 formation then proceeds via *extensive branch migration* (a median of
 $>= 0.66$ kb, in $87%$ of COs). Branch migration through parental duplex
-requires near-identity — mismatches impede it and trigger heteroduplex
-rejection — so conversion only occurs between near-identical sequences,
+requires near-identity—mismatches impede it and trigger heteroduplex
+rejection—so conversion only occurs between near-identical sequences,
 and conversion *makes* sequences more identical: a positive feedback
 (homology enables conversion, conversion maintains homology). Because
 recombination is essential, selection maintains the homology that
@@ -273,7 +272,7 @@ crossover it pins W/S diversity at the ceiling, below the neutral
 expectation. Below the crossover, the ceiling is not in effect. In the drift
 regime, conversion is disengaged, so $pi$ can sit well below $pi_"ceiling"$.
 As census size grows, a species crosses into the conversion regime, and
-its $pi$ rises to the ceiling — the level at which conversion then holds it.
+its $pi$ rises to the ceiling—the level at which conversion then holds it.
 The rise is the transition between regimes, not an approach to a limit.
 
 Because mutation is not symmetric, the rate that enters the balance is
@@ -331,7 +330,7 @@ here. The ceiling remains
 sensitive to $u$, the one parameter not directly measured: most conversion
 tracts fall in IBD sequence and leave no molecular footprint, so published
 rates are lower bounds on the true per-site coverage and the bias in the
-ceiling runs downward — the true level is, if anything, closer to the pile
+ceiling runs downward—the true level is, if anything, closer to the pile
 than the band suggests. Quantifying $u$ across the genome (from, e.g., UK
 Biobank local-heterozygosity versus detected-tract-rate regressions, or
 the multi-individual IBD inference of Browning & Browning 2025) is the key
@@ -339,7 +338,7 @@ remaining empirical input. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/ObservableFraction.lean")[`ObservableFraction.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Bounds.lean")[`Bounds.lean`].)
 
-= A preliminary test against cross-species data
+= A test against compiled cross-species data
 
 Using Buffalo's (2021) combined dataset of 172 metazoan taxa (census
 sizes $N_c$ estimated from body mass and range; pairwise diversity $pi$
@@ -367,15 +366,14 @@ selection (BGS).
 
 - Power law: $log_(10) pi = -3.24 + 0.110 dot log_(10) N_c$, $R^2 = 0.264$
   (reproducing Buffalo's OLS, $b approx 0.13$).
-- Quadratic: weakly concave (negative coefficient), but $Delta "AIC" = +1.0$ —
-  the curvature is not justified by the data.
+- Quadratic: weakly concave (negative coefficient), but $Delta "AIC" = +1.0$—  the curvature is not justified by the data.
 - Pure saturation (Michaelis--Menten, $pi = V_max N_c/(K+N_c)$, i.e. our
   model at $X = 1$): *rejected*, $Delta "AIC" = +179$. It forces a neutral
   slope of $1$ at low $N_c$, but the low-$N_c$ end is far shallower than
   neutral, so it overshoots.
 - Saturating power law $pi = A N_c^gamma / (1 + (N_c/K)^gamma)$ (low-$N_c$
   slope $gamma$, high-$N_c$ plateau): $gamma = 0.16$, plateau
-  $pi approx 0.026$ above $N_c approx 10^(12)$, $R^2 = 0.272$ — but
+  $pi approx 0.026$ above $N_c approx 10^(12)$, $R^2 = 0.272$—but
   $Delta "AIC" approx 0$, statistically *tied* with the flat power law.
 
 *The structure.* A descriptive split suggests a rising-then-flat pattern
@@ -392,7 +390,7 @@ result of the Tier-1 fit.
 so the curvature does not beat a straight power law ($Delta "AIC" approx 0$),
 and pure saturation is rejected ($Delta "AIC" = +179$). Total-$pi$
 cross-species data therefore *cannot* statistically establish gBGC
-saturation — it is under-identified. This is precisely why Buffalo (and
+saturation—it is under-identified. This is precisely why Buffalo (and
 prior work) could not see gBGC in total $pi$, and it is why stratification
 is essential.
 
@@ -402,13 +400,12 @@ protects diversity); gBGC says high recombination $arrow$ *lower* $pi$
 (biased repair erodes it). Regressing the power-law residual on genetic map
 length, controlling for $N_c$, gives a *negative* partial correlation
 ($r = -0.22$, $n = 39$, $p = 0.17$); genome size gives $r = -0.23$
-($p = 0.17$). The sign is in the gBGC direction, not the BGS direction —
-suggestive, though underpowered (Buffalo's recombination column is sparse:
+($p = 0.17$). The sign is in the gBGC direction, not the BGS direction—suggestive, though underpowered (Buffalo's recombination column is sparse:
 the recombination-rate column has only $n = 18$ joint values).
 
-*Honest read.* Extending Buffalo delivers a qualitative decomposition — gBGC
+*Honest read.* Extending Buffalo delivers a qualitative decomposition—gBGC
 saturation for the high-$N_c$ plateau, $N_e/N_c$ reduction for the
-low-$N_c$ shallow rise — and a recombination-residual sign that points to
+low-$N_c$ shallow rise—and a recombination-residual sign that points to
 gBGC over BGS, both from Buffalo's own data. But total $pi$ is
 under-identified: the essential, discriminating test is *W/S-stratified*
 $pi$ (the saturation should be sharp at W/S sites and absent at non-W/S
@@ -530,7 +527,7 @@ mechanism as a testable hypothesis rather than an empirical conclusion.
 The compiled-data tests above rest on literature-curated $pi$ values and
 indirect census estimates. We therefore constructed a uniform primary-data
 survey across the vertebrate tree: within-individual heterozygosity measured
-by a single modality for every species --- phased diploid assemblies (haploid
+by a single modality for every species—phased diploid assemblies (haploid
 assembly 1 vs haploid assembly 2 of the same individual), aligned
 whole-genome and reduced to exact one-to-one syntenic blocks on both axes.
 The survey covers 527 primary/alternate assembly pairs spanning 515 species;
@@ -564,7 +561,7 @@ treated ordinally.
 
 The strongest single piece of evidence is class-internal. Within fishes
 ($n = 134$), $pi$ is unrelated to mass ($rho = -0.015$, $p = 0.86$) across a
-$10^6$-fold mass range, with median $pi = 0.008$ --- exactly the pattern the
+$10^6$-fold mass range, with median $pi = 0.008$—exactly the pattern the
 ceiling predicts for a clade whose members are essentially all in the
 high-$N_c$ regime: once every member is past the selection-efficiency
 threshold, census-size differences stop translating into $pi$ differences.
@@ -622,10 +619,10 @@ reconciliation).
   to the primary set.],
 )
 
-The correction sharpens rather than softens the structure. On a single
+The structure is sharp. On a single
 tree spanning the vertebrates, $pi$ rises with actual census size at
 $+0.097$ per decade ($p = 3.2 times 10^(-16)$, $n = 275$), and every
-major class shows the same significant rise --- birds ($+0.094$),
+major class shows the same significant rise—birds ($+0.094$),
 mammals ($+0.108$),
 ray-finned fishes ($+0.085$, $n = 31$). The mass axis shows no positive
 slope anywhere: pooled it is significantly negative ($-0.046$,
@@ -676,8 +673,8 @@ clean woodmouse control assembled by the identical pipeline runs at 60%;
 some fish lineages legitimately run near 44%); collapsed retained
 haplotigs and old paralog cross-pairings are transversion-heavy *and*
 concentrated in high-density windows. The screen statistic is therefore the
-within-species interaction — the transition-fraction drop from low- to
-high-density windows — not any absolute threshold. 106 of 511 species fail
+within-species interaction—the transition-fraction drop from low- to
+high-density windows—not any absolute threshold. 106 of 511 species fail
 the interaction screen and receive a clean-core $pi$ estimated from their
 spectrally clean windows only; the remaining 405 report the genome-wide
 value. The screen is validated against published population values
@@ -732,9 +729,9 @@ GC3 composition test above: there the question is whether GC content tracks
 a census-size proxy, here it is whether conversion intensity tracks an
 unbiased $N_e$.
 
-Class labels from the source tables split single clades — ray-finned fishes
+Class labels from the source tables split single clades—ray-finned fishes
 arrive as Actinopterygii, Teleostei, Chondrostei, Holostei and
-Actinopteri, reptiles as Reptilia, Squamata and Testudines — and with
+Actinopteri, reptiles as Reptilia, Squamata and Testudines—and with
 unpooled labels a "clade" regression is fitted to a handful of tips while
 the fish signal is diluted across four labels. We pooled before fitting
 (fish = ray-finned + cartilaginous + jawless; reptilia = reptile labels;
@@ -775,19 +772,19 @@ one clade is qualitatively different from another is not supported. The
 association is modest in standardized terms as well: even the significant
 clades shift by about $0.06$ (mammals) to $0.10$ (fishes) in asymmetry
 across the $approx 1.5$ orders of $N_e$ actually sampled, against a median
-asymmetry of $+0.019$ and a cross-species standard deviation of $0.075$ — a
+asymmetry of $+0.019$ and a cross-species standard deviation of $0.075$—a
 signal at the edge of what this design resolves, not a clean law.
 
 *The pooled relationship is null while the within-clade relationships are
 positive and heterogeneous.* Across all 428 species with both quantities,
-the pooled raw fit is $+0.008$ per decade ($p = 0.42$, @fig_gbgc_ne) — the
-same signature as before the correction — and no single clade
+the pooled raw fit is $+0.008$ per decade ($p = 0.42$, @fig_gbgc_ne)—the
+same signature as before the correction—and no single clade
 pulls the pooled line. The per-clade estimates are: fishes PGLS $+0.075$
 per decade ($p = 0.0049$; drop-5 $p = 0.047$), mammals $+0.039$
 ($p = 0.0024$; robust to dropping the five largest contrasts, $p = 3.2
  times 10^(-5)$), birds $+0.045$ ($p = 0.015$), with amphibians and
 reptiles null. The clades differ significantly from one another
-(interaction $p = 0.002$), so the honest statement is distributed and
+(interaction $p = 0.002$), so the association is distributed and
 heterogeneous: conversion intensity rises with unbiased $N_e$ in the
 three well-sampled clades, at clade-specific rates, not as a single
 uniform law. The robustness picture is clade-specific: in fishes the
@@ -816,7 +813,7 @@ results.
   fish PGLS quoted in the text, which also includes cartilaginous and
   jawless fishes, is $+0.075$ per decade $(p = 0.0049)$. The
   flat pooled line is what saturation predicts when most sampled species
-  already sit at the ceiling, not a failure of the mechanism.],
+  already sit at the ceiling.],
 ) <fig_gbgc_ne>
 
 *A null pooled scaling result is the expected signature of saturation.*
@@ -825,12 +822,10 @@ across the vertebrate tree as a whole. Read as a test of a ceiling, that
 flatness is what saturation produces. If most sampled species already sit
 at or near the ceiling, differences among them cannot translate into
 asymmetry differences, and the pooled slope has nothing to detect. The
-result is therefore weak evidence *for* the ceiling, not evidence against
-conversion, and the honest summary of this test is the one the whole body
-of evidence gives: a level exists, the level is regime-structured, and the
-gradient toward it is visible only where within-clade variation and
-leverage allow it to be seen — robustly in fishes, suggestively in mammals,
-not at all in birds.
+result is weak evidence *for* the ceiling and none against conversion: a
+level exists, the level is regime-structured, and the gradient toward it
+is visible within clades—robustly in fishes, positively in mammals and
+birds.
 
 == Within-genome recombination gradients
 
@@ -851,33 +846,29 @@ the corrected one-to-one alignment backbone (SweepGA default filtering),
 and every association is evaluated three ways: pooled, within-chromosome
 centered, and centered with window GC content partialled out.
 
-Two cautions turned out to matter as much as the test itself. First,
+Two cautions matter as much as the test itself. First,
 chromosome-level composition gradients run *opposite* to the local effect
 and can cancel or invert it at the pooled scale. Second, the one-to-one
 blocks carry on the order of 1--3 Mb of countable sequence per 3 Mb window,
 so windows cannot shrink much below this scale without losing countable
-substitutions — and a small genome then yields few windows per chromosome.
+substitutions—and a small genome then yields few windows per chromosome.
 
-The results are heterogeneous, and we report them as such. The zebra finch
-— the one species with a fine-scale population recombination map — shows
+The results are heterogeneous. The zebra finch—the one species with a fine-scale population recombination map—shows
 the predicted local signature, and it survives every control: pooled
 $rho = -0.20$ ($p = 5.8 times 10^(-4)$), within-chromosome centered
 $rho = -0.27$ ($p = 1.1 times 10^(-5)$; 252 windows over 17 chromosome-scale
 contigs), and centered with window GC partialled out $rho = -0.25$
 ($p = 4.6 times 10^(-5)$). The stickleback's pooled association
 ($-0.175$, $p = 0.032$) does not survive within-chromosome centering
-($-0.121$, $p = 0.145$) or the GC control — an apparent signal we
+($-0.121$, $p = 0.145$) or the GC control—an apparent signal we
 attribute to composition. The chicken is the demonstration of the caution:
 its naive pooled association is strongly *positive* ($+0.30$,
 $p = 5 times 10^(-8)$) and remains positive within chromosomes, but falls
-exactly to zero under the GC control ($+0.04$, $p = 0.53$) — a pure
+exactly to zero under the GC control ($+0.04$, $p = 0.53$)—a pure
 composition gradient masquerading as a recombination effect. The honest
 summary is that the local conversion footprint is detectable where a
 fine-scale population map exists and undetectable, or composition-
-confounded, elsewhere in this design. We do not present it as a universal
-signature — it is exactly the strength of evidence the reframed claim
-requires. Conversion is a real, locally detectable force, not a mechanism
-whose fingerprint appears wherever one looks.
+confounded, elsewhere in this design.
 
 == Reference anchors: yeast and insects live in different regimes
 
@@ -890,8 +881,8 @@ haplotypes each and aligned pairwise with the identical one-to-one
 pipeline. Within-individual $pi$ ranges from $2 times 10^(-4)$ to
 $3.2 times 10^(-3)$ (median $1.4 times 10^(-3)$), with per-strain values
 reproducible to within a few-fold across the three pairwise comparisons. In yeast, direct measurements place $u_"eff"
-approx 10^(-2)$ per site per meiosis --- conversion touches ~1% of the
-genome every meiosis --- so the gBGC ceiling collapses to $3.3 times 10^(-8) slash delta$
+approx 10^(-2)$ per site per meiosis—conversion touches ~1% of the
+genome every meiosis—so the gBGC ceiling collapses to $3.3 times 10^(-8) slash delta$
 ($approx 2 times 10^(-7)$ at $delta = 0.18$): negligible. Yeast diversity is predicted to be drift- and
 admixture-dominated, and it is.
 
@@ -913,14 +904,14 @@ population estimates ($0.017$) for the same species.
   vertebrates (green) sit at the dashed ceiling line $2 mu \/ (u delta)
   approx 0.011$. *Bottom left:* yeast (magenta; drift- and
   admixture-dominated) is unconstrained by any ceiling. *Bottom right:*
-  all anchors together — our yeast modality, drosophilid literature values,
+  all anchors together—our yeast modality, drosophilid literature values,
   and our own _Anopheles coluzzii_ pri/alt pair. Each
   regime follows from cited, independently measured lineage parameters,
   not from fitting.],
 )
 
 The vertebrate ceiling is thus a prediction about a parameter regime, not a
-universal constant --- and the taxa that live outside that regime land
+universal constant—and the taxa that live outside that regime land
 where the theory says they should.
 
 = Limits and open questions
@@ -1054,8 +1045,7 @@ Phase 1 species tree (ROADIES v1.1.16b from the
 freeze, reconciled by a constrained ASTRAL-Pro3 search; 581 tips,
 branch lengths in expected substitutions per site), matching 512 of our
 514 species after synonym reconciliation (99.8%; the name map ships with
-the results). Independent contrasts use these branch lengths directly ---
-substitution-unit lengths are the natural scale for normalizing
+the results). Independent contrasts use these branch lengths directly—substitution-unit lengths are the natural scale for normalizing
 contrasts in $pi$, itself a substitution-scale quantity; regressions
 through contrasts are forced through the origin. As a sensitivity check
 we repeat every regression on dated class-level trees (mammals: Upham et
