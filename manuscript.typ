@@ -45,11 +45,11 @@
   conversion-coverage rate and $delta$ the per-conversion GC bias. The bias
   is always present ($delta > 0$, inherent to mismatch repair) and is
   maintained by selection for the sequence homology that meiotic
-  recombination requires. The resulting ceiling is the form previously (and
-  incorrectly) reached via "gene-conversion homogenization" arguments; here
-  it is derived by the correct mutation–selection–drift route, and the
-  argument — including the marginal-coalescent refutation of the unbiased
-  case and the self-limiting saturation — is formalized and machine-checked
+  recombination requires. The ceiling is derived by the standard
+  mutation–selection–drift route — unbiased conversion alone is
+  diversity-neutral, so the ceiling exists only because of the repair bias
+  — and the argument, including the self-limiting saturation, is
+  formalized and machine-checked
   in a 17-module Lean 4 library. We report what the evidence supports, which
   is narrower than a resolution of Lewontin's paradox. (i) *A level exists:*
   a uniform within-individual survey of 527 phased assembly pairs spanning
@@ -101,20 +101,19 @@ the relationship (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); w
 from sparse sweeps gives a sub-linear but not flat scaling
 (#link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023]).
 
-A recurring but under-developed alternative appeals to non-crossover gene
-conversion (Cole et al. 2012). The intuition: gene conversion is a *copying* mechanism (it
-copies a donor sequence onto a recipient), and copies between
-identical-by-descent (IBD) sequences are molecularly silent, so the
-observable conversion rate scales with standing heterozygosity — a
-"self-regulating homogenization" that, it is claimed, drives an
-equilibrium $pi = mu \/ (c dot L)$ decoupled from $N_e$ (with $c$ the
-conversion-initiation rate, $L$ the tract length). This specific argument
-is mathematically unsound. The destination it seeks — an $N_e$-independent
-diversity ceiling in large populations — is what the standard
-mutation–selection–drift balance at W/S sites under gBGC produces, with the
-recombination requirement supplying the evolutionary reason the relevant
-parameters are maintained. What the evidence assembled here shows is
-narrower than that derivation, and we state the difference at the outset.
+Non-crossover gene conversion is a pervasive, essential feature of
+meiosis (#link("https://doi.org/10.1093/genetics/155.1.451")[Wiuf & Hein 2000];
+Cole et al. 2012):
+a copying mechanism that pastes a donor sequence onto a recipient, and
+whose repair is GC-biased. That bias makes conversion act like a weak,
+persistent selection at every site where the two genome copies differ in
+GC class. The question this paper answers is what that force does to
+equilibrium diversity: the standard mutation–selection–drift balance at
+W/S sites under gBGC saturates in large populations to an $N_e$-independent
+ceiling, with the recombination requirement supplying the evolutionary
+reason the relevant parameters are maintained. What the evidence
+assembled here shows is narrower than that derivation, and we state the
+difference at the outset.
 
 == What this paper does and does not establish
 
@@ -190,10 +189,12 @@ disequilibrium, the ancestral recombination graph); it does not change the
 
 $ "E"[pi] = 2 mu dot "E"[T_"MRCA"] = 2 mu dot 2 N_e = 4 N_e mu, quad c-"independent". $
 
-The asserted diversity drain $c dot L dot H^2$ of the "homogenization"
-argument is therefore not a valid population-genetic loss term: a
-conversion that copies a homozygote across a heterozygous site changes the
-*gamete*, not the *population* allele frequency. (Lean:
+Conversion therefore changes the *gamete*, not the *population* allele
+frequency: a copying event across a heterozygous site reshuffles which
+copy lands in which gamete, and the binomial sampling of gametes
+re-averages it away in the next generation. The diversity ceiling derived
+below cannot come from conversion alone — it exists only because the
+repair bias $delta > 0$ breaks this neutrality. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Transmission.lean")[`Transmission.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Coalescent.lean")[`Coalescent.lean`].)
 
@@ -266,10 +267,7 @@ $ "weak gBGC" (2 N_e u delta << 1): quad pi_"W\/S" approx 4 N_e mu quad ("neutra
 The crossover is at $N_e approx 1 \/ (2 u delta)$. In the strong regime
 the AT allele is held at the mutation–selection balance frequency $q^* =
 mu \/ s = mu \/ (u delta)$, so the heterozygosity $2 q^* (1 - q^*) approx
-2 mu \/ (u delta)$. This ceiling is (up to a factor of 2 and the bias
-$delta$) the form $mu \/ (c dot L)$ sought by the homogenization argument
-— but it is reached by mutation–selection–drift balance at W/S sites,
-*not* by the flawed "IBD homogenization" drain. The saturation is
+2 mu \/ (u delta)$. This saturation is
 $N_e$-independent and is always on (since $delta > 0$); for $N_e$ past the
 crossover it pins W/S diversity at the ceiling, below the neutral
 expectation. Below the crossover, the ceiling is not in effect. In the drift
@@ -592,13 +590,12 @@ $p = 0.001$).
   caption: [$pi$ vs actual census size $N_c$ for the 279 primary species with
   compiled $N_c$ values (model-based abundance estimates, stock assessments,
   and literature totals; sub-global values excluded). Teal band: theoretical
-  ceiling $2 mu slash (u delta)$; on the corrected backbone no species with
+  ceiling $2 mu slash (u delta)$; after the artifact screen, no species with
   $N_c > 10^7$ lies above it (@fig_nc_pileup).],
 )
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
-$+0.090$, $p = 3.4 times 10^(-18)$; the contaminated census had flattened
-this to $+0.053$). Because class membership is
+$+0.090$, $p = 3.4 times 10^(-18)$). Because class membership is
 phylogenetically clumped, we re-estimated the relationships by
 independent contrasts on the official VGP Phase 1 species tree (ROADIES
 v1.1.16b; 123,141 sampled gene trees, ASTRAL-Pro3 constrained search,
@@ -636,7 +633,7 @@ $p = 4 times 10^(-9)$), and within
 fishes it is significantly negative ($-0.066$), the signature of the
 inverse mass--$N_c$ correlation. Dated class-level trees (Upham et al.
 2019; McTavish et al. 2025; Rabosky et al. 2018) give concordant
-results on the corrected backbone (birds $+0.095$, $p = 2 times 10^(-10)$;
+results on the screened survey values (birds $+0.095$, $p = 2 times 10^(-10)$;
 mammals $+0.060$, $p = 0.029$; fishes $+0.082$, $p = 1.1 times 10^(-4)$,
 $n = 30$). Every corrected slope
 sits one to two orders of magnitude below the neutral expectation of
@@ -666,7 +663,7 @@ one of the 113 such species lies above it (@fig_nc_pileup).
 #figure(
   image("results/vgp500/v1/figs/fig16_nc_floor_pileup.png", width: 90%),
   caption: [Distribution of $pi$ among species with actual $N_c > 10^7$
-  ($n = 113$ on the corrected backbone), against the theoretical ceiling
+  ($n = 113$ after the artifact screen), against the theoretical ceiling
   band: none lies above it.],
 ) <fig_nc_pileup>
 
@@ -687,11 +684,11 @@ value. The screen is validated against published population values
 wherever they exist: the corrected house mouse lands at $pi = 0.0083$,
 the chimpanzee at $0.00177$ against a published $0.00176$, the bonobo at
 $0.00096$ against $0.00100$, and the coelacanth at $0.00237$ against the
-k-mer estimate $0.0023$. Species the earlier aggregate screen had cleared
-— the Arabian camel, with an ordinary genome-wide $pi$ but 78% of its
-mismatch mass in saturated windows — are caught by the interaction test.
-On the corrected backbone the at-or-below-ceiling fraction rises from
-94% to 95.9%, and the median survey $pi$ moves from 0.0067 to 0.0049:
+k-mer estimate $0.0023$. The interaction test catches what an aggregate
+spectrum threshold cannot: the Arabian camel, with an ordinary
+genome-wide $pi$ but 78% of its mismatch mass in saturated windows.
+With flagged species assigned clean-core values, the at-or-below-ceiling
+fraction is 95.9% and the median survey $pi$ is 0.0049:
 contamination was inflating the apparent level of diversity, and its
 correction makes the compression against census size sharper, not
 weaker.
@@ -798,9 +795,8 @@ signal is distributed across the phylogeny (largest contrast 17%),
 survives dropping the five highest-leverage contrasts ($p = 0.047$), and
 survives replacing the constant mutation rate with the divergence-anchored
 proxy ($p = 0.027$). In mammals one contrast still carries 55% of the
-squared signal, but the association now survives the drop-5 test
-($p = 3.2 times 10^(-5)$) — the earlier leverage-fragility was in part an
-artifact of contaminated $N_e$ estimates — while the mutation-free proxy
+squared signal, but the association survives the drop-5 test
+($p = 3.2 times 10^(-5)$), while the mutation-free proxy
 does not confirm it ($p = 0.12$). In birds the signal is distributed
 (25%) and drop-5-robust, but also unconfirmed by the mutation-free proxy
 ($p = 0.16$). Mammal and bird associations are therefore constant-mu
@@ -871,8 +867,7 @@ contigs), and centered with window GC partialled out $rho = -0.25$
 ($p = 4.6 times 10^(-5)$). The stickleback's pooled association
 ($-0.175$, $p = 0.032$) does not survive within-chromosome centering
 ($-0.121$, $p = 0.145$) or the GC control — an apparent signal we
-attribute to composition, having first over-estimated it on an earlier,
-stricter alignment filter. The chicken is the demonstration of the caution:
+attribute to composition. The chicken is the demonstration of the caution:
 its naive pooled association is strongly *positive* ($+0.30$,
 $p = 5 times 10^(-8)$) and remains positive within chromosomes, but falls
 exactly to zero under the GC control ($+0.04$, $p = 0.53$) — a pure
@@ -969,8 +964,8 @@ flattening is partial:
 
 The argument is machine-checked in a 17-module Lean 4 library (depending
 on Mathlib) at #link("https://github.com/ekg/lewontin-paradox/tree/main/lean/src/LewontinParadox")[`lean/src/LewontinParadox`].
-It contains, with no `sorry`, the marginal-coalescent invariance and the
-master refutation of the unbiased "homogenization" claim, the gBGC
+It contains, with no `sorry`, the marginal-coalescent invariance
+(neutrality of unbiased conversion), the gBGC
 strength and its $N_e$-linearity, the composition equilibrium, the
 self-limiting saturation, the mutation–selection–drift crossover, the
 asymmetric-mutation case showing that the ceiling is set by the GC → AT rate
