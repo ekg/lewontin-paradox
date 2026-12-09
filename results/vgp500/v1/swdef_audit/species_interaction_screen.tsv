@@ -1,0 +1,512 @@
+species	dts	ts_low	ts_high	pi_high	r
+Camelus dromedarius (Arabian camel)	0.3695	0.6914	0.3219	0.018	36
+Anser anser (Domestic goose)	0.35515	0.68885	0.3338	0.0307	13.9545454545455
+Symphalangus syndactylus (siamang)	0.34775	0.69335	0.34565	0.02805	16.0408496732026
+Columba livia (rock pigeon)	0.3291	0.6763	0.34725	0.0905	23.4973009446694
+Phaethon aethereus (birds)	0.3264	0.6998	0.3733	0.01715	17.15
+Balaenoptera physalus (Fin whale)	0.31405	0.6526	0.3386	0.04415	23.2368421052632
+Urocitellus parryii (Arctic ground squirrel)	0.31335	0.60275	0.28945	0.07535	31.3958333333333
+Equus caballus (horse)	0.3008	0.66455	0.36375	0.0435	36.25
+Sarcoramphus papa (king vulture)	0.29895	0.692	0.3931	0.03905	32.5416666666667
+Mesoplodon mirus (True's beaked whale)	0.2952	0.663	0.3678	0.0371	26.5
+Rhinolophus affinis (intermediate horseshoe bat)	0.29345	0.67165	0.37825	0.06695	12.9535984848485
+Amazona ochrocephala (yellow-crowned parrot)	0.293	0.6974	0.40445	0.03545	9.71584084084084
+Falco punctatus (birds)	0.2884	0.65765	0.36925	0.0397	132.333333333333
+Porphyrio hochstetteri (South Island takahe)	0.2862	0.66265	0.37645	0.00835	41.75
+Miniopterus schreibersii (Schreibers' long-fingered bat)	0.2858	0.7044	0.4186	0.0071	11.8333333333333
+Anser brachyrhynchus (Pink-footed goose)	0.28525	0.6775	0.3922	0.03785	8.52571428571428
+Dama dama (fallow deer)	0.28475	0.6632	0.3785	0.0614	153.5
+Rhinolophus yonghoiseni (Yong Hoi Sen's woolly horseshoe bat)	0.27975	0.6415	0.36175	0.0665	40.7598039215686
+Diceros bicornis minor (black rhinoceros)	0.2794	0.67175	0.39235	0.00755	9.4375
+Macaca nemestrina (pig-tailed macaque)	0.27655	0.67975	0.4032	0.01975	6.81034482758621
+Lathamus discolor (Swift parrot)	0.2686	0.6849	0.4163	0.037	10
+Balaenoptera borealis (sei whale)	0.26725	0.66395	0.3967	0.0228	22.8
+Mesoplodon bidens (Sowerby's beaked whale)	0.264	0.64015	0.3761	0.0271	16.9375
+Aythya ferina (common pochard)	0.2637	0.67865	0.4149	0.06355	36.2253289473684
+Eschrichtius robustus (grey whale)	0.2618	0.6385	0.3767	0.02315	41.6333333333333
+Chlamydotis macqueenii (Macqueen's bustard)	0.2602	0.67225	0.41205	0.0502	17.6065270935961
+Hyperoodon ampullatus (northern bottlenose whale)	0.25905	0.6569	0.39785	0.0239	47.8
+Aythya marila (greater scaup)	0.25825	0.6701	0.4119	0.0598	32.2073529411765
+Phocoena phocoena (harbor porpoise)	0.2557	0.6775	0.42185	0.0141	8.92436974789916
+Eubalaena glacialis (North Atlantic right whale)	0.25545	0.65665	0.40125	0.0175	43.75
+Rhynochetos jubatus (kagu)	0.25375	0.6997	0.44595	0.0185	6.24078341013825
+Leptosomus discolor (cuckoo roller)	0.25165	0.6859	0.43435	0.03	18.75
+Balaenoptera acutorostrata (minke whale)	0.25155	0.6568	0.4052	0.03135	42.875
+Strix aluco (Tawny owl)	0.2514	0.6961	0.44475	0.014	14
+Lemur catta (Ring-tailed lemur)	0.25045	0.7013	0.45085	0.0122	5.66774891774892
+Micromys minutus (European harvest mouse)	0.24645	0.64455	0.3981	0.11665	57.6859903381643
+Harpia harpyja (harpy eagle)	0.2462	0.69485	0.4487	0.02965	53.7333333333333
+Manis pentadactyla (Chinese pangolin)	0.24615	0.6517	0.40555	0.00785	13.0833333333333
+Stegostoma tigrinum (sharks & rays)	0.24525	0.5523	0.30705	0.0489	44.4545454545455
+Pseudopipra pipra (birds)	0.2421	0.6927	0.4506	0.06485	9.97692307692308
+Calonectris borealis (Cory's shearwater)	0.2411	0.7074	0.4663	0.0401	16.7083333333333
+Acridotheres tristis (common myna)	0.2398	0.63885	0.39905	0.05	12.8006578947368
+Grus grus (Eurasian crane)	0.23945	0.70565	0.4662	0.02915	9.71666666666667
+Streptopelia decaocto (Eurasian collared-dove)	0.239	0.6632	0.4242	0.04835	11.7926829268293
+Pongo abelii (Sumatran orangutan)	0.2359	0.68905	0.45315	0.01775	7.71739130434783
+Spheniscus humboldti (Humboldt's penguin)	0.2357	0.69425	0.4585	0.01195	18.202380952381
+Lagenorhynchus albirostris (white-beaked dolphin)	0.23535	0.6743	0.43895	0.01145	23.0416666666667
+Pongo pygmaeus (Bornean orangutan)	0.2352	0.68675	0.45155	0.0148	8.70588235294118
+Psittacula echo (Mauritius parakeet)	0.2336	0.68705	0.45345	0.01575	14.9
+Guaruba guarouba (birds)	0.23355	0.6913	0.4578	0.0319	16.3276315789474
+Ctenodactylus gundi (northern gundi)	0.23265	0.6606	0.42795	0.0159	9.58639705882353
+Ochotona princeps (American pika)	0.2285	0.63155	0.40305	0.0366	11.8064516129032
+Platalea leucorodia (Eurasian spoonbill)	0.2285	0.6865	0.458	0.03995	28.5357142857143
+Nesoenas mayeri (pink pigeon)	0.22815	0.72555	0.4973	0.0232	8.0047619047619
+Gypaetus barbatus (lammergeier)	0.22775	0.6814	0.45365	0.01995	22.1666666666667
+Gavia stellata (red-throated loon)	0.22675	0.67905	0.45225	0.04865	18.7115384615385
+Anas platyrhynchos (mallard)	0.2247	0.6694	0.4447	0.0513	12.4988095238095
+Mergus octosetaceus (Brazilian merganser)	0.22415	0.66425	0.44015	0.01985	49.625
+Haliaeetus albicilla (white-tailed eagle)	0.2237	0.6906	0.46695	0.01495	20.4285714285714
+Athene noctua (little owl)	0.2232	0.64315	0.4199	0.0209	17.4166666666667
+Loxodonta africana (African savanna elephant)	0.2217	0.68625	0.46455	0.00835	10.4375
+Opisthocomus hoazin (hoatzin)	0.22135	0.6679	0.4466	0.03875	29.8076923076923
+Corvus hawaiiensis (hawaiian crow)	0.221	0.7309	0.5099	0.00955	11.9375
+Dromaius novaehollandiae (emu)	0.2201	0.65935	0.43925	0.0386	42.8888888888889
+Nyctalus leisleri (lesser noctule)	0.21885	0.6532	0.43435	0.03385	7.05208333333333
+Megascapheus bottae (Botta's pocket gopher)	0.21825	0.6519	0.43365	0.02435	9.51230769230769
+Apteryx mantelli (North Island brown kiwi)	0.2161	0.7072	0.49115	0.0282	25.6363636363636
+Stenella coeruleoalba (striped dolphin)	0.21565	0.6813	0.46565	0.02165	5.74465811965812
+Balaenoptera ricei (Rice's whale)	0.21545	0.6164	0.4009	0.03655	266
+Grampus griseus (Risso's dolphin)	0.215	0.6686	0.4535	0.01795	10.5588235294118
+Mesoplodon densirostris (Blainville's beaked whale)	0.21465	0.64665	0.432	0.0095	6.30803571428571
+Ara ararauna (blue-and-yellow macaw)	0.21425	0.67315	0.4588	0.02315	13.6176470588235
+Falco peregrinus (peregrine falcon)	0.2139	0.6735	0.4596	0.0101	9.69090909090909
+Saimiri boliviensis (Bolivian squirrel monkey)	0.2137	0.66515	0.45145	0.00675	11.25
+Pan troglodytes (chimpanzee)	0.213	0.64685	0.43385	0.028	31.1111111111111
+Rissa tridactyla (black-legged kittiwake)	0.2117	0.70625	0.49455	0.06115	20.0543010752688
+Spermophilus citellus (European ground squirrel)	0.21035	0.6309	0.4205	0.01545	9.9327731092437
+Larus argentatus (herring gull)	0.20895	0.70195	0.49305	0.0285	11.875
+Leucopleurus acutus (Atlantic white-sided dolphin)	0.20665	0.6579	0.45125	0.01545	22.0714285714286
+Buteo buteo (common buzzard)	0.2054	0.67305	0.46765	0.02515	15.71875
+Numenius arquata (Eurasian curlew)	0.20515	0.70035	0.4952	0.09565	35.385989010989
+Delphinus delphis (saddleback dolphin)	0.205	0.6861	0.4811	0.01665	9.56203007518797
+Inia geoffrensis (Amazon river dolphin)	0.2043	0.6266	0.4223	0.02685	67.125
+Chroicocephalus ridibundus (black-headed gull)	0.2005	0.6899	0.4894	0.0322	7.61477272727273
+Cinclus cinclus (white-throated dipper)	0.19945	0.64335	0.44385	0.0209	20.6464646464646
+Aegotheles albertisi (birds)	0.19875	0.67595	0.4772	0.05695	11.1666666666667
+Orcinus orca (killer whale)	0.19825	0.66035	0.4621	0.017	25.6666666666667
+Pelecanus crispus (Dalmatian pelican)	0.198	0.67555	0.47755	0.01215	16.0089285714286
+Struthio camelus (African ostrich)	0.198	0.68585	0.4878	0.03215	15.3095238095238
+Melospiza melodia melodia (song sparrow)	0.19615	0.61505	0.4189	0.03765	7.59081632653061
+Tetrao urogallus (western capercaillie)	0.19615	0.70405	0.50795	0.0068	9.71428571428572
+Mustela nivalis (least weasel)	0.19605	0.62565	0.4296	0.015	4.90913978494624
+Cetorhinus maximus (sharks & rays)	0.19555	0.5792	0.38365	0.0812	19.5632984901278
+Raja brachyura (blonde ray)	0.1944	0.59815	0.4038	0.03025	15.2406417112299
+Morus bassanus (northern gannet)	0.1923	0.667	0.47465	0.0186	23.25
+Pseudorca crassidens (false killer whale)	0.1916	0.65725	0.4657	0.01215	10.125
+Eudromia elegans (elegant crested-tinamou)	0.19115	0.6598	0.4687	0.05115	16.7817204301075
+Globicephala melas (long-finned pilot whale)	0.19115	0.6683	0.47715	0.0104	11.5555555555556
+Rhinolophus hipposideros (lesser horseshoe bat)	0.1903	0.60445	0.4142	0.02855	51.65
+Mobula birostris (giant manta)	0.19015	0.65	0.4598	0.10685	60.9884868421053
+Astur gentilis (Northern goshawk)	0.1847	0.6446	0.4599	0.0215	19.3472222222222
+Heterodontus francisci (horn shark)	0.1843	0.5474	0.3631	0.0762	17.7209302325581
+Gavialis gangeticus (Gharial)	0.1822	0.704	0.5218	0.0047	23.5
+Vanellus vanellus (northern lapwing)	0.18105	0.67745	0.4964	0.0495	12.5240384615385
+Cervus elaphus (red deer)	0.17935	0.67135	0.492	0.01185	16.9285714285714
+Phalacrocorax aristotelis (European shag)	0.17615	0.68005	0.50395	0.0177	25.2857142857143
+Passer domesticus (house sparrow)	0.17585	0.62005	0.44415	0.0386	6.77124384236453
+Gallinula chloropus (common moorhen)	0.17265	0.6432	0.47055	0.03205	8.0125
+Gallus gallus (chicken)	0.17265	0.69215	0.51945	0.0229	6.51307189542484
+Mustelus asterias (starry smooth-hound)	0.1686	0.6034	0.43475	0.0496	14.1714285714286
+Falco cherrug (Saker falcon)	0.16765	0.6722	0.5045	0.02375	19.2342657342657
+Liasis olivaceus (snakes)	0.1664	0.60085	0.4345	0.00475	47.5
+Ammospiza caudacuta (birds)	0.16575	0.61465	0.4489	0.02805	30.7875
+Halichoerus grypus (gray seal)	0.16535	0.6986	0.5333	0.0032	4.57142857142857
+Amblyopsis spelaea (northern cavefish)	0.1651	0.5318	0.3667	0.05195	10.959405501331
+Coloeus monedula (jackdaw)	0.16505	0.6624	0.4974	0.0247	10.7391304347826
+Erinaceus europaeus (western European hedgehog)	0.1644	0.6311	0.4667	0.00825	10.2142857142857
+Falco biarmicus (lanner falcon)	0.16335	0.67345	0.5101	0.0477	26.0526315789474
+Elephas maximus indicus (Asiatic elephant)	0.16295	0.67735	0.514383333333333	0.00503333333333333	7.77020202020202
+Melospiza georgiana (birds)	0.16035	0.6185	0.4582	0.04405	5.90558558558559
+Tapirus indicus (Asiatic tapir)	0.1594	0.6923	0.5329	0.00325	4.0625
+Ammospiza nelsoni (birds)	0.15925	0.6256	0.46635	0.019	15.6013986013986
+Centroberyx gerrardi (bight redfish)	0.15925	0.60305	0.4438	0.0272	10.88
+Pan paniscus (pygmy chimpanzee)	0.158933333333333	0.592533333333333	0.433566666666667	0.0157333333333333	157.333333333333
+Zeus faber (John dory)	0.15835	0.52175	0.3634	0.0191	6.33442265795207
+Talpa europaea (European mole)	0.1538	0.62695	0.4731	0.0048	12
+Podarcis vaucheri (lizards & snakes)	0.1535	0.63535	0.48185	0.0176	4.08712121212121
+Notamacropus eugenii (tammar wallaby)	0.15305	0.6877	0.53465	0.009	5.94642857142857
+Gorilla gorilla gorilla (western lowland gorilla)	0.151333333333333	0.6152	0.4639	0.0214666666666667	124.266666666667
+Hipposideros larvatus (bats)	0.1511	0.6447	0.49355	0.00925	4.04285714285714
+Meles meles (Eurasian badger)	0.15045	0.63845	0.488	0.00235	11.75
+Hydrolagus colliei (spotted ratfish)	0.1467	0.5191	0.37235	0.03035	11.6762962962963
+Toxotes jaculatrix (banded archerfish)	0.14595	0.49365	0.34765	0.01365	4.36264822134387
+Dibamus cf. smithi (lizards & snakes)	0.1451	0.6224	0.4773	0.01315	3.98484848484848
+Callithrix jacchus (white-tufted-ear marmoset)	0.14295	0.6466	0.50365	0.0071	7.1
+Heptranchias perlo (sharpnose sevengill shark)	0.14285	0.58005	0.43725	0.053	10.7065306122449
+Mus musculus (house mouse)	0.14085	0.5297	0.38885	0.092	17.8808586762075
+Heterohyrax brucei (yellow-spotted hyrax)	0.14005	0.72345	0.5834	0.0098	2.42216117216117
+Myotis daubentonii (Daubenton's bat)	0.1389	0.63865	0.4997	0.0107	6.6875
+Grus americana (Whooping crane)	0.1377	0.69885	0.56115	0.00585	7.75
+Mustela lutreola (European mink)	0.13685	0.5873	0.45045	0.0057	21.0833333333333
+Lonchura striata (white-rumped munia)	0.1367	0.61295	0.47625	0.022	8.00066137566137
+Megaderma spasma (lesser false vampire bat)	0.13655	0.64565	0.5091	0.0371	7.22415094339623
+Ammospiza maritima maritima (birds)	0.1363	0.58005	0.44375	0.032	17.8204334365325
+Clangula hyemalis (long-tailed duck)	0.1363	0.66765	0.53135	0.02945	7.98384554767533
+Rhinopoma microphyllum (Greater mouse-tailed bat)	0.1355	0.6582	0.52275	0.0055	4.45454545454546
+Caloenas nicobarica (Nicobar pigeon)	0.1354	0.6884	0.553	0.02795	7.43243243243243
+Gopherus flavomarginatus (Mexican gopher tortoise)	0.1353	0.65505	0.51975	0.01885	13.775
+Ranitomeya imitator (mimic poison frog)	0.1348	0.5326	0.3978	0.1115	7.10191082802548
+Rhea pennata (lesser rhea)	0.1348	0.69465	0.5599	0.01435	6.34226190476191
+Aspidoscelis tigris stejnegeri (lizards & snakes)	0.13455	0.64385	0.5093	0.015	4.4795008912656
+Netta rufina (red-crested pochard)	0.13275	0.6967	0.5639	0.0158	6.6198275862069
+Zonotrichia albicollis (white-throated sparrow)	0.13275	0.62535	0.4926	0.0364	13.7407407407407
+Narcine bancroftii (Caribbean electric ray)	0.1322	0.5671	0.4349	0.0481	40.0833333333333
+Poecile atricapillus (Black-capped chickadee)	0.132	0.64785	0.51585	0.02925	5.78980392156863
+Hemiscyllium ocellatum (epaulette shark)	0.13185	0.5973	0.4654	0.0233	11.3690476190476
+Haemorhous mexicanus (house finch)	0.1317	0.62065	0.489	0.0463	7.13384074941452
+Canis lupus baileyi (Mexican gray wolf)	0.13045	0.6395	0.509	0.0046	6.57142857142857
+Labrus mixtus (cuckoo wrasse)	0.13005	0.5413	0.41125	0.03795	12.356334841629
+Podargus strigoides (tawny frogmouth)	0.12935	0.6623	0.5329	0.0378	5.12454212454212
+Hypanus sabinus (Atlantic stingray)	0.12895	0.55555	0.4266	0.05335	15.5
+Patagioenas fasciata (band-tailed pigeon)	0.1282	0.6768	0.5486	0.038	17.2727272727273
+Bucephala clangula (common goldeneye)	0.1272	0.6673	0.5401	0.0193	7.39028213166144
+?	0.12695	0.56815	0.4412	0.0226	23.375
+Corvus moneduloides (New Caledonian crow)	0.12635	0.7019	0.57555	0.0064	5.1698717948718
+Aselliscus stoliczkanus (Stoliczka's trident bat)	0.1261	0.6733	0.54715	0.0045	3.1047619047619
+Lycaon pictus (African hunting dog)	0.1254	0.63585	0.51045	0.0021	4.2
+Zosterops lateralis (silver-eye)	0.12525	0.653	0.5278	0.0328	6.36896681749623
+Pristis pectinata (smalltooth sawfish)	0.12495	0.6375	0.5126	0.00645	9.21428571428572
+Podarcis gaigeae (Skyros wall lizard)	0.1248	0.6212	0.4964	0.00975	3.82615384615385
+Chionomys nivalis (European snow vole)	0.12395	0.6789	0.55495	0.0079	2.74278846153846
+Cynocephalus volans (Philippine flying lemur)	0.11835	0.64785	0.5295	0.011	2.68630952380952
+Arvicanthis niloticus (Nile rat)	0.118075	0.583325	0.465175	0.0355	95.1166666666667
+Bradypodion pumilum (lizards & snakes)	0.11785	0.6393	0.52145	0.012	3.38174603174603
+Symphodus melops (corkwing wrasse)	0.11735	0.51335	0.396	0.02845	10.5842391304348
+Lepidochelys olivacea (Pacific ridley)	0.1169	0.6253	0.5084	0.00385	6.41666666666667
+Molossus alvarezi (Alvarez's mastiff bat)	0.11655	0.64285	0.5263	0.0065	3.61111111111111
+Labrus bergylta (ballan wrasse)	0.11645	0.55435	0.4379	0.0178	5.63921568627451
+Muntiacus reevesi (Reeves' muntjac)	0.1164	0.67585	0.5595	0.00955	4.34886128364389
+Vipera ursinii (snakes)	0.11585	0.6139	0.49805	0.0124	6.07416267942584
+Martes martes (European pine marten)	0.11575	0.6679	0.5521	0.0041	6.29761904761905
+Podarcis siculus (Italian wall lizard)	0.1148	0.6275	0.5127	0.0162	3.68181818181818
+Neogale vison (American mink)	0.1099	0.63835	0.52845	0.00365	5.21428571428571
+Dugong dugon (dugong)	0.10985	0.6522	0.5423	0.00355	3.94444444444444
+Argentina silus (greater argentine)	0.109	0.53625	0.4272	0.03065	6.52024850437184
+Catharus ustulatus (Swainson's thrush)	0.1089	0.6805	0.5716	0.02845	5.234375
+Dryobates pubescens (Downy woodpecker)	0.10725	0.6492	0.54195	0.01565	3.35625
+Colius striatus (speckled mousebird)	0.1065	0.66745	0.56095	0.01125	8.32967032967033
+Neoarius graeffei (lesser salmon catfish)	0.10605	0.6534	0.5474	0.0082	4.75238095238095
+Myotis emarginatus (Geoffroy's bat)	0.1057	0.5699	0.46425	0.0101	101
+Podarcis melisellensis (lizards & snakes)	0.1056	0.6212	0.5156	0.0186	4.58567073170732
+Podarcis raffonei (Aeolian wall lizard)	0.10355	0.5496	0.44605	0.024	24.3467741935484
+Saccopteryx bilineata (greater sac-winged bat)	0.10305	0.69865	0.5956	0.01165	5.35930735930736
+Ornithorhynchus anatinus (platypus)	0.10295	0.6347	0.53175	0.009	5.42777777777778
+Marmota flaviventris (yellow-bellied marmot)	0.10215	0.60525	0.50305	0.0104	5.06071428571429
+Cyanocitta cristata (blue jay)	0.10185	0.66355	0.56175	0.0188	3.15819209039548
+Pangshura tecta (Indian roofed turtle)	0.1005	0.6447	0.5442	0.0088	4.28928571428571
+Muscardinus avellanarius (hazel dormouse)	0.0995	0.6161	0.5166	0.0115	11.3970588235294
+Fringilla coelebs (chaffinch)	0.0989	0.624	0.52515	0.03115	3.47270114942529
+Passerculus sandwichensis (Savannah sparrow)	0.09745	0.6119	0.5145	0.03625	4.45091839807287
+Apodemus sylvaticus (European woodmouse)	0.09615	0.65805	0.56185	0.01415	2.85119047619048
+Lepidochelys kempii (Atlantic ridley)	0.0956	0.61255	0.51695	0.0038	6.33333333333333
+Rhamphochromis sp. 'chilingali' (bony fishes)	0.09405	0.61525	0.52125	0.0058	3.90625
+Ammodytes marinus (lesser sand-eel)	0.0932	0.4907	0.3975	0.06185	10.5034975225882
+Amia ocellicauda (ray-finned fishes)	0.09085	0.49385	0.40305	0.0088	8.8
+Podarcis bocagei (lizards & snakes)	0.09045	0.63295	0.5424	0.02315	3.53288246268657
+Canis lupus (wolf)	0.0893	0.64705	0.55775	0.00485	2.86458333333333
+Aulonocara stuartgranti (flavescent peacock cichlid)	0.0889	0.5983	0.50935	0.00695	4.08823529411765
+Astatotilapia calliptera (eastern happy)	0.08695	0.5933	0.5063	0.00755	4.73921568627451
+Sebastes umbrosus (honeycomb rockfish)	0.0854	0.6011	0.5157	0.01065	3.0562015503876
+Hyperoplus immaculatus (greater sand-eel)	0.085	0.49615	0.4112	0.02575	13.3291666666667
+Pempheris klunzingeri (ray-finned fishes)	0.0848	0.60055	0.51575	0.0141	2.66037735849057
+Neosynchiropus ocellatus (ocellated dragonet)	0.08315	0.5497	0.4665	0.01305	2.96590909090909
+Natrix helvetica (snakes)	0.08255	0.63075	0.5482	0.00975	4.64285714285714
+Artibeus lituratus (great fruit-eating bat)	0.0808	0.69885	0.61805	0.0156	1.73333333333333
+Sciurus carolinensis (gray squirrel)	0.0805	0.66615	0.58565	0.02	7.02407407407407
+Scophthalmus maximus (turbot)	0.0804	0.50395	0.42355	0.01465	6.32363636363636
+Blennius ocellaris (butterfly blenny)	0.0792	0.52605	0.44685	0.04325	13.9882943143813
+Chaetodon trifascialis (chevron butterflyfish)	0.07885	0.6411	0.5623	0.00535	2.74473684210526
+Rhineura floridana (Florida worm lizard)	0.07815	0.5909	0.51275	0.0024	12
+Anniella stebbinsi (lizards & snakes)	0.0781333333333333	0.554583333333333	0.476433333333333	0.00203333333333333	15.1111111111111
+Limanda limanda (common dab)	0.07755	0.4626	0.38505	0.0551	26.7
+Lagopus muta (rock ptarmigan)	0.0774	0.69425	0.6169	0.0074	3.10714285714286
+Sphaeramia orbicularis (orbiculate cardinalfish)	0.0773	0.56725	0.48995	0.01155	5.03007518796992
+Spinachia spinachia (sea stickleback)	0.07725	0.51765	0.4404	0.0161	23
+Dasypus novemcinctus (nine-banded armadillo)	0.0771	0.66075	0.5837	0.0053	4.81818181818182
+Taurulus bubalis (ray-finned fishes)	0.0752	0.5924	0.5172	0.0185	6.60714285714286
+Clavelina lepadiformis (light-bulb sea squirt)	0.07415	0.5606	0.4865	0.02615	3.7781954887218
+Pollachius pollachius (pollack)	0.07325	0.48755	0.41425	0.01445	5.02205882352941
+Geothlypis trichas (common yellowthroat)	0.0727	0.6423	0.5696	0.0276	3.58974358974359
+Cygnus columbianus (tundra swan)	0.07255	0.68185	0.6093	0.00565	4.03571428571429
+Erithacus rubecula (European robin)	0.07065	0.6191	0.54845	0.02415	5.32117346938776
+Hippoglossus hippoglossus (Atlantic halibut)	0.0702	0.5287	0.45845	0.00855	4.41842105263158
+Candoia aspera (snakes)	0.06975	0.69385	0.6241	0.00555	2.3125
+Telmatherina bonti (bony fishes)	0.06975	0.589	0.5193	0.05165	27.4299719887955
+Lycodopsis pacificus (blackbelly eelpout)	0.06905	0.5586	0.4895	0.01225	4.29864532019704
+Kogia breviceps (pygmy sperm whale)	0.069	0.61685	0.54785	0.0106	2.14122448979592
+Pipistrellus pygmaeus (soprano pipistrelle)	0.0682	0.6267	0.55855	0.01025	8.58391608391608
+Myotis nattereri (Natterer's bat)	0.06805	0.64215	0.5741	0.01015	2.47560975609756
+Petromyzon marinus (sea lamprey)	0.0679	0.53165	0.4637	0.0475	5.77012496367335
+Polymixia lowei (beardfish)	0.06745	0.58945	0.522	0.01645	2.74145595998889
+Pungitius pungitius (ninespine stickleback)	0.06585	0.506	0.4401	0.0113	3.94230769230769
+Sylvia borin (garden warbler)	0.0658	0.65645	0.59065	0.0199	3.31508752431231
+Doryrhina cyclops (cyclops roundleaf bat)	0.06575	0.6818	0.61605	0.00805	2.33964646464646
+Sebastes fasciatus (Acadian redfish)	0.06545	0.5646	0.4991	0.0194	12.0396825396825
+Lethrinus nebulosus (spangled emperor)	0.065	0.6072	0.54215	0.0221	3.11267605633803
+Pleuronectes platessa (European plaice)	0.06495	0.47775	0.41275	0.02545	4.75734265734266
+Taeniopygia guttata (zebra finch)	0.0645	0.6104	0.5459	0.0271	4.71249243799153
+Excalfactoria chinensis (blue-breasted quail)	0.0644	0.6719	0.60755	0.0156	2.99630040695523
+Amblyraja radiata (thorny skate)	0.06415	0.5769	0.5127	0.0214	2.74207613617307
+Sciurus vulgaris (Eurasian red squirrel)	0.06405	0.6266	0.56255	0.01425	8.20877192982456
+Parambassis ranga (Indian glassy fish)	0.0637	0.571	0.5073	0.0064	2.69230769230769
+Lampris incognitus (smalleye Pacific opah)	0.06365	0.5518	0.48815	0.0363	20.1666666666667
+Pangasianodon hypophthalmus (striped catfish)	0.06355	0.57315	0.5096	0.01245	4.90029985007496
+Cuculus canorus (common cuckoo)	0.0635	0.66425	0.60075	0.0208	4.14010989010989
+Branta canadensis (Canada goose)	0.06295	0.67805	0.6151	0.0285	1.73161302256752
+Chelmon rostratus (copperband butterflyfish)	0.06275	0.59295	0.5302	0.0035	2.72619047619048
+Sprattus sprattus (European sprat)	0.0624	0.46235	0.39995	0.0439	6.69514472455649
+Phaethornis superciliosus (long-tailed hermit)	0.06235	0.624	0.56165	0.0042	2.38725490196078
+Enoplosus armatus (ray-finned fishes)	0.0619	0.57485	0.513	0.0096	5.05263157894737
+Caretta caretta (loggerhead turtle)	0.0613	0.6298	0.5685	0.00355	4.4375
+Antennarius maculatus (warty frogfish)	0.0612	0.53745	0.47625	0.027	17.1507936507937
+Thunnus albacares (yellowfin tuna)	0.06115	0.62695	0.56585	0.01935	4.1936170212766
+Strigops habroptila (Kakapo)	0.061	0.66075	0.59975	0.0056	6.60714285714286
+Chiroxiphia lanceolata (lance-tailed manakin)	0.0609	0.70095	0.64	0.006	2.94976076555024
+Tursiops truncatus (common bottlenose dolphin)	0.060725	0.62545	0.56475	0.001725	6.53125
+Tiliqua scincoides (lizards & snakes)	0.06065	0.6784	0.6177	0.00745	2.75925925925926
+Scyliorhinus canicula (smaller spotted catshark)	0.06015	0.6149	0.55475	0.0189	2.89285714285714
+Chanos chanos (milkfish)	0.06	0.61765	0.5576	0.0172	4.92710892710893
+Gopherus evgoodei (Goodes thornscrub tortoise)	0.05975	0.6457	0.58595	0.01195	3.53070175438596
+Mastacembelus armatus (zig-zag eel)	0.05955	0.5463	0.48675	0.012	8.52272727272727
+Lepisosteus oculatus (spotted gar)	0.05915	0.5201	0.4609	0.0276	7.56531531531532
+Cnephaeus nilssonii (northern bat)	0.0591	0.6346	0.5755	0.0177	2.15395937591993
+Podarcis liolepis (Columbretes wall lizard)	0.05905	0.6353	0.57625	0.02495	2.01209677419355
+Streptopelia turtur (birds)	0.05895	0.6695	0.61055	0.0099	2.98621323529412
+Acanthopagrus latus (yellowfin seabream)	0.0586	0.553	0.4944	0.01325	3.47227997227997
+Erethizon dorsatum (North American porcupine)	0.05845	0.6801	0.62165	0.00415	2.40131578947368
+Osmerus mordax (rainbow smelt)	0.05735	0.4758	0.41845	0.009	7.48846153846154
+Podarcis erhardii (lizards & snakes)	0.05735	0.62495	0.5676	0.0098	2.8
+Podarcis cretensis (lizards & snakes)	0.0571	0.6479	0.59075	0.0103	2.14583333333333
+Syngnathus typhle (broad-nosed pipefish)	0.0571	0.53225	0.4752	0.0155	5.3448275862069
+Eretmochelys imbricata (hawksbill sea turtle)	0.05705	0.64835	0.5913	0.00455	3.5
+Podarcis filfolensis (Filfola wall lizard)	0.0563	0.6566	0.6003	0.01385	2.45081453634085
+Pogoniulus pusillus (Red-fronted tinkerbird)	0.056	0.63195	0.5759	0.01755	4.37394957983193
+Apus apus (common swift)	0.0552	0.6392	0.584	0.0094	3.61538461538461
+Euleptes europaea (tarantolino)	0.0547	0.603	0.54835	0.0044	4
+Alosa sapidissima (American shad)	0.0544	0.52355	0.4691	0.01215	3.7221198156682
+Betta splendens (Siamese fighting fish)	0.05425	0.57125	0.51705	0.008	3.47545454545455
+Carassius carassius (crucian carp)	0.05395	0.48205	0.4281	0.0123	14.3416666666667
+Melopsittacus undulatus (budgerigar)	0.05355	0.63665	0.5831	0.012	25.5696594427245
+Gobius niger (black goby)	0.0534	0.51975	0.46625	0.03985	4.13754566946056
+Conger conger (European conger)	0.0532	0.5184	0.46515	0.0315	6.71085164835165
+Megalops cyprinoides (Indo-Pacific tarpon)	0.05285	0.6168	0.56395	0.012	4.01785714285714
+Heliangelus exortis (birds)	0.05245	0.6481	0.59575	0.01835	3.35791245791246
+Scomber japonicus (chub mackerel)	0.0524	0.5382	0.48585	0.0569	6.02784169351127
+Coilia mystus (Osbeck's grenadier anchovy)	0.0518	0.51975	0.46805	0.04235	3.29826582585496
+Natator depressus (flatback sea turtle)	0.05165	0.6178	0.56615	0.00205	6.83333333333333
+Myotis mystacinus (whiskered bat)	0.05155	0.65385	0.6023	0.0115	2.00015124016939
+Rhynchocyon petersi (black and rufous elephant shrew)	0.0515	0.6294	0.5779	0.00355	4.75
+Microtus pennsylvanicus (meadow vole)	0.0499	0.6558	0.6059	0.01545	2.00775978407557
+Sardina pilchardus (European sardine)	0.04975	0.51105	0.4613	0.0307	4.20547945205479
+Zalophus californianus (California sea lion)	0.0494	0.6677	0.6183	0.0018	3.33333333333333
+Neofelis nebulosa (Clouded leopard)	0.0488	0.6547	0.6059	0.0017	3.16666666666667
+Falco naumanni (lesser kestrel)	0.04805	0.6756	0.62755	0.00985	2.59210526315789
+Fundulus diaphanus (banded killifish)	0.04665	0.5177	0.471	0.0023	11.5
+Silurus aristotelis (Aristotle's catfish)	0.0461	0.5128	0.4667	0.0137	10.4416666666667
+Salminus brasiliensis (dorado)	0.046	0.5419	0.4959	0.02285	4.86009070294785
+Calypte anna (Anna's hummingbird)	0.0458	0.63965	0.5938	0.00765	3.44940476190476
+Takifugu rubripes (torafugu)	0.04545	0.5918	0.54635	0.0091	3.72727272727273
+Anolis sagrei (brown anole)	0.0453	0.63775	0.5924	0.0467	5.62674216027875
+Sylvia atricapilla (blackcap)	0.04485	0.6295	0.58465	0.0155	2.90524475524476
+Salarias fasciatus (jewelled blenny)	0.04405	0.59335	0.5493	0.0162	3.35644820295983
+Thunnus thynnus (Atlantic bluefin tuna)	0.0432	0.6029	0.5597	0.01695	3.3040313549832
+Trogon surrucura (Suruca trogon)	0.0431	0.69925	0.65615	0.00855	3.5541958041958
+Vipera berus (adder)	0.04305	0.6152	0.57215	0.00685	3.91503267973856
+Lipophrys pholis (shanny)	0.0424	0.5189	0.47645	0.0244	10.7173076923077
+Epinephelus rankini (ray-finned fishes)	0.0423	0.6045	0.56225	0.0119	4.57692307692308
+Acanthisitta chloris (rifleman)	0.0422	0.5949	0.5527	0.00925	5.78235294117647
+Sterna hirundo (Common tern)	0.0414	0.69175	0.65035	0.0115	2.62732919254658
+Micromesistius poutassou (blue whiting)	0.04005	0.5027	0.4626	0.0235	7.63340336134454
+Pristipomoides typus (sharptooth jobfish)	0.03985	0.59605	0.5562	0.007	3.04347826086957
+Scleropages formosus (Asian bonytongue)	0.03945	0.69325	0.65385	0.00445	1.87237762237762
+Cygnus olor (mute swan)	0.0389	0.646	0.6071	0.00325	3.43333333333333
+Barbatula barbatula (stone loach)	0.03875	0.45405	0.4153	0.0147	2.77912280701754
+Acipenser ruthenus (sterlet)	0.0377	0.5426	0.50495	0.03375	9.12162162162162
+Tautogolabrus adspersus (cunner)	0.0376	0.5053	0.4677	0.01075	4.10928571428571
+Vipera latastei (snakes)	0.037	0.6438	0.60685	0.01105	3.81034482758621
+Aplochiton taeniatus (ray-finned fishes)	0.03695	0.4862	0.44925	0.01095	5.12526315789474
+Podarcis pityusensis (lizards & snakes)	0.03695	0.6442	0.60725	0.00905	2.38157894736842
+Osmerus eperlanus (European smelt)	0.03665	0.4598	0.42315	0.0106	7.34841628959276
+Oryctolagus cuniculus (rabbit)	0.0365	0.6717	0.63515	0.01185	2.71899325376232
+Gasterosteus aculeatus (three-spined stickleback)	0.03565	0.5196	0.48395	0.00915	4.575
+Latimeria chalumnae (coelacanth)	0.03555	0.61635	0.5808	0.0077	8.05882352941176
+Chelonia mydas (Green sea turtle)	0.0355	0.6549	0.6194	0.00755	2.78
+Thunnus maccoyii (southern bluefin tuna)	0.03455	0.6096	0.57505	0.0162	3.4468085106383
+Corynorhinus townsendii (Townsend's big-eared bat)	0.03445	0.65905	0.62455	0.00705	4.14705882352941
+Rhinolophus trifoliatus (Trefoil horseshoe bat)	0.03365	0.6562	0.62255	0.00835	1.89075203252033
+Erpetoichthys calabaricus (reedfish)	0.0336	0.63235	0.59875	0.00755	2.49153439153439
+Elgaria multicarinata webbii (lizards & snakes)	0.03325	0.6271	0.59385	0.0132	2.16393442622951
+Myripristis murdjan (pinecone soldierfish)	0.03315	0.5937	0.5606	0.01995	4.03406772745818
+Artibeus intermedius (bats)	0.03225	0.6974	0.66515	0.0135	1.51685393258427
+Pygocentrus nattereri (red-bellied piranha)	0.03165	0.5339	0.50225	0.01305	8.03333333333333
+Odontesthes bonariensis (pejerrey)	0.03095	0.53595	0.50505	0.0246	12.8833333333333
+Scardinius erythrophthalmus (rudd)	0.03085	0.4768	0.44595	0.00965	8.04166666666667
+Plecotus auritus (brown big-eared bat)	0.03085	0.64735	0.61655	0.0136	3.67567567567568
+Caprimulgus europaeus (Eurasian nightjar)	0.02985	0.6581	0.6283	0.021	3.54971590909091
+Hemiprocne comata (birds)	0.02975	0.65315	0.6234	0.0059	1.79447004608295
+Anabas testudineus (climbing perch)	0.0296	0.51985	0.49025	0.00765	3.58982683982684
+Barbus barbus (barbel)	0.02945	0.49705	0.4676	0.00895	3.03965517241379
+Solea solea (common sole)	0.02895	0.48355	0.45465	0.0176	2.10625
+Molossus nigricans (northern black mastiff bat)	0.02885	0.64055	0.6117	0.0087	2.32076813655761
+Hirundo rustica (Barn swallow)	0.0284	0.6368	0.60835	0.0185	3.03448275862069
+Chelon labrosus (thicklip grey mullet)	0.02685	0.57845	0.5516	0.0115	2.8489010989011
+Antrozous pallidus (pallid bat)	0.0266	0.63295	0.60635	0.00985	2.97232142857143
+Desmodus rotundus (common vampire bat)	0.0266	0.6792	0.65255	0.0078	2
+Protomyctophum bolini (ray-finned fishes)	0.0264	0.4687	0.4423	0.02355	3.51190476190476
+Malaclemys terrapin pileata (diamondback terrapin)	0.0258	0.6197	0.5939	0.0033	3.3
+Podarcis muralis (Common wall lizard)	0.0256	0.62665	0.60095	0.01875	1.98421052631579
+Nycticebus coucang (slow loris)	0.02535	0.6742	0.64885	0.0046	2.73684210526316
+Alca torda (razorbill)	0.0253	0.7011	0.6758	0.0059	2.19368131868132
+Scomber scombrus (Atlantic mackerel)	0.0253	0.48005	0.45475	0.0432	11.9703525641026
+Erythrolamprus reginae (royal ground snake)	0.0244	0.62115	0.596725	0.040725	4.21684516197783
+Periophthalmus magnuspinnatus (ray-finned fishes)	0.0243	0.56175	0.53745	0.0175	5.66071428571429
+Tadarida brasiliensis (Brazilian free-tailed bat)	0.0241	0.6813	0.6572	0.0122	1.97135416666667
+Platichthys flesus (European flounder)	0.02405	0.4568	0.43275	0.0148	3.43191489361702
+Melanotaenia boesemani (Boeseman's rainbowfish)	0.02385	0.56945	0.5456	0.01145	4.98992673992674
+Pseudophryne corroboree (corroboree frog)	0.0237	0.5275	0.5038	0.0163	11.6428571428571
+Podarcis tiliguerta (lizards & snakes)	0.02365	0.6252	0.60155	0.02755	1.72729952830189
+Hoplias malabaricus (trahira)	0.02355	0.5159	0.49235	0.0213	9.68181818181818
+Tachyglossus aculeatus (Australian echidna)	0.0234	0.64405	0.62065	0.02365	3.12603855101363
+Melanostigma gelatinosum (limp eelpout)	0.02325	0.4903	0.467	0.02025	3.8128078817734
+Rhinolophus perniger lanosus (northern woolly horseshoe bat)	0.02285	0.6382	0.61535	0.0093	1.64645989974937
+Hippopotamus amphibius kiboko (hippopotamus)	0.0218	0.67835	0.65655	0.0052	3.15073529411765
+Pholis gunnellus (rock gunnel)	0.0207	0.5223	0.5016	0.00795	3.4905303030303
+Mustela erminea (ermine)	0.02025	0.6491	0.62885	0.0046	2.26315789473684
+Notothenia rossii (marbled rockcod)	0.02025	0.46225	0.442	0.02625	8.99714285714286
+Electrona antarctica (ray-finned fishes)	0.0202	0.4685	0.44835	0.02755	2.49253367959747
+Monodelphis domestica (gray short-tailed opossum)	0.0201	0.6484	0.62825	0.0075	2.28308823529412
+Anguilla anguilla (European eel)	0.0196	0.5785	0.55895	0.0295	3.739096205322
+Gadus morhua (Atlantic cod)	0.0196	0.4714	0.4518	0.01375	3.18550497121926
+Gobio gobio (gudgeon)	0.0192	0.4764	0.4572	0.0224	5.57955936352509
+Peromyscus maniculatus sonoriensis (North American deer mouse)	0.01915	0.64425	0.6251	0.01985	2.12302676733013
+Mixophyes fleayi (Fleay's barred frog)	0.0191	0.53945	0.52035	0.0301	4.32795031055901
+Asterias rubens (European starfish)	0.01905	0.49345	0.4744	0.01255	2.32525031289111
+Cyclopterus lumpus (lumpfish)	0.01905	0.523	0.50395	0.01645	15.625
+Pagrus pagrus (common seabream)	0.019	0.5505	0.53155	0.01375	3.05731225296443
+Tamandua tetradactyla (southern tamandua)	0.0188	0.70315	0.6844	0.0091	1.98809523809524
+Vulpes vulpes (red fox)	0.01855	0.6113	0.5928	0.006	4.28571428571429
+Trichosurus vulpecula (common brushtail)	0.01815	0.69145	0.6733	0.00785	2.23724082934609
+Trachurus trachurus (Atlantic horse mackerel)	0.01795	0.5296	0.51165	0.02465	3.92639206712433
+Cyprinella venusta (blacktail shiner)	0.0176	0.51635	0.4988	0.0246	2.68960573476703
+Microchirus variegatus (thickback sole)	0.0176	0.47725	0.4596	0.02995	4.56612903225806
+Choloepus didactylus (southern two-toed sloth)	0.0174	0.69425	0.67685	0.01155	2.43094405594406
+Trichomycterus rosablanca (ray-finned fishes)	0.0171	0.50635	0.4892	0.00425	21.25
+Borostomias antarcticus (large-eye snaggletooth)	0.01695	0.4887	0.47175	0.0399	4.01489533011272
+Diretmus argenteus (silver spinyfin)	0.0169	0.5522	0.5353	0.03745	4.38043775649795
+Emys orbicularis (European pond turtle)	0.0169	0.5967	0.5798	0.00425	6.57142857142857
+Abramis brama (common bream)	0.01565	0.4936	0.47795	0.01295	4.57133995037221
+Gymnoscopelus microlampas (minispotted lanternfish)	0.01555	0.4956	0.48	0.02475	2.74569583931133
+Branchiostoma lanceolatum (amphioxus)	0.0152	0.53585	0.52065	0.05835	2.1903876493126
+Esox lucius (northern pike)	0.01485	0.4891	0.4743	0.00815	4.36274509803922
+Scatophagus argus (ray-finned fishes)	0.0146	0.60875	0.59415	0.00805	1.62123645122441
+Aplidium turbinatum (tunicates)	0.0145	0.6136	0.5991	0.0134	3.63461538461538
+Theristicus caerulescens (plumbeous ibis)	0.0144	0.694	0.67955	0.00555	5.81666666666667
+Dermochelys coriacea (leatherback sea turtle)	0.0142	0.55735	0.5431	0.00265	3.78571428571429
+Zootoca vivipara (common lizard)	0.0141	0.6041	0.59005	0.00975	3.20833333333333
+Notolabrus celidotus (New Zealand spotty)	0.01385	0.51585	0.502	0.0252	5.43672342383801
+Ascidiella aspersa (tunicates)	0.01315	0.5098	0.4967	0.02975	3.35337552742616
+Rhinatrema bivittatum (two-lined caecilian)	0.01265	0.6044	0.59175	0.0065	2.51666666666667
+Xenopus petersii (Peter's clawed frog)	0.01265	0.5129	0.50025	0.0327	8.96058558558559
+Triturus cristatus (warty newt)	0.0126	0.4838	0.47115	0.02215	21.6785714285714
+Poromitra crassiceps (crested bigscale)	0.01255	0.50765	0.49505	0.0192	3.12513241525424
+Danio rerio (zebrafish)	0.0123	0.51675	0.50445	0.0288	3.09832421340629
+Thalia democratica (tunicates)	0.01225	0.49295	0.4806	0.07335	3.55210825008208
+Phocoena sinus (vaquita)	0.012	0.5584	0.54635	0.00615	10.9166666666667
+Phoxinus phoxinus (Eurasian minnow)	0.01185	0.45325	0.4414	0.0235	3.18460144927536
+Trididemnum clinides (tunicates)	0.0114	0.65135	0.63995	0.0164	2.98550724637681
+Gouania willdenowi (blunt-snouted clingfish)	0.0113	0.51005	0.49875	0.00915	2.63571428571429
+Denticeps clupeoides (denticle herring)	0.01115	0.5103	0.49915	0.00745	2.97727272727273
+Microstomus kitt (lemon sole)	0.011	0.48485	0.4738	0.01875	7.34461538461538
+Squalius cephalus (European chub)	0.0109	0.47505	0.4641	0.0143	4.628125
+Geotrypetes seraphini (Gabon caecilian)	0.0107	0.64095	0.63025	0.00815	1.96444444444444
+Rhinolophus ferrumequinum (greater horseshoe bat)	0.0103	0.6403	0.63	0.005	2.09739130434783
+Gymnoscopelus braueri (bony fishes)	0.00985	0.47595	0.46615	0.02375	2.86907171775593
+Balearica regulorum gibbericeps (East African grey crowned-crane)	0.0096	0.6895	0.6799	0.00585	3.16374269005848
+Macrochelys suwanniensis (Suwannee snapping turtle)	0.00935	0.5441	0.5347	0.0013	13
+Jaculus jaculus (lesser Egyptian jerboa)	0.009	0.62305	0.61405	0.00705	2.23790322580645
+Ascidia mentula (tunicates)	0.0088	0.53895	0.5302	0.03115	1.8754290617849
+Lampetra fluviatilis (European river lamprey)	0.0085	0.523	0.51445	0.0657	8.39333333333333
+Nannobrachium achirus (lantern fish)	0.0082	0.5008	0.4926	0.02605	2.16456692913386
+Suncus etruscus (white-toothed pygmy shrew)	0.00805	0.6149	0.60685	0.00525	4.14880952380952
+Rhynchonycteris naso (proboscis bat)	0.00785	0.64735	0.6395	0.0047	2.76470588235294
+Mantella aurantiaca (frogs & toads)	0.00775	0.54255	0.5348	0.0499	4.4954954954955
+Styela clava (tunicates)	0.0069	0.5618	0.55485	0.03375	2.53886025038237
+Coregonus lavaretus (common whitefish)	0.00685	0.4558	0.44895	0.03285	13.9309090909091
+Arripis georgiana (Australian ruff)	0.00655	0.5322	0.52565	0.00935	5.34477124183007
+Rutilus rutilus (roach minnow)	0.0065	0.46435	0.45785	0.015	3.28189493433396
+Archocentrus centrarchus (flier cichlid)	0.0058	0.51165	0.50585	0.00405	2.32352941176471
+Cottoperca gobio (ray-finned fishes)	0.0048	0.46525	0.46045	0.0132	9.9
+Nansenia antarctica (bony fishes)	0.00475	0.45955	0.4548	0.03155	3.91796398046398
+Pipistrellus pipistrellus (common pipistrelle)	0.00455	0.6107	0.60615	0.0108	2.50736842105263
+Eutrigla gurnardus (grey gurnard)	0.00405	0.49805	0.494	0.01495	3.16444444444444
+Echeneis naucrates (live sharksucker)	0.00265	0.53115	0.5285	0.0052	1.97714285714286
+Sorex araneus (European shrew)	0.00265	0.66075	0.6581	0.0138	2.64272727272727
+Spea bombifrons (plains spadefoot toad)	0.0019	0.52385	0.522	0.02245	2.11623422159888
+Mops condylurus (Angolan free-tailed bat)	0.0018	0.6486	0.64685	0.01085	2.13675048355899
+Salvelinus alpinus oquassa (Arctic char)	0.00165	0.46435	0.4627	0.0917	10.3237735849057
+Xenentodon cancila (freshwater garfish)	0.00075	0.50935	0.5086	0.0198	3.92649903288201
+Leptodactylus fuscus (rufous frog)	0.00075	0.4864	0.48565	0.0412	9.69435215946844
+Pluvialis apricaria (birds)	-1e-04	0.6663	0.66645	0.007	2.93391304347826
+Protomyctophum parallelum (parallel lanternfish)	-2e-04	0.4377	0.4379	0.01805	2.65441176470588
+Echiichthys vipera (lesser weever)	-4e-04	0.4898	0.4902	0.0446	6.6442775077331
+Nyctibius grandis (birds)	-0.00085	0.65525	0.65615	0.01665	11.8928571428571
+Bucorvus abyssinicus (Abyssinian ground-hornbill)	-0.00135	0.67005	0.67135	0.0053	1.94666666666667
+Vespertilio murinus (particolored bat)	-0.0015	0.6169	0.6184	0.0196	4.13110026619343
+Syngnathus acus (greater pipefish)	-0.0019	0.5049	0.5068	0.00425	3.54220779220779
+Balaenoptera musculus (blue whale)	-0.00235	0.6511	0.6535	0.0047	2.1831983805668
+Phoenicopterus ruber ruber (American Flamingo)	-0.0034	0.69045	0.69385	0.00755	2.37549019607843
+Leuciscus leuciscus (common dace)	-0.00355	0.43165	0.43515	0.0127	3.175
+Lutra lutra (Eurasian river otter)	-0.0036	0.57395	0.5775	0.00345	3.58888888888889
+Hyperolius riggenbachi (Riggenbach's reed frog)	-0.0038	0.55015	0.55395	0.0195	3.7203723594701
+Myxine glutinosa (Atlantic hagfish)	-0.0042	0.53575	0.5399	0.06165	7.16765043449746
+Lissotriton vulgaris (common newt)	-0.0048	0.5018	0.5066	0.03525	7.51449275362319
+Aythya fuligula (tufted duck)	-0.0051	0.6567	0.6618	0.0113	6.32507739938081
+Falco rusticolus (gyrfalcon)	-0.00565	0.5913	0.597	0.00295	2.68181818181818
+Protopterus annectens (West African lungfish)	-0.0061	0.5645	0.5706	0.019	2.28915662650602
+Notolepis coatsorum (Antarctic jonasfish)	-0.00675	0.488	0.49475	0.02185	5.51325757575758
+Hyla sarda (Sardinian treefrog)	-0.0083	0.51645	0.5247	0.03615	4.9849695585997
+Sparus aurata (gilthead seabream)	-0.01155	0.5332	0.54475	0.0127	6.20833333333333
+Rana temporaria (common frog)	-0.01165	0.5168	0.5284	0.02275	3.76350308641975
+Eleutherodactylus coqui (Puerto Rican coqui)	-0.0126	0.55705	0.56965	0.0264	13.5473684210526
+Lissotriton helveticus (palmate newt)	-0.0126	0.4857	0.4983	0.01765	8.41954022988506
+Rhinophrynus dorsalis (Mexican burrowing toad)	-0.0133	0.5317	0.545	0.02245	10.9366028708134
+Saccopteryx leptura (lesser sac-winged bat)	-0.0143	0.666	0.6803	0.01	4.16666666666667
+Discoglossus pictus (painted frog)	-0.01675	0.4607	0.47745	0.0251	3.92535492457853
+Clarias gariepinus (North African catfish)	-0.01765	0.53185	0.5495	0.01825	5.8341784989858
+Engystomops pustulosus (Tungara frog)	-0.01935	0.51495	0.53425	0.03905	4.56711822660099
+Pelobates fuscus (common spadefoot toad)	-0.019675	0.46515	0.484825	0.00715	5.10650183150183
+Gastrophryne carolinensis (eastern narrow-mouthed toad)	-0.0204	0.5276	0.548	0.02755	3.0109292881032
+Carcharodon carcharias (great white shark)	-0.0206	0.42785	0.44845	0.10335	19.8404605263158
+Lacerta agilis (Sand lizard)	-0.0206	0.59485	0.61545	0.0126	2.73144208037825
+Thamnophis elegans (Western terrestrial garter snake)	-0.0206	0.57865	0.5993	0.0131	7.04970760233918
+Bombina variegata (yellow-bellied toad)	-0.024	0.49635	0.52035	0.0133	6.04545454545454
+Glossophaga mutica (Merriam's long-tongued bat)	-0.0259	0.68325	0.70915	0.0097	2.69444444444444
+Pipistrellus nathusii (Nathusius's pipistrelle)	-0.0264	0.5467	0.57305	0.00895	89.5
+Pelodytes ibericus (Iberian parsley frog)	-0.027375	0.4283	0.455675	0.012775	9.40416666666667
+Anomaloglossus baeobatrachus (frogs & toads)	-0.0274	0.5314	0.55885	0.02455	2.95783132530121
+Phyllostomus discolor (pale spear-nosed bat)	-0.02855	0.70295	0.73145	0.0136	3.5609756097561
+Corella eumyota (tunicates)	-0.02895	0.47695	0.5059	0.068	23.4230303030303
+Dromiciops gliroides (monito del monte)	-0.0292	0.51655	0.5457	0.0023	2.14166666666667
+Tauraco erythrolophus (red-crested turaco)	-0.02985	0.66355	0.6934	0.00585	2.6656314699793
+Cyclura pinguis (lizards & snakes)	-0.0324	0.64415	0.67655	0.00475	47.5
+Ciconia maguari (birds)	-0.03365	0.59845	0.6321	0.0069	12.6
+Ascaphus truei (coastal tailed frog)	-0.03695	0.4798	0.5167	0.03465	4.05294117647059
+Cariama cristata (Red-legged seriema)	-0.0371	0.65405	0.69115	0.0052	2.42316017316017
+Lynx canadensis (Canada lynx)	-0.0379	0.47255	0.51045	0.00275	4.58333333333333
+Merops nubicus (carmine bee-eater)	-0.03885	0.58065	0.6195	0.01265	7.69117647058824
+Anableps anableps (largescale foureyes)	-0.0399	0.47275	0.51265	0.00405	4.66666666666667
+Sternotherus odoratus (turtles)	-0.0406	0.4844	0.5251	0.0021	21
+Arvicola amphibius (Eurasian water vole)	-0.04065	0.5729	0.61355	0.00705	2.61801242236025
+Thalassophryne amazonica (ray-finned fishes)	-0.04585	0.48115	0.527	0.0054	4.11666666666667
+Dendropsophus ebraccatus (hourglass treefrog)	-0.0488	0.49505	0.5439	0.01845	5.34276018099547
+Bufo bufo (common toad)	-0.05855	0.4594	0.51795	0.0161	5.77272727272727
+Aquila chrysaetos chrysaetos (golden eagle)	-0.0613	0.4886	0.54985	0.00795	46
+Pterocles gutturalis (yellow-throated sandgrouse)	-0.0629	0.59255	0.65545	0.00355	2.66666666666667
+Pelophylax lessonae (pool frog)	-0.0631	0.47845	0.54155	0.01725	21.5625
+Microcaecilia unicolor (caecilians)	-0.06335	0.54485	0.6082	0.0074	3.76102941176471
+Balanoglossus misakiensis (hemichordates)	-0.0644	0.4413	0.50565	0.0406	3.08052788274362
+Pholidichthys leucotaenia (ray-finned fishes)	-0.0914	0.4962	0.5876	0.00555	4.36309523809524
+Bombina bombina (fire-bellied toad)	-0.0985	0.3986	0.4971	0.0066	3.93333333333333
+Rattus norvegicus (Norway rat)	-0.1543	0.31775	0.472	0.01755	23.4583333333333
