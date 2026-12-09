@@ -54,7 +54,7 @@ Here `q* = μ/s = μ/(u·δ)` is the deleterious-AT equilibrium frequency
 (`Composition.equilibriumAT`). The `μ` is the **GC → AT** mutation rate, the
 one that creates the disfavoured allele; with both mutation directions the
 floor is `2·μ(GC→AT)/(u·δ)` and the AT → GC rate does not enter it
-(`AsymmetricMutation.heterozygosity_le_floor`). -/
+(`AsymmetricMutation.heterozygosity_le_ceiling`). -/
 noncomputable def wsDiversityStrong (μ u δ : ℝ) : ℝ := 2 * μ / (u * δ)
 
 /-- `wsDiversityStrong = 2·q*` where `q* = equilibriumAT μ u δ = μ/(u·δ)`

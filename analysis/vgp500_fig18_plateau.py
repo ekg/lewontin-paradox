@@ -15,7 +15,7 @@ Fits: (i) strict 2-parameter theory form (b=1 fixed), (ii) 3-parameter Hill
 (b free). The headline check: does the fitted asymptote land inside the
 independently derived floor band [0.0007, 0.2667]?
 
-Reads /moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary.tsv.
+Reads /moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv.
 Writes results/vgp500/v1/figs/fig18_nc_plateau.png.
 """
 import csv
@@ -29,7 +29,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary.tsv")
+DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv")
 OUT = REPO / "results/vgp500/v1/figs/fig18_nc_plateau.png"
 
 FLOOR_MIN, FLOOR_MAX, FLOOR_CENTRAL = 2 * 5e-9 / (3e-5 * 0.5), 2 * 2e-8 / (3e-6 * 0.05), 2 * 1e-8 / (1e-5 * 0.18)
@@ -113,11 +113,11 @@ for i in range(len(edges) - 1):
 # ---------------- figure ----------------
 fig, ax = plt.subplots(figsize=(9.5, 6.8))
 ax.axhspan(math.log10(FLOOR_MIN), math.log10(FLOOR_MAX), color="#76b7b2", alpha=0.10,
-           label=f"pre-declared floor band [{FLOOR_MIN:.4f}–{FLOOR_MAX:.3f}] (scenario grid)")
+           label=f"pre-declared ceiling band [{FLOOR_MIN:.4f}–{FLOOR_MAX:.3f}] (scenario grid)")
 ax.axhspan(math.log10(REFINED_LO), math.log10(REFINED_HI), color="#0b6e69", alpha=0.28,
            label=f"measured-parameter floor [{REFINED_LO:.4f}–{REFINED_HI:.3f}] (0.42 orders)")
 ax.axhline(math.log10(REFINED_CENTRAL), color="#0b6e69", ls="--", lw=1.3,
-           label=f"refined central floor {REFINED_CENTRAL:.4f}")
+           label=f"refined central ceiling {REFINED_CENTRAL:.4f}")
 
 seen = set()
 for xi, yi, c, s in zip(x, y, cls, sp):
@@ -152,7 +152,7 @@ ax.set_xlabel("log$_{10}$ actual census size Nc")
 ax.set_ylabel("log$_{10}$ within-species π (SNV)")
 ax.set_title(f"one function from the theory: π = π-floor · (Nc/K)^b / (1 + (Nc/K)^b)   "
              f"n={len(x)} species\nfitted asymptote {A3:.4f} "
-             f"{'INSIDE' if in_band else 'just outside'} the measured-parameter floor band",
+             f"{'INSIDE' if in_band else 'just outside'} the measured-parameter ceiling band",
              fontsize=11)
 ax.set_ylim(-3.6, -1.15)
 ax.legend(fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.10), ncol=3,

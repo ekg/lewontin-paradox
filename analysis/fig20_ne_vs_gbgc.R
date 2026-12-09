@@ -7,7 +7,7 @@
 # The pooled fit is shown with a 95% CI; per-clade fits are drawn where n >= 40.
 suppressPackageStartupMessages({ library(ape) })
 n <- function(x) suppressWarnings(as.numeric(x))
-ne <- read.delim("results/vgp500/v1/ne_gccons.tsv", sep="\t")
+ne <- read.delim("results/vgp500/v1/ne_gccons_swdef.tsv", sep="\t")
 dv <- read.delim("results/vgp500/v1/divergence_v2.tsv", sep="\t")
 cls <- read.delim("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary.tsv", sep="\t", stringsAsFactors=FALSE)
 key_of <- function(s){w<-strsplit(tolower(gsub("[()]","",s)),"[ _]+")[[1]]; paste(w[1],w[2],sep="_")}

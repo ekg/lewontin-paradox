@@ -1,0 +1,299 @@
+species	key	f_gc_changing_cpg_excl_approx	nc
+Acanthisitta chloris (rifleman)	acanthisitta_chloris	0.78106712097065	1011749
+Acipenser ruthenus (sterlet)	acipenser_ruthenus	0.736913363534334	8e+05
+Acridotheres tristis (common myna)	acridotheres_tristis	0.724311247647577	59142818
+Aegotheles albertisi (birds)	aegotheles_albertisi	0.797784046050698	37592
+Alca torda (razorbill)	alca_torda	0.82954951672876	11239062
+Alosa sapidissima (American shad)	alosa_sapidissima	0.705528124819903	1e+06
+Amazona ochrocephala (yellow-crowned parrot)	amazona_ochrocephala	0.764598039665697	5892270
+Amblyopsis spelaea (northern cavefish)	amblyopsis_spelaea	0.723205440500022	5600
+Amblyraja radiata (thorny skate)	amblyraja_radiata	0.761888054478355	63100000
+Ammospiza caudacuta (birds)	ammospiza_caudacuta	0.690204624954939	121215
+Ammospiza maritima maritima (birds)	ammospiza_maritima	0.699284997782082	196702
+Ammospiza nelsoni (birds)	ammospiza_nelsoni	0.707339400013771	5880042
+Anas platyrhynchos (mallard)	anas_platyrhynchos	0.757964145880849	167717060
+Anniella stebbinsi (lizards & snakes)	anniella_stebbinsi	0.727024849212163	55000
+Anser anser (Domestic goose)	anser_anser	0.665564013135022	64105549
+Anser brachyrhynchus (Pink-footed goose)	anser_brachyrhynchus	0.697789796642191	12602527
+Antrozous pallidus (pallid bat)	antrozous_pallidus	0.799257509779068	550000
+Apodemus sylvaticus (European woodmouse)	apodemus_sylvaticus	0.796030029416946	109021151.486659
+Apteryx mantelli (North Island brown kiwi)	apteryx_mantelli	0.725935240677461	1833
+Apus apus (common swift)	apus_apus	0.793675604214119	129654873
+Aquila chrysaetos chrysaetos (golden eagle)	aquila_chrysaetos	0.76153038440641	3515253
+Ara ararauna (blue-and-yellow macaw)	ara_ararauna	0.735069547033617	8323679
+Archocentrus centrarchus (flier cichlid)	archocentrus_centrarchus	0.751372003813109	10000
+Artibeus lituratus (great fruit-eating bat)	artibeus_lituratus	0.819826888122649	221849344.651197
+Arvicanthis niloticus (Nile rat)	arvicanthis_niloticus	0.758781709503922	269730673.520094
+Arvicola amphibius (Eurasian water vole)	arvicola_amphibius	0.816464668293826	114863642.972274
+Ascaphus truei (coastal tailed frog)	ascaphus_truei	0.715192577738357	505000
+Aselliscus stoliczkanus (Stoliczka's trident bat)	aselliscus_stoliczkanus	0.780755394165872	19174799.6696226
+Aspidoscelis tigris stejnegeri (lizards & snakes)	aspidoscelis_tigris	0.765611503159175	1e+06
+Astur gentilis (Northern goshawk)	astur_gentilis	0.716248129578264	1e+06
+Athene noctua (little owl)	athene_noctua	0.751200197452122	3845030
+Aythya ferina (common pochard)	aythya_ferina	0.764885395737231	6271618
+Aythya fuligula (tufted duck)	aythya_fuligula	0.812790144979858	35898153
+Aythya marila (greater scaup)	aythya_marila	0.786984939996696	23833080
+Balaenoptera acutorostrata (minke whale)	balaenoptera_acutorostrata	0.746905770968251	2e+05
+Balaenoptera borealis (sei whale)	balaenoptera_borealis	0.718948416618717	50000
+Balaenoptera musculus (blue whale)	balaenoptera_musculus	0.812370638462721	5000
+Balaenoptera physalus (Fin whale)	balaenoptera_physalus	0.711478245599952	1e+05
+Balaenoptera ricei (Rice's whale)	balaenoptera_ricei	0.721922198362597	51
+Balearica regulorum gibbericeps (East African grey crowned-crane)	balearica_regulorum	0.817615952831786	1152401
+Branta canadensis (Canada goose)	branta_canadensis	0.804144626493061	87184210
+Bucephala clangula (common goldeneye)	bucephala_clangula	0.791465780775126	26171669
+Bucorvus abyssinicus (Abyssinian ground-hornbill)	bucorvus_abyssinicus	0.821146468359858	362164
+Buteo buteo (common buzzard)	buteo_buteo	0.741053552777587	34850094
+Callithrix jacchus (white-tufted-ear marmoset)	callithrix_jacchus	0.749776388956378	10000
+Caloenas nicobarica (Nicobar pigeon)	caloenas_nicobarica	0.77815605378154	1236360
+Calonectris borealis (Cory's shearwater)	calonectris_borealis	0.722679701272346	505500
+Calypte anna (Anna's hummingbird)	calypte_anna	0.806366835309865	20616809
+Canis lupus (wolf)	canis_lupus	0.76738559947291	223607
+Canis lupus baileyi (Mexican gray wolf)	canis_lupus	0.743279582643675	223607
+Caprimulgus europaeus (Eurasian nightjar)	caprimulgus_europaeus	0.813996988994756	3583151
+Caretta caretta (loggerhead turtle)	caretta_caretta	0.766289653701043	51500
+Cariama cristata (Red-legged seriema)	cariama_cristata	0.815972155209159	1733231
+Catharus ustulatus (Swainson's thrush)	catharus_ustulatus	0.788490683603524	301610196
+Centroberyx gerrardi (bight redfish)	centroberyx_gerrardi	0.730201932023352	2718140
+Cervus elaphus (red deer)	cervus_elaphus	0.737658694190388	2435500
+Cetorhinus maximus (sharks & rays)	cetorhinus_maximus	0.682417389541328	18200
+Chelonia mydas (Green sea turtle)	chelonia_mydas	0.79246569879653	570926
+Chionomys nivalis (European snow vole)	chionomys_nivalis	0.79397324825975	1402065.00290074
+Chiroxiphia lanceolata (lance-tailed manakin)	chiroxiphia_lanceolata	0.831985773799423	902067
+Chlamydotis macqueenii (Macqueen's bustard)	chlamydotis_macqueenii	0.742335375818085	3064183
+Choloepus didactylus (southern two-toed sloth)	choloepus_didactylus	0.832390277919224	5476019.93398244
+Chroicocephalus ridibundus (black-headed gull)	chroicocephalus_ridibundus	0.767092917594854	78878122
+Ciconia maguari (birds)	ciconia_maguari	0.797886022081397	3257772
+Cinclus cinclus (white-throated dipper)	cinclus_cinclus	0.721255289414289	3349892
+Clangula hyemalis (long-tailed duck)	clangula_hyemalis	0.779046414085444	39986676
+Colius striatus (speckled mousebird)	colius_striatus	0.788009050643091	10163858
+Coloeus monedula (jackdaw)	coloeus_monedula	0.746658278680162	61999999.5
+Columba livia (rock pigeon)	columba_livia	0.714041802524435	285765338
+Coregonus lavaretus (common whitefish)	coregonus_lavaretus	0.724328672201228	10000
+Corvus moneduloides (New Caledonian crow)	corvus_moneduloides	0.792475703383183	221690
+Corynorhinus townsendii (Townsend's big-eared bat)	corynorhinus_townsendii	0.797876358589093	1e+05
+Ctenodactylus gundi (northern gundi)	ctenodactylus_gundi	0.758321039336594	448530.662181476
+Cuculus canorus (common cuckoo)	cuculus_canorus	0.797644530190617	27722550
+Cyanocitta cristata (blue jay)	cyanocitta_cristata	0.792037004973065	47457226
+Cyclopterus lumpus (lumpfish)	cyclopterus_lumpus	0.726419936428021	5.3e+07
+Cyclura pinguis (lizards & snakes)	cyclura_pinguis	0.809407389923646	391
+Cygnus columbianus (tundra swan)	cygnus_columbianus	0.799927298815656	21449052
+Cygnus olor (mute swan)	cygnus_olor	0.811284532049849	7234055
+Cynocephalus volans (Philippine flying lemur)	cynocephalus_volans	0.762721467707228	532692.729004884
+Dama dama (fallow deer)	dama_dama	0.685606230657858	2129143.67419129
+Dasypus novemcinctus (nine-banded armadillo)	dasypus_novemcinctus	0.790087699974146	5073414.71395362
+Delphinus delphis (saddleback dolphin)	delphinus_delphis	0.764611809974287	6e+06
+Dermochelys coriacea (leatherback sea turtle)	dermochelys_coriacea	0.775784689069864	27906
+Desmodus rotundus (common vampire bat)	desmodus_rotundus	0.82096260201611	58716822.1454614
+Diceros bicornis minor (black rhinoceros)	diceros_bicornis	0.701151508464259	4880
+Dromaius novaehollandiae (emu)	dromaius_novaehollandiae	0.686523466667592	2128327
+Dromiciops gliroides (monito del monte)	dromiciops_gliroides	0.786725261580817	1903984.5372447
+Dryobates pubescens (Downy woodpecker)	dryobates_pubescens	0.779296352965878	28459924
+Electrona antarctica (ray-finned fishes)	electrona_antarctica	0.711062297732163	8.83e+12
+Elephas maximus indicus (Asiatic elephant)	elephas_maximus	0.763181962064232	46557.56
+Elgaria multicarinata webbii (lizards & snakes)	elgaria_multicarinata	0.788319839377071	1e+05
+Emys orbicularis (European pond turtle)	emys_orbicularis	0.776294243347742	41600
+Equus caballus (horse)	equus_caballus	0.709467349991171	56211908
+Erethizon dorsatum (North American porcupine)	erethizon_dorsatum	0.803746683067529	6193363.9091591
+Eretmochelys imbricata (hawksbill sea turtle)	eretmochelys_imbricata	0.781073998048946	20000
+Erinaceus europaeus (western European hedgehog)	erinaceus_europaeus	0.746723825041065	4508302.62199628
+Erithacus rubecula (European robin)	erithacus_rubecula	0.783590836680107	21261776
+Eschrichtius robustus (grey whale)	eschrichtius_robustus	0.687855724453878	19260
+Eubalaena glacialis (North Atlantic right whale)	eubalaena_glacialis	0.694049875086141	409
+Eudromia elegans (elegant crested-tinamou)	eudromia_elegans	0.765660635137239	1365122
+Falco biarmicus (lanner falcon)	falco_biarmicus	0.766434664845712	2086180
+Falco cherrug (Saker falcon)	falco_cherrug	0.740261842278015	21000
+Falco naumanni (lesser kestrel)	falco_naumanni	0.815387203277122	13382449
+Falco peregrinus (peregrine falcon)	falco_peregrinus	0.735631409891717	8922996
+Falco punctatus (birds)	falco_punctatus	0.744786307603214	618
+Falco rusticolus (gyrfalcon)	falco_rusticolus	0.821449124994779	33950
+Fringilla coelebs (chaffinch)	fringilla_coelebs	0.764676807233631	48580457
+Fundulus diaphanus (banded killifish)	fundulus_diaphanus	0.713594292855441	1e+06
+Gadus morhua (Atlantic cod)	gadus_morhua	0.69398193472786	53498200
+Gallinula chloropus (common moorhen)	gallinula_chloropus	0.782489875945243	39632507
+Gallus gallus (chicken)	gallus_gallus	0.791566019593823	6435471
+Gasterosteus aculeatus (three-spined stickleback)	gasterosteus_aculeatus	0.71175292932779	1e+06
+Gavia stellata (red-throated loon)	gavia_stellata	0.766280303097446	23610546
+Gavialis gangeticus (Gharial)	gavialis_gangeticus	0.703962972685413	650
+Geothlypis trichas (common yellowthroat)	geothlypis_trichas	0.788036683964263	73754462
+Globicephala melas (long-finned pilot whale)	globicephala_melas	0.759777443683166	1e+06
+Gopherus flavomarginatus (Mexican gopher tortoise)	gopherus_flavomarginatus	0.775434380444585	2500
+Gorilla gorilla gorilla (western lowland gorilla)	gorilla_gorilla	0.66162336407709	320000
+Grampus griseus (Risso's dolphin)	grampus_griseus	0.76829243883978	350000
+Grus americana (Whooping crane)	grus_americana	0.797950295023628	446204
+Grus grus (Eurasian crane)	grus_grus	0.759146713313513	32822521
+Guaruba guarouba (birds)	guaruba_guarouba	0.737158289546976	426427
+Gymnoscopelus braueri (bony fishes)	gymnoscopelus_braueri	0.700737567179705	2.07e+12
+Gypaetus barbatus (lammergeier)	gypaetus_barbatus	0.702225573272145	1986636
+Haemorhous mexicanus (house finch)	haemorhous_mexicanus	0.758595887738581	82119779
+Haliaeetus albicilla (white-tailed eagle)	haliaeetus_albicilla	0.725620165765957	6261559
+Halichoerus grypus (gray seal)	halichoerus_grypus	0.762878512983081	650000
+Harpia harpyja (harpy eagle)	harpia_harpyja	0.710667361896339	313789
+Heliangelus exortis (birds)	heliangelus_exortis	0.808894531396197	16937
+Hemiprocne comata (birds)	hemiprocne_comata	0.812221929955276	1293314
+Heterohyrax brucei (yellow-spotted hyrax)	heterohyrax_brucei	0.801675889132042	3416762.61094524
+Hippoglossus hippoglossus (Atlantic halibut)	hippoglossus_hippoglossus	0.706126993653547	103438
+Hippopotamus amphibius kiboko (hippopotamus)	hippopotamus_amphibius	0.825496615485702	122270
+Hipposideros larvatus (bats)	hipposideros_larvatus	0.764078278775538	128129803.901667
+Hirundo rustica (Barn swallow)	hirundo_rustica	0.794942703466274	1076122004
+Hyperoodon ampullatus (northern bottlenose whale)	hyperoodon_ampullatus	0.705012436734184	20000
+Jaculus jaculus (lesser Egyptian jerboa)	jaculus_jaculus	0.798031563042045	408369599.929708
+Lagenorhynchus albirostris (white-beaked dolphin)	lagenorhynchus_albirostris	0.738516208913906	3e+05
+Lagopus muta (rock ptarmigan)	lagopus_muta	0.803554048192214	6439782
+Lampetra fluviatilis (European river lamprey)	lampetra_fluviatilis	0.72230279743808	10000
+Larus argentatus (herring gull)	larus_argentatus	0.752619141076028	89542122
+Lathamus discolor (Swift parrot)	lathamus_discolor	0.755422980827937	431791
+Latimeria chalumnae (coelacanth)	latimeria_chalumnae	0.761680480738995	500
+Lemur catta (Ring-tailed lemur)	lemur_catta	0.752718961146915	2200
+Lepidochelys kempii (Atlantic ridley)	lepidochelys_kempii	0.744902424091133	22341
+Lepidochelys olivacea (Pacific ridley)	lepidochelys_olivacea	0.739767198551271	841309
+Lepisosteus oculatus (spotted gar)	lepisosteus_oculatus	0.712816188426927	8198
+Leptosomus discolor (cuckoo roller)	leptosomus_discolor	0.753955885447001	552646
+Leuciscus leuciscus (common dace)	leuciscus_leuciscus	0.658706559996392	10000
+Leucopleurus acutus (Atlantic white-sided dolphin)	leucopleurus_acutus	0.74095870594206	225000
+Lonchura striata (white-rumped munia)	lonchura_striata	0.734797414910124	11204615
+Loxodonta africana (African savanna elephant)	loxodonta_africana	0.754898563162538	441683.5
+Lutra lutra (Eurasian river otter)	lutra_lutra	0.788821562428904	209510
+Lycaon pictus (African hunting dog)	lycaon_pictus	0.741757454101433	6600
+Lycodopsis pacificus (blackbelly eelpout)	lycodopsis_pacificus	0.724543220904382	22800000
+Lynx canadensis (Canada lynx)	lynx_canadensis	0.808941031363374	271349.007281692
+Macaca nemestrina (pig-tailed macaque)	macaca_nemestrina	0.728292353053408	402038.704053707
+Macrochelys suwanniensis (Suwannee snapping turtle)	macrochelys_suwanniensis	0.741698128152044	8500
+Manis pentadactyla (Chinese pangolin)	manis_pentadactyla	0.726007340256285	24624.9360254474
+Mantella aurantiaca (frogs & toads)	mantella_aurantiaca	0.755739273249682	7866
+Marmota flaviventris (yellow-bellied marmot)	marmota_flaviventris	0.777412056466909	1284548.26813948
+Martes martes (European pine marten)	martes_martes	0.769999474239416	505507.471864102
+Megaderma spasma (lesser false vampire bat)	megaderma_spasma	0.743339816512767	87954946.2024489
+Meles meles (Eurasian badger)	meles_meles	0.752459647675522	537872.737570092
+Melopsittacus undulatus (budgerigar)	melopsittacus_undulatus	0.79032818799355	59367095
+Melospiza georgiana (birds)	melospiza_georgiana	0.749058333283924	27350684
+Melospiza melodia melodia (song sparrow)	melospiza_melodia	0.74066920515514	214266112
+Mergus octosetaceus (Brazilian merganser)	mergus_octosetaceus	0.715479046183862	14018
+Merops nubicus (carmine bee-eater)	merops_nubicus	0.806634395202446	14274802
+Mesoplodon bidens (Sowerby's beaked whale)	mesoplodon_bidens	0.71409442043902	1266
+Micromys minutus (European harvest mouse)	micromys_minutus	0.71166355355988	192784014.522111
+Microtus pennsylvanicus (meadow vole)	microtus_pennsylvanicus	0.805760037334553	266011483.486862
+Miniopterus schreibersii (Schreibers' long-fingered bat)	miniopterus_schreibersii	0.72661398308214	37725548.8039049
+Monodelphis domestica (gray short-tailed opossum)	monodelphis_domestica	0.81389754123617	28730208.2857429
+Morus bassanus (northern gannet)	morus_bassanus	0.739675064627857	34544376
+Muntiacus reevesi (Reeves' muntjac)	muntiacus_reevesi	0.787997639868625	1344781.45306408
+Mus musculus (house mouse)	mus_musculus	0.61522292964684	893112831.029825
+Muscardinus avellanarius (hazel dormouse)	muscardinus_avellanarius	0.759248601116142	24070647.3405357
+Mustela erminea (ermine)	mustela_erminea	0.796392617546094	54618951.6022456
+Mustela lutreola (European mink)	mustela_lutreola	0.712870314206014	5000
+Mustela nivalis (least weasel)	mustela_nivalis	0.764370892827545	103042983.889264
+Myotis daubentonii (Daubenton's bat)	myotis_daubentonii	0.735299995361716	98301218.4695858
+Myotis emarginatus (Geoffroy's bat)	myotis_emarginatus	0.729059466521715	31518491.9169282
+Myotis mystacinus (whiskered bat)	myotis_mystacinus	0.797503929441784	65115242.9333557
+Myotis nattereri (Natterer's bat)	myotis_nattereri	0.785448586286864	172447032.869253
+Natator depressus (flatback sea turtle)	natator_depressus	0.764121805505705	23000
+Neofelis nebulosa (Clouded leopard)	neofelis_nebulosa	0.771962165996062	4640
+Nesoenas mayeri (pink pigeon)	nesoenas_mayeri	0.77426017918217	141068
+Netta rufina (red-crested pochard)	netta_rufina	0.791090741996088	13807326
+Notamacropus eugenii (tammar wallaby)	notamacropus_eugenii	0.791733286143656	30000
+Numenius arquata (Eurasian curlew)	numenius_arquata	0.779343390592416	26640376
+Nyctalus leisleri (lesser noctule)	nyctalus_leisleri	0.738791510913423	81360134.8168323
+Nyctibius grandis (birds)	nyctibius_grandis	0.811915807143545	754622
+Nycticebus coucang (slow loris)	nycticebus_coucang	0.813293300320133	4725068.8733209
+Ochotona princeps (American pika)	ochotona_princeps	0.736226095090998	2548729
+Opisthocomus hoazin (hoatzin)	opisthocomus_hoazin	0.705336650516488	3615485
+Orcinus orca (killer whale)	orcinus_orca	0.719854231788679	50000
+Ornithorhynchus anatinus (platypus)	ornithorhynchus_anatinus	0.773726780099625	103308.705
+Oryctolagus cuniculus (rabbit)	oryctolagus_cuniculus	0.802672747178899	248012.24249886
+Osmerus mordax (rainbow smelt)	osmerus_mordax	0.691670230212266	1e+06
+Pagrus pagrus (common seabream)	pagrus_pagrus	0.734407734856688	262338
+Pan paniscus (pygmy chimpanzee)	pan_paniscus	0.652719417966862	15000
+Pan troglodytes (chimpanzee)	pan_troglodytes	0.659808524864607	402679
+Passer domesticus (house sparrow)	passer_domesticus	0.730013949144002	1618744682
+Passerculus sandwichensis (Savannah sparrow)	passerculus_sandwichensis	0.755267066388417	599661514
+Patagioenas fasciata (band-tailed pigeon)	patagioenas_fasciata	0.772855006777022	6237151
+Pelecanus crispus (Dalmatian pelican)	pelecanus_crispus	0.739680238624176	4658889
+Peromyscus maniculatus sonoriensis (North American deer mouse)	peromyscus_maniculatus	0.809676421773973	400586824
+Phaethon aethereus (birds)	phaethon_aethereus	0.7120712126604	30177130
+Phaethornis superciliosus (long-tailed hermit)	phaethornis_superciliosus	0.797732790616504	1585588
+Phalacrocorax aristotelis (European shag)	phalacrocorax_aristotelis	0.757035973190638	7664287
+Phocoena sinus (vaquita)	phocoena_sinus	0.776642201944471	18
+Phoenicopterus ruber ruber (American Flamingo)	phoenicopterus_ruber	0.82594469257138	32497706
+Phyllostomus discolor (pale spear-nosed bat)	phyllostomus_discolor	0.842654132092939	315207899
+Pipistrellus nathusii (Nathusius's pipistrelle)	pipistrellus_nathusii	0.768352502819939	71477274
+Pipistrellus pipistrellus (common pipistrelle)	pipistrellus_pipistrellus	0.798572646756255	188194288.129717
+Pipistrellus pygmaeus (soprano pipistrelle)	pipistrellus_pygmaeus	0.76530179499293	16615951.7474395
+Platalea leucorodia (Eurasian spoonbill)	platalea_leucorodia	0.728346975477493	12989010
+Plecotus auritus (brown big-eared bat)	plecotus_auritus	0.79951743040542	113673213.655569
+Pleuronectes platessa (European plaice)	pleuronectes_platessa	0.713950642029531	163479000
+Pluvialis apricaria (birds)	pluvialis_apricaria	0.822022221292387	18894447
+Podarcis filfolensis (Filfola wall lizard)	podarcis_filfolensis	0.785027242050159	250000
+Podarcis raffonei (Aeolian wall lizard)	podarcis_raffonei	0.661303624928638	2000
+Podargus strigoides (tawny frogmouth)	podargus_strigoides	0.7684093042839	721978
+Poecile atricapillus (Black-capped chickadee)	poecile_atricapillus	0.759009647518672	112012778
+Pogoniulus pusillus (Red-fronted tinkerbird)	pogoniulus_pusillus	0.78160194807364	1009991
+Pongo abelii (Sumatran orangutan)	pongo_abelii	0.710010409601881	13846
+Pongo pygmaeus (Bornean orangutan)	pongo_pygmaeus	0.703614307051839	104700
+Porphyrio hochstetteri (South Island takahe)	porphyrio_hochstetteri	0.700558570471675	270
+Protomyctophum bolini (ray-finned fishes)	protomyctophum_bolini	0.701757212632222	1.03e+12
+Pseudophryne corroboree (corroboree frog)	pseudophryne_corroboree	0.745659275403	100
+Pseudorca crassidens (false killer whale)	pseudorca_crassidens	0.743124586078774	59157
+Psittacula echo (Mauritius parakeet)	psittacula_echo	0.727491310567022	450
+Pterocles gutturalis (yellow-throated sandgrouse)	pterocles_gutturalis	0.829490052375422	279013
+Rattus norvegicus (Norway rat)	rattus_norvegicus	0.705248733486612	121255362.198324
+Rhea pennata (lesser rhea)	rhea_pennata	0.767117766350516	909831
+Rhineura floridana (Florida worm lizard)	rhineura_floridana	0.708570455313037	505000
+Rhinolophus affinis (intermediate horseshoe bat)	rhinolophus_affinis	0.783318991521819	109693496.869425
+Rhinolophus ferrumequinum (greater horseshoe bat)	rhinolophus_ferrumequinum	0.812812076767609	129686506.209862
+Rhinolophus hipposideros (lesser horseshoe bat)	rhinolophus_hipposideros	0.792456918365305	85318646.9301113
+Rhinolophus trifoliatus (Trefoil horseshoe bat)	rhinolophus_trifoliatus	0.814294730901476	33801935.5886557
+Rhinopoma microphyllum (Greater mouse-tailed bat)	rhinopoma_microphyllum	0.767077141138683	163534585.119989
+Rhynchocyon petersi (black and rufous elephant shrew)	rhynchocyon_petersi	0.793912665183363	259684.220835884
+Rhynchonycteris naso (proboscis bat)	rhynchonycteris_naso	0.802010974876981	207762344.26087
+Rhynochetos jubatus (kagu)	rhynochetos_jubatus	0.748169861184613	45613
+Rissa tridactyla (black-legged kittiwake)	rissa_tridactyla	0.768442092830496	815654031
+Saccopteryx bilineata (greater sac-winged bat)	saccopteryx_bilineata	0.81633059010092	274072189.29613
+Saccopteryx leptura (lesser sac-winged bat)	saccopteryx_leptura	0.828764154072849	207951983.050377
+Saimiri boliviensis (Bolivian squirrel monkey)	saimiri_boliviensis	0.729814264438452	10000
+Sarcoramphus papa (king vulture)	sarcoramphus_papa	0.595240007904482	1275167
+Sardina pilchardus (European sardine)	sardina_pilchardus	0.679923688098557	29547600000
+Sciurus carolinensis (gray squirrel)	sciurus_carolinensis	0.806589787722621	2700000
+Sciurus vulgaris (Eurasian red squirrel)	sciurus_vulgaris	0.79850857594553	287000
+Scomber japonicus (chub mackerel)	scomber_japonicus	0.716158822114288	2179340000
+Scomber scombrus (Atlantic mackerel)	scomber_scombrus	0.726598417941334	1675960000
+Scophthalmus maximus (turbot)	scophthalmus_maximus	0.663020469161536	545218
+Sebastes fasciatus (Acadian redfish)	sebastes_fasciatus	0.732368701069856	99657500
+Solea solea (common sole)	solea_solea	0.688718524006744	39281700
+Sorex araneus (European shrew)	sorex_araneus	0.817279010442199	21100000
+Spea bombifrons (plains spadefoot toad)	spea_bombifrons	0.736126636239652	550000
+Spermophilus citellus (European ground squirrel)	spermophilus_citellus	0.718554211359267	12454113.5272818
+Spheniscus humboldti (Humboldt's penguin)	spheniscus_humboldti	0.689360211218261	674833
+Sprattus sprattus (European sprat)	sprattus_sprattus	0.660344351269534	1.38667e+11
+Stenella coeruleoalba (striped dolphin)	stenella_coeruleoalba	0.7856608033634	2e+06
+Sterna hirundo (Common tern)	sterna_hirundo	0.814019069748596	27073614
+Sternotherus odoratus (turtles)	sternotherus_odoratus	0.728838337633229	10000
+Streptopelia decaocto (Eurasian collared-dove)	streptopelia_decaocto	0.736405476988066	203977979
+Streptopelia turtur (birds)	streptopelia_turtur	0.813407938793021	15583780
+Strigops habroptila (Kakapo)	strigops_habroptila	0.793988272203025	164
+Strix aluco (Tawny owl)	strix_aluco	0.724761377401425	552766
+Struthio camelus (African ostrich)	struthio_camelus	0.710356680894835	1473534
+Suncus etruscus (white-toothed pygmy shrew)	suncus_etruscus	0.802801269299093	32871375.9912341
+Sylvia atricapilla (blackcap)	sylvia_atricapilla	0.787146370367016	25867223
+Sylvia borin (garden warbler)	sylvia_borin	0.786962142090002	13552732
+Symphalangus syndactylus (siamang)	symphalangus_syndactylus	0.678070029406949	60000
+Tachyglossus aculeatus (Australian echidna)	tachyglossus_aculeatus	0.804937684243098	2299996.17852466
+Tadarida brasiliensis (Brazilian free-tailed bat)	tadarida_brasiliensis	0.816491428743908	9e+06
+Taeniopygia guttata (zebra finch)	taeniopygia_guttata	0.770454771241865	47805757
+Takifugu rubripes (torafugu)	takifugu_rubripes	0.758803795835608	533889
+Talpa europaea (European mole)	talpa_europaea	0.749778585972585	23564393.703623
+Tamandua tetradactyla (southern tamandua)	tamandua_tetradactyla	0.840069407746763	3603643.20968065
+Tapirus indicus (Asiatic tapir)	tapirus_indicus	0.774636286264619	3750
+Tetrao urogallus (western capercaillie)	tetrao_urogallus	0.776374086421084	637262
+Thamnophis elegans (Western terrestrial garter snake)	thamnophis_elegans	0.795079285238861	1e+05
+Theristicus caerulescens (plumbeous ibis)	theristicus_caerulescens	0.818530466813327	816777
+Thunnus albacares (yellowfin tuna)	thunnus_albacares	0.765515654048961	14225000
+Thunnus maccoyii (southern bluefin tuna)	thunnus_maccoyii	0.76502707515651	4115380
+Trachurus trachurus (Atlantic horse mackerel)	trachurus_trachurus	0.726422066902075	611500000
+Trichosurus vulpecula (common brushtail)	trichosurus_vulpecula	0.833326320062227	3021486.3863954
+Trogon surrucura (Suruca trogon)	trogon_surrucura	0.820227560051786	1060386
+Tursiops truncatus (common bottlenose dolphin)	tursiops_truncatus	0.781676406244042	750000
+Vanellus vanellus (northern lapwing)	vanellus_vanellus	0.773651285680151	43487298
+Vespertilio murinus (particolored bat)	vespertilio_murinus	0.793581733669332	590261331.454702
+Vulpes vulpes (red fox)	vulpes_vulpes	0.769847138914803	3989515.76191956
+Zalophus californianus (California sea lion)	zalophus_californianus	0.795113916433809	387646
+Zonotrichia albicollis (white-throated sparrow)	zonotrichia_albicollis	0.735970814915573	217096172
+Zosterops lateralis (silver-eye)	zosterops_lateralis	0.774031422274079	19215046

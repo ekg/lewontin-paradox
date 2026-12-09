@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""fig16: distribution of pi among species with actual Nc > 1e7.
+
+Reads the corrected primary dataset (analysis_dataset_primary_swdef.tsv:
+pi_snv replaced by the SweepGA-default survey protocol pi, clean-core for
+flagged species) and renders the high-census pi distribution against the
+theoretical saturation band 2*mu/(u*delta) (band [0.0069, 0.0181], central
+0.011). Reproducible replacement for the in-session original.
+"""
+import csv
+import math
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv")
+OUT = Path("/moosefs/erikg/lewontin-paradox/results/vgp500/v1/figs/fig16_nc_floor_pileup.png")
+
+BAND_LO, BAND_HI, CENTRAL = 0.0069, 0.0181, 0.011
+NC_MIN = 1e7
+
+pis = []
+with open(DS) as fh:
+    for r in csv.DictReader(fh, delimiter="\t"):
+        try:
+            nc = float(r["nc_value"])
+            pi = float(r["pi_snv"])
+        except (ValueError, TypeError):
+            continue
+        if nc > NC_MIN and pi > 0:
+            pis.append(pi)
+
+fig, ax = plt.subplots(figsize=(8.5, 5.2))
+bins = [10 ** (lo / 40) for lo in range(-60, 0)]  # 1e-1.5 .. 1e0 in log steps
+ax.hist([math.log10(p) for p in pis], bins=[lo / 40 for lo in range(-60, 0)],
+        color="#4477aa", alpha=0.75, edgecolor="white")
+ax.axvspan(math.log10(BAND_LO), math.log10(BAND_HI), color="#76b7b2", alpha=0.18,
+           label=f"theoretical saturation band [{BAND_LO:.4f}\u2013{BAND_HI:.4f}]")
+ax.axvline(math.log10(CENTRAL), color="#76b7b2", ls="--", lw=1.4,
+           label=f"central ceiling {CENTRAL:.4f}")
+above = sum(p > BAND_HI for p in pis)
+ax.set_xlabel(r"$\log_{10}$ within-species $\pi$ (SNV)")
+ax.set_ylabel("species count")
+ax.set_title(f"pi among species with actual Nc > 1e7 (n={len(pis)}; {above} above the band)")
+ax.legend(fontsize=9, loc="upper left")
+fig.tight_layout()
+fig.savefig(OUT, dpi=150)
+print(f"wrote {OUT} (n={len(pis)}, {above} above band)")

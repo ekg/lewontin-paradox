@@ -55,7 +55,7 @@ def load(path):
                          "iucn": r["iucn_category"], "nc": r["buffalo_log10Nc"]})
     return rows
 
-primary = load(DATA / "analysis_dataset_primary.tsv")
+primary = load(DATA / "analysis_dataset_primary_swdef.tsv")
 sens = load(DATA / "analysis_dataset_sensitivity.tsv")
 usable = [r for r in primary if r["mass"] and r["pi"] > 0]
 
@@ -89,9 +89,9 @@ ax.axvline(bx, color="grey", ls=":", lw=1)
 # floor band: 2mu/(u*delta) central + range
 floors = [2 * mu / (u * d) for mu in (5e-9, 1e-8, 2e-8) for u in (3e-6, 1e-5, 3e-5) for d in (0.05, 0.18, 0.5)]
 ax.axhspan(math.log10(min(floors)), math.log10(max(floors)), color="#76b7b2", alpha=0.15,
-           label="floor 2μ/(uδ) band")
+           label="ceiling 2μ/(uδ) band")
 ax.axhline(math.log10(2 * 1e-8 / (1e-5 * 0.18)), color="#76b7b2", ls="--", lw=1,
-           label="floor central 0.011")
+           label="ceiling central 0.011")
 ax.set_xlabel("log10 adult body mass (g)  [inverse census-size proxy]")
 ax.set_ylabel("log10 within-individual π (SNV)")
 ax.set_title(f"π vs body mass — VGP-500 primary set (n={len(usable)})")
@@ -270,8 +270,8 @@ save(fig, "fig10_order_bubbles.png")
 fig, ax = plt.subplots(figsize=(8, 5))
 small = [r["pi"] for r in usable if math.log10(r["mass"]) < 2.0]
 ax.hist([math.log10(p) for p in small], bins=36, color="#76b7b2", alpha=0.7)
-for v, lab, ls in [(min(floors), "floor band low", ":"), (max(floors), "floor band high", ":"),
-                   (2 * 1e-8 / (1e-5 * 0.18), "floor central 0.011", "--")]:
+for v, lab, ls in [(min(floors), "ceiling band low", ":"), (max(floors), "ceiling band high", ":"),
+                   (2 * 1e-8 / (1e-5 * 0.18), "ceiling central 0.011", "--")]:
     ax.axvline(math.log10(v), ls=ls, color="black", lw=1)
     ax.text(math.log10(v), ax.get_ylim()[1] * 0.95, f" {lab}", fontsize=7, rotation=90, va="top")
 ax.set_xlabel("log10 π (species under 100 g — the high-Nc side)")

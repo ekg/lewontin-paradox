@@ -19,8 +19,8 @@ The level that matters is `level = μSW/s`. Above it, AT is always being
 removed: if `f ≥ level` then `df/dt ≤ 0` (`above_level_decreasing`), so the
 equilibrium AT frequency lies at or below `level`. Consequently W/S
 heterozygosity `2f(1−f)` is at most `2·μSW/s = 2·μ(GC→AT)/(u·δ)` — the floor,
-written in terms of the GC → AT rate alone (`heterozygosity_le_floor`). This
-is the formal counterpart of the manuscript's `π_floor = 2·μ_(S→W)/(u·δ)`,
+written in terms of the GC → AT rate alone (`heterozygosity_le_ceiling`). This
+is the formal counterpart of the manuscript's `π_ceiling = 2·μ_(S→W)/(u·δ)`,
 with the symmetric form `2·μ/(u·δ)` recovered when `μWS = μSW = μ`
 (`dAT_asym_eq_dAT`).
 -/
@@ -102,9 +102,9 @@ theorem above_level_decreasing {f μSW μWS u δ : ℝ}
 /-- **The floor as a heterozygosity bound.** If the AT frequency is at or
 below `level` (as the equilibrium must be, by `above_level_decreasing`), then
 W/S heterozygosity `2f(1−f)` is at most `2·μSW/(u·δ)`. This is
-`π_floor = 2·μ(GC→AT)/(u·δ)` as a bound rather than a leading-order
+`π_ceiling = 2·μ(GC→AT)/(u·δ)` as a bound rather than a leading-order
 approximation. -/
-theorem heterozygosity_le_floor {f μSW u δ : ℝ}
+theorem heterozygosity_le_ceiling {f μSW u δ : ℝ}
     (hf0 : 0 ≤ f) (hf : f ≤ level μSW u δ)
     (hu : 0 < u) (hδ : 0 < δ) :
     2 * f * (1 - f) ≤ 2 * μSW / (u * δ) := by

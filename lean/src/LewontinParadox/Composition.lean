@@ -20,7 +20,7 @@ identification is what the floor depends on: the equilibrium is set by the rate
 *creating* the disfavoured AT allele, and the AT → GC rate lowers it but does
 not enter the level. `AsymmetricMutation.lean` makes this explicit and proves
 the symmetric model is a special case (`dAT_asym_eq_dAT`) together with the
-bound `H ≤ 2·μ(GC→AT)/(u·δ)` (`heterozygosity_le_floor`).
+bound `H ≤ 2·μ(GC→AT)/(u·δ)` (`heterozygosity_le_ceiling`).
 
 This is the real, observed phenomenon — gBGC-driven GC content / isochores
 (Duret & Galtier 2009). It is an equilibrium of **composition** (which

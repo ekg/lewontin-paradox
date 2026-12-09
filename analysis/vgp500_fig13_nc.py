@@ -3,7 +3,7 @@
 
 Reads results/vgp500/v1/analysis_dataset_primary.tsv (nc_value column from
 nc_master.tsv, global entries only) and renders the real-Nc axis with the
-gBGC floor band. Reproducible replacement for the in-session original.
+saturation band. Reproducible replacement for the in-session original.
 """
 import csv
 import math
@@ -14,7 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary.tsv")
+DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv")
 OUT = REPO / "results/vgp500/v1/figs/fig13_pi_vs_real_nc.png"
 
 FLOOR_MIN, FLOOR_MAX, FLOOR_CENTRAL = 2 * 5e-9 / (3e-5 * 0.5), 2 * 2e-8 / (3e-6 * 0.05), 2 * 1e-8 / (1e-5 * 0.18)
@@ -41,9 +41,9 @@ with open(DS) as fh:
 
 fig, ax = plt.subplots(figsize=(8.5, 6.5))
 ax.axhspan(math.log10(FLOOR_MIN), math.log10(FLOOR_MAX), color="#76b7b2", alpha=0.14,
-           label=f"gBGC floor band [{FLOOR_MIN:.4f}–{FLOOR_MAX:.3f}]")
+           label=f"saturation band [{FLOOR_MIN:.4f}–{FLOOR_MAX:.3f}]")
 ax.axhline(math.log10(FLOOR_CENTRAL), color="#76b7b2", ls="--", lw=1.2,
-           label=f"central floor {FLOOR_CENTRAL:.4f}")
+           label=f"central ceiling {FLOOR_CENTRAL:.4f}")
 
 seen = set()
 for x, y, cls, sp, _, _ in rows:
