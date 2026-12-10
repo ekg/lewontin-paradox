@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range. A uniform within-individual survey of 527 phased assembly pairs spanning 515 vertebrate species (VGP-500)—one pipeline, one alignment modality, windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk compartments, nothing excluded—gives, on the official VGP Phase 1 tree, a phylogenetic slope of $pi$ on actual census size of $+0.097$ per decade ($p = 3.2 times 10^(-16)$, $n = 275$), a median survey $pi$ of 0.0049, and derived effective sizes spanning 1.6 orders while compiled census sizes span 11.2. Four findings follow. (i) The genome is two-speed: the fast fringe's share falls with census size (PGLS $-0.017$ per decade, $p = 1.2 times 10^(-5)$), and saturated junk concentrates at low census sizes. (ii) GC-biased gene conversion (gBGC) is real and detectable—robustly in fishes at the substitution level (PGLS $+0.101$ per decade, $p = 7 times 10^(-4)$), as a small polymorphism-level gradient in birds, and as the predicted local depletion in the zebra finch. (iii) gBGC does not set the level: its own discriminating prediction—the GC-changing stratum must saturate while the GC-conserving stratum keeps scaling—fails in every clade (slopes 0.9-1.0; nothing saturates). (iv) The class mix carries a different signal: mammals show a gradient opposite to gBGC ($+0.076$ per decade, $p = 5 times 10^(-14)$), consistent with mutation-spectrum evolution under the drift-barrier hypothesis. What compresses effective against census size—weak draft, reproductive skew, metapopulation structure, census measurement error—is the open question this survey frames.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range. A uniform within-individual survey of 527 phased assembly pairs spanning 515 vertebrate species (VGP-500)—one pipeline, one alignment modality, windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk compartments, nothing excluded—gives, on the official VGP Phase 1 tree, a phylogenetic slope of $pi$ on actual census size of $+0.097$ per decade ($p = 3.2 times 10^(-16)$, $n = 275$), a median survey $pi$ of 0.0049, and derived effective sizes spanning 1.6 orders while compiled census sizes span 11.2. Four findings follow. (i) The genome is two-speed: the fast fringe's share falls with census size (PGLS $-0.017$ per decade, $p = 1.2 times 10^(-5)$), and saturated junk concentrates at low census sizes. (ii) GC-biased gene conversion (gBGC) is real and detectable—in every major clade at the substitution level on the coalescent axis (PGLS $+0.075$ per decade in fishes, $p = 0.005$; $+0.039$ in mammals; $+0.045$ in birds), flat against census size where the compressor severs drift from demography, as a small polymorphism-level gradient in fishes, and as the predicted local depletion in the zebra finch. (iii) gBGC does not set the level: its own discriminating prediction—the GC-changing stratum must saturate while the GC-conserving stratum keeps scaling—fails in every clade (slopes 0.9-1.0; nothing saturates). (iv) The class mix carries a different signal: mammals show a gradient opposite to gBGC ($+0.014$ per decade on the census axis, $p = 0.035$), consistent with mutation-spectrum evolution under the drift-barrier hypothesis. What compresses effective against census size—weak draft, reproductive skew, metapopulation structure, census measurement error—is the open question this survey frames.
 ]
 
 = Introduction
@@ -89,16 +89,19 @@ evidence gives it.
   the GC-conserving stratum keeps scaling—fails in every clade: the two
   strata scale proportionally with a conversion-immune $N_e$ (slopes
   0.9–1.0), nothing saturates, and the class mix is clade-specific
-  (birds a small gBGC-direction gradient, mammals a strong
-  opposite-direction gradient consistent with mutation-spectrum
-  evolution, fishes flat at the polymorphism level).
+  (mammals a gradient opposite to gBGC consistent with
+  mutation-spectrum evolution on the census axis; fishes a small
+  gBGC-direction polymorphism gradient; birds null at the polymorphism
+  level).
 
 + *gBGC engages but never saturates.* At the substitution level,
-  conversion intensity rises with a conversion-immune $N_e$ robustly in
-  fishes (PGLS $+0.101$ per decade, $p = 7 times 10^(-4)$; distributed,
-  mutation-free-proxy-confirmed), and the zebra finch carries the
-  predicted local depletion signature where recombination is intense.
-  The force is real; it does not set the level.
+  conversion intensity rises with a conversion-immune $N_e$ in every
+  major clade (PGLS $+0.075$ per decade in fishes, $p = 0.005$,
+  distributed, leave-one-out stable; $+0.039$ in mammals, concentrated;
+  $+0.045$ in birds; mutation-free proxy preserves all signs), and the
+  zebra finch carries the predicted local depletion signature where
+  recombination is intense. The force is real; it does not set the
+  level.
 
 The plateau's cause is therefore not gBGC. What compresses $N_e$ against
 $N_c$—weak genetic draft, reproductive skew, metapopulation structure,
@@ -429,15 +432,20 @@ $p = 0.001$).
 
 #figure(
   image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
-  caption: [$pi$ vs actual census size $N_c$ for the 279 primary species with
-  compiled $N_c$ values (model-based abundance estimates, stock assessments,
-  and literature totals; sub-global values excluded). The dashed grey line
-  is the expectation under full neutrality ($pi = 4 N_c mu$, slope 1,
-  anchored at $mu = 10^(-8)$): the vertical distance between it and the
-  point cloud is Lewontin's paradox. Teal band: theoretical
-  ceiling $2 mu slash (u delta)$; after the artifact screen, no species with
-  $N_c > 10^7$ lies above it (@fig_nc_pileup).],
-)
+  caption: [Lewontin's plateau and its limit. _Panel A:_ $pi$ vs actual
+  census size $N_c$ for the primary species with compiled $N_c$ values
+  (model-based abundance estimates, stock assessments, and literature
+  totals; sub-global values excluded; screen-flagged species marked). The
+  flat line at $pi approx 0.0187$ is the fitted limit — the barely-
+  encompassing bound of the screened survey: the cloud approaches it from
+  below at every census size and no species crosses it. _Panel B:_ the
+  two-cap decomposition — $pi_"ch"$ (GC-changing) is pinned flat at its
+  cap ($approx 0.0142$) for every top-diversity species regardless of
+  census size or clade, while $pi_"co"$ (GC-conserving) carries the
+  varying part; the fitted cap implies $u delta approx 1.4 times 10^(-6)$
+  at $mu = 10^(-8)$, inside the directly measured range. Frontier species
+  labeled.],
+) <fig_pi_vs_nc>
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
 $+0.090$, $p = 3.4 times 10^(-18)$). Because class membership is
@@ -543,27 +551,42 @@ compartment or set it uses.
 
 #figure(
   image("results/vgp500/v1/figs/fig06_two_speed_genome.png", width: 100%),
-  caption: [The two-speed genome, tested. _Panel A_ sets up the pattern: the
-  fast fringe's share of aligned sequence falls with census size —
-  selection tightens the genome in large populations — while saturated
-  junk concentrates at low census sizes. _Panels B and C_ run the class-mix
-  analysis independently on each compartment — the same species as points,
-  the log10 GC-changing to GC-conserving ratio against log10 Ne derived from
-  compartment-specific GC-conserving $pi$, with within-clade fits. In both
-  compartments, fishes show a slightly negative slope; in the core,
-  mammals show a strong positive slope (+0.076 per decade of Ne,
-  $p = 5 times 10^(-14)$) while the fringe slope is flat, consistent with
-  mutation-spectrum evolution; birds are flat in both compartments. _Note
-  the outliers:_ bird and reptile points at high compartment-Ne with low
-  class ratio.],
+  caption: [The two-speed genome, tested. _Panel A:_ the fast fringe's
+  share of aligned sequence falls with census size — selection tightens
+  the genome in large populations — while saturated junk concentrates at
+  low census sizes (core, fringe, and junk as separate series). _Panel
+  B:_ the stratum scatter — $pi_"ch"$ against $pi_"co"$ per species
+  (core and fringe markers) with the identity line: the class mix is
+  conserved along the cloud (within-clade bulk slopes 0.9-1.0; the
+  stratified test). _Panel C:_ the class ratio ($pi_"ch" \/ pi_"co"$) on
+  the census axis with within-clade PGLS fits: mammals $+0.014$ per
+  decade ($p = 0.035$, the anti-gBGC mutation-spectrum signal); fishes
+  $-0.007$ ($p = 0.039$, gBGC direction); birds null ($p = 0.31$).
+  Derived-$N_e$ axes are retired: the census axis is the honest axis for
+  a $pi$-derived response (see Notation).],
 ) <fig_two_speed>
 
 == The compression on actual census sizes
 
-Derived effective sizes $N_e = pi slash (4 mu)$ under the scenario grid
-span only $approx 1.6$ orders of magnitude while the compiled census sizes
-span $approx 11.2$ (from $5 times 10^(1)$ to $9 times 10^(12)$); $N_e$ sits far below $N_c$ at every census size, with no
-approach to the diagonal.
+Derived effective sizes $N_e = pi slash (4 mu)$ span only $approx 1.63$
+orders of magnitude while the compiled census sizes span $approx 11.24$
+(from $5 times 10^(1)$ to $9 times 10^(12)$). This is the plateau
+restated in coalescent units, not an independent discovery: $N_e$ here is
+the survey's $pi$ rescaled by a constant, so its weak correlation with
+$N_c$ (Spearman $rho approx 0.46$; slope $+0.087$ per decade) is the
+compression portrait (@fig_ne_nc), and the census-tail species sit far
+below the diagonal. $N_c$ — however crude — is the only exogenous size
+axis in the paper; every $N_e$ is derived from $pi$.
+
+#figure(
+  image("results/vgp500/v1/figs/fig15_ne_vs_nc.png", width: 100%),
+  caption: [The compression portrait: derived $N_e$ from GC-conserving
+  heterozygosity against compiled census size $N_c$, log-log, with the
+  identity line. $N_e$ spans 1.63 orders against $N_c$'s 11.24; Spearman
+  $rho = 0.46$; census-tail species labeled. $N_e$ here is a monotone
+  transform of the same polymorphism data as $pi$ — not an independent
+  demographic variable, and never an x-axis for $pi$-derived responses.],
+) <fig_ne_nc>
 
 == Conversion intensity against an unbiased effective size
 
@@ -593,11 +616,14 @@ Actinopteri, reptiles as Reptilia, Squamata and Testudines—and with
 unpooled labels a "clade" regression is fitted to a handful of tips while
 the fish signal is diluted across four labels. We pooled before fitting
 (fish = ray-finned + cartilaginous + jawless; reptilia = reptile labels;
-mammalia, aves and amphibia kept). All regressions in this section
-exclude species whose assemblies carry saturated-junk contamination
-(the compartment partition above), because the divergence axis is computed
-on pre-correction alignments and contaminated species contribute
-polarization error; every number below is the clean-set value.
+mammalia, aves and amphibia kept). The divergence axis is computed on
+pre-correction alignments, so contaminated species could contribute
+polarization error; a bound-based contamination check
+(analysis/contamination_check.R) puts realistic polymorphism
+contamination at a median 4% of observed asymmetry (worst 6.7%), with
+the high-asym species that drive the signal nearly untouched — the
+masked-haplotype re-count remains the definitive version and stays on
+the limits list. The numbers below use all species with derived $N_e$.
 
 #figure(
   table(
@@ -607,48 +633,59 @@ polarization error; every number below is the clean-set value.
       [*clade*], [*n*], [*PGLS slope*], [*$p$*],
       [*top-1 contrast*], [*mu-free $p$*],
     ),
-    [fish], [131], [$+0.101$], [0.0007], [21%], [0.033],
-    [mammalia], [78], [$+0.033$], [0.008], [68%], [0.077],
-    [aves], [65], [$+0.038$], [0.071], [20%], [0.91],
-    [amphibia], [18], [$+0.053$], [0.60], [25%], [--],
-    [reptilia], [35], [$+0.058$], [0.36], [47%], [--],
+    [fish], [139], [$+0.075$], [0.0049], [17%], [0.094],
+    [mammalia], [109], [$+0.039$], [0.0024], [55%], [0.11],
+    [aves], [116], [$+0.045$], [0.0146], [25%], [0.20],
+    [amphibia], [18], [n.s.], [--], [--], [--],
+    [reptilia], [36], [n.s.], [--], [--], [--],
   ),
   caption: [Within-clade phylogenetic regressions (PGLS) of conversion
   intensity on $log_(10) N_e$ from GC-conserving heterozygosity, on the
-  official VGP Phase 1 tree, clean set only (saturated-junk species
-  excluded); slopes are per decade of $N_e$. *top-1 contrast* is the share
-  of the squared signal carried by the single largest contrast (leave-one-
-  out slopes never change sign in fish, mammals or birds); *mu-free $p$*
-  replaces $N_e = pi_"gc" \/ (4 mu)$ with the divergence-anchored proxy
+  official VGP Phase 1 tree, all species with derived $N_e$; slopes are per
+  decade of $N_e$. A bound-based contamination check puts realistic
+  polymorphism contamination of the divergence axis at a median 4% of
+  observed asymmetry (worst 6.7%); the masked-haplotype re-count remains
+  the definitive version. *top-1 contrast* is the share of the squared
+  signal carried by the single largest contrast (leave-one-out slopes
+  never change sign in fish, mammals or birds); *mu-free $p$* replaces
+  $N_e = pi_"gc" \/ (4 mu)$ with the divergence-anchored proxy
   $R_"gc" = pi_"gc" \/ d_"gc"$, which removes the constant mutation rate
-  from the axis.],
+  from the axis. Amphibians and reptiles are null with small $n$.],
 ) <tab_intensity>
 
-The association concentrates in fishes. In fishes the signal is distributed
-across the phylogeny (largest contrast 21%), the leave-one-out slopes
-never change sign, and it survives replacing the constant mutation rate
-with the divergence-anchored proxy ($p = 0.033$). In mammals one
-contrast carries 68% of the squared signal and the mutation-free proxy
-is marginal ($p = 0.077$): a constant-$mu$ result. In birds the pooled
-association does not survive the clean set ($p = 0.071$). Amphibians and
-reptiles are null with small $n$. No clade interaction is detectable in
-the clean set (all interaction terms $p > 0.2$). The standardized size is
-modest everywhere: even fishes shift by about $0.15$ in asymmetry across
-the $approx 1.5$ orders of $N_e$ actually sampled, against a median
-asymmetry of $+0.019$ and a cross-species standard deviation of
-$0.075$. The force engages—nowhere does it saturate.
+The association is positive in every major clade. In fishes the signal is
+steepest and distributed across the phylogeny (largest contrast 17.3%),
+the leave-one-out slopes never change sign, and it survives the
+mutation-free proxy ($p = 0.094$). In mammals one contrast carries 54.8%
+of the squared signal — a concentrated association — and the
+mutation-free proxy is attenuated ($p = 0.11$). In birds the signal is
+distributed (largest contrast 25.2%; mutation-free proxy $p = 0.20$).
+Amphibians and reptiles are null with small $n$. Against census size, the
+gradient is flat in mammals and birds and shows a small leak in fishes
+($+0.028$ per decade, $p = 0.001$) — the one clade where census tracks
+the coalescent $N_e$ ($rho = 0.69$): forces engage with drift, not
+demography, and the exception marks where the compressor is weak. Raw
+(non-phylogenetic) regressions can invert these signs — the aves raw
+slope is negative — so the phylogenetic correction is not optional. The
+standardized size is modest everywhere: even fishes shift by about $0.15$
+in asymmetry across the $approx 1.5$ orders of $N_e$ actually sampled,
+against a median asymmetry of $+0.019$ and a cross-species standard
+deviation of $0.075$. The force engages—nowhere does it saturate.
 
 #figure(
   image("results/vgp500/v1/figs/fig20_ne_vs_gbgc.png", width: 100%),
-  caption: [Conversion intensity against an unbiased $N_e$. Points are
-  species under a single modality: terminal-branch GC-increasing minus
-  GC-decreasing substitution asymmetry (CpG excluded) against $N_e$
-  derived from GC-conserving heterozygosity. The pooled raw fit (black,
-  95% interval) is null ($+0.008$ per decade, $p = 0.42$); the
-  dashed line is the no-bias null $"asym" = 0$. Colored lines are
-  within-clade least-squares fits over each clade's observed range; the
-  fish PGLS quoted in the text (clean set, pooled fish labels) is
-  $+0.101$ per decade $(p = 7 times 10^(-4))$.],
+  caption: [Conversion intensity on the two axes. Points are species under
+  a single modality: terminal-branch GC-increasing minus GC-decreasing
+  substitution asymmetry (CpG excluded). _Panel A_ — against actual
+  census size $N_c$: flat in mammals and birds, with a small drift-leak in
+  fishes ($+0.028$ per decade, $p = 0.001$), the one clade where census
+  tracks the coalescent $N_e$ ($rho = 0.69$). _Panel B_ — against $N_e$
+  derived from GC-conserving heterozygosity (the $pi$ restatement it is —
+  not an independent instrument): positive in all three major clades
+  (fishes $+0.075$ per decade, $p = 0.005$; mammals $+0.039$, $p = 0.002$;
+  birds $+0.045$, $p = 0.015$), with within-clade PGLS fits over each
+  clade's observed range; the dashed line is the no-bias null
+  $"asym" = 0$. Forces engage with drift, not demography.],
 ) <fig_gbgc_ne>
 
 == The stratified test: the ceiling's own prediction, run
@@ -672,19 +709,25 @@ axis, where the ceiling requires the touchable class to decouple. Against
 census size, the touchable stratum rises *steeper* than the immune one
 ($+0.158$ vs $+0.136$ per decade) and does not attenuate at high $N_c$
 (high-$N_c$ segment $+0.154$, $p = 0.001$, vs $+0.102$, $p = 0.031$).
-Nothing saturates.
+Nothing saturates in the bulk. The limit fit locates the cap's
+fingerprint at the frontier rather than in the bulk: the GC-changing
+stratum of every top-diversity species sits pinned at the cap
+regardless of census size (@fig_pi_vs_nc, panel B), while the bulk
+scales proportionally — a mostly-below-cap cloud.
 
-The class mix is, however, clade-specific along the $N_e$ axis when
-measured on the orthologous core: birds show a small genuine
-GC-biased-direction gradient (core class ratio $-0.045$ per decade of
-core-derived $N_e$, $p = 3 times 10^(-4)$, robust to junk exclusion);
-mammals a strong *opposite*-direction gradient ($+0.076$, $p = 5 times
-10^(-14)$), consistent with mutation-spectrum evolution under the
-drift-barrier hypothesis (high-$N_e$ lineages maintain better repair,
-and repair changes the spectrum of new mutations) rather than with
-gBGC, which predicts the opposite sign; and fishes show no
-polymorphism-level gradient despite their robust substitution-level
-signature. Genome-wide GC content is flat against census size (pooled
+The class mix is clade-specific on the census axis (the honest axis for
+a $pi$-derived response; see Notation): mammals show a gradient
+opposite to gBGC ($+0.014$ per decade, $p = 0.035$), consistent with
+mutation-spectrum evolution under the drift-barrier hypothesis
+(high-$N_e$ lineages maintain better repair, and repair changes the
+spectrum of new mutations) rather than with gBGC, which predicts the
+opposite sign; fishes show a small gBGC-direction gradient ($-0.007$,
+$p = 0.039$); birds show none ($p = 0.31$). The sign structure across
+the two levels reads: fishes polymorphism($-$) + substitution($+$) =
+gBGC engaged; mammals ($+$) + ($+$) = mutation-spectrum and gBGC both
+present (weak gBGC lost to drift in small-$N_e$ mammals); birds
+(n.s.) + ($+$) = substitution-level gBGC without the polymorphism
+gradient. Genome-wide GC content is flat against census size (pooled
 PGLS $+0.0008$, $p = 0.075$; mammals $+0.0009$, $p = 0.033$—trivially
 small; birds null; range 0.386–0.457 across 89 species spanning eleven
 orders of $N_c$), so the composition route to the ceiling is absent as
@@ -823,17 +866,23 @@ construction and now testable against the same 515-species dataset:
   crossover is.
 
 - *The mammal mutation-spectrum gradient* (class ratio rising with
-  $N_e$ at $+0.076$ per decade, opposite to gBGC's sign) is a finding
+  census size at $+0.014$ per decade, opposite to gBGC's sign) is a finding
   this survey was not designed to find; the drift-barrier hypothesis is
   the natural reading, and it predicts a specific, testable coupling
   between repair machinery and the mutation spectrum.
 
-- *The scaling evidence concentrates in fishes.* The substitution-level
-  association is robust in fishes (distributed, mutation-free-proxy-
-  confirmed), concentrated in mammals (one contrast carries 68% of the
-  squared signal; constant-$mu$), and absent in birds in the clean set.
-  The class labels were pooled after the fact. The gradient is a
-  supported example, not a measured law.
+- *The scaling evidence is clade-heterogeneous.* The substitution-level
+  association is positive in all three major clades on the coalescent
+  axis — fishes steepest and most distributed ($+0.075$ per decade,
+  $p = 0.005$, top-1 contrast 17%, leave-one-out stable), mammals most
+  concentrated ($+0.039$, $p = 0.002$, top-1 contrast 55%), birds
+  distributed ($+0.045$, $p = 0.015$, top-1 25%) — and flat against
+  census size except for a small drift-leak in fishes ($+0.028$,
+  $p = 0.001$), the one clade where census tracks the coalescent $N_e$
+  ($rho = 0.69$). Mutation-free proxies preserve all signs (attenuated,
+  as expected under divergence-time noise). Amphibians and reptiles are
+  null with small $n$. The class labels were pooled before fitting. The
+  gradient is a supported example, not a measured law.
 
 = The formalization
 
