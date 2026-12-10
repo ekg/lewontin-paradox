@@ -192,10 +192,13 @@ extension is. [M3, open]
 
 ## D. Manuscript hygiene (owner: guide)
 
-D1. Purge dead numbers: the fig13 crossover fit (N*=6e4, implied u-delta
-8.4e-6) and its derived claims; stale fwd/rev QC values (2.9%/3.5% vs true
-~1.2%); anything pre-swdef-backbone. Every negative claim must trace to a
-committed script. [DM, chat]
+D1. Purge dead numbers: DONE in manuscript.typ (commit aa1a3ec): the
+intensity table rebuilt from contrast_share_swdef.tsv (fish +0.075 n=139;
+mammalia +0.039 n=109; aves +0.045 n=116; amphibia/reptilia n.s.), the
+old +0.101 and +0.076/mechanical-axis claims removed, honest-axis
+class-mix sign structure in the stratified section, fish census-leak and
+phylogenetic-correction-not-optional sentence in the association paragraph.
+Remaining: contributions fix (D3, needs operator input on attribution).
 
 D2. Finding (ii) re-scope in prose — FINAL STORY (supersedes both earlier
 draft directions; entries from swdef_audit/sign_structure.tsv, commit
