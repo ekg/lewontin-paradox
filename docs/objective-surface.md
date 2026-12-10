@@ -85,12 +85,31 @@ B7. Contamination check on fish gBGC signal: bound-based argument committed
 re-count of divergence stays on the Limits list as the definitive version.
 [DM, chat, done: analysis/contamination_check.R; target signal shifted — see B8]
 
-B8. NEW — coalescent-axis substitution signal is MAMMALIAN, not fish:
-within-clade asym ~ log10 Ne_gc on divergence_v2: mammalia +0.0794/decade
-(p=2.3e-4, n=93), aves -0.0464 (p=0.046, n=114), actinopterygii -0.1135
-(p=0.058), teleostei +0.002 (p=0.98), pooled fish -0.082 (p=0.12, n=33).
-The "fish asym~Ne" gradient does NOT reproduce on current data; D2/A3 must
-cite the mammalian gradient (drift-barrier direction). [DM, 2025-02, urgent]
+B8. RESOLVED (superseded my own urgent claim): the raw-OLS "fish null" was a
+census-subset, no-phylogeny artifact. AUTHORITATIVE per-clade PGLS (official
+tree; contrast_share_swdef.tsv): coalescent axis POSITIVE IN ALL THREE major
+clades — fish +0.0750 p=0.0049 n=139 (top1 17.3%, LOO robust), mammalia
++0.0392 p=0.0024 n=109, aves +0.0453 p=0.0146 n=116. The old abstract's
+fish +0.101 was this test pre-divergence-v2; current number +0.075. Census
+axis (two-axis subset): fish +0.0275 p=0.0012 (drift-leak; fish census
+tracks Ne, rho=0.69), mammals/birds flat n.s. Mu-free (Rgc) signs preserved,
+attenuated. [DM, done]
+
+B10. NEW — sign-structure table committed (swdef_audit/sign_structure.tsv):
+level (poly ratio / asym) x axis (Nc / Ne_gc / Rgc) x clade, all PGLS.
+Key entries: fish poly -0.0069 p=0.039 (gBGC-direction) with asym positive
+everywhere = gBGC engaged; mammalia poly +0.0141 p=0.035 on the HONEST
+census axis (anti-gBGC mutation-spectrum signal — the old +0.076 was the
+mechanical Ne_core-axis version) with asym positive too = drift-barrier
+both-forces; aves poly n.s. with asym positive. [DM, done]
+
+B11. Mantella: PASSES the screen (flag=FALSE), n_pairs=2 (independent pairs
+agree), pi_ch=0.01414 pi_co=0.00393, strata-sum 0.0181 = measured band top.
+Treated as REAL; the single screened species touching the ceiling, at
+Nc 7.9e3 — the flat-envelope prediction. Tolerance proposals on the table:
+(a) bound encompasses 100% of screened set, zero exclusions [implementer];
+(b) bound excludes exactly one species as a flagged prediction [guide].
+OPERATOR DECIDES. [open: operator]
 
 B9. NEW — data integrity: legacy variant_classes/all.tsv has a header/row
 order drift in the tail (counts and rate slots swapped); data intact,
