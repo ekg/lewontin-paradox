@@ -57,9 +57,9 @@ fig, ax = plt.subplots(figsize=(10, 7))
 ax.axvspan(4, DRIFT_MAX, color="#f2f2f2", alpha=0.6, zorder=0)
 ax.axvspan(DRIFT_MAX, DISENGAGED_MAX, color="#e8f4f8", alpha=0.6, zorder=0)
 ax.axvspan(DISENGAGED_MAX, 15, color="#d9f2d9", alpha=0.6, zorder=0)
-ax.text(4.7, -2.0, "drift regime\n(conversion disengaged\nbelow the low-Ne crossover)", fontsize=8, color="#555555", ha="left")
-ax.text(6.3, -2.0, "gBGC-disengaged\n(Ne*u*delta << 1)", fontsize=8, color="#555555", ha="left")
-ax.text(8.2, -2.0, "conversion-saturated\n(at the ceiling)", fontsize=8, color="#555555", ha="left")
+ax.text(4.7, -1.15, "drift regime\n(conversion disengaged\nbelow the low-Ne crossover)", fontsize=8, color="#555555", ha="left")
+ax.text(6.3, -1.15, "gBGC-disengaged\n(Ne*u*delta << 1)", fontsize=8, color="#555555", ha="left")
+ax.text(8.2, -1.15, "conversion-saturated\n(at the ceiling)", fontsize=8, color="#555555", ha="left")
 
 # the ceiling
 ax.axhline(math.log10(CEILING), color="#76b7b2", ls="--", lw=1.5)
