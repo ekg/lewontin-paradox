@@ -40,7 +40,7 @@ Neutral theory predicts equilibrium diversity $pi = 4 N_e mu$ at a neutral
 site, scaling linearly with effective population size $N_e$. Yet across
 metazoans, while census sizes $N$ span roughly $10^2$ to $10^(10)$,
 within-species $pi$ ranges only ~$10^(-4)$ to $10^(-2)$—the
-"paradox of variation" first noted by #link("https://doi.org/10.1086/419073")[Lewontin (1974)]. The leading
+"paradox of variation" first noted by #link("https://archive.org/details/geneticbasisofev00lewo")[Lewontin (1974)], _The Genetic Basis of Evolutionary Change_. The leading
 candidate resolution, selection at linked sites (hitchhiking and background
 selection), has recently been shown quantitatively insufficient to flatten
 the relationship (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); weak genetic draft

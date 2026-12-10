@@ -33,17 +33,23 @@ with open(DS) as fh:
             pis.append(pi)
 
 fig, ax = plt.subplots(figsize=(8.5, 5.2))
-bins = [10 ** (lo / 40) for lo in range(-60, 0)]  # 1e-1.5 .. 1e0 in log steps
-ax.hist([math.log10(p) for p in pis], bins=[lo / 40 for lo in range(-60, 0)],
-        color="#4477aa", alpha=0.75, edgecolor="white")
+logs = [math.log10(p) for p in pis]
+# bins must span the DATA, not a guessed range; derive from the data itself
+lo, hi = max(-4.5, min(logs) - 0.1), min(0.0, max(logs) + 0.1)
+nbins = 40
+edges = [lo + i * (hi - lo) / nbins for i in range(nbins + 1)]
+counts, _, _ = ax.hist(logs, bins=edges, color="#4477aa", alpha=0.8, edgecolor="white")
+assert counts.sum() > 0, "histogram is EMPTY: bins do not cover the data"
+print(f"  histogram data check: {int(counts.sum())} points in range [{lo:.2f},{hi:.2f}], "
+      f"{int((counts > 0).sum())} occupied bins, max count {int(counts.max())}")
 ax.axvspan(math.log10(BAND_LO), math.log10(BAND_HI), color="#76b7b2", alpha=0.18,
-           label=f"theoretical saturation band [{BAND_LO:.4f}\u2013{BAND_HI:.4f}]")
+           label=f"measured-parameter ceiling band [{BAND_LO:.4f}\u2013{BAND_HI:.4f}]")
 ax.axvline(math.log10(CENTRAL), color="#76b7b2", ls="--", lw=1.4,
            label=f"central ceiling {CENTRAL:.4f}")
 above = sum(p > BAND_HI for p in pis)
 ax.set_xlabel(r"$\log_{10}$ within-species $\pi$ (SNV)")
 ax.set_ylabel("species count")
-ax.set_title(f"pi among species with actual Nc > 1e7 (n={len(pis)}; {above} above the band)")
+ax.set_title(f"π among species with actual Nc > 1e7 (n={len(pis)}; {above} above the band)")
 ax.legend(fontsize=9, loc="upper left")
 fig.tight_layout()
 fig.savefig(OUT, dpi=150)

@@ -95,7 +95,7 @@ for ax, comp, tag in ((axes[1], "core", "B"), (axes[2], "fringe", "C")):
             icpt = my - slope*mx
             xline = [min(xs), max(xs)]
             ax.plot(xline, [slope*x+icpt for x in xline], lw=1.8, color=COLORS[g])
-    ax.set_xlabel(f"log10 Ne from {comp} GC-conserving pi"); ax.set_ylabel("log10 GC-changing / GC-conserving ratio")
+    ax.set_xlabel(f"log₁₀ Nₑ from {comp} GC-conserving π"); ax.set_ylabel("log₁₀ GC-changing / GC-conserving ratio")
     ax.set_title(f"({tag}) class mix in the {comp}")
 
 for ax in axes: ax.legend(fontsize=8, loc="best")
