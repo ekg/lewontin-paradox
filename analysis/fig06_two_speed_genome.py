@@ -64,8 +64,8 @@ with open(COMP) as fh:
                          log_ratio_core=math.log10(ratio_core) if ratio_core > 0 else None,
                          log_ratio_fringe=math.log10(ratio_fringe) if ratio_fringe > 0 else None))
 
-COLORS = {"fish": "#4477aa", "mammalia": "#cc3311", "aves": "#ee6677",
-          "reptilia": "#aa3377", "amphibia": "#99ddff", "other": "#999999"}
+COLORS = {"fish": "#2b83ba", "mammalia": "#d7191c", "aves": "#fdae61",
+          "reptilia": "#7b3294", "amphibia": "#008837", "other": "#999999"}
 
 fig, axes = plt.subplots(1, 3, figsize=(16, 5.2))
 

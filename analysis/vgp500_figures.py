@@ -22,10 +22,7 @@ BUFFALO = Path("/moosefs/erikg/tier3data/composition-20260713/combined_data.tsv"
 OUT = Path("/moosefs/erikg/lewontin-paradox/results/vgp500/v1/figs")
 OUT.mkdir(parents=True, exist_ok=True)
 
-CLASS_COLORS = {
-    "Mammalia": "#4477aa", "Aves": "#ee6677", "Fishes": "#228833",
-    "Reptilia": "#ccbb44", "Amphibia": "#aa3377", "Other": "#bbbbbb",
-}
+CLASS_COLORS = {'Fishes': '#2b83ba', 'Mammalia': '#d7191c', 'Aves': '#fdae61', 'Reptilia': '#7b3294', 'Amphibia': '#008837', 'Other': '#999999'}
 
 def normalize_class(c: str) -> str:
     c = (c or "").split()[0]

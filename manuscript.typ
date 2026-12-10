@@ -869,6 +869,16 @@ by AIC; class-fixed slopes and bootstrap CIs as in the source. The
 recombination-residual sign test partials out $N_c$ before testing the gBGC
 direction. Data and fitting code: #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/extend_buffalo.py")[analysis/extend\_buffalo.py].
 
+== Notation. Three $N_e$ estimators appear in this paper. $N_e$ (unsubscripted)
+means the effective size derived from total within-individual heterozygosity:
+$N_e = pi \/ (4 mu)$ with $mu = 10^(-8)$. $N_e"gc"$ means the effective size
+derived from GC-conserving heterozygosity only:
+$pi_"gc" = (n_"AT" + n_"CG") \/ n_"aligned"$, $N_e"gc" = pi_"gc" \/ (4 mu_"gc")$ —
+the sites the conversion bias cannot act on, so the axis is immune to gBGC
+by construction. $N_e"core"$ means the effective size derived from the
+orthologous-core compartment's $pi_"gc"$ (the compartment partition
+above). Every regression and figure caption states which estimator it uses.
+
 == VGP-500: within-individual diversity from phased assemblies. For each
 species we take the two haploid (primary/alternate) assemblies of the same
 individual and the precomputed whole-genome alignments

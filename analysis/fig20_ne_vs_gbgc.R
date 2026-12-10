@@ -20,7 +20,7 @@ d <- d[!is.na(d$clade), ]; d$lne <- log10(d$Ne_gc)
 # group rare clades so the legend stays readable
 tab <- table(d$clade)
 d$clade[d$clade %in% names(tab)[tab < 15]] <- "other"
-COLS <- c(fish="#4477aa", mammalia="#cc3311", aves="#ee6677", amphibia="#99ddff", reptilia="#aa3377", other="#999999")
+COLS <- c(fish="#2b83ba", mammalia="#d7191c", aves="#fdae61", amphibia="#008837", reptilia="#7b3294", other="#999999")
 png("results/vgp500/v1/figs/fig20_ne_vs_gbgc.png", width=1900, height=1350, res=175)
 par(mar=c(4.6,4.8,3.4,1.4))
 plot(d$lne, d$asym, pch=19, cex=0.75, col=adjustcolor(COLS[d$clade], 0.55), bty="l",

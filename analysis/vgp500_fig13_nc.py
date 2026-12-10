@@ -20,12 +20,7 @@ OUT = REPO / "results/vgp500/v1/figs/fig13_pi_vs_real_nc.png"
 FLOOR_MIN, FLOOR_MAX, FLOOR_CENTRAL = 2 * 5e-9 / (3e-5 * 0.5), 2 * 2e-8 / (3e-6 * 0.05), 2 * 1e-8 / (1e-5 * 0.18)
 MYCTOPHID = {"electrona antarctica", "gymnoscopelus braueri", "protomyctophum bolini",
              "protomyctophum parallelum", "nannobrachium achirus", "notolepis coatsorum"}
-CLASS_COLOR = {"aves": "#ee6677", "mammalia": "#cc3311", "actinopterygii": "#4477aa",
-               "teleostei": "#4477aa", "elasmobranchii": "#228833", "reptilia": "#aa3377",
-               "amphibia": "#99ddff", "squamata": "#aa3377", "testudines": "#aa3377",
-               "chondrostei": "#228833", "holostei": "#228833", "petromyzonti": "#bbbbbb",
-               "myxini": "#bbbbbb", "ascidiacea": "#ccbb44", "asteroidea": "#ccbb44",
-               "actinopteri": "#4477aa", "holocephali": "#228833"}
+CLASS_COLOR = {'actinopterygii': '#2b83ba', 'teleostei': '#2b83ba', 'chondrostei': '#2b83ba', 'holostei': '#2b83ba', 'actinopteri': '#2b83ba', 'fish': '#2b83ba', 'mammalia': '#d7191c', 'aves': '#fdae61', 'reptilia': '#7b3294', 'squamata': '#7b3294', 'testudines': '#7b3294', 'amphibia': '#008837', 'elasmobranchii': '#abdda4', 'holocephali': '#abdda4', 'myxini': '#999999', 'petromyzonti': '#999999', 'ascidiacea': '#bdbdbd', 'asteroidea': '#bdbdbd', 'other': '#999999'}
 
 rows = []
 with open(DS) as fh:
@@ -72,9 +67,10 @@ if len(xs) > 2:
 # the Lewontin gap: the fully neutral expectation (pi = 4*Nc*mu, slope 1)
 neutral_icpt = math.log10(4e-8)
 xn = [min(xs), max(xs)]
-ax.plot(xn, [x + neutral_icpt for x in xn], ls=(0, (4, 2)), color="#333333", lw=1.6,
-        label="expected under full neutrality ($pi = 4 N_c mu$, $mu = 10^{-8}$)")
-ax.set_ylim(min(ys) - 0.4, max(xn) + neutral_icpt + 0.4)
+y_lo = min(ys) - 0.3
+# clip the neutral line to the data's y-range and annotate the gap
+ax.plot(xn, [max(y_lo, x + neutral_icpt) for x in xn], ls=(0, (4, 2)), color="#333333", lw=1.6,
+        label="expected under full neutrality ($pi = 4 N_c mu$): the gap to the data is the paradox")
 
 ax.set_xlabel("log10 actual census size Nc")
 ax.set_ylabel("log10 within-species π (SNV)")
