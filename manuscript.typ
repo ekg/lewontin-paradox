@@ -460,7 +460,10 @@ $p = 0.001$).
   image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
   caption: [$pi$ vs actual census size $N_c$ for the 279 primary species with
   compiled $N_c$ values (model-based abundance estimates, stock assessments,
-  and literature totals; sub-global values excluded). Teal band: theoretical
+  and literature totals; sub-global values excluded). The dashed grey line
+  is the expectation under full neutrality ($pi = 4 N_c mu$, slope 1,
+  anchored at $mu = 10^(-8)$): the vertical distance between it and the
+  point cloud is Lewontin's paradox. Teal band: theoretical
   ceiling $2 mu slash (u delta)$; after the artifact screen, no species with
   $N_c > 10^7$ lies above it (@fig_nc_pileup).],
 )
@@ -566,6 +569,23 @@ unflagged species) with *smaller* fringes—the old screen was catching
 junk, not fringe. Nothing is excluded: the median survey $pi$ is 0.0049
 over all species, and every downstream regression states which
 compartment or set it uses.
+
+#figure(
+  image("results/vgp500/v1/figs/fig06_two_speed_genome.png", width: 100%),
+  caption: [The two-speed genome, tested. _Panel A_ sets up the pattern: the
+  fast fringe's share of aligned sequence falls with census size —
+  selection tightens the genome in large populations — while saturated
+  junk concentrates at low census sizes. _Panels B and C_ run the class-mix
+  analysis independently on each compartment — the same species as points,
+  the log10 GC-changing to GC-conserving ratio against log10 Ne derived from
+  compartment-specific GC-conserving $pi$, with within-clade fits. In both
+  compartments, fishes show a slightly negative slope; in the core,
+  mammals show a strong positive slope (+0.076 per decade of Ne,
+  $p = 5 times 10^(-14)$) while the fringe slope is flat, consistent with
+  mutation-spectrum evolution; birds are flat in both compartments. _Note
+  the outliers:_ bird and reptile points at high compartment-Ne with low
+  class ratio.],
+) <fig_two_speed>
 
 == The compression on actual census sizes
 

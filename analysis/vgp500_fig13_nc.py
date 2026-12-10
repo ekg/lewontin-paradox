@@ -69,6 +69,13 @@ if len(xs) > 2:
     ax.plot(xline, [slope * x + icpt for x in xline], "k-", lw=1.2,
             label=f"OLS: slope {slope:+.3f}, $R^2$ {r2:.2f} (n={n})")
 
+# the Lewontin gap: the fully neutral expectation (pi = 4*Nc*mu, slope 1)
+neutral_icpt = math.log10(4e-8)
+xn = [min(xs), max(xs)]
+ax.plot(xn, [x + neutral_icpt for x in xn], ls=(0, (4, 2)), color="#333333", lw=1.6,
+        label="expected under full neutrality ($pi = 4 N_c mu$, $mu = 10^{-8}$)")
+ax.set_ylim(min(ys) - 0.4, max(xn) + neutral_icpt + 0.4)
+
 ax.set_xlabel("log10 actual census size Nc")
 ax.set_ylabel("log10 within-species π (SNV)")
 ax.set_title(f"π vs actual census size across the vertebrates (n={len(rows)} primary species)")
