@@ -157,16 +157,18 @@ C6. fig08 (three-regime canvas): single panel, zoomed (x 4.5-9, y -3.5 to
 
 C7. Colors: clade colors indistinguishable (red/pink/orange); move to
 spectral (colorbrewer) clade assignments. Applies to every figure. [M3,
-done EXCEPT fig18_nc_plateau.png (supplement) which still uses #cc3311/#ee6677
-red-pink; RECOMMEND RETIREMENT — its 3-param Hill fit is the degenerate
-census-axis fit superseded by merged main Fig 4]
+done: all remaining figures spectral; fig18 REMOVED from the supplement
+(retirement executed with C9; revert is one line if operator overrules)]
 
 C8. Notation on figures and in text: every use of "Ne" says which estimator
 (Ne, Ne_gc, Ne_core); use Greek pi in figures and wherever possible in
 manuscript. [M3, open]
 
 C9. Supplement figure captions: much more detailed — every element
-explained, provenance, meanings. [M3, open]
+explained, provenance, meanings. [M3, done: supplement.typ rewritten
+(commit 8e1bd93), compiled clean, 12 figures; every caption states data
+source, axes, elements, estimator, and the point; fig15 removed (promoted),
+fig18 removed (retired), fig19 path fixed]
 
 C10. Visual inspection gate: every figure rendered and inspected before
 commit (the empty fig16 was caught 3-4 times); all PNGs/PDFs embedded in the
