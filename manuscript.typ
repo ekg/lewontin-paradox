@@ -31,52 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox—that neutral nucleotide diversity $pi$
-  varies by only ~2 orders of magnitude across metazoans whose census
-  population sizes span ~7—is unresolved; linked-selection models do not
-  fully flatten the diversity–size relationship
-  (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); across 172
-  metazoan taxa the $pi$–$N_c$ slope is only $~0.11$ (vs. 1 under
-  neutrality). We take the flattening itself as the object: a plateau,
-  occupied everywhere in the vertebrate range, that we measure directly.
-  A uniform
-  within-individual survey of 527 phased assembly pairs spanning 515
-  vertebrate species (VGP-500)—one pipeline, one alignment modality,
-  windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk
-  compartments, nothing excluded—gives, on the official VGP Phase 1 tree,
-  a phylogenetic slope of $pi$ on actual census size of $+0.097$ per decade
-  ($p = 3.2 times 10^(-16)$, $n = 275$), an order of magnitude below the
-  neutral expectation, a median survey $pi$ of 0.0049, and derived
-  effective sizes spanning 1.6 orders while compiled census sizes span
-  11.2. Four findings follow. (i) *The genome is two-speed:*
-  the fast fringe's share of aligned sequence falls with census size
-  (PGLS $-0.017$ per decade, $p = 1.2 times 10^(-5)$; mammal-driven),
-  and saturated assembly junk concentrates at *low* census sizes—
-  selection tightens the genome in large populations. (ii) *gBGC is
-  real and detectable:* GC-biased gene conversion (gBGC), derived from
-  the standard mutation–selection–drift balance at W/S sites to an
-  $N_e$-independent ceiling $2 mu / (u delta)$ (machine-checked in a
-  17-module Lean 4 library), leaves engagement signatures that rise with
-  a conversion-immune $N_e$—robustly in fishes at the substitution
-  level (PGLS $+0.101$ per decade, $p = 7 times 10^(-4)$, distributed,
-  mutation-free-proxy-confirmed), as a small polymorphism-level gradient
-  in birds ($-0.045$ per decade, $p = 3 times 10^(-4)$), and as the
-  predicted local depletion of class-changing heterozygosity in
-  high-recombination windows of the zebra finch ($rho = -0.25$ after
-  chromosome and composition controls, $p = 4.6 times 10^(-5)$).
-  (iii) *gBGC does not set the level:* its own discriminating prediction—
-  stratify standing diversity by site class; the GC-changing stratum
-  must saturate while the GC-conserving stratum keeps scaling—fails in
-  every clade: the two strata scale proportionally (slopes 0.9–1.0),
-  nothing saturates, and genome-wide GC is flat against census size.
-  (iv) *The class mix carries a different signal:* mammals show a strong
-  gradient of the GC-changing share with $N_e$ in the direction *opposite*
-  to gBGC ($+0.076$ per decade, $p = 5 times 10^(-14)$), consistent with
-  mutation-spectrum evolution under the drift-barrier hypothesis. The
-  plateau is real, universal, and GC-class-blind; gBGC engages but never
-  saturates; what compresses effective against census size—weak draft,
-  reproductive skew, metapopulation structure, census measurement
-  error—is the open question this survey now frames.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range. A uniform within-individual survey of 527 phased assembly pairs spanning 515 vertebrate species (VGP-500)—one pipeline, one alignment modality, windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk compartments, nothing excluded—gives, on the official VGP Phase 1 tree, a phylogenetic slope of $pi$ on actual census size of $+0.097$ per decade ($p = 3.2 times 10^(-16)$, $n = 275$), a median survey $pi$ of 0.0049, and derived effective sizes spanning 1.6 orders while compiled census sizes span 11.2. Four findings follow. (i) The genome is two-speed: the fast fringe's share falls with census size (PGLS $-0.017$ per decade, $p = 1.2 times 10^(-5)$), and saturated junk concentrates at low census sizes. (ii) GC-biased gene conversion (gBGC) is real and detectable—robustly in fishes at the substitution level (PGLS $+0.101$ per decade, $p = 7 times 10^(-4)$), as a small polymorphism-level gradient in birds, and as the predicted local depletion in the zebra finch. (iii) gBGC does not set the level: its own discriminating prediction—the GC-changing stratum must saturate while the GC-conserving stratum keeps scaling—fails in every clade (slopes 0.9-1.0; nothing saturates). (iv) The class mix carries a different signal: mammals show a gradient opposite to gBGC ($+0.076$ per decade, $p = 5 times 10^(-14)$), consistent with mutation-spectrum evolution under the drift-barrier hypothesis. What compresses effective against census size—weak draft, reproductive skew, metapopulation structure, census measurement error—is the open question this survey frames.
 ]
 
 = Introduction
@@ -285,6 +240,22 @@ hence that heterozygosity is bounded by $2 mu_(S arrow W) \/ (u delta)$
 (`heterozygosity_le_ceiling`); see also
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
+
+#figure(
+  image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
+  caption: [The formalism, visualized. _Panel A_ shows the crossover
+  family: $pi_(W/S)$ (log-log) against $N_e$ for a grid of $u delta$
+  values, using the smooth form $H(N_e) = 4 N_e mu \/ (1 + 2 N_e u delta)$
+  — neutral slope-1 rise below the crossover $N_e approx 1 \/ (2 u delta)$,
+  flattening to the ceiling $2 mu \/ (u delta)$ above it. _Panel B_
+  shows the discriminating prediction: through the crossover, the
+  GC-changing component saturates at $X dot 2 mu \/ (u delta)$ while the
+  GC-conserving component keeps its $4 N_e mu$ scaling — the strata
+  decouple. _Panel C_ shows how the measured-parameter band arises: the
+  ceiling as a function of $delta$ for the measured $u$ range
+  (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
+  high-$N_c$ pile median (0.0056) marked.],
+) <fig_theory>
 
 = Magnitude and the effective conversion rate
 
@@ -1008,6 +979,14 @@ surveyed here. S.C. developed the census-size compilation; F.S.
 contributed the segmental-duplication exclusion methodology; E.G.
 developed the theory, the formalization, the measurement pipeline, and
 the analyses.
+
+= Data availability
+
+All analysis code, the machine-checked Lean formalization, and per-species
+result tables are archived at
+#link("https://github.com/livingcodeslab/lewontin-paradox")[github.com/livingcodeslab/lewontin-paradox]
+(with SHA-256 provenance). The windowed class censuses and raw alignment
+data are available from the corresponding author on reasonable request.
 
 = References
 

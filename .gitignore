@@ -35,3 +35,4 @@ analysis/guix-profile*
 *.pem
 .env
 __pycache__/
+supplement.pdf
