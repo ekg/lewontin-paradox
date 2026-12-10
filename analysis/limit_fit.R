@@ -102,6 +102,29 @@ cat(sprintf("measured band [%.4f, %.4f]: u*delta from central %.2e to %.2e/1e-2\
     BAND_LO, BAND_HI, 2 * 1e-8 / BAND_HI, 2 * 1e-8 / BAND_LO))
 write.table(out, "results/vgp500/v1/swdef_audit/udelta_space.tsv",
             sep = "\t", row.names = FALSE, quote = FALSE)
+# ---- (5) clade-wise caps and u*delta variation [B5] ----
+cat("\n=== clade-wise caps (screened, n>=25) and implied u*delta at mu=1e-8 ===\n")
+cl_of <- function(cc) {
+  cc <- tolower(cc)
+  if (cc %in% c("actinopterygii","teleostei","elasmobranchii","chondrichthyes","chondrostei","holostei","actinopteri")) "fish"
+  else if (cc == "mammalia") "mammalia"
+  else if (cc == "aves") "aves"
+  else "other" }
+scr$clade5 <- vapply(scr$class, cl_of, "")
+cl_out <- do.call(rbind, lapply(c("fish","mammalia","aves"), function(cl) {
+  s <- scr[scr$clade5 == cl, ]
+  if (nrow(s) < 25) return(NULL)
+  cc <- caps(s$pi_ch); tc <- caps(s$pi_total)
+  data.frame(clade = cl, n = nrow(s), cap_ch = cc[["max"]], cap_tot = tc[["max"]],
+             udelta_mu1e8 = 2 * 1e-8 / cc[["max"]])
+}))
+if (!is.null(cl_out)) {
+  print(cl_out, row.names = FALSE, digits = 3)
+  write.table(cl_out, "results/vgp500/v1/swdef_audit/limit_fit_clades.tsv",
+              sep = "\t", row.names = FALSE, quote = FALSE)
+  cat("wrote limit_fit_clades.tsv\n")
+}
+
 caps_out <- data.frame(stratum = c("pi_ch","pi_co","pi_total"),
                        max = c(cap_ch[["max"]], cap_co[["max"]], cap_tot[["max"]]),
                        q995 = c(cap_ch[["q995"]], cap_co[["q995"]], cap_tot[["q995"]]),
