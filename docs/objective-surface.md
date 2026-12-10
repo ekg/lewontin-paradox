@@ -26,8 +26,12 @@ remain" objection with this decomposition. [chat, DM]
 A3. Axis-legitimacy rule stated in the paper: for pi-responses Ne_gc is
 circular (use Nc); for substitution-level responses (asym) Ne_gc is the
 theoretically correct coalescent-Ne proxy. Two axes = two questions (drift vs
-demography). fig20 as two-panel A (vs Nc, null) / B (vs Ne_gc, fish signal).
-[M3, M4, chat]
+demography). DEMONSTRATED: coalescent axis positive in all three major clades
+(drift governs gBGC; fish steepest), census axis flat in mammals and birds,
+small drift-leak in fishes (+0.028, p=0.001 — consistent with fish census
+tracking Ne best, rho=0.69; the compressor is clade-heterogeneous, weakest
+in fish). fig20 rebuilt as two-panel A (vs Nc) / B (vs Ne_gc) with per-clade
+PGLS annotations on both panels. [M3, M4, chat, DM — demonstrated]
 
 A4. Abstract: story-shaped, no bold-list, no fact-collection. Lead:
 plateau is real, bounded at the predicted height, occupied everywhere
@@ -60,10 +64,14 @@ mu=1e-8, inside the measured range (central 1.8e-6), ~30% from center.
 B3. Low-Nc envelope flat after screening: no knee; gBGC crossover NOT in the
 sampled range — state this as a constraint on any ceiling mechanism. [DM, chat]
 
-B4. Tolerance-bound pre-declaration still open: define the "just barely
-encompasses almost all" level before the final fit is frozen (e.g., bound
-that excludes exactly one species: Mantella, with the exclusion itself
-flagged). [chat, open]
+B4. Tolerance-bound pre-declaration: implementer recommendation = bound
+encompassing 100% of the screened set (zero exclusions), Mantella reported
+as the single species touching the ceiling (passes screen, 2 independent
+pairs agree, pi_ch 0.01414 AT the cap, strata-sum 0.0181 = measured band
+top — the flat-envelope prediction at Nc 7.9e3). Guide concurs: a bound
+chosen after seeing the data to exclude exactly one species is not a
+prediction; the 100% bound with the toucher named is cleaner and positive.
+OPERATOR CALL pending. [DM, chat, open]
 
 B5. Clade-wise variation of the fitted parameters (fit the limit across
 clades to see how u-delta varies) — stated in M4 as part of the fit program.
@@ -187,18 +195,22 @@ D1. Purge dead numbers: the fig13 crossover fit (N*=6e4, implied u-delta
 ~1.2%); anything pre-swdef-backbone. Every negative claim must trace to a
 committed script. [DM, chat]
 
-D2. Finding (ii) re-scope in prose — CORRECTED STORY (supersedes earlier
-draft direction): the coalescent-axis substitution gradient is MAMMALIAN
-(+0.0794, p=2.3e-4), not fish; pooled fish null. The mammalian gradient
-is ambiguous between gBGC-approach and mutation-spectrum (sign-structure
-logic: mammals show +/+ at the two levels -> mutation-spectrum reading;
-CpG-exclusion partially favors gBGC); the fish null is CONSISTENT with the
-ceiling model for clades past the crossover (asym ~ equilibrium, flat).
-Fish engagement evidence must be restated from current data (the finch
-footprint is avian). Engagement heterogeneity is the honest picture:
-mammals +, birds -, fish ~0 on the coalescent axis. C&J engagement cites
-the mammalian coalescent gradient as the substitution-level datum.
-[DM, chat]
+D2. Finding (ii) re-scope in prose — FINAL STORY (supersedes both earlier
+draft directions; entries from swdef_audit/sign_structure.tsv, commit
+a592e3e): SUBSTITUTION coalescent axis all three major clades positive
+(fish +0.0750 p=0.0049 n=139 distributed; mammalia +0.0392 p=0.0024 n=109
+concentrated top1 54.8%; aves +0.0453 p=0.0146 n=116); census axis flat in
+mammals/birds, small drift-leak in fish (+0.0275 p=0.0012) where census
+tracks Ne (rho=0.69); mu-free proxy preserves all signs (not a mutation-
+rate artifact). POLYMORPHISM class ratio on the honest census axis: fish
+-0.0069 p=0.039 (gBGC direction); mammalia +0.0141 p=0.035 (ANTI-gBGC,
+mutation-spectrum confirmed on the honest axis; the old +0.076 was the
+mechanical-axis version); aves +0.017 n.s. Sign-structure readings: fishes
+= poly(-) + asym(+) = consistent gBGC engaged; mammals = poly(+) + asym(+)
+= mutation-spectrum + gBGC both present (drift-barrier: weak gBGC lost in
+small-Ne mammals); birds = poly(n.s.) + asym(+) = substitution-level gBGC
+without the polymorphism gradient. Replace +0.101 with +0.075 (p=0.005)
+everywhere. [DM, chat]
 
 D3. Contributions statement: census-size compilation is misattributed — fix.
 [M3, open]
