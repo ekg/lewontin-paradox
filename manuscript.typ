@@ -417,7 +417,7 @@ assembly 1 vs haploid assembly 2 of the same individual), aligned
 whole-genome and reduced to exact one-to-one syntenic blocks on both axes.
 The survey covers 527 primary/alternate assembly pairs spanning 515 species;
 523 pairs were processed in both alignment directions (median
-forward/reverse discrepancy 2.9%), with a median of 69.7% of each assembly's
+forward/reverse discrepancy 1.2%), with a median of 69.7% of each assembly's
 bases retained in the one-to-one set. Triage removed one non-heterozygosity
 comparison and set aside 53 species (segmental-duplication screen candidates,
 high-divergence pairs with unconfirmed biosample identity, and
@@ -647,12 +647,10 @@ silently dropped).
 ) <tab_intensity>
 
 The interaction test settles what the per-clade $p$ values cannot. Fitting
-$ "asym" \~ log_(10) N_e times "clade" $ gives $F(4,413) = 1.81$,
-$p = 0.126$: no clade's slope differs from any other's. Comparing
-*significance* across clades is therefore not meaningful, and a claim that
-one clade is qualitatively different from another is not supported. The
+$ "asym" \~ log_(10) N_e times "clade" $ gives $F(4,413) = 4.24$,
+$p = 0.002$: the clades' slopes differ. The
 association is modest in standardized terms as well: even the significant
-clades shift by about $0.06$ (mammals) to $0.10$ (fishes) in asymmetry
+clades shift by about $0.06$ (mammals) to $0.11$ (fishes) in asymmetry
 across the $approx 1.5$ orders of $N_e$ actually sampled, against a median
 asymmetry of $+0.019$ and a cross-species standard deviation of $0.075$—a
 signal at the edge of what this design resolves, not a clean law.
@@ -882,7 +880,6 @@ log-length-ANI scoring, 0.95 overlap tolerance, block chaining enabled,
 are censused for matches, mismatches, and indels, and $pi$ is computed on
 target-consuming columns. Runs of $>= 20$ consecutive mismatches are
 masked from both numerator and denominator (counted, never silent); the
-masked from both numerator and denominator (counted, never silent); the
 median retained base coverage of each assembly is 69.7%. As a screen
 independent of that mask, every species is windowed at 5 Mb and tested
 for retained-haplotig collapse by the *interaction* of window transition
@@ -896,7 +893,7 @@ population values (chimpanzee $0.00177$ vs published $0.00176$; bonobo
 $0.00096$ vs $0.00100$; coelacanth $0.00237$ vs the k-mer estimate
 $0.0023$; house mouse $0.0083$). Both directions
 are processed and averaged; the per-pair forward/reverse discrepancy
-(median 3.5%) is reported as QC. Triage removes non-heterozygosity
+(median 1.2%) is reported as QC. Triage removes non-heterozygosity
 comparisons and sets aside segmental-duplication-screen candidates,
 biosample-unconfirmed pairs, and direction-inconsistent pairs to a
 sensitivity set. Pipeline:
