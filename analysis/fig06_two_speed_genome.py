@@ -56,11 +56,13 @@ with open(COMP) as fh:
         except (ValueError, TypeError):
             continue
         pi_co_core = pi_core / (1 + ratio_core)
+        pi_ch_core = pi_core - pi_co_core
         pi_co_fringe = pi_fringe / (1 + ratio_fringe)
+        pi_ch_fringe = pi_fringe - pi_co_fringe
         rows.append(dict(k=k, nc=nc[k], clade=clade_of(k),
                          f_fringe=f_fringe,
-                         lne_core=math.log10(pi_co_core/(4e-8)) if pi_co_core > 0 else None,
-                         lne_fringe=math.log10(pi_co_fringe/(4e-8)) if pi_co_fringe > 0 else None,
+                         pi_co_core=pi_co_core, pi_ch_core=pi_ch_core,
+                         pi_co_fringe=pi_co_fringe, pi_ch_fringe=pi_ch_fringe,
                          log_ratio_core=math.log10(ratio_core) if ratio_core > 0 else None,
                          log_ratio_fringe=math.log10(ratio_fringe) if ratio_fringe > 0 else None))
 
@@ -79,24 +81,41 @@ for g in ["fish", "mammalia", "aves", "reptilia", "amphibia"]:
 ax.set_xlabel("log10 actual census size Nc"); ax.set_ylabel("fast-fringe fraction of aligned sequence")
 ax.set_title("(A) two-speed: fringe fraction falls with census size")
 
-# (B) core, (C) fringe: class ratio vs compartment Ne
-for ax, comp, tag in ((axes[1], "core", "B"), (axes[2], "fringe", "C")):
+# (B) direct stratum scatter: pi_GC-changing vs pi_GC-conserving, core vs fringe
+ax = axes[1]
+for comp, mk in (("core", "o"), ("fringe", "^")):
     for g in ["fish", "mammalia", "aves"]:
-        pts = [(r[f"lne_{comp}"], r[f"log_ratio_{comp}"]) for r in rows
-               if r["clade"] == g and r[f"lne_{comp}"] is not None and r[f"log_ratio_{comp}"] is not None]
+        pts = [(r[f"pi_co_{comp}"], r[f"pi_ch_{comp}"]) for r in rows
+               if r["clade"] == g and r[f"pi_co_{comp}"] and r[f"pi_ch_{comp}"]]
         if len(pts) < 5: continue
-        xs, ys = zip(*pts)
-        ax.scatter(xs, ys, s=14, alpha=0.65, color=COLORS[g], label=f"{g} ({len(pts)})", edgecolors="none")
-        # within-clade OLS fit
-        n = len(xs); mx = sum(xs)/n; my = sum(ys)/n
-        sxx = sum((x-mx)**2 for x in xs)
-        if sxx > 0:
-            slope = sum((x-mx)*(y-my) for x,y in zip(xs,ys)) / sxx
-            icpt = my - slope*mx
-            xline = [min(xs), max(xs)]
-            ax.plot(xline, [slope*x+icpt for x in xline], lw=1.8, color=COLORS[g])
-    ax.set_xlabel(f"log₁₀ Nₑ from {comp} GC-conserving π"); ax.set_ylabel("log₁₀ GC-changing / GC-conserving ratio")
-    ax.set_title(f"({tag}) class mix in the {comp}")
+        xs, ys = zip(*[(math.log10(a), math.log10(b)) for a, b in pts])
+        ax.scatter(xs, ys, s=14, alpha=0.6, marker=mk, color=COLORS[g],
+                   label=f"{g} {comp} ({len(pts)})", edgecolors="none")
+lims = [min(x for r in rows if r["pi_co_core"] for x in [math.log10(r["pi_co_core"])]),
+        max(x for r in rows if r["pi_co_fringe"] for x in [math.log10(r["pi_co_fringe"])])]
+ax.plot(lims, lims, color="black", ls=":", lw=1.2, label="identity")
+ax.set_xlabel("log₁₀ π GC-conserving (compartment)")
+ax.set_ylabel("log₁₀ π GC-changing (compartment)")
+ax.set_title("(B) strata track each other in both compartments\n(no saturation; derived Nₑ axes retired)")
+
+# (C) class ratio on the census axis
+ax = axes[2]
+for g in ["fish", "mammalia", "aves"]:
+    pts = [(r["nc"], r["log_ratio_core"]) for r in rows
+           if r["clade"] == g and r["log_ratio_core"] is not None]
+    if len(pts) < 5: continue
+    xs, ys = zip(*[(math.log10(n), y) for n, y in pts])
+    ax.scatter(xs, ys, s=14, alpha=0.6, color=COLORS[g], label=f"{g} ({len(pts)})", edgecolors="none")
+    n_ = len(xs); mx = sum(xs)/n_; my = sum(ys)/n_
+    sxx = sum((x-mx)**2 for x in xs)
+    if sxx > 0:
+        slope = sum((x-mx)*(y-my) for x, y in zip(xs, ys)) / sxx
+        icpt = my - slope*mx
+        xl = [min(xs), max(xs)]
+        ax.plot(xl, [slope*x+icpt for x in xl], lw=1.8, color=COLORS[g])
+ax.set_xlabel("log₁₀ actual census size N_c")
+ax.set_ylabel("log₁₀ GC-changing / GC-conserving ratio (core)")
+ax.set_title("(C) class mix vs census —\nmammals rise (mutation-spectrum), birds fall (gBGC-direction)")
 
 for ax in axes: ax.legend(fontsize=8, loc="best")
 fig.tight_layout()
