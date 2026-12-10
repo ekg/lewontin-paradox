@@ -15,7 +15,7 @@ Fits: (i) strict 2-parameter theory form (b=1 fixed), (ii) 3-parameter Hill
 (b free). The headline check: does the fitted asymptote land inside the
 independently derived floor band [0.0007, 0.2667]?
 
-Reads /moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv.
+Reads ../../results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv.
 Writes results/vgp500/v1/figs/fig18_nc_plateau.png.
 """
 import csv
@@ -29,7 +29,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 REPO = Path(__file__).resolve().parent.parent
-DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv")
+DS = Path(__file__).resolve().parent.parent / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT = REPO / "results/vgp500/v1/figs/fig18_nc_plateau.png"
 
 FLOOR_MIN, FLOOR_MAX, FLOOR_CENTRAL = 2 * 5e-9 / (3e-5 * 0.5), 2 * 2e-8 / (3e-6 * 0.05), 2 * 1e-8 / (1e-5 * 0.18)

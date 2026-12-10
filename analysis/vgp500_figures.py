@@ -55,7 +55,7 @@ def load(path):
                          "iucn": r["iucn_category"], "nc": r["buffalo_log10Nc"]})
     return rows
 
-primary = load(DATA / "analysis_dataset_primary_swdef.tsv")
+primary = load(Path(__file__).resolve().parent.parent / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv")
 sens = load(DATA / "analysis_dataset_sensitivity.tsv")
 usable = [r for r in primary if r["mass"] and r["pi"] > 0]
 

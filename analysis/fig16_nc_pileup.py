@@ -15,7 +15,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-DS = Path("/moosefs/erikg/vgp/pri_alt/results/analysis_dataset_primary_swdef.tsv")
+DS = Path(__file__).resolve().parent.parent / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT = Path("/moosefs/erikg/lewontin-paradox/results/vgp500/v1/figs/fig16_nc_floor_pileup.png")
 
 BAND_LO, BAND_HI, CENTRAL = 0.0069, 0.0181, 0.011
