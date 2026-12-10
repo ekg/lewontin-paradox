@@ -574,13 +574,6 @@ span only $approx 1.6$ orders of magnitude while the compiled census sizes
 span $approx 11.2$ (from $5 times 10^(1)$ to $9 times 10^(12)$); $N_e$ sits far below $N_c$ at every census size, with no
 approach to the diagonal.
 
-#figure(
-  image("results/vgp500/v1/figs/fig15_ne_vs_nc.png", width: 90%),
-  caption: [The Lewontin compression on actual census sizes: derived
-  $N_e = pi slash (4 mu)$ ($mu = 10^(-8)$) vs compiled $N_c$. The dashed
-  line is $N_e = N_c$.],
-)
-
 == Conversion intensity against an unbiased effective size
 
 The model's own prediction here is a *scaling* prediction: where conversion
