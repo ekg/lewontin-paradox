@@ -1,0 +1,2504 @@
+WEBVTT
+
+00:00:13.000 --> 00:00:15.000
+Erik Garrison: Thank you.
+
+00:00:17.000 --> 00:00:20.000
+Erik Garrison: So actually, I'm going to run this here.
+
+00:00:17.000 --> 00:00:18.000
+Cao, Shuo: So I should.
+
+00:00:18.000 --> 00:00:20.000
+Cao, Shuo: It's here.
+
+00:00:20.000 --> 00:00:25.000
+Erik Garrison: But I'm going to copy the thing, dude. It's really weird what happens here. OK, so —.
+
+00:00:21.000 --> 00:00:23.000
+Cao, Shuo: Thank you.
+
+00:00:23.000 --> 00:00:25.000
+Cao, Shuo: What happens here? I think so.
+
+00:00:29.000 --> 00:00:46.000
+Erik Garrison: So this is guidance. Again, this is another agent to look into the whole situation here. You can work in parallel directly alongside them. You've actually been editing these things. And I think you should be capable of understanding what's going on. There's a lot of remaining issues that we haven't fully addressed.
+
+00:00:29.000 --> 00:00:46.000
+Cao, Shuo: So this is guidance against learning to look into the whole situation here. You can work in parallel directly alongside that. You've actually been editing these things. I think you should be capable of understanding what's going on. There's a lot of remaining issues that we haven't fully addressed.
+
+00:00:46.000 --> 00:00:53.000
+Erik Garrison: the recent context of our chat here. So you should be able to take some stock of them.
+
+00:00:46.000 --> 00:00:49.000
+Cao, Shuo: The recent context of…
+
+00:00:49.000 --> 00:00:53.000
+Cao, Shuo: I'll put a chat here. So you should be able to take some and start with it.
+
+00:00:53.000 --> 00:01:10.000
+Erik Garrison: The main thing that we'll be pushing toward with you is mostly about getting the figures, the optimization of the model fit making sense, and also understanding if the NE estimator we have is really an appropriate estimator or potentially has its own kind of biases and problems.
+
+00:00:53.000 --> 00:01:10.000
+Cao, Shuo: The main thing that we'll be pushing toward you is mostly about getting the features, the optimization of the model fit, making sense, and also understanding if the NE estimator we have is really an appropriate estimator or potentially has its own kind of properties.
+
+00:01:10.000 --> 00:01:11.000
+Cao, Shuo: problems.
+
+00:01:16.000 --> 00:01:18.000
+Erik Garrison: Okay, so let's see what they both do.
+
+00:01:16.000 --> 00:01:19.000
+Cao, Shuo: It's good to see what they both do.
+
+00:01:19.000 --> 00:01:20.000
+Erik Garrison: Congrats.
+
+00:01:19.000 --> 00:01:20.000
+Cao, Shuo: Nice.
+
+00:01:22.000 --> 00:01:23.000
+Erik Garrison: Bye.
+
+00:01:37.000 --> 00:01:38.000
+Cao, Shuo: Okay.
+
+00:01:47.000 --> 00:01:48.000
+Cao, Shuo: Okay.
+
+00:01:47.000 --> 00:01:48.000
+Erik Garrison: Okay.
+
+00:02:36.000 --> 00:02:38.000
+Cao, Shuo: Goodbye. Okay.
+
+00:02:36.000 --> 00:02:38.000
+Erik Garrison: Why? Okay.
+
+00:03:24.000 --> 00:03:26.000
+Erik Garrison: No.
+
+00:03:25.000 --> 00:03:26.000
+Cao, Shuo: No.
+
+00:04:28.000 --> 00:04:31.000
+Erik Garrison: So it's investigating everything.
+
+00:04:28.000 --> 00:04:31.000
+Cao, Shuo: Okay, so it's investigating everything.
+
+00:04:31.000 --> 00:04:37.000
+Erik Garrison: This one is still just like reading things. I don't know if it's because there's like a million commits.
+
+00:04:31.000 --> 00:04:37.000
+Cao, Shuo: This one is still just like reading things. I don't know if it's because there's like a million commits.
+
+00:04:40.000 --> 00:04:42.000
+Erik Garrison: Wait a minute.
+
+00:04:40.000 --> 00:04:42.000
+Cao, Shuo: Okay.
+
+00:04:44.000 --> 00:04:47.000
+Erik Garrison: Okay.
+
+00:04:44.000 --> 00:04:47.000
+Cao, Shuo: Okay.
+
+00:05:13.000 --> 00:05:23.000
+Cao, Shuo: So what do you guys think about this? What do you feel we should do to get this to where we're going to submit it, where the reviewer can be given at it?
+
+00:05:13.000 --> 00:05:25.000
+Erik Garrison: What do you guys think about this? What do you feel we should do to get this to where it would be a reviewer could be given it and give us feedback?
+
+00:05:23.000 --> 00:05:26.000
+Cao, Shuo: Give us feedback. Thank you.
+
+00:05:26.000 --> 00:05:31.000
+Erik Garrison: Beyond just the results inside of it, which kind of working on that.
+
+00:05:26.000 --> 00:05:31.000
+Cao, Shuo: Beyond just the results inside, they were kind of working on that.
+
+00:05:31.000 --> 00:05:33.000
+Erik Garrison: I mean…
+
+00:05:31.000 --> 00:05:32.000
+Cao, Shuo: Thank you.
+
+00:05:33.000 --> 00:05:39.000
+Erik Garrison: It's not — is it convincing or is it a bit too like mass? I don't know.
+
+00:05:33.000 --> 00:05:39.000
+Cao, Shuo: Is it convincing, or is it too much? I don't know.
+
+00:05:39.000 --> 00:05:40.000
+Cao, Shuo: But…
+
+00:05:41.000 --> 00:05:48.000
+Erik Garrison: I don't see a very clear structure. The story is a little bit. Yeah. It's not.
+
+00:05:41.000 --> 00:05:47.000
+Cao, Shuo: I don't see a very clear structure here. The story is a little bit…
+
+00:05:47.000 --> 00:05:49.000
+Cao, Shuo: Yes.
+
+00:05:49.000 --> 00:05:54.000
+Erik Garrison: It's hard to follow. Yeah, it's incoherent. Hello, Poland. Yeah.
+
+00:05:49.000 --> 00:05:50.000
+Cao, Shuo: It's hard to follow.
+
+00:05:51.000 --> 00:05:54.000
+Cao, Shuo: A lot of point, yeah.
+
+00:05:54.000 --> 00:06:03.000
+Erik Garrison: Yeah, it kind of weaves around different things. There's not a clear progression. The only progression right now, it has some theory.
+
+00:05:55.000 --> 00:05:56.000
+Cao, Shuo: Yeah, kind of.
+
+00:05:56.000 --> 00:05:58.000
+Cao, Shuo: moves around.
+
+00:05:58.000 --> 00:06:03.000
+Cao, Shuo: Different things. It's not like a clear progression. It's a progression right now. It has some theory.
+
+00:06:03.000 --> 00:06:09.000
+Erik Garrison: The theory isn't really well described, except what it shows, right?
+
+00:06:03.000 --> 00:06:09.000
+Cao, Shuo: The theory isn't really well described, except what it shows.
+
+00:06:09.000 --> 00:06:16.000
+Erik Garrison: And then after that, it gets into this analysis. It just goes like this. And it gets to a place that I think is very interesting.
+
+00:06:09.000 --> 00:06:16.000
+Cao, Shuo: And then after that, it gets into this analysis that just goes like this. And it gets to a place that I think is very interesting.
+
+00:06:18.000 --> 00:06:20.000
+Cao, Shuo: But I don't…
+
+00:06:18.000 --> 00:06:20.000
+Erik Garrison: But I don't…
+
+00:06:20.000 --> 00:06:23.000
+Cao, Shuo: I don't think he gets there in a way that…
+
+00:06:20.000 --> 00:06:23.000
+Erik Garrison: I don't think it gets there in a way that — sorry.
+
+00:06:23.000 --> 00:06:27.000
+Erik Garrison: I don't think it gets there in a way that's really clear, you know, to the —.
+
+00:06:23.000 --> 00:06:27.000
+Cao, Shuo: I don't think it gets there in a way that's really clear down to the —.
+
+00:06:27.000 --> 00:06:29.000
+Erik Garrison: to the reader, right?
+
+00:06:27.000 --> 00:06:29.000
+Cao, Shuo: to the reader, right?
+
+00:06:30.000 --> 00:06:32.000
+Cao, Shuo: Sure.
+
+00:06:31.000 --> 00:06:32.000
+Erik Garrison: So.
+
+00:06:32.000 --> 00:06:38.000
+Cao, Shuo: We don't know what the conclusion is, except to say that it looks like there's probably some kind of plateau effect.
+
+00:06:32.000 --> 00:06:38.000
+Erik Garrison: We don't know what the conclusion is, except to say that it looks like there's probably some kind of plateau effect.
+
+00:06:38.000 --> 00:06:50.000
+Erik Garrison: And that we're kind of like cataloging Lewinsky's paradox and saying, well, this would be compatible with this particular pattern, but we don't quite have the means to test the GC bias gene conversion.
+
+00:06:38.000 --> 00:06:46.000
+Cao, Shuo: And that we're kind of like cataloging Lewinsky's paradox and saying, well, this would be compatible with this particular pattern.
+
+00:06:46.000 --> 00:06:50.000
+Cao, Shuo: We don't quite have the means to test the GCBIS junior version.
+
+00:06:50.000 --> 00:06:52.000
+Erik Garrison: He's driving it because…
+
+00:06:50.000 --> 00:06:52.000
+Cao, Shuo: It's driving it because.
+
+00:06:52.000 --> 00:06:55.000
+Erik Garrison: Like a bunch of weird stuff, like one that —.
+
+00:06:52.000 --> 00:06:56.000
+Cao, Shuo: Like a bunch of weird stuff, like one that…
+
+00:06:55.000 --> 00:06:58.000
+Erik Garrison: Estimator of NE is kind of like —.
+
+00:06:56.000 --> 00:06:59.000
+Cao, Shuo: Estimator of NE is kind of like —.
+
+00:06:58.000 --> 00:07:00.000
+Erik Garrison: True.
+
+00:06:59.000 --> 00:07:00.000
+Cao, Shuo: True.
+
+00:07:00.000 --> 00:07:07.000
+Erik Garrison: We're getting a weird that doesn't look super well correlated with the actual census size, which is strange.
+
+00:07:00.000 --> 00:07:07.000
+Cao, Shuo: I'm getting a weird result out of that. It doesn't look super well correlated with the actual census size, which is strange.
+
+00:07:07.000 --> 00:07:11.000
+Erik Garrison: Or as you get into higher synthesizes, any is like.
+
+00:07:07.000 --> 00:07:11.000
+Cao, Shuo: Or as you get into higher synthesizers, any is like.
+
+00:07:11.000 --> 00:07:20.000
+Erik Garrison: It's not increasing too, you know, and that's like a lot of the, like, you'd expect to see the effect, especially as you drive higher, because that's where the difference between what.
+
+00:07:11.000 --> 00:07:17.000
+Cao, Shuo: It's not increasing too, you know, and that's like a lot of them, like you'd expect to see the effect, especially as you drive higher.
+
+00:07:17.000 --> 00:07:20.000
+Cao, Shuo: Because that's where the difference between what…
+
+00:07:20.000 --> 00:07:27.000
+Erik Garrison: you'd expect under neutral. And what you see is it's greatest because it gets this kind of plateau right? And.
+
+00:07:20.000 --> 00:07:26.000
+Cao, Shuo: You'd expect under neutral, and what you see is its greatest, because it's just got a plateau, right?
+
+00:07:26.000 --> 00:07:27.000
+Cao, Shuo: And.
+
+00:07:28.000 --> 00:07:30.000
+Erik Garrison: Yep.
+
+00:07:34.000 --> 00:07:36.000
+Erik Garrison: Oh, this is interesting.
+
+00:07:34.000 --> 00:07:36.000
+Cao, Shuo: Oh, this is interesting.
+
+00:07:54.000 --> 00:07:56.000
+Erik Garrison: No.
+
+00:07:57.000 --> 00:07:59.000
+Erik Garrison: Which happens here.
+
+00:07:57.000 --> 00:07:59.000
+Cao, Shuo: That's what happens.
+
+00:08:05.000 --> 00:08:08.000
+Erik Garrison: No, stop it.
+
+00:08:05.000 --> 00:08:07.000
+Cao, Shuo: No.
+
+00:08:07.000 --> 00:08:08.000
+Cao, Shuo: Not good.
+
+00:08:12.000 --> 00:08:13.000
+Erik Garrison: It's working so well.
+
+00:08:12.000 --> 00:08:14.000
+Cao, Shuo: It's working so well.
+
+00:08:31.000 --> 00:08:32.000
+Erik Garrison: Hmm.
+
+00:08:31.000 --> 00:08:32.000
+Cao, Shuo: Mm-hmm.
+
+00:09:06.000 --> 00:09:08.000
+Cao, Shuo: Mmhm.
+
+00:09:07.000 --> 00:09:13.000
+Erik Garrison: OK, so basically now this one agent is saying that the NENT correlation is not great.
+
+00:09:08.000 --> 00:09:13.000
+Cao, Shuo: OK, so basically now this one agent is saying that the NENC correlation is not great.
+
+00:09:13.000 --> 00:09:15.000
+Erik Garrison: Right, um…
+
+00:09:13.000 --> 00:09:15.000
+Cao, Shuo: Right. Um.
+
+00:09:15.000 --> 00:09:23.000
+Erik Garrison: The tail species are all midwater, Antarctic, and pelagic fishes with absurd synthesis estimates. It's like the lanternf.
+
+00:09:15.000 --> 00:09:23.000
+Cao, Shuo: The tail species are all midwater, Antarctic, and pelagic fishes with absurd synthesis estimates. It's like the lantern.
+
+00:09:23.000 --> 00:09:25.000
+Erik Garrison: Atlantic fish. Yeah.
+
+00:09:23.000 --> 00:09:25.000
+Cao, Shuo: Atlantic fish, yeah.
+
+00:09:25.000 --> 00:09:29.000
+Erik Garrison: Look at the population size of land and fish, like trillion.
+
+00:09:25.000 --> 00:09:31.000
+Cao, Shuo: Look at the population set of landing fish, like trillion. Do you guys know about landing fish?
+
+00:09:29.000 --> 00:09:31.000
+Erik Garrison: Do you guys know about landing fish?
+
+00:09:31.000 --> 00:09:43.000
+Cao, Shuo: This is a fish that's so common in the deep ocean that people can see it when they first got sonar, they could see that there was like another floor in the ocean in some places.
+
+00:09:31.000 --> 00:09:43.000
+Erik Garrison: This is a fish. It's so common in the deep ocean that people could see it when they first got sonar. They could see that there was another floor in the ocean in some places.
+
+00:09:43.000 --> 00:09:48.000
+Erik Garrison: Another point is this thing that we see, and it would move.
+
+00:09:43.000 --> 00:09:48.000
+Cao, Shuo: you know. What is this thing that it'll move.
+
+00:09:48.000 --> 00:09:51.000
+Cao, Shuo: And he doesn't have a date. It's sort of like, why is this moving?
+
+00:09:48.000 --> 00:09:51.000
+Erik Garrison: Depending on the time of day, absolutely. Why is this moving?
+
+00:09:51.000 --> 00:10:03.000
+Cao, Shuo: Fish. Okay. And we don't see them like much at all, but they're like so, so many of them. It's really great.
+
+00:09:51.000 --> 00:09:56.000
+Erik Garrison: It's I mean, it's fish. Well, the lantern fish. Okay.
+
+00:09:56.000 --> 00:10:03.000
+Erik Garrison: And we don't see them much at all, but there are so many of them, a trillion.
+
+00:10:03.000 --> 00:10:05.000
+Cao, Shuo: Amazing. Yeah.
+
+00:10:03.000 --> 00:10:09.000
+Erik Garrison: Thank you. It's pretty cool. Diversity? No diversity, huh?
+
+00:10:06.000 --> 00:10:07.000
+Cao, Shuo: University?
+
+00:10:07.000 --> 00:10:09.000
+Cao, Shuo: How bad was it, you know?
+
+00:10:11.000 --> 00:10:12.000
+Erik Garrison: Yep.
+
+00:10:11.000 --> 00:10:12.000
+Cao, Shuo: You have me.
+
+00:10:22.000 --> 00:10:27.000
+Erik Garrison: And the diversity is at the plateau, right? Yeah.
+
+00:10:23.000 --> 00:10:27.000
+Cao, Shuo: And the diversity is at the plateau.
+
+00:10:37.000 --> 00:10:38.000
+Erik Garrison: Hmm.
+
+00:10:45.000 --> 00:10:49.000
+Erik Garrison: You're right to be suspicious. I can only now state the problem.
+
+00:10:45.000 --> 00:10:49.000
+Cao, Shuo: You're right to be suspicious. I only now state the problem.
+
+00:10:49.000 --> 00:10:51.000
+Erik Garrison: Okay.
+
+00:10:49.000 --> 00:10:51.000
+Cao, Shuo: Okay.
+
+00:10:51.000 --> 00:11:01.000
+Erik Garrison: Precisely, the theory form forces slope 1 at low n. On the n-axis, that's what the theory actually says. It's fine there. On the syntax, it's false. The empirical envelope presents only.
+
+00:10:51.000 --> 00:11:01.000
+Cao, Shuo: Precisely, the theory form forces slope 1 and low n. On any axis, that's what the theory actually says. It's fine there. On the syntax, it's 12. The empirical envelope presents only —.
+
+00:11:01.000 --> 00:11:03.000
+Cao, Shuo: Yeah, okay.
+
+00:11:01.000 --> 00:11:03.000
+Erik Garrison: Yeah, okay.
+
+00:11:10.000 --> 00:11:12.000
+Erik Garrison: Yeah, okay.
+
+00:11:10.000 --> 00:11:12.000
+Cao, Shuo: Yeah, okay.
+
+00:11:20.000 --> 00:11:22.000
+Erik Garrison: Mm-hmm.
+
+00:11:20.000 --> 00:11:22.000
+Cao, Shuo: Hmm, mm-hmm.
+
+00:11:35.000 --> 00:11:51.000
+Erik Garrison: Linden's paradox says a ceiling must exist. We surveyed all these genomes and the plateau is there, occupied everywhere, even the monopolies and a few percent of the genome itself is too speed. Okay. And the genome itself is too speed. So fast fringes shrinking as the census grows. That's crazy, though. I would have expected the opposite.
+
+00:11:35.000 --> 00:11:51.000
+Cao, Shuo: Bloomington's paradox says a ceiling must exist. We surveyed all these genomes, and the plateau is there, occupied everywhere, even monopolies, a few percent for the genome itself is too speedy. And the genome itself is too speedy. So fast fringes shrinking as the census grows. That's crazy, though. I would have expected the opp.
+
+00:11:53.000 --> 00:12:00.000
+Erik Garrison: So the fast fringes are, like, the subtelomeres and these kinds of things. So it's suggesting, actually, that those get homogenized out, which is really…
+
+00:11:53.000 --> 00:11:59.000
+Cao, Shuo: So the fast fringes are like the sub telomeres and these kinds of things. So it's suggesting actually that those get homogenized out.
+
+00:11:59.000 --> 00:12:00.000
+Cao, Shuo: It's really…
+
+00:12:00.000 --> 00:12:15.000
+Erik Garrison: wild, right? That I would not have expected that. That's kind of a cool finding, right? Right? Like, I would have thought, oh, no, like, if synthesizer grows it, grows it, the second speed genome should actually get bigger. But what it's saying is something totally.
+
+00:12:00.000 --> 00:12:15.000
+Cao, Shuo: Wild, right? Yeah. That I would not have expected that. That's kind of a cool finding, right? Yeah. Right? Sure. Yeah. You thought, oh, no. Like, since the size grows, the second speed genome should actually get bigger. Mm-hmm. But we're seeing something totally different.
+
+00:12:15.000 --> 00:12:17.000
+Erik Garrison: Different, almost like…
+
+00:12:15.000 --> 00:12:17.000
+Cao, Shuo: Just weird, almost like…
+
+00:12:17.000 --> 00:12:25.000
+Erik Garrison: Honestly, like, maybe you don't need to have the second speed genome as much if you synthesize really big, because you actually do… you literally have a larger population size.
+
+00:12:17.000 --> 00:12:25.000
+Cao, Shuo: I was like, maybe you don't need to have the second C genome as much if you synthesize really big, because you actually do, you literally have a larger population size.
+
+00:12:25.000 --> 00:12:34.000
+Erik Garrison: You don't need the second speed to have, like, to collect things that have to have higher diversity, you know, because you just get access to them naturally in the genome.
+
+00:12:25.000 --> 00:12:34.000
+Cao, Shuo: You don't need the second speed to have like a collect things that have higher diversity. Because you just get access to them naturally.
+
+00:12:35.000 --> 00:12:47.000
+Erik Garrison: Okay, the one candidate mechanism owns its screening prediction is GBGC. It is engaged, fish substitutions, fish footprints, but never saturates, so it fails its own test as not the compressor.
+
+00:12:35.000 --> 00:12:47.000
+Cao, Shuo: Okay, the one candidate mechanism that owns its screening prediction is GBGC. It is engaged, fish substitution footprints, but never saturates, so it fails its own test, it's not the compressor.
+
+00:12:48.000 --> 00:12:57.000
+Erik Garrison: I just, I don't agree with this. It, like, I should actually say that. I just, I don't know that I can agree with this point, that the…
+
+00:12:48.000 --> 00:12:57.000
+Cao, Shuo: I don't agree with this. Like, you should actually say that. I just, I don't know that I can agree with this point that the…
+
+00:12:58.000 --> 00:13:00.000
+Erik Garrison: GC fails.
+
+00:12:58.000 --> 00:13:00.000
+Cao, Shuo: GC fails.
+
+00:13:00.000 --> 00:13:08.000
+Erik Garrison: to actually explain what's going on, because when we look at NC versus pi, which is exactly Lewinson's paradox.
+
+00:13:00.000 --> 00:13:08.000
+Cao, Shuo: to actually explain what's going on, because when we look at MC versus pi, which is exactly Lupin's paradox.
+
+00:13:09.000 --> 00:13:12.000
+Erik Garrison: Then we get something.
+
+00:13:09.000 --> 00:13:12.000
+Cao, Shuo: Then we get something.
+
+00:13:12.000 --> 00:13:26.000
+Cao, Shuo: that fits exactly under what we said the boundary should be for the actual diversity under neutral theory with GC-biased gene conversion. And so actually, it looks like it…
+
+00:13:12.000 --> 00:13:26.000
+Erik Garrison: That fits exactly under what we said the boundary should be for the actual diversity under neutral theory with GC-biased gene conversion. And so actually, it looks like it.
+
+00:13:26.000 --> 00:13:28.000
+Erik Garrison: supports our data.
+
+00:13:26.000 --> 00:13:28.000
+Cao, Shuo: Supports are there.
+
+00:13:28.000 --> 00:13:30.000
+Cao, Shuo: In fact, and.
+
+00:13:28.000 --> 00:13:30.000
+Erik Garrison: In fact, and.
+
+00:13:30.000 --> 00:13:37.000
+Erik Garrison: Now, now we're instead of accepting this, then we've kind of jumped into this place where.
+
+00:13:30.000 --> 00:13:37.000
+Cao, Shuo: Now, now we're instead of accepting this, then we've kind of jumped into this place where.
+
+00:13:37.000 --> 00:13:51.000
+Cao, Shuo: we've got this, like, negative result, and then this other thing that just doesn't… I don't even know how this fits into it, if it's a negative result, because it… it looks like what is actually going on is what we're describing. The theory suggests there's a ceiling.
+
+00:13:37.000 --> 00:13:54.000
+Erik Garrison: we've got this, like, negative result. And then this other thing, it just doesn't, I don't even know how this fits, if it's a negative result, because it, it looks like what is actually going on is what we're describing. Theory suggests there's a ceiling. Even as exercise grows, we never exceed the ceiling.
+
+00:13:51.000 --> 00:13:57.000
+Cao, Shuo: Even the census-sized groves would never exceed the ceiling. The ceiling is kind of where we would expect it to be.
+
+00:13:54.000 --> 00:13:57.000
+Erik Garrison: The ceiling is kind of where we would expect it to be.
+
+00:14:10.000 --> 00:14:15.000
+Erik Garrison: Okay, so now this other agent is like taking on the kind of.
+
+00:14:10.000 --> 00:14:15.000
+Cao, Shuo: Okay, so now this other agent is like taking on the kind of.
+
+00:14:15.000 --> 00:14:18.000
+Erik Garrison: perspective into this.
+
+00:14:15.000 --> 00:14:19.000
+Cao, Shuo: Perspective into this.
+
+00:14:28.000 --> 00:14:32.000
+Erik Garrison: I don't know why I'm doing this two-agent thing. It's a bit weird.
+
+00:14:29.000 --> 00:14:32.000
+Cao, Shuo: I don't know why I'm doing the two-agent thing. It's a bit weird.
+
+00:14:32.000 --> 00:14:34.000
+Erik Garrison: And.
+
+00:14:33.000 --> 00:14:34.000
+Cao, Shuo: Boom.
+
+00:14:37.000 --> 00:14:39.000
+Cao, Shuo: Okay.
+
+00:14:39.000 --> 00:14:40.000
+Cao, Shuo: So yes.
+
+00:14:40.000 --> 00:14:42.000
+Cao, Shuo: So first.
+
+00:14:41.000 --> 00:14:43.000
+Erik Garrison: Thank you.
+
+00:14:49.000 --> 00:14:51.000
+Cao, Shuo: Yeah, sure.
+
+00:14:50.000 --> 00:14:52.000
+Erik Garrison: Hmm.
+
+00:15:19.000 --> 00:15:21.000
+Cao, Shuo: Okay.
+
+00:15:22.000 --> 00:15:27.000
+Erik Garrison: But you're misinterpreting a number of things. So you're saying that the —.
+
+00:15:22.000 --> 00:15:27.000
+Cao, Shuo: But you're misinterpreting a number of things. So you're saying that the.
+
+00:15:28.000 --> 00:15:32.000
+Erik Garrison: Um, stratified test.
+
+00:15:28.000 --> 00:15:32.000
+Cao, Shuo: Stratified test.
+
+00:15:32.000 --> 00:15:40.000
+Erik Garrison: It's showing something that it doesn't seem to be showing. It's just not showing it in every single one of the clades. Actually, in the aggregate, it's exactly showing this.
+
+00:15:32.000 --> 00:15:40.000
+Cao, Shuo: It's showing something that it doesn't seem to be showing. It's just not showing it in every single one of the clades. Actually, in the aggregate, it's exactly showing this.
+
+00:15:49.000 --> 00:15:50.000
+Cao, Shuo: Well…
+
+00:15:49.000 --> 00:15:50.000
+Erik Garrison: So…
+
+00:15:52.000 --> 00:16:03.000
+Erik Garrison: It's not just that it never exceeds the ceiling, it's that approximately it approaches it, but it doesn't exceed it dramatically, and it clearly doesn't rise through it with NC.
+
+00:15:52.000 --> 00:16:03.000
+Cao, Shuo: It's not just that it never exceeds the ceiling, it's that, you know, approximately it approaches it, but it isn't exceeded dramatically, and it clearly doesn't rise through it with NC.
+
+00:16:09.000 --> 00:16:10.000
+Cao, Shuo: Okay.
+
+00:16:27.000 --> 00:16:29.000
+Cao, Shuo: Goodbye.
+
+00:16:29.000 --> 00:16:35.000
+Erik Garrison: OK, so now the first one is working on — they could have split the —.
+
+00:16:29.000 --> 00:16:32.000
+Cao, Shuo: Okay, so now the first one is working on.
+
+00:16:32.000 --> 00:16:35.000
+Cao, Shuo: You know, they could kind of have split the…
+
+00:16:35.000 --> 00:16:36.000
+Erik Garrison: Issues like.
+
+00:16:35.000 --> 00:16:36.000
+Cao, Shuo: If she was like.
+
+00:16:37.000 --> 00:16:39.000
+Erik Garrison: Yeah.
+
+00:16:37.000 --> 00:16:40.000
+Cao, Shuo: Yeah.
+
+00:16:41.000 --> 00:16:43.000
+Cao, Shuo: That's this one.
+
+00:16:43.000 --> 00:16:46.000
+Cao, Shuo: I think it's a decision.
+
+00:16:45.000 --> 00:16:46.000
+Erik Garrison: Okay.
+
+00:16:50.000 --> 00:16:51.000
+Erik Garrison: All right.
+
+00:16:53.000 --> 00:16:55.000
+Cao, Shuo: This is late in 2026.
+
+00:16:53.000 --> 00:16:59.000
+Erik Garrison: It was live in 2026. People sitting around watching AI as it works.
+
+00:16:55.000 --> 00:16:59.000
+Cao, Shuo: People should know what they are as it works. Yeah.
+
+00:17:01.000 --> 00:17:07.000
+Erik Garrison: But it is a cool thing. No one, to my knowledge, has done this kind of survey. So even the alignment —.
+
+00:17:01.000 --> 00:17:07.000
+Cao, Shuo: But it is a cool thing. No one, to my knowledge, has done this kind of survey. So even the alignment —.
+
+00:17:07.000 --> 00:17:09.000
+Erik Garrison: It's already, um…
+
+00:17:07.000 --> 00:17:09.000
+Cao, Shuo: This is already, um…
+
+00:17:09.000 --> 00:17:12.000
+Cao, Shuo: It's already useful. Thank you.
+
+00:17:09.000 --> 00:17:12.000
+Erik Garrison: It's very useful.
+
+00:17:12.000 --> 00:17:13.000
+Erik Garrison: um…
+
+00:17:14.000 --> 00:17:29.000
+Cao, Shuo: Sure. There's someone to tell you. The sweep GA, actually — you said sweep GA is taking a long time. You don't really need sweep GA. We just need fast GAs for our output. We need to do filtering because there's — Many to many, right? Many to many, yeah.
+
+00:17:14.000 --> 00:17:16.000
+Erik Garrison: So…
+
+00:17:17.000 --> 00:17:31.000
+Erik Garrison: There's something I wanted to tell you. The SweepGA, actually — you said SweepGA is taking a long time. We don't really need SweepGA. We just need FastGA's raw output. So we just need to do filtering. Many, right? Many, yeah. What many are you setting?
+
+00:17:29.000 --> 00:17:31.000
+Cao, Shuo: What many of you say.
+
+00:17:31.000 --> 00:17:33.000
+Erik Garrison: um…
+
+00:17:31.000 --> 00:17:33.000
+Cao, Shuo: And…
+
+00:17:33.000 --> 00:17:36.000
+Erik Garrison: Default chaining, and uh…
+
+00:17:33.000 --> 00:17:36.000
+Cao, Shuo: Default chaining, and uh…
+
+00:17:36.000 --> 00:17:45.000
+Erik Garrison: Without the shortest training. The shortest training is one KB and similarity is 90%. I see. Yeah.
+
+00:17:36.000 --> 00:17:44.000
+Cao, Shuo: without the shortest chaining. The shortest chaining is one KB and similarity is 90%.
+
+00:17:44.000 --> 00:17:45.000
+Cao, Shuo: I see. Yeah.
+
+00:17:45.000 --> 00:17:51.000
+Erik Garrison: Okay, so I follow the section 13, the rule.
+
+00:17:45.000 --> 00:17:51.000
+Cao, Shuo: Okay. Because I follow the CHM13, the rule, yeah.
+
+00:17:53.000 --> 00:17:55.000
+Erik Garrison: Right.
+
+00:17:55.000 --> 00:17:59.000
+Cao, Shuo: And it's just that I think it's helpful to practice.
+
+00:17:59.000 --> 00:18:03.000
+Cao, Shuo: I'll go back.
+
+00:17:59.000 --> 00:18:02.000
+Erik Garrison: Um, okay, um…
+
+00:18:02.000 --> 00:18:05.000
+Erik Garrison: I didn't have time for that. There you go.
+
+00:18:03.000 --> 00:18:04.000
+Cao, Shuo: 5,000,000.
+
+00:18:04.000 --> 00:18:05.000
+Cao, Shuo: Okay.
+
+00:18:08.000 --> 00:18:09.000
+Cao, Shuo: Is that true?
+
+00:18:10.000 --> 00:18:11.000
+Erik Garrison: Okay, bye.
+
+00:18:10.000 --> 00:18:12.000
+Cao, Shuo: for 5 is that so?
+
+00:18:15.000 --> 00:18:16.000
+Erik Garrison: Wow.
+
+00:18:15.000 --> 00:18:16.000
+Cao, Shuo: Wow.
+
+00:18:19.000 --> 00:18:21.000
+Cao, Shuo: Thank you.
+
+00:18:23.000 --> 00:18:26.000
+Erik Garrison: You should look to see if it's lunar or something.
+
+00:18:24.000 --> 00:18:26.000
+Cao, Shuo: We should look to see what's moving.
+
+00:18:26.000 --> 00:18:27.000
+Erik Garrison: Yes, thank you.
+
+00:18:28.000 --> 00:18:30.000
+Erik Garrison: Maybe I'm maxing it out.
+
+00:18:28.000 --> 00:18:30.000
+Cao, Shuo: You're the next one.
+
+00:18:32.000 --> 00:18:33.000
+Cao, Shuo: Perfect.
+
+00:18:38.000 --> 00:18:39.000
+Erik Garrison: Oh.
+
+00:18:47.000 --> 00:18:49.000
+Cao, Shuo: Oh, 97. Mm-hmm.
+
+00:18:59.000 --> 00:19:01.000
+Cao, Shuo: We want a 1200 request item.
+
+00:18:59.000 --> 00:19:02.000
+Erik Garrison: 1200 requests in a month.
+
+00:19:04.000 --> 00:19:06.000
+Erik Garrison: Billion, billion tokens a day.
+
+00:19:04.000 --> 00:19:06.000
+Cao, Shuo: Billion, billions of dollars a day.
+
+00:19:10.000 --> 00:19:12.000
+Erik Garrison: It's the wait time.
+
+00:19:10.000 --> 00:19:11.000
+Cao, Shuo: It's a wait time.
+
+00:19:12.000 --> 00:19:14.000
+Erik Garrison: Let's see if we can do it.
+
+00:19:14.000 --> 00:19:16.000
+Erik Garrison: No.
+
+00:19:16.000 --> 00:19:17.000
+Cao, Shuo: Thank you.
+
+00:19:17.000 --> 00:19:20.000
+Cao, Shuo: Both the back…
+
+00:19:22.000 --> 00:19:23.000
+Erik Garrison: Wonderful.
+
+00:19:22.000 --> 00:19:23.000
+Cao, Shuo: Okay.
+
+00:19:24.000 --> 00:19:25.000
+Erik Garrison: You got it.
+
+00:19:28.000 --> 00:19:31.000
+Erik Garrison: There's one that was showing me…
+
+00:19:28.000 --> 00:19:31.000
+Cao, Shuo: There's one that was showing me…
+
+00:19:31.000 --> 00:19:36.000
+Erik Garrison: Oh, there's no vision. Check this out. There we go.
+
+00:19:31.000 --> 00:19:33.000
+Cao, Shuo: Oh, there's no vision.
+
+00:19:33.000 --> 00:19:36.000
+Cao, Shuo: Check this out. Very cool.
+
+00:19:36.000 --> 00:19:48.000
+Cao, Shuo: Oh, oh, the Amazon. Okay. It's next. Okay. You start open. Then you have this one with the vision. Good at looking. Oh. Maybe we should be using vision some.
+
+00:19:36.000 --> 00:19:49.000
+Erik Garrison: Oh, OK. Yeah, it's next. Let me spark open. And then you have this one with the vision. It's good at looking. So maybe we should be using vision some, actually.
+
+00:19:48.000 --> 00:19:50.000
+Cao, Shuo: Okay.
+
+00:19:49.000 --> 00:19:51.000
+Erik Garrison: Mm-hmm.
+
+00:19:51.000 --> 00:19:55.000
+Erik Garrison: They all support vision, but this one is like…
+
+00:19:51.000 --> 00:20:00.000
+Cao, Shuo: They all support vision, but this one is — Yeah, almost everyone. — better for some reason. Don't feel so. Maybe do some fine tuning.
+
+00:19:55.000 --> 00:20:00.000
+Erik Garrison: Better for some reason. I can't figure out what's up with this one. Maybe give some fine tuning.
+
+00:20:00.000 --> 00:20:02.000
+Erik Garrison: Yeah, maybe I should look into it.
+
+00:20:00.000 --> 00:20:02.000
+Cao, Shuo: Yeah, I think she doesn't see it.
+
+00:20:04.000 --> 00:20:05.000
+Erik Garrison: Cool.
+
+00:20:04.000 --> 00:20:05.000
+Cao, Shuo: Well.
+
+00:20:06.000 --> 00:20:15.000
+Erik Garrison: You know what? This way. I haven't used it. I haven't used this. Chat.lunaroo.com. Yeah, yeah, yeah. Oh, OK. And they were — Zero data retention. Yeah.
+
+00:20:06.000 --> 00:20:15.000
+Cao, Shuo: I don't know what this is. I haven't used it. I haven't used this. Check the Luna group. Yeah. Oh, OK. I never used it. Zero data retention. OK.
+
+00:20:16.000 --> 00:20:18.000
+Cao, Shuo: I think.
+
+00:20:16.000 --> 00:20:18.000
+Erik Garrison: I think.
+
+00:20:18.000 --> 00:20:20.000
+Erik Garrison: I think these are all local.
+
+00:20:18.000 --> 00:20:26.000
+Cao, Shuo: And I'm expecting GIMM 5.4.
+
+00:20:20.000 --> 00:20:26.000
+Erik Garrison: Maybe he holds onto those. And I was expecting GIM 5.4.
+
+00:20:27.000 --> 00:20:29.000
+Erik Garrison: the latest GLM model.
+
+00:20:27.000 --> 00:20:29.000
+Cao, Shuo: The latest is the GLM model.
+
+00:20:33.000 --> 00:20:35.000
+Erik Garrison: Hmm.
+
+00:20:34.000 --> 00:20:35.000
+Cao, Shuo: Mmhm.
+
+00:20:37.000 --> 00:20:41.000
+Cao, Shuo: I shouldn't mention it that much. Uh-huh.
+
+00:20:39.000 --> 00:20:41.000
+Erik Garrison: Well…
+
+00:20:45.000 --> 00:20:47.000
+Erik Garrison: Mm-hmm.
+
+00:20:45.000 --> 00:20:47.000
+Cao, Shuo: There's no 5.5.
+
+00:20:48.000 --> 00:20:50.000
+Cao, Shuo: Let me just see.
+
+00:20:48.000 --> 00:20:50.000
+Erik Garrison: Yes.
+
+00:20:51.000 --> 00:20:52.000
+Cao, Shuo: Okay.
+
+00:20:53.000 --> 00:20:55.000
+Erik Garrison: Uh, for…
+
+00:20:56.000 --> 00:20:58.000
+Erik Garrison: Oh, it's weird. I hope.
+
+00:20:56.000 --> 00:20:58.000
+Cao, Shuo: It's weird.
+
+00:21:00.000 --> 00:21:03.000
+Erik Garrison: Just tune in.
+
+00:21:01.000 --> 00:21:03.000
+Cao, Shuo: What's going on? Ah!
+
+00:21:09.000 --> 00:21:11.000
+Erik Garrison: Thank you.
+
+00:21:13.000 --> 00:21:14.000
+Cao, Shuo: That's correct.
+
+00:21:26.000 --> 00:21:28.000
+Erik Garrison: Send a DM.
+
+00:21:26.000 --> 00:21:28.000
+Cao, Shuo: Send it to you.
+
+00:21:28.000 --> 00:21:30.000
+Erik Garrison: Hmm.
+
+00:21:30.000 --> 00:21:32.000
+Cao, Shuo: Thank you.
+
+00:21:48.000 --> 00:21:55.000
+Erik Garrison: Yeah, this is actually really clean. OK, the ceiling is real. So this is Lewinson's Plateau, right?
+
+00:21:48.000 --> 00:21:55.000
+Cao, Shuo: Yeah, this is actually really clean. The ceiling is real. So this is Lewincense Plateau. Yeah.
+
+00:21:55.000 --> 00:22:09.000
+Erik Garrison: I mean, which is, in a way, the paradox, right? Which is a way of flipping it around and saying, like, actually what he's seeing is this effect, and this is the effect. It's real. The height matches the GBC prediction within the grid's uncertainty of the.
+
+00:21:55.000 --> 00:22:09.000
+Cao, Shuo: I mean, which is, in a way, the paradox, right? Which is the way of flipping it around and saying, like, actually, what he's seeing is this fact, and this is the effect. It's real. The height matches the GBC prediction within the grid's uncertainty of the.
+
+00:22:09.000 --> 00:22:11.000
+Erik Garrison: U delta parameter space.
+
+00:22:09.000 --> 00:22:11.000
+Cao, Shuo: You, Delta. I'll turn this space.
+
+00:22:11.000 --> 00:22:18.000
+Erik Garrison: Species approach it from below without crossing at any synthesized, and the stratified test says GBC saturation isn't what holds the average species down.
+
+00:22:11.000 --> 00:22:21.000
+Cao, Shuo: Species approach it from below without crossing any of the sides and stratify tests as GVC saturation isn't applicable to every species data. OK.
+
+00:22:21.000 --> 00:22:24.000
+Erik Garrison: The average species, right?
+
+00:22:22.000 --> 00:22:30.000
+Cao, Shuo: The average species, right? OK, what about species at the limit? Are they catalysts of death?
+
+00:22:24.000 --> 00:22:30.000
+Erik Garrison: Okay, what about species at the limit? Are they held down?
+
+00:22:30.000 --> 00:22:35.000
+Cao, Shuo: But what about the U? Washington probably just got confused.
+
+00:22:30.000 --> 00:22:35.000
+Erik Garrison: What about the U? Washington copied, so I'm confused.
+
+00:22:37.000 --> 00:22:38.000
+Erik Garrison: will be…
+
+00:22:37.000 --> 00:22:38.000
+Cao, Shuo: Could be.
+
+00:22:39.000 --> 00:22:45.000
+Cao, Shuo: There's our bit. Show us what that should be.
+
+00:22:40.000 --> 00:22:48.000
+Erik Garrison: Those are it. Show us what that should be. Are the parameters visible?
+
+00:22:45.000 --> 00:22:48.000
+Cao, Shuo: There we go. There's some more.
+
+00:22:48.000 --> 00:22:50.000
+Cao, Shuo: What about the —.
+
+00:22:48.000 --> 00:22:51.000
+Erik Garrison: What about this?
+
+00:22:51.000 --> 00:22:55.000
+Erik Garrison: Is for the limit of the.
+
+00:22:51.000 --> 00:22:53.000
+Cao, Shuo: Explore the internet.
+
+00:22:57.000 --> 00:22:59.000
+Erik Garrison: Diversity.
+
+00:22:57.000 --> 00:22:59.000
+Cao, Shuo: Diversity.
+
+00:23:01.000 --> 00:23:03.000
+Cao, Shuo: Of power, really.
+
+00:23:01.000 --> 00:23:03.000
+Erik Garrison: I really.
+
+00:23:03.000 --> 00:23:04.000
+Erik Garrison: versus…
+
+00:23:03.000 --> 00:23:04.000
+Cao, Shuo: This is.
+
+00:23:04.000 --> 00:23:07.000
+Erik Garrison: M, E, and C.
+
+00:23:05.000 --> 00:23:07.000
+Cao, Shuo: Okay, let's see.
+
+00:23:07.000 --> 00:23:08.000
+Cao, Shuo: Okay.
+
+00:23:08.000 --> 00:23:09.000
+Erik Garrison: Okay.
+
+00:23:13.000 --> 00:23:14.000
+Erik Garrison: Okay.
+
+00:23:16.000 --> 00:23:25.000
+Erik Garrison: But we, okay, so we know that neutral theory is inapplicable because it's not neutral, the genome, there's selection going on in the genome. So.
+
+00:23:17.000 --> 00:23:25.000
+Cao, Shuo: But we so we know that the neutral theory is applicable because it's neutral. There's selection going on in the genome. So.
+
+00:23:26.000 --> 00:23:35.000
+Erik Garrison: This is the argument. We should assume that if we build a model that's actually for this kind of limit, this plateau, and this boundary.
+
+00:23:26.000 --> 00:23:35.000
+Cao, Shuo: this is the argument. We should assume that if we build a model that's actually for this kind of limit, this sort of plateau, and this is the boundary.
+
+00:23:35.000 --> 00:23:41.000
+Erik Garrison: Species experience selection, so there will be no species actually at that level.
+
+00:23:35.000 --> 00:23:45.000
+Cao, Shuo: Species experience selection. So there will be no species actually at that level. And that's what we need to try to fit, something that actually encompasses.
+
+00:23:41.000 --> 00:23:45.000
+Erik Garrison: And that's what we need to try to fit, something that actually encompasses.
+
+00:23:45.000 --> 00:24:00.000
+Cao, Shuo: just barely encompasses, frankly, all solid species, and then that should push back into the U delta grid and tell us the likely parameterization of those 2 things through the optimization fit of this of this model. We come out comes out of lean.
+
+00:23:45.000 --> 00:24:01.000
+Erik Garrison: Just barely encompasses, frankly, almost all the species. And then that should push back into the U delta grid and tell us the likely parameterization of those two things through the optimization, through the fit of this model we come out of Lean.
+
+00:24:01.000 --> 00:24:03.000
+Erik Garrison: into the actual data we have.
+
+00:24:01.000 --> 00:24:03.000
+Cao, Shuo: I'm into the actual data we have.
+
+00:24:04.000 --> 00:24:05.000
+Cao, Shuo: Okay.
+
+00:24:06.000 --> 00:24:16.000
+Erik Garrison: And then I think the real concern I have is that NC may be a better model for NE than our reported unbiased NE estimator. And that might suggest —.
+
+00:24:06.000 --> 00:24:16.000
+Cao, Shuo: And then I think the real concern I have is that NC may be a better model for NEs than our reported unbiased NE estimator. And that might suggest.
+
+00:24:16.000 --> 00:24:28.000
+Erik Garrison: Either we can describe this by looking at the data we have or basically assert it by showing that NE and NC are not very well correlated.
+
+00:24:17.000 --> 00:24:21.000
+Cao, Shuo: Like either we could describe this by looking at the data we have.
+
+00:24:21.000 --> 00:24:23.000
+Cao, Shuo: Or, um…
+
+00:24:23.000 --> 00:24:28.000
+Cao, Shuo: basically asserted by showing that NE and NC are not variable quality.
+
+00:24:29.000 --> 00:24:34.000
+Erik Garrison: And this is any we're estimating, too. It's not like a more rationally —.
+
+00:24:29.000 --> 00:24:34.000
+Cao, Shuo: And this is the end you're estimating, too. It's not like a more rational.
+
+00:24:34.000 --> 00:24:35.000
+Cao, Shuo: understood any.
+
+00:24:34.000 --> 00:24:35.000
+Erik Garrison: understood any.
+
+00:24:35.000 --> 00:24:37.000
+Cao, Shuo: Bye.
+
+00:24:37.000 --> 00:24:38.000
+Cao, Shuo: Okay, thank you.
+
+00:24:47.000 --> 00:24:52.000
+Erik Garrison: So now the two are messaging each other. Do you see that? Yeah. Yeah.
+
+00:24:48.000 --> 00:24:52.000
+Cao, Shuo: So now the two are messaging each other. Do you see it? Yeah.
+
+00:24:52.000 --> 00:25:01.000
+Erik Garrison: And because I set up this system — yeah, I set up the system. Here, let me see. I have this thing called a runbook. Let me see if it's up to date.
+
+00:24:52.000 --> 00:25:00.000
+Cao, Shuo: Because I set up this system. Yeah, I set up the system. Here, let me see. I have this thing called Redbubble. Let me see if it's up to date.
+
+00:25:01.000 --> 00:25:04.000
+Erik Garrison: I'm so broke today. Let's see.
+
+00:25:03.000 --> 00:25:04.000
+Cao, Shuo: Oops.
+
+00:25:06.000 --> 00:25:09.000
+Cao, Shuo: Yeah. No, I can share it with you, actually.
+
+00:25:06.000 --> 00:25:10.000
+Erik Garrison: I can share it with you, actually.
+
+00:25:19.000 --> 00:25:21.000
+Erik Garrison: I can invite you guys to this.
+
+00:25:19.000 --> 00:25:21.000
+Cao, Shuo: I can invite you guys to this.
+
+00:25:23.000 --> 00:25:26.000
+Cao, Shuo: It shouldn't, doesn't need to be.
+
+00:25:23.000 --> 00:25:26.000
+Erik Garrison: It doesn't need to be…
+
+00:25:26.000 --> 00:25:31.000
+Cao, Shuo: I'm using a communication with someone else.
+
+00:25:27.000 --> 00:25:31.000
+Erik Garrison: I'm using a communication with someone else, but…
+
+00:25:31.000 --> 00:25:34.000
+Cao, Shuo: I guess I could just .
+
+00:25:31.000 --> 00:25:33.000
+Erik Garrison: I guess I could just convey both of them.
+
+00:25:39.000 --> 00:25:40.000
+Erik Garrison: Okay.
+
+00:25:43.000 --> 00:25:45.000
+Cao, Shuo: Yeah, ma'am.
+
+00:25:48.000 --> 00:25:51.000
+Erik Garrison: No, you're F, you're Saudi.
+
+00:25:48.000 --> 00:25:51.000
+Cao, Shuo: Would it be your FDR? Sorry.
+
+00:25:52.000 --> 00:25:56.000
+Erik Garrison: Did I tell you before? No. No, my whole name.
+
+00:25:52.000 --> 00:25:55.000
+Cao, Shuo: Okay. No. All right.
+
+00:25:59.000 --> 00:26:01.000
+Erik Garrison: No?
+
+00:25:59.000 --> 00:26:01.000
+Cao, Shuo: No?
+
+00:26:01.000 --> 00:26:02.000
+Erik Garrison: Am I misspelling it?
+
+00:26:01.000 --> 00:26:02.000
+Cao, Shuo: I'm spelling.
+
+00:26:03.000 --> 00:26:05.000
+Erik Garrison: What?
+
+00:26:03.000 --> 00:26:05.000
+Cao, Shuo: What?
+
+00:26:05.000 --> 00:26:06.000
+Erik Garrison: Let me…
+
+00:26:05.000 --> 00:26:06.000
+Cao, Shuo: Okay.
+
+00:26:09.000 --> 00:26:13.000
+Erik Garrison: Oh, it's 94. 94, yeah.
+
+00:26:09.000 --> 00:26:13.000
+Cao, Shuo: Oh, 94. 94, yeah.
+
+00:26:13.000 --> 00:26:15.000
+Erik Garrison: Yeah, okay.
+
+00:26:13.000 --> 00:26:15.000
+Cao, Shuo: Yep, okay.
+
+00:26:15.000 --> 00:26:20.000
+Erik Garrison: And then unavailable.
+
+00:26:15.000 --> 00:26:17.000
+Cao, Shuo: And then the others.
+
+00:26:17.000 --> 00:26:18.000
+Cao, Shuo: unavailable.
+
+00:26:20.000 --> 00:26:24.000
+Cao, Shuo: Three, yes. Yeah, the first.st Two, three.
+
+00:26:20.000 --> 00:26:24.000
+Erik Garrison: Three, yes. Two, three, yeah.
+
+00:26:24.000 --> 00:26:36.000
+Erik Garrison: Oh my god. OK, you guys can check this out. This will tell you that — don't connect with me unless you want to. But you guys can try to see how to —.
+
+00:26:24.000 --> 00:26:33.000
+Cao, Shuo: I'll tell you, don't connect with me unless you want to.
+
+00:26:33.000 --> 00:26:36.000
+Cao, Shuo: But you guys can try to see how.
+
+00:26:36.000 --> 00:26:38.000
+Erik Garrison: Yes.
+
+00:26:36.000 --> 00:26:38.000
+Cao, Shuo: Yep.
+
+00:26:42.000 --> 00:26:43.000
+Erik Garrison: Hmm, bye.
+
+00:26:42.000 --> 00:26:44.000
+Cao, Shuo: Mmhm.
+
+00:26:44.000 --> 00:26:46.000
+Erik Garrison: Hmm.
+
+00:27:00.000 --> 00:27:15.000
+Erik Garrison: Naturally, kind of similar system. The critical thinking system, one agent doing their job and the other just questioning. It's a little bit what's going on, yeah.
+
+00:27:00.000 --> 00:27:15.000
+Cao, Shuo: I built a similar system like that. It's a critical thinking system. One agent doing their job and the other just questioning. That's a little bit what's going on. Yeah.
+
+00:27:15.000 --> 00:27:16.000
+Erik Garrison: Boom.
+
+00:27:15.000 --> 00:27:16.000
+Cao, Shuo: Yep.
+
+00:27:20.000 --> 00:27:21.000
+Erik Garrison: Hmm.
+
+00:27:28.000 --> 00:27:31.000
+Erik Garrison: This guy's getting a little bit crazy. I think I might have to put him back together.
+
+00:27:28.000 --> 00:27:31.000
+Cao, Shuo: This guy's getting a little bit crazy. You might have to put him back together.
+
+00:27:41.000 --> 00:27:43.000
+Erik Garrison: Yeah, I'll just paste it again.
+
+00:27:41.000 --> 00:27:43.000
+Cao, Shuo: Here, I'll just paste it here.
+
+00:27:44.000 --> 00:27:52.000
+Erik Garrison: I already sent this to the other agent. I'm just thinking about how to actually implement this. I want you to think about this more abstractly and have a discussion with me about it.
+
+00:27:44.000 --> 00:27:52.000
+Cao, Shuo: I already sent this to the other agent just thinking about how to actually implement this. I want you to think about this more abstractly and have a discussion for me about it.
+
+00:27:58.000 --> 00:27:59.000
+Erik Garrison: Oops.
+
+00:28:04.000 --> 00:28:06.000
+Erik Garrison: Just one thing, just thinking.
+
+00:28:04.000 --> 00:28:06.000
+Cao, Shuo: It's worth me just thinking.
+
+00:28:06.000 --> 00:28:08.000
+Erik Garrison: Okay.
+
+00:28:34.000 --> 00:28:40.000
+Erik Garrison: The reason the correlation is weak is it's the plateau restated, not independent finding.
+
+00:28:35.000 --> 00:28:41.000
+Cao, Shuo: The reason the correlation is weak is it's the plateau restated, not independent finding. Oh.
+
+00:28:42.000 --> 00:28:43.000
+Erik Garrison: Yeah.
+
+00:28:42.000 --> 00:28:43.000
+Cao, Shuo: Yep.
+
+00:28:45.000 --> 00:28:48.000
+Erik Garrison: Just going to share this with our child.
+
+00:28:46.000 --> 00:28:48.000
+Cao, Shuo: I'm just going to show this what I'm showing you.
+
+00:28:50.000 --> 00:28:51.000
+Erik Garrison: Yeah.
+
+00:28:50.000 --> 00:28:54.000
+Cao, Shuo: Yeah. Okay.
+
+00:28:55.000 --> 00:28:57.000
+Erik Garrison: It's working.
+
+00:28:56.000 --> 00:28:57.000
+Cao, Shuo: It's workable.
+
+00:28:58.000 --> 00:28:59.000
+Cao, Shuo: Thank you.
+
+00:29:03.000 --> 00:29:07.000
+Erik Garrison: What's grooves in Narragansett? Let me see what that is.
+
+00:29:03.000 --> 00:29:07.000
+Cao, Shuo: What's blue in the nakata? Let me see what that is.
+
+00:29:09.000 --> 00:29:10.000
+Cao, Shuo: Right.
+
+00:29:11.000 --> 00:29:12.000
+Cao, Shuo: Okay.
+
+00:29:11.000 --> 00:29:12.000
+Erik Garrison: Ooh.
+
+00:29:20.000 --> 00:29:25.000
+Erik Garrison: Looks like it's double checking the input table, actually.
+
+00:29:20.000 --> 00:29:23.000
+Cao, Shuo: It looks like it's double checking the…
+
+00:29:23.000 --> 00:29:25.000
+Cao, Shuo: The inputs here, actually.
+
+00:29:25.000 --> 00:29:30.000
+Erik Garrison: Columns are badly scrambled. Header names don't match data at all.
+
+00:29:25.000 --> 00:29:30.000
+Cao, Shuo: The columns are badly scrambled. The columns have left data at all.
+
+00:29:32.000 --> 00:29:34.000
+Cao, Shuo: Yes. Wow. Why is that in this condition?
+
+00:29:32.000 --> 00:29:34.000
+Erik Garrison: Wow, why is it having the same issues?
+
+00:29:37.000 --> 00:29:39.000
+Erik Garrison: Oh, okay.
+
+00:29:37.000 --> 00:29:38.000
+Cao, Shuo: Oh…
+
+00:29:39.000 --> 00:29:44.000
+Cao, Shuo: Okay, so the…
+
+00:29:42.000 --> 00:29:44.000
+Erik Garrison: Okay.
+
+00:29:44.000 --> 00:29:45.000
+Cao, Shuo: Check this.
+
+00:29:51.000 --> 00:29:52.000
+Cao, Shuo: Okay.
+
+00:29:53.000 --> 00:30:03.000
+Erik Garrison: Yeah, I guess the idea, the tension is this, that we're saying this is a theoretical limit, right? And then species should be below that. Yeah.
+
+00:29:53.000 --> 00:30:03.000
+Cao, Shuo: Yeah, I guess the idea of the tension is full step. We're saying this is a theoretical limit. Yeah, right. And then species should be below that. Yeah.
+
+00:30:03.000 --> 00:30:10.000
+Erik Garrison: Right? And I think that's the key thought. And so then if we can make that clear.
+
+00:30:03.000 --> 00:30:10.000
+Cao, Shuo: Right? Yeah, sure. And I think that's the key thought. So then if we can make that clear.
+
+00:30:10.000 --> 00:30:24.000
+Erik Garrison: And kind of say like, it's acknowledged that selection is part of this process, right? Because selection is going to reduce diversity low and neutral, obviously. But this previous view of this, which is by this guy, Vince Buffalo.
+
+00:30:10.000 --> 00:30:20.000
+Cao, Shuo: And kind of say like, you know, it's acknowledged that selection is part of this process, right? Because selection is going to reduce diversity. Yeah.
+
+00:30:20.000 --> 00:30:31.000
+Cao, Shuo: But this previous view of this, which is by this guy Vince Buffalo, this citation, I'll show it to you. Yeah. Yeah, so that kind of says… it's actually a bit of a negative result, it's just like…
+
+00:30:24.000 --> 00:30:31.000
+Erik Garrison: Did you see the citation? I'll show it to you. Yeah, so that kind of says — it's actually a bit of a negative result.
+
+00:30:31.000 --> 00:30:32.000
+Cao, Shuo: Okay.
+
+00:30:31.000 --> 00:30:32.000
+Erik Garrison: um…
+
+00:30:36.000 --> 00:30:38.000
+Cao, Shuo: Continue.
+
+00:30:36.000 --> 00:30:38.000
+Erik Garrison: Thank you.
+
+00:30:38.000 --> 00:30:41.000
+Erik Garrison: Message returns are important.
+
+00:30:38.000 --> 00:30:40.000
+Cao, Shuo: Assist with 2021.
+
+00:30:40.000 --> 00:30:45.000
+Cao, Shuo: Yeah, that's the one. Yeah, the parallax of variation.
+
+00:30:41.000 --> 00:30:45.000
+Erik Garrison: Yeah, the paradox of variation.
+
+00:30:45.000 --> 00:30:50.000
+Cao, Shuo: How can we resolve this paradox? I think that's what it's called, right?
+
+00:30:45.000 --> 00:30:50.000
+Erik Garrison: How can we resolve Lewinsky's paradox? I think that's what it's called, right?
+
+00:30:50.000 --> 00:30:52.000
+Cao, Shuo: I don't know.
+
+00:30:56.000 --> 00:30:59.000
+Erik Garrison: Oh, this is Charlesworth, which is cool.
+
+00:30:56.000 --> 00:30:59.000
+Cao, Shuo: Oh, this is Charlesworth, which is cool.
+
+00:31:11.000 --> 00:31:13.000
+Erik Garrison: Let me take the DOR here.
+
+00:31:11.000 --> 00:31:13.000
+Cao, Shuo: Let me take the BOI here.
+
+00:31:14.000 --> 00:31:15.000
+Cao, Shuo: Okay.
+
+00:31:17.000 --> 00:31:19.000
+Cao, Shuo: Thank you.
+
+00:31:19.000 --> 00:31:21.000
+Erik Garrison: Hmm, okay.
+
+00:31:28.000 --> 00:31:32.000
+Erik Garrison: How great block is that? OK, OK, this is OK.
+
+00:31:28.000 --> 00:31:32.000
+Cao, Shuo: Yeah, count rate block is out of order. Okay, okay, this is okay.
+
+00:31:32.000 --> 00:31:34.000
+Erik Garrison: All right.
+
+00:31:32.000 --> 00:31:34.000
+Cao, Shuo: All right.
+
+00:31:34.000 --> 00:31:37.000
+Cao, Shuo: Thank you. Wasn't that fun?
+
+00:31:36.000 --> 00:31:38.000
+Erik Garrison: It wasn't actually broken.
+
+00:31:42.000 --> 00:31:43.000
+Cao, Shuo: Thank you.
+
+00:31:48.000 --> 00:31:51.000
+Cao, Shuo: Well, because, I mean, I'm .
+
+00:31:54.000 --> 00:31:56.000
+Cao, Shuo: Yeah, yeah.
+
+00:31:55.000 --> 00:31:56.000
+Erik Garrison: Okay.
+
+00:31:58.000 --> 00:32:00.000
+Erik Garrison: Yeah, OK, this is the argument. Yeah.
+
+00:31:58.000 --> 00:32:01.000
+Cao, Shuo: Yeah, okay, this is the argument. Yeah.
+
+00:32:02.000 --> 00:32:17.000
+Erik Garrison: Estimator is not an instrument, right? I don't know if you guys can see this. The problem is that any is coming from the thing we want to measure, which is pi, right? We're saying, oh, well, we'll exclude the GCs. We'll make it about weak and strong sites, and then that'll…
+
+00:32:02.000 --> 00:32:17.000
+Cao, Shuo: Estimator is not instrument, right? The problem is that any is coming from the thing we want to measure, which is pi. We're saying, oh, well, we'll exclude the GCs. We'll make it about weak and strong sites.
+
+00:32:17.000 --> 00:32:27.000
+Erik Garrison: Let us do the estimator and kind of this correlation, but also not, you know, like point 4 4 is the correlation between any.
+
+00:32:17.000 --> 00:32:27.000
+Cao, Shuo: Let us do the estimator. And kind of this correlation, but also not, you know, like 0.44 is the correlation between any.
+
+00:32:27.000 --> 00:32:31.000
+Cao, Shuo: which is the effective population size that we're estimating.
+
+00:32:27.000 --> 00:32:33.000
+Erik Garrison: which is the effective population size that we're estimating and NC. And it's like —.
+
+00:32:31.000 --> 00:32:33.000
+Cao, Shuo: And and see. And it's like.
+
+00:32:33.000 --> 00:32:47.000
+Erik Garrison: NC is not maybe the right thing, but it's completely outside of our data system, right? It's measured from papers. We looked up at the table and we collected it for tons of new species.
+
+00:32:33.000 --> 00:32:47.000
+Cao, Shuo: NC is not maybe the right thing, but it's completely outside of our data system. It's measured from papers that we looked at, tables that we collected across tons of species.
+
+00:32:47.000 --> 00:32:53.000
+Cao, Shuo: Um, body size, too, would be another example of that. Body size is actually completely outside of our…
+
+00:32:47.000 --> 00:32:53.000
+Erik Garrison: Um, body size, too, would be another example of that. Body size is actually completely outside of our.
+
+00:32:53.000 --> 00:32:55.000
+Erik Garrison: are doing. So.
+
+00:32:53.000 --> 00:32:55.000
+Cao, Shuo: are delayed. So.
+
+00:32:55.000 --> 00:33:05.000
+Erik Garrison: It's not that those are necessarily the right things to use, but they don't have this entanglement, which is effectively crushing our observations, which…
+
+00:32:55.000 --> 00:33:05.000
+Cao, Shuo: It's not that those are necessarily the right things to use, but they don't have this entanglement, which is effectively crushing our observation, which.
+
+00:33:05.000 --> 00:33:09.000
+Erik Garrison: Yeah, against NC looks extremely clear on you guys.
+
+00:33:05.000 --> 00:33:07.000
+Cao, Shuo: Yeah, against NC, it looks extremely clear.
+
+00:33:07.000 --> 00:33:09.000
+Cao, Shuo: Nice.
+
+00:33:09.000 --> 00:33:10.000
+Erik Garrison: Thank you.
+
+00:33:09.000 --> 00:33:15.000
+Cao, Shuo: So then we get this, right? This is the effective population size.
+
+00:33:10.000 --> 00:33:15.000
+Erik Garrison: So then we get this, right? Because this is the effect of population size.
+
+00:33:15.000 --> 00:33:19.000
+Erik Garrison: versus GC bias conversions.
+
+00:33:15.000 --> 00:33:21.000
+Cao, Shuo: Versus GC bias conversions. This should just be against, you know.
+
+00:33:19.000 --> 00:33:21.000
+Erik Garrison: This should just be against, you know.
+
+00:33:22.000 --> 00:33:25.000
+Erik Garrison: And see, so it's actually, it's a point to make.
+
+00:33:22.000 --> 00:33:25.000
+Cao, Shuo: And see, so it's actually, it's a point to make.
+
+00:33:25.000 --> 00:33:29.000
+Cao, Shuo: It's a citizen. We want to make —.
+
+00:33:25.000 --> 00:33:29.000
+Erik Garrison: We should say this, and so we want to make…
+
+00:33:29.000 --> 00:33:30.000
+Cao, Shuo: Freeman.
+
+00:33:29.000 --> 00:33:30.000
+Erik Garrison: remake.
+
+00:33:32.000 --> 00:33:35.000
+Erik Garrison: Figure 7, uh, with…
+
+00:33:32.000 --> 00:33:35.000
+Cao, Shuo: Figure seven with.
+
+00:33:35.000 --> 00:33:36.000
+Cao, Shuo: Log.
+
+00:33:35.000 --> 00:33:36.000
+Erik Garrison: Log.
+
+00:33:36.000 --> 00:33:39.000
+Cao, Shuo: 10 and C as X.
+
+00:33:36.000 --> 00:33:40.000
+Erik Garrison: And MC as access.
+
+00:33:39.000 --> 00:33:40.000
+Cao, Shuo: Axis.
+
+00:33:41.000 --> 00:33:56.000
+Cao, Shuo: Yeah. And I think that this was a good idea. It got proposed to me by the model. Oh, you know, we can kind of like cancel out pi from our NE estimate with this technique.
+
+00:33:43.000 --> 00:33:56.000
+Erik Garrison: Yeah, and I think that this… this was a good idea. It got proposed to me by the model. It's like, oh, you know, we can, like, we can kind of, like, cancel out pi from our NE estimate with this technique, but I just…
+
+00:33:57.000 --> 00:34:00.000
+Cao, Shuo: This is one example. I don't.
+
+00:33:58.000 --> 00:34:02.000
+Erik Garrison: I'm not convinced.
+
+00:34:00.000 --> 00:34:02.000
+Cao, Shuo: A few minutes. Yeah.
+
+00:34:03.000 --> 00:34:05.000
+Erik Garrison: We're coincidence.
+
+00:34:05.000 --> 00:34:07.000
+Erik Garrison: This is cute too.
+
+00:34:05.000 --> 00:34:07.000
+Cao, Shuo: You too.
+
+00:34:08.000 --> 00:34:12.000
+Erik Garrison: So where are we at? It's like this is our —.
+
+00:34:08.000 --> 00:34:11.000
+Cao, Shuo: So we're where we are. It's like this. This is our.
+
+00:34:12.000 --> 00:34:17.000
+Cao, Shuo: Business sheet, she's really good.
+
+00:34:12.000 --> 00:34:14.000
+Erik Garrison: Popped up one, two.
+
+00:34:14.000 --> 00:34:17.000
+Erik Garrison: to dig into. It hasn't changed since we looked at it.
+
+00:34:17.000 --> 00:34:20.000
+Erik Garrison: But the theory, like, so what I'm arguing is this theory form.
+
+00:34:17.000 --> 00:34:20.000
+Cao, Shuo: But the theory — like, so I'm arguing, this is theory form.
+
+00:34:20.000 --> 00:34:29.000
+Erik Garrison: That should be just above the points. Yeah. Mm-hmm. And you can see it. I mean, it would almost fit, right? Mm-hmm.
+
+00:34:20.000 --> 00:34:29.000
+Cao, Shuo: That should be just above the points. Yeah. And you can see it. I mean, it would almost fit, right? Mm-hmm.
+
+00:34:29.000 --> 00:34:36.000
+Erik Garrison: With the interesting effect that you do have this regime here, low actual synthesized, low diversity, right?
+
+00:34:29.000 --> 00:34:42.000
+Cao, Shuo: with the interesting effect that you do have this regime here, low actual synthesized, low diversity, right? And then you rise up to a point that you saturate, and then anything below that.
+
+00:34:36.000 --> 00:34:52.000
+Erik Garrison: And then you rise up to a point that you saturate. And then anything below that, I think the argument is pretty straightforward. It's probably due to all the other things that can be mentioned by Charlesworth and Jensen, for example.
+
+00:34:42.000 --> 00:34:52.000
+Cao, Shuo: I think the argument's pretty straightforward. It's probably the only things that can be mentioned by Charlesworth and Jensen, for example.
+
+00:34:52.000 --> 00:34:53.000
+Erik Garrison: um…
+
+00:34:54.000 --> 00:34:56.000
+Erik Garrison: Here, I'll go up here.
+
+00:34:54.000 --> 00:34:56.000
+Cao, Shuo: Yeah, we'll do it here.
+
+00:35:00.000 --> 00:35:11.000
+Erik Garrison: Maybe I should just record this and bring it back into the agent. So we're looking at this plot of pi versus NC.
+
+00:35:01.000 --> 00:35:11.000
+Cao, Shuo: Okay, maybe I should just record this and bring it back into the agent. So we're looking at this plot of pi versus NC, and the…
+
+00:35:11.000 --> 00:35:14.000
+Erik Garrison: Seeing that that there is this kind of.
+
+00:35:11.000 --> 00:35:14.000
+Cao, Shuo: seeing that that there is this kind of.
+
+00:35:14.000 --> 00:35:15.000
+Erik Garrison: Frontier.
+
+00:35:14.000 --> 00:35:15.000
+Cao, Shuo: Frontier.
+
+00:35:15.000 --> 00:35:17.000
+Erik Garrison: which…
+
+00:35:15.000 --> 00:35:17.000
+Cao, Shuo: which…
+
+00:35:17.000 --> 00:35:33.000
+Erik Garrison: sits, it follows exact same kind of plateau pattern that we are talking about. As you go up in the sea, you saturate, and then there's no species that's above a kind of flat line, and that our theoretical model should be kind of.
+
+00:35:17.000 --> 00:35:28.000
+Cao, Shuo: sits… it follows the exact same kind of plateau pattern that we are talking about. As you go up in the sea, you saturate, and then there's no species that's above.
+
+00:35:28.000 --> 00:35:29.000
+Cao, Shuo: kind of flat line.
+
+00:35:29.000 --> 00:35:33.000
+Cao, Shuo: And our theoretical model should be kind of…
+
+00:35:33.000 --> 00:35:41.000
+Erik Garrison: you know, abstractly operating without any kind of selection, other kinds of constraint, those things are going to reduce.
+
+00:35:34.000 --> 00:35:41.000
+Cao, Shuo: abstractly operating without selection constraint, those things are going to reduce.
+
+00:35:41.000 --> 00:35:56.000
+Erik Garrison: diversity. Selection on linked sites will reduce diversity. It's completely natural to expect that. So we basically should see every species should be at or below this, this frontier. And the reason why we're below it, that's.
+
+00:35:41.000 --> 00:35:50.000
+Cao, Shuo: diversity. Selection on link sites will reduce diversity. It's completely natural to expect that. So we basically should see every species should be at or below.
+
+00:35:50.000 --> 00:35:56.000
+Cao, Shuo: This frontier. And the reason why we're below it That's…
+
+00:35:56.000 --> 00:36:15.000
+Erik Garrison: that's what's kind of described in this particular review I'm linking here, which you should get access to, read, and have a kind of perspective on in order to make sure that it's appropriately thought of in this work, because there's a lot of other things that could be causing that kind of change. We're not measuring them here, we're really just saying, like, this is the boundary of.
+
+00:35:56.000 --> 00:36:13.000
+Cao, Shuo: That's what's kind of described in this particular review I'm linking here, which you should get access to, read, and have a kind of perspective on in order to make sure that it's appropriately thought of in this work. Because there's a lot of other things that could be causing that kind of change. We're not measuring them here.
+
+00:36:13.000 --> 00:36:17.000
+Cao, Shuo: We're really just saying that this is the boundary of what we expect.
+
+00:36:15.000 --> 00:36:18.000
+Erik Garrison: What we expect to live into a theorem.
+
+00:36:18.000 --> 00:36:24.000
+Cao, Shuo: And then what we expect in the neutral theory is actually not continuous growth because of GC bias gene conversion. We expect a plateau.
+
+00:36:18.000 --> 00:36:24.000
+Erik Garrison: And then what we expect under neutral theory is actually not continuous growth. Because of GC-biased gene conversion, we expect a plateau.
+
+00:36:29.000 --> 00:36:33.000
+Erik Garrison: Okay. Let's see what it said here.
+
+00:36:29.000 --> 00:36:32.000
+Cao, Shuo: Okay, see what it said here.
+
+00:36:32.000 --> 00:36:33.000
+Cao, Shuo: Thank you.
+
+00:36:34.000 --> 00:36:36.000
+Cao, Shuo: Okay.
+
+00:36:38.000 --> 00:36:40.000
+Erik Garrison: Okay, let's see what this guy said.
+
+00:36:38.000 --> 00:36:40.000
+Cao, Shuo: We'll see what this goes.
+
+00:36:42.000 --> 00:36:43.000
+Erik Garrison: Yeah.
+
+00:36:42.000 --> 00:36:43.000
+Cao, Shuo: Yep.
+
+00:36:49.000 --> 00:36:50.000
+Cao, Shuo: Thank you.
+
+00:36:58.000 --> 00:36:59.000
+Erik Garrison: Yeah.
+
+00:37:05.000 --> 00:37:06.000
+Erik Garrison: Yeah, exactly.
+
+00:37:05.000 --> 00:37:06.000
+Cao, Shuo: Yeah, exactly.
+
+00:37:06.000 --> 00:37:19.000
+Cao, Shuo: One gambler holding up a lanternfish tip. There's this one pager that says lanternfish. There's a trillion lanternfish. So it's saying something, I think, very fair.
+
+00:37:06.000 --> 00:37:19.000
+Erik Garrison: One GAM paper holding up a lanternfish tail. Yeah, this, like, there's this one paper that says, like, lanternfish, there's a trillion lanternfish, right? And that's just the point, right? So it's saying something, I think, very, very fair, which is.
+
+00:37:19.000 --> 00:37:25.000
+Cao, Shuo: I think we just need to make sure that that's brought out in the text itself, right? We need to say like.
+
+00:37:19.000 --> 00:37:25.000
+Erik Garrison: you know, and I think we just need to make sure that that's brought out in the text itself, right? We need to say, like.
+
+00:37:25.000 --> 00:37:38.000
+Erik Garrison: OK, this is a really crappy estimator, but actually, it's way better than the other one we had because it's entangled. The other one is purely entangled. And frankly, Lewinsky's paradox was all about synthesized. It wasn't about any.
+
+00:37:25.000 --> 00:37:38.000
+Cao, Shuo: Okay, so this is a really crappy estimator, but actually it's way better than the other one we had because it's entangled. The other one is purely entangled. And frankly, Bloom's Paradox was all about the census side. It wasn't about any.
+
+00:37:38.000 --> 00:37:42.000
+Erik Garrison: you know it was, and it gets expressed in terms of any. But it's all about.
+
+00:37:38.000 --> 00:37:42.000
+Cao, Shuo: You know, and it gets expressed in terms of any what it's all about.
+
+00:37:42.000 --> 00:37:44.000
+Cao, Shuo: It's all about time.
+
+00:37:42.000 --> 00:37:44.000
+Erik Garrison: It's all about time.
+
+00:37:44.000 --> 00:37:45.000
+Cao, Shuo: since it starts so.
+
+00:37:44.000 --> 00:37:45.000
+Erik Garrison: Since it starts so.
+
+00:37:46.000 --> 00:37:47.000
+Erik Garrison: um…
+
+00:37:46.000 --> 00:37:47.000
+Cao, Shuo: And.
+
+00:37:48.000 --> 00:37:52.000
+Erik Garrison: Okay, and then, okay, it likes what I'm saying here. It's all about…
+
+00:37:48.000 --> 00:37:52.000
+Cao, Shuo: Okay, and then, okay, it likes what I'm saying here. It's all about.
+
+00:37:52.000 --> 00:37:54.000
+Erik Garrison: Neutral expectation.
+
+00:37:52.000 --> 00:37:54.000
+Cao, Shuo: Neutral expectation.
+
+00:37:55.000 --> 00:37:56.000
+Cao, Shuo: Yes, sir.
+
+00:37:56.000 --> 00:37:57.000
+Cao, Shuo: Yes.
+
+00:37:58.000 --> 00:38:00.000
+Erik Garrison: Let me check if this is working.
+
+00:37:58.000 --> 00:38:00.000
+Cao, Shuo: Check if this is working.
+
+00:38:04.000 --> 00:38:09.000
+Cao, Shuo: So I want to make it sort of the light here.
+
+00:38:05.000 --> 00:38:09.000
+Erik Garrison: So I want to make it so that the light here.
+
+00:38:09.000 --> 00:38:13.000
+Cao, Shuo: It changes colors if I'm recording or not. No.
+
+00:38:09.000 --> 00:38:12.000
+Erik Garrison: changes colors if I'm recording or not.
+
+00:38:12.000 --> 00:38:16.000
+Erik Garrison: I was looking into that a minute ago. Should see.
+
+00:38:13.000 --> 00:38:18.000
+Cao, Shuo: I was looking into that a minute ago. This is not it.
+
+00:38:16.000 --> 00:38:18.000
+Erik Garrison: Oh, this is not answered.
+
+00:38:22.000 --> 00:38:24.000
+Cao, Shuo: Okay.
+
+00:38:24.000 --> 00:38:26.000
+Cao, Shuo: Let's say it's good.
+
+00:38:26.000 --> 00:38:31.000
+Erik Garrison: Okay, it's not RGB. Oh, wow. It figured it out. Yeah.
+
+00:38:26.000 --> 00:38:31.000
+Cao, Shuo: Okay, it's not RGB. Oh, wow. It figured it out. Yeah.
+
+00:38:31.000 --> 00:38:33.000
+Erik Garrison: Oh my gosh.
+
+00:38:31.000 --> 00:38:34.000
+Cao, Shuo: Oh, my gosh!
+
+00:38:37.000 --> 00:38:40.000
+Erik Garrison: Unmuted, white, blue, muted, red. Okay.
+
+00:38:37.000 --> 00:38:40.000
+Cao, Shuo: Unmuted, white blue, muted red. Okay.
+
+00:38:41.000 --> 00:38:42.000
+Cao, Shuo: But yeah, okay.
+
+00:38:43.000 --> 00:38:46.000
+Erik Garrison: Indirect control right now.
+
+00:38:43.000 --> 00:38:46.000
+Cao, Shuo: Indirect control right now.
+
+00:38:46.000 --> 00:38:48.000
+Cao, Shuo: Oh.
+
+00:38:51.000 --> 00:38:52.000
+Cao, Shuo: Yeah, sure.
+
+00:38:55.000 --> 00:38:58.000
+Erik Garrison: What do I have to do to get you to be able to do this test?
+
+00:38:55.000 --> 00:38:58.000
+Cao, Shuo: What do I have to do to get you to be able to do this test?
+
+00:39:00.000 --> 00:39:02.000
+Erik Garrison: Looks, it'll want me to pseudo something.
+
+00:39:00.000 --> 00:39:02.000
+Cao, Shuo: Looks like it'll ask me to pseudo something.
+
+00:39:02.000 --> 00:39:04.000
+Erik Garrison: Make it the right place.
+
+00:39:02.000 --> 00:39:04.000
+Cao, Shuo: I can write twice.
+
+00:39:04.000 --> 00:39:06.000
+Erik Garrison: We're watching the LED.
+
+00:39:04.000 --> 00:39:06.000
+Cao, Shuo: We're watching the LED.
+
+00:39:06.000 --> 00:39:13.000
+Erik Garrison: As we do when we're bored. Okay. Oh, sweet. Okay, look, uh, Parnas, it talked to the other agent.
+
+00:39:06.000 --> 00:39:09.000
+Cao, Shuo: We'll be doing it on board. Okay.
+
+00:39:09.000 --> 00:39:13.000
+Cao, Shuo: Oh, sweet. OK, look. Talk to the other agent.
+
+00:39:13.000 --> 00:39:24.000
+Erik Garrison: I got a DM from his friend. That's his name, yeah. And it sees that. It's like, oh, wow, you're a friend. Yeah.
+
+00:39:13.000 --> 00:39:24.000
+Cao, Shuo: I got a DM from his friend. That's his name again. It sees that. It's like, oh, wow, a friend. Yeah.
+
+00:39:29.000 --> 00:39:30.000
+Cao, Shuo: It's like that.
+
+00:39:30.000 --> 00:39:40.000
+Cao, Shuo: this year. So we are probably agents of somebody. Yeah, it's a bit of what's going on.
+
+00:39:31.000 --> 00:39:40.000
+Erik Garrison: So we are probably agents of somebody around the world, no? Yeah, it's a bit of what's going on, yeah.
+
+00:39:40.000 --> 00:39:42.000
+Erik Garrison: Okay, so I'll take it in.
+
+00:39:40.000 --> 00:39:42.000
+Cao, Shuo: Okay, so we'll look at it.
+
+00:39:49.000 --> 00:39:51.000
+Erik Garrison: All right, let's see what happens.
+
+00:39:49.000 --> 00:39:51.000
+Cao, Shuo: All right, let's see what happens.
+
+00:39:51.000 --> 00:39:58.000
+Erik Garrison: That's still — really? They still fixed that? OK. Let's see if this got better.
+
+00:39:52.000 --> 00:39:58.000
+Cao, Shuo: That's still good. Really? It's still a big step. Let's see if this got better.
+
+00:39:58.000 --> 00:40:00.000
+Erik Garrison: That's still messed up.
+
+00:39:58.000 --> 00:40:00.000
+Cao, Shuo: That's still messed up.
+
+00:40:01.000 --> 00:40:03.000
+Cao, Shuo: Oh, change.
+
+00:40:01.000 --> 00:40:03.000
+Erik Garrison: Okay.
+
+00:40:03.000 --> 00:40:05.000
+Erik Garrison: Martha?
+
+00:40:03.000 --> 00:40:05.000
+Cao, Shuo: What?
+
+00:40:05.000 --> 00:40:07.000
+Cao, Shuo: Okay.
+
+00:40:06.000 --> 00:40:07.000
+Erik Garrison: Okay.
+
+00:40:09.000 --> 00:40:10.000
+Erik Garrison: Hmm.
+
+00:40:09.000 --> 00:40:10.000
+Cao, Shuo: Hmm.
+
+00:40:11.000 --> 00:40:13.000
+Cao, Shuo: Yeah. Okay.
+
+00:40:12.000 --> 00:40:13.000
+Erik Garrison: Okay.
+
+00:40:13.000 --> 00:40:15.000
+Cao, Shuo: I don't know why.
+
+00:40:15.000 --> 00:40:22.000
+Cao, Shuo: Okay. Okay, cool. It's like one 3rd of the things I asked for. Oh.
+
+00:40:16.000 --> 00:40:22.000
+Erik Garrison: Okay, well, it's like one third of the things I asked for.
+
+00:40:22.000 --> 00:40:23.000
+Erik Garrison: Ah, okay.
+
+00:40:22.000 --> 00:40:25.000
+Cao, Shuo: Okay, I added no more figures.
+
+00:40:23.000 --> 00:40:25.000
+Erik Garrison: Okay, I added no more figures.
+
+00:40:25.000 --> 00:40:28.000
+Erik Garrison: Okay. This? No.
+
+00:40:25.000 --> 00:40:28.000
+Cao, Shuo: Okay, this number.
+
+00:40:28.000 --> 00:40:30.000
+Cao, Shuo: All right.
+
+00:40:28.000 --> 00:40:30.000
+Erik Garrison: All right.
+
+00:40:33.000 --> 00:40:34.000
+Cao, Shuo: Yeah, okay.
+
+00:40:36.000 --> 00:40:38.000
+Cao, Shuo: Yeah, no worries.
+
+00:40:37.000 --> 00:40:38.000
+Erik Garrison: I'm getting annoyed now.
+
+00:40:39.000 --> 00:40:40.000
+Erik Garrison: Hmm.
+
+00:40:40.000 --> 00:40:42.000
+Cao, Shuo: That's a good question.
+
+00:40:45.000 --> 00:40:46.000
+Cao, Shuo: It's not correct.
+
+00:40:47.000 --> 00:40:49.000
+Cao, Shuo: So the conclusion is that —.
+
+00:40:50.000 --> 00:41:07.000
+Cao, Shuo: Yes, keep going. I think we need to actually deal with this, what's called Figure 13, which is page 11 of the supplement. It says Figure 13, hill preemptive, preemptive, observed plateau, et cetera, et cetera. This is log 10 actual synthesized versus log 10 within species.
+
+00:40:51.000 --> 00:41:07.000
+Erik Garrison: Yes, keep going. I think we need to We need to actually deal with this what's called figure 13, which is page 11 of the supplement. It says figure 13, hill perimeter fit, observed plateau, et cetera, et cetera. This is log 10 actual synthesized versus log 10 within species.
+
+00:41:07.000 --> 00:41:23.000
+Erik Garrison: Pi on the SNVs. This is the one we want to take our theory form, asymptote, whatever, and then fit a limit around the data in order to figure out the U delta space. Do you understand that?
+
+00:41:07.000 --> 00:41:23.000
+Cao, Shuo: high on SNVs. This is the one we want to take our theory form, asymptote, whatever, and then fit a limit around the data in order to figure out the U delta space. Do you understand that? That is.
+
+00:41:23.000 --> 00:41:28.000
+Erik Garrison: One of the most critical things to do, and there's still.
+
+00:41:23.000 --> 00:41:28.000
+Cao, Shuo: One of the most critical things to do. And there's still —.
+
+00:41:28.000 --> 00:41:35.000
+Cao, Shuo: pretty much every single problem I've told you about the paper itself remains, and the figures in the paper. The, um…
+
+00:41:28.000 --> 00:41:35.000
+Erik Garrison: pretty much every single problem I've told you about the paper itself remains, and the figures in the paper. The, um…
+
+00:41:36.000 --> 00:41:38.000
+Erik Garrison: Uh, no.
+
+00:41:36.000 --> 00:41:38.000
+Cao, Shuo: I don't know what it is.
+
+00:41:41.000 --> 00:41:46.000
+Cao, Shuo: So figure six, there's actual census size versus fringe.
+
+00:41:41.000 --> 00:41:49.000
+Erik Garrison: So figure six, there's actual census size versus fringe. And then you have this class mix, class mix in the fringe.
+
+00:41:46.000 --> 00:41:49.000
+Cao, Shuo: And then you have this class mix, class mix in the fringe.
+
+00:41:49.000 --> 00:41:55.000
+Erik Garrison: Um, I don't know how to deal with this NE estimate now that we have. Is it actually a useful object to work with?
+
+00:41:49.000 --> 00:41:55.000
+Cao, Shuo: I don't know how to deal with this NES now that we have. Is it actually a useful object to work with?
+
+00:41:55.000 --> 00:42:01.000
+Cao, Shuo: Figure 4, yeah. Yeah, you got to fix figure 4. That's the main problem.
+
+00:41:55.000 --> 00:42:01.000
+Erik Garrison: Figure four, yeah. Yeah, you got to fix figure four. That's the main problem.
+
+00:42:01.000 --> 00:42:06.000
+Erik Garrison: Figure 3, it has this band on it. The band is confusing.
+
+00:42:01.000 --> 00:42:06.000
+Cao, Shuo: Figure three, it has this band on it. The band is confusing.
+
+00:42:06.000 --> 00:42:14.000
+Erik Garrison: I'm confused about the ceiling band stuff on figure three as well. Help me understand it.
+
+00:42:06.000 --> 00:42:07.000
+Cao, Shuo: the.
+
+00:42:07.000 --> 00:42:14.000
+Cao, Shuo: I'm confused about the ceiling bands stuff on figure three as well. Help me understand this.
+
+00:42:15.000 --> 00:42:17.000
+Cao, Shuo: They're pretty.
+
+00:42:17.000 --> 00:42:19.000
+Cao, Shuo: Purple.
+
+00:42:19.000 --> 00:42:20.000
+Erik Garrison: Mmhm.
+
+00:42:19.000 --> 00:42:20.000
+Cao, Shuo: Couldn't.
+
+00:42:21.000 --> 00:42:23.000
+Cao, Shuo: Yeah, that's a good question.
+
+00:42:24.000 --> 00:42:26.000
+Erik Garrison: Yeah.
+
+00:42:28.000 --> 00:42:33.000
+Erik Garrison: Yeah, so figure four, yeah, exactly. Merges figure 13. That's right. Okay, you got me.
+
+00:42:28.000 --> 00:42:33.000
+Cao, Shuo: Yeah, so figure four, yeah, exactly. Where's figure three? You got me.
+
+00:42:33.000 --> 00:42:35.000
+Erik Garrison: Good. All right.
+
+00:42:33.000 --> 00:42:37.000
+Cao, Shuo: Good. All right. Yeah.
+
+00:42:43.000 --> 00:42:45.000
+Cao, Shuo: Why did you shuffle?
+
+00:42:43.000 --> 00:42:45.000
+Erik Garrison: Correct me if I'm wrong.
+
+00:42:46.000 --> 00:42:47.000
+Erik Garrison: Okay.
+
+00:42:46.000 --> 00:42:48.000
+Cao, Shuo: And then there's.
+
+00:42:48.000 --> 00:42:49.000
+Erik Garrison: Okay.
+
+00:42:48.000 --> 00:42:50.000
+Cao, Shuo: Okay.
+
+00:42:51.000 --> 00:42:53.000
+Cao, Shuo: I don't know what you want to say.
+
+00:42:51.000 --> 00:42:53.000
+Erik Garrison: Well, I think it's not there.
+
+00:42:55.000 --> 00:42:57.000
+Erik Garrison: Okay, here we go.
+
+00:42:57.000 --> 00:42:59.000
+Erik Garrison: Thank you.
+
+00:42:59.000 --> 00:43:06.000
+Erik Garrison: Okay, so this is kind of good. So the GC bias gene conversion intensity is not varying by actual census size.
+
+00:43:00.000 --> 00:43:06.000
+Cao, Shuo: Okay, so this is kind of good. So the GC-biased gene conversion intensity is not varying by actual census size.
+
+00:43:07.000 --> 00:43:10.000
+Erik Garrison: I kind of like that because I didn't understand why that should be the case.
+
+00:43:07.000 --> 00:43:10.000
+Cao, Shuo: Kind of like that because I didn't understand why this would be the case.
+
+00:43:12.000 --> 00:43:13.000
+Erik Garrison: Bye.
+
+00:43:14.000 --> 00:43:15.000
+Cao, Shuo: Yeah.
+
+00:43:19.000 --> 00:43:20.000
+Cao, Shuo: Interesting.
+
+00:43:20.000 --> 00:43:22.000
+Cao, Shuo: Okay.
+
+00:43:22.000 --> 00:43:23.000
+Erik Garrison: Okay.
+
+00:43:23.000 --> 00:43:26.000
+Erik Garrison: It's like it's like a physiological.
+
+00:43:24.000 --> 00:43:26.000
+Cao, Shuo: It's like a physiological.
+
+00:43:26.000 --> 00:43:27.000
+Cao, Shuo: Future of life.
+
+00:43:26.000 --> 00:43:28.000
+Erik Garrison: Be true.
+
+00:43:27.000 --> 00:43:30.000
+Cao, Shuo: Yeah, according to.
+
+00:43:28.000 --> 00:43:31.000
+Erik Garrison: According to North Pole, I'm not sure what the difference is.
+
+00:43:30.000 --> 00:43:32.000
+Cao, Shuo: Add the link because it's just not there.
+
+00:43:33.000 --> 00:43:36.000
+Cao, Shuo: Oh, yeah. That's interesting, though. I mean…
+
+00:43:34.000 --> 00:43:36.000
+Erik Garrison: It's interesting though, I mean…
+
+00:43:36.000 --> 00:43:38.000
+Cao, Shuo: I guess people would have expected some increase.
+
+00:43:36.000 --> 00:43:38.000
+Erik Garrison: I guess people would have expected some increase.
+
+00:43:39.000 --> 00:43:44.000
+Erik Garrison: Maybe because it's like selection. Selection is more efficient at larger population size.
+
+00:43:39.000 --> 00:43:44.000
+Cao, Shuo: Because it's like selection. Selection is more efficient, large population size.
+
+00:43:48.000 --> 00:43:51.000
+Erik Garrison: All right, guys, I think I'm going to get going.
+
+00:43:48.000 --> 00:43:51.000
+Cao, Shuo: All right, guys, I think we're good to go.
+
+00:43:52.000 --> 00:43:56.000
+Erik Garrison: Was this helpful for you? Yeah, sure.
+
+00:43:52.000 --> 00:43:56.000
+Cao, Shuo: Was this helpful for you? Yeah. Sure. OK.
+
+00:43:56.000 --> 00:44:00.000
+Erik Garrison: Yeah, because it's not something we've been doing enough, is writing together.
+
+00:43:56.000 --> 00:44:00.000
+Cao, Shuo: Yeah, because it's not something we've been doing enough is loading together.
+
+00:44:00.000 --> 00:44:12.000
+Cao, Shuo: I know writing is not really weird because of this. It used to be that we would be doing something where we walk through the paper, usually in the text, and say, OK. And we probably should do some of that, too. We'll just talk about it.
+
+00:44:00.000 --> 00:44:12.000
+Erik Garrison: I know writing is now really weird because of this. It used to be that we would be doing something where we walk through the paper, usually in the text, and say, OK. And we probably should do some of that too. We'll just talk about.
+
+00:44:12.000 --> 00:44:14.000
+Erik Garrison: Is it saying the right thing?
+
+00:44:12.000 --> 00:44:14.000
+Cao, Shuo: You're just saying the right thing.
+
+00:44:15.000 --> 00:44:24.000
+Erik Garrison: I don't know. Maybe I'm not the most effective at producing this kind of stuff, but I'm not spending a lot of time writing by hand now. But I am spending a lot of time editing.
+
+00:44:15.000 --> 00:44:24.000
+Cao, Shuo: I don't know, I'm not, maybe I'm not the most effective at producing this kind of stuff, but I'm not spending a lot of time writing by hand now, but I am spending a lot of time editing.
+
+00:44:24.000 --> 00:44:37.000
+Erik Garrison: very carefully in this kind of pattern. And the problem now is that the paper is still in too much of a mess for us to actually say, let's make the narrative and the language and all this kind of stuff work.
+
+00:44:24.000 --> 00:44:26.000
+Cao, Shuo: very carefully in this kind of pattern.
+
+00:44:27.000 --> 00:44:39.000
+Cao, Shuo: And the problem now is that the paper is still in too much of a mess for us to actually say Let's make the narrative and the language and all this kind of stuff work. It's just not.
+
+00:44:37.000 --> 00:44:45.000
+Erik Garrison: It's just not, you know, it's not a place where we can do that. But maybe even tomorrow we could sit down and for another hour, half hour.
+
+00:44:39.000 --> 00:44:51.000
+Cao, Shuo: you know, it's not a place where you can do that, but maybe, maybe even tomorrow we can sit down and, uh, put in the hour and a half hour and start working, actually, through the text, because I think that if I can get these to, to line up with what I'm trying to do.
+
+00:44:45.000 --> 00:44:54.000
+Erik Garrison: start working actually through the text, because I think that if I can get these to line up with what I'm trying to do, the figures will make sense, the evidence makes sense.
+
+00:44:51.000 --> 00:44:55.000
+Cao, Shuo: The figures will make sense. The evidence makes sense.
+
+00:44:54.000 --> 00:45:08.000
+Erik Garrison: The methods are all well documented. Then it's a matter of getting the text to work. And then to do that, I can show you guys how I would go about doing that. Basically, you write it by voice, piece by piece. It's the only way to get good quality.
+
+00:44:55.000 --> 00:45:08.000
+Cao, Shuo: The methods are all well documented, you know, then it's a matter of getting the text to work. And then to do that, I can show you guys how I would go about doing that. Basically, you write by voice, piece by piece. It's the only way to get good quality.
+
+00:45:08.000 --> 00:45:13.000
+Cao, Shuo: And if you're not doing that, the quality will be lower maybe for the application.
+
+00:45:08.000 --> 00:45:16.000
+Erik Garrison: And if you're not doing that, the quality will be lower. Maybe for the application you're doing, it doesn't matter. But you have to be — yeah.
+
+00:45:13.000 --> 00:45:16.000
+Cao, Shuo: You're doing, it doesn't matter what you have to do. Yeah.
+
+00:45:16.000 --> 00:45:18.000
+Erik Garrison: Two very thoughtful topics.
+
+00:45:16.000 --> 00:45:18.000
+Cao, Shuo: They're very thoughtful. Yeah.
+
+00:45:18.000 --> 00:45:20.000
+Erik Garrison: Okay, so let's see.
+
+00:45:18.000 --> 00:45:20.000
+Cao, Shuo: Okay, so let's see.
+
+00:45:21.000 --> 00:45:25.000
+Erik Garrison: Before I get going, let me see what is happening here.
+
+00:45:21.000 --> 00:45:25.000
+Cao, Shuo: Let me see what's happening here.
+
+00:45:29.000 --> 00:45:30.000
+Erik Garrison: Yes.
+
+00:45:29.000 --> 00:45:30.000
+Cao, Shuo: Yes.
+
+00:45:33.000 --> 00:45:34.000
+Erik Garrison: Yes.
+
+00:45:33.000 --> 00:45:34.000
+Cao, Shuo: Yes.
+
+00:45:39.000 --> 00:45:44.000
+Cao, Shuo: Oh, it's going to be not fair, but I hope that you guys back.
+
+00:45:46.000 --> 00:45:47.000
+Erik Garrison: Mmhm.
+
+00:45:46.000 --> 00:45:47.000
+Cao, Shuo: Hmm. Okay.
+
+00:45:52.000 --> 00:45:53.000
+Erik Garrison: Hmm.
+
+00:46:11.000 --> 00:46:23.000
+Cao, Shuo: One possibility is that the figure of GC versus census size, actually, we could have a single page that has both of these on it, or they can both be compressed into.
+
+00:46:11.000 --> 00:46:25.000
+Erik Garrison: Uh, one possibility is that the figure of GC versus, um, census size… actually, we could have a single page that has both of these on it, or they can both be compressed into two panels on…
+
+00:46:23.000 --> 00:46:32.000
+Cao, Shuo: two panels on Figure 7, so Panel A and Panel B. One could be against actual census size, one could be against any.
+
+00:46:25.000 --> 00:46:37.000
+Erik Garrison: Um, on figure 7, so we have panel A and panel B. One could be against actual census size, one could be against, um, any, right, to show the kind of effect. That's one possibility of what we could do, so it's worth considering.
+
+00:46:32.000 --> 00:46:37.000
+Cao, Shuo: To show the kind of effect. That's one possibility of what we could do. So it's worth considering.
+
+00:46:37.000 --> 00:46:39.000
+Erik Garrison: And.
+
+00:46:37.000 --> 00:46:39.000
+Cao, Shuo: And.
+
+00:46:39.000 --> 00:46:40.000
+Erik Garrison: um…
+
+00:46:39.000 --> 00:46:40.000
+Cao, Shuo: um…
+
+00:46:40.000 --> 00:46:49.000
+Erik Garrison: Yeah, are we basically working on that agent to do these other things that we're talking about? It's providing the role of implementer, is that correct?
+
+00:46:40.000 --> 00:46:45.000
+Cao, Shuo: Yeah, are we basically working on that agent to do these other things that we're talking about?
+
+00:46:45.000 --> 00:46:49.000
+Cao, Shuo: It's providing the role of implementer, is that correct?
+
+00:46:52.000 --> 00:47:00.000
+Erik Garrison: Yeah, so in the past, I've had trouble with GLM 5.3 Flash. It can be good, but then sometimes it gets a little bit…
+
+00:46:52.000 --> 00:47:00.000
+Cao, Shuo: Yeah, so in the past, I've had trouble with GLM 5.25. It can be good, but then sometimes it gets a little bit —.
+
+00:47:00.000 --> 00:47:02.000
+Cao, Shuo: Weird. Um…
+
+00:47:00.000 --> 00:47:02.000
+Erik Garrison: Weird.
+
+00:47:03.000 --> 00:47:06.000
+Erik Garrison: And I'm actually thinking I'm gonna switch this one.
+
+00:47:03.000 --> 00:47:06.000
+Cao, Shuo: I'm thinking I'm going to switch this one.
+
+00:47:07.000 --> 00:47:09.000
+Erik Garrison: And…
+
+00:47:07.000 --> 00:47:09.000
+Cao, Shuo: And…
+
+00:47:10.000 --> 00:47:11.000
+Erik Garrison: Lunar roots.
+
+00:47:10.000 --> 00:47:11.000
+Cao, Shuo: Anybody else?
+
+00:47:13.000 --> 00:47:16.000
+Erik Garrison: Max, again, to Max. Let's do Max.
+
+00:47:13.000 --> 00:47:15.000
+Cao, Shuo: Max, again, to Max, let's see.
+
+00:47:17.000 --> 00:47:20.000
+Erik Garrison: This one as well.
+
+00:47:17.000 --> 00:47:19.000
+Cao, Shuo: Let me see as well.
+
+00:47:20.000 --> 00:47:23.000
+Erik Garrison: And that might help.
+
+00:47:20.000 --> 00:47:21.000
+Cao, Shuo: Thank you.
+
+00:47:23.000 --> 00:47:26.000
+Erik Garrison: Yeah, because the flash gets a bit funny.
+
+00:47:23.000 --> 00:47:26.000
+Cao, Shuo: Yeah, I guess flash gets a bit funny.
+
+00:47:26.000 --> 00:47:31.000
+Erik Garrison: yeah, it just seems to cause seems to have like errors all the time.
+
+00:47:27.000 --> 00:47:31.000
+Cao, Shuo: Yeah, it just seems to make errors all the time.
+
+00:47:33.000 --> 00:47:35.000
+Erik Garrison: Okay, um…
+
+00:47:33.000 --> 00:47:35.000
+Cao, Shuo: Okay, uh…
+
+00:47:36.000 --> 00:47:37.000
+Erik Garrison: Thank you.
+

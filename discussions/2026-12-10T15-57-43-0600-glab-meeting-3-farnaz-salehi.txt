@@ -1,0 +1,2165 @@
+WEBVTT
+
+00:00:21.000 --> 00:00:22.000
+Erik Garrison: Well…
+
+00:00:21.000 --> 00:00:24.000
+Farnaz Salehi: Well, sorry.
+
+00:00:22.000 --> 00:00:24.000
+Erik Garrison: Sure. Yeah.
+
+00:00:24.000 --> 00:00:25.000
+Erik Garrison: I…
+
+00:00:25.000 --> 00:00:30.000
+Erik Garrison: You should show, show, show.
+
+00:00:30.000 --> 00:00:33.000
+Erik Garrison: I did, I did, I did.
+
+00:00:35.000 --> 00:00:38.000
+Erik Garrison: Yeah, just so we don't make any sense.
+
+00:00:40.000 --> 00:00:43.000
+Erik Garrison: See if I can get from this.
+
+00:00:48.000 --> 00:00:49.000
+Erik Garrison: We…
+
+00:00:52.000 --> 00:00:56.000
+Erik Garrison: All right. Yeah, you guys know how you are at this point.
+
+00:00:55.000 --> 00:00:56.000
+Cao, Shuo: Alright.
+
+00:00:56.000 --> 00:00:57.000
+Cao, Shuo: 第一个月。
+
+00:01:03.000 --> 00:01:05.000
+Erik Garrison: Okay.
+
+00:01:05.000 --> 00:01:07.000
+Erik Garrison: All right, so what's going on?
+
+00:01:07.000 --> 00:01:10.000
+Erik Garrison: So I'll look at, um…
+
+00:01:11.000 --> 00:01:13.000
+Erik Garrison: Yes, good evening.
+
+00:01:13.000 --> 00:01:15.000
+Erik Garrison: I don't know.
+
+00:01:18.000 --> 00:01:21.000
+Erik Garrison: I have been really struggling with this.
+
+00:01:21.000 --> 00:01:24.000
+Erik Garrison: I think I'm actually struggling to understand the nature of the…
+
+00:01:24.000 --> 00:01:30.000
+Erik Garrison: So, okay, so you guys understand the concept of the paper? Mm-hmm.
+
+00:01:31.000 --> 00:01:35.000
+Erik Garrison: Yeah, and it's kind of like, we could look at the…
+
+00:01:35.000 --> 00:01:38.000
+Erik Garrison: plots that are probably in there already.
+
+00:01:38.000 --> 00:01:40.000
+Erik Garrison: This is…
+
+00:01:40.000 --> 00:01:54.000
+Erik Garrison: Yeah, so for example, so you have the census pocket size that goes up, right? And then the nucleotide diversity goes up. And that's kind of true, right? Yeah, sure.
+
+00:01:57.000 --> 00:01:59.000
+Erik Garrison: Oh, this is really interesting.
+
+00:01:59.000 --> 00:02:01.000
+Erik Garrison: It's arguing that it's…
+
+00:02:01.000 --> 00:02:03.000
+Erik Garrison: What is that, Beth?
+
+00:02:03.000 --> 00:02:05.000
+Erik Garrison: Matthews?
+
+00:02:05.000 --> 00:02:07.000
+Erik Garrison: Okay.
+
+00:02:07.000 --> 00:02:10.000
+Erik Garrison: Power law, accessory power law.
+
+00:02:11.000 --> 00:02:13.000
+Erik Garrison: This is from him.
+
+00:02:13.000 --> 00:02:25.000
+Erik Garrison: The low NC has this thing, and then as you get higher up, it looks like it flattens, maybe. I'm not sure I believe it, right? The residual against genetic map length.
+
+00:02:27.000 --> 00:02:28.000
+Erik Garrison: Hmm.
+
+00:02:29.000 --> 00:02:31.000
+Erik Garrison: Okay, so…
+
+00:02:32.000 --> 00:02:35.000
+Erik Garrison: Bias chain conversion predicts a positive residual.
+
+00:02:38.000 --> 00:02:41.000
+Erik Garrison: GC bias predicts a negative 1.
+
+00:02:41.000 --> 00:02:45.000
+Erik Garrison: Bias repair erodes it. That's interesting. OK.
+
+00:02:46.000 --> 00:02:47.000
+Erik Garrison: Um…
+
+00:02:51.000 --> 00:02:53.000
+Erik Garrison: This is pretty wild. So this is…
+
+00:02:53.000 --> 00:02:56.000
+Erik Garrison: I versus body mass.
+
+00:02:56.000 --> 00:03:00.000
+Erik Garrison: And it's a bit this sort of weird thing. I mean.
+
+00:03:00.000 --> 00:03:02.000
+Erik Garrison: Actually looks like.
+
+00:03:03.000 --> 00:03:09.000
+Erik Garrison: I don't know. I think. It's not crazy. Yeah. Huh.
+
+00:03:09.000 --> 00:03:14.000
+Erik Garrison: It's just crazy. Weirdly, the density distribution does follow that.
+
+00:03:14.000 --> 00:03:17.000
+Erik Garrison: That's kind of strange.
+
+00:03:17.000 --> 00:03:20.000
+Erik Garrison: Wait a minute. Submission.
+
+00:03:20.000 --> 00:03:26.000
+Erik Garrison: But although this is inverse synthesized proxy, so —.
+
+00:03:26.000 --> 00:03:30.000
+Erik Garrison: Lower the body masses to a point.
+
+00:03:31.000 --> 00:03:33.000
+Erik Garrison: um…
+
+00:03:33.000 --> 00:03:38.000
+Erik Garrison: the implicit implicitly, this suggests a larger population size.
+
+00:03:38.000 --> 00:03:39.000
+Erik Garrison: Mmhm.
+
+00:03:39.000 --> 00:03:42.000
+Erik Garrison: on average. And it's a big thing.
+
+00:03:42.000 --> 00:03:48.000
+Erik Garrison: Okay, I need the last resource. Okay, high versus actual synthesize.
+
+00:03:51.000 --> 00:03:52.000
+Erik Garrison: This is great.
+
+00:03:53.000 --> 00:03:55.000
+Erik Garrison: But…
+
+00:03:56.000 --> 00:04:00.000
+Erik Garrison: And then this is the central ceiling causes.
+
+00:04:00.000 --> 00:04:07.000
+Erik Garrison: That nothing's. Nothing is going above that very far. Yeah.
+
+00:04:09.000 --> 00:04:11.000
+Erik Garrison: Okay.
+
+00:04:11.000 --> 00:04:12.000
+Erik Garrison: Yeah. Okay.
+
+00:04:13.000 --> 00:04:20.000
+Erik Garrison: PGLS. What is PGLS? So it's the first step. So here's how I deal with these things. I just give labels.
+
+00:04:20.000 --> 00:04:23.000
+Erik Garrison: GGLS. Can you tell me?
+
+00:04:23.000 --> 00:04:25.000
+Erik Garrison: um…
+
+00:04:25.000 --> 00:04:28.000
+Erik Garrison: Actually, I should probably sync this down because I just…
+
+00:04:30.000 --> 00:04:31.000
+Erik Garrison: One second.
+
+00:04:35.000 --> 00:04:37.000
+Erik Garrison: Okay.
+
+00:04:39.000 --> 00:04:40.000
+Erik Garrison: But people didn't.
+
+00:04:42.000 --> 00:04:43.000
+Erik Garrison: Thank you.
+
+00:04:52.000 --> 00:04:55.000
+Erik Garrison: It's slightly smaller.
+
+00:04:56.000 --> 00:04:58.000
+Erik Garrison: Okay.
+
+00:04:58.000 --> 00:05:03.000
+Erik Garrison: This is — this makes no sense.
+
+00:05:03.000 --> 00:05:04.000
+Erik Garrison: What?
+
+00:05:07.000 --> 00:05:09.000
+Erik Garrison: Okay. Figure 4.
+
+00:05:25.000 --> 00:05:26.000
+Erik Garrison: Yeah, so.
+
+00:05:27.000 --> 00:05:35.000
+Erik Garrison: doing an edit where I'm passing through and finding issues, right? And then I'm feeding it back to the model to log what I'm finding and so on.
+
+00:05:35.000 --> 00:05:37.000
+Erik Garrison: Okay, so then…
+
+00:05:37.000 --> 00:05:40.000
+Erik Garrison: This is an R — yeah, there's tons of R units here.
+
+00:05:42.000 --> 00:05:43.000
+Erik Garrison: Okay.
+
+00:05:51.000 --> 00:06:06.000
+Erik Garrison: This shows that there's no correlation. There's like extremely minimal correlation between pi and census size. It's kind of the same plot. It's this one. Yeah. Right? OK. If you put the ceiling — It's almost like figure five.
+
+00:06:11.000 --> 00:06:18.000
+Erik Garrison: I should say, this is just a — it's just a replotting of figure 3.
+
+00:06:21.000 --> 00:06:24.000
+Erik Garrison: Yeah, it's not adding anything.
+
+00:06:36.000 --> 00:06:40.000
+Erik Garrison: Are all the PNGs and PDFs that get built into this?
+
+00:06:40.000 --> 00:06:44.000
+Erik Garrison: The document actually been, have they all been committed?
+
+00:06:44.000 --> 00:06:47.000
+Erik Garrison: as needed.
+
+00:06:51.000 --> 00:06:52.000
+Erik Garrison: Yeah.
+
+00:06:59.000 --> 00:07:00.000
+Erik Garrison: So it's gone.
+
+00:07:02.000 --> 00:07:05.000
+Erik Garrison: No, it didn't get rid of 4.
+
+00:07:06.000 --> 00:07:10.000
+Erik Garrison: Wait, what did I just do? Oh, I did something hilarious. Hold on.
+
+00:07:25.000 --> 00:07:28.000
+Erik Garrison: Oh, it still hasn't dealt with that issue. Okay, that was another problem.
+
+00:07:59.000 --> 00:08:02.000
+Erik Garrison: Hold on one second.
+
+00:08:02.000 --> 00:08:04.000
+Erik Garrison: This is another problem. So.
+
+00:08:04.000 --> 00:08:09.000
+Erik Garrison: Yeah, this is like conversion. So you guys understand, do you see bias in conversions?
+
+00:08:09.000 --> 00:08:16.000
+Erik Garrison: Yeah, I understand. Yeah, it's like more likely to copy the GC.
+
+00:08:16.000 --> 00:08:25.000
+Erik Garrison: Yeah, so that's part of what's going on here. So the argument is like, basically, if you have GC bias, and actually, you don't mean much at all.
+
+00:08:25.000 --> 00:08:27.000
+Erik Garrison: Just a very small bias.
+
+00:08:27.000 --> 00:08:32.000
+Erik Garrison: Then there effectively is a plateau that your diversity gets to.
+
+00:08:33.000 --> 00:08:38.000
+Erik Garrison: And because it's like you're you're you have selection.
+
+00:08:38.000 --> 00:08:49.000
+Erik Garrison: over the GC-richer alleles in the entire genome. And this is systematically causing a slight reduction in diversity every time you have a non-crossover event.
+
+00:08:50.000 --> 00:08:53.000
+Erik Garrison: If there's no bias, it's just drift.
+
+00:08:53.000 --> 00:09:10.000
+Erik Garrison: It's really wild, but there's no selection, so it doesn't homogenize. So it would just go specifically to bias. And so the question is always like all these techniques to try to get access to this question in the alignments you produced, right?
+
+00:09:10.000 --> 00:09:22.000
+Erik Garrison: What do they have? They're pairwise. We get all the SNPs out of them. And we can also do things like, say, looking at the alignments, can we say this is a one-to-one region of the genome?
+
+00:09:22.000 --> 00:09:24.000
+Erik Garrison: This one is like —.
+
+00:09:25.000 --> 00:09:29.000
+Erik Garrison: Likely not one-to-one, so I can filter it out. So use the one-to-one filtering.
+
+00:09:29.000 --> 00:09:37.000
+Erik Garrison: But then we do actually more because there's like two parts of the genome. There's the part that evolves really fast.
+
+00:09:37.000 --> 00:09:44.000
+Erik Garrison: The diversity levels will be really high. And in fact, the diversity levels there are high enough that they seem like —.
+
+00:09:44.000 --> 00:09:45.000
+Erik Garrison: Um…
+
+00:09:46.000 --> 00:10:00.000
+Erik Garrison: they're, like, way beyond what people… what the literature expects, right? So you can actually flag it to be like, oh, this region says it has, you know, 1% divergence, but this species should have 1 in 1,000, you know, like, level divergence, right? Rather than…
+
+00:10:00.000 --> 00:10:16.000
+Erik Garrison: Yeah, and so there's like exclusion stuff that's happening to try to look at parts of the genome that then behave a certain way. What I just did today was that I said, don't use this to exclude, but actually think about the genome as having two pieces.
+
+00:10:16.000 --> 00:10:27.000
+Erik Garrison: the fast part that's really… has high diversity, and the slower part. And then there's still some filtering that's happening against things that are really diverged, like, you know, 15% diverged.
+
+00:10:27.000 --> 00:10:38.000
+Erik Garrison: So those are probably not orthologous genes. If it's 15%, it's not — they're not orthologs that we can think about between the two copies of the genome.
+
+00:10:38.000 --> 00:10:41.000
+Erik Garrison: Or alleles, I don't know what the right term would be.
+
+00:10:41.000 --> 00:10:45.000
+Erik Garrison: Okay, so kind of what's happening today.
+
+00:10:47.000 --> 00:10:52.000
+Erik Garrison: There's just no effect. It's like there's just very —.
+
+00:10:53.000 --> 00:10:59.000
+Erik Garrison: So pi goes up with the census size. OK.
+
+00:10:59.000 --> 00:11:05.000
+Erik Garrison: But then here, I'm trying to understand this other feature. It's kind of confused. So this is —.
+
+00:11:05.000 --> 00:11:17.000
+Erik Garrison: the GC-biased conversion intensity. Okay, so the argument here is that GC-biased conversion intensity should actually rise with effective population size.
+
+00:11:18.000 --> 00:11:20.000
+Erik Garrison: That's interesting. What is it?
+
+00:11:21.000 --> 00:11:22.000
+Erik Garrison: Hmm.
+
+00:11:22.000 --> 00:11:26.000
+Erik Garrison: And it looks like, um…
+
+00:11:27.000 --> 00:11:31.000
+Erik Garrison: It's kind of true, except in birds.
+
+00:11:31.000 --> 00:11:32.000
+Erik Garrison: Hmm.
+
+00:11:32.000 --> 00:11:42.000
+Erik Garrison: And the colors are so bad. They're really impossible. And they're so close to each other.
+
+00:11:42.000 --> 00:11:47.000
+Erik Garrison: This is very rough, too. I mean, what is the point of this particular one?
+
+00:11:48.000 --> 00:11:50.000
+Erik Garrison: I don't…
+
+00:11:52.000 --> 00:11:55.000
+Erik Garrison: Interesting. Okay.
+
+00:11:55.000 --> 00:11:57.000
+Erik Garrison: That was figure.
+
+00:11:57.000 --> 00:12:00.000
+Erik Garrison: Six seems almost useless as well.
+
+00:12:00.000 --> 00:12:02.000
+Erik Garrison: Okay.
+
+00:12:03.000 --> 00:12:05.000
+Erik Garrison: I need to remove some of these things.
+
+00:12:09.000 --> 00:12:10.000
+Erik Garrison: Hmm.
+
+00:12:15.000 --> 00:12:19.000
+Erik Garrison: Oh, it says you made the census sites compilation.
+
+00:12:19.000 --> 00:12:21.000
+Erik Garrison: This is not right.
+
+00:12:21.000 --> 00:12:24.000
+Erik Garrison: We need to fix our contributions as well.
+
+00:12:24.000 --> 00:12:25.000
+Erik Garrison: Oh.
+
+00:12:27.000 --> 00:12:28.000
+Erik Garrison: Hmm. Okay.
+
+00:12:30.000 --> 00:12:34.000
+Erik Garrison: So I think what I want here —.
+
+00:12:52.000 --> 00:12:54.000
+Erik Garrison: Do we still have the blank figure?
+
+00:12:54.000 --> 00:12:56.000
+Erik Garrison: What the hell?
+
+00:12:56.000 --> 00:12:57.000
+Erik Garrison: Like.
+
+00:12:57.000 --> 00:12:59.000
+Erik Garrison: Thank you very much.
+
+00:13:05.000 --> 00:13:14.000
+Erik Garrison: That was one thing. So then I think the bigger ask is a little more specific. So there's this whole idea of the two-speed genome, which is interesting.
+
+00:13:14.000 --> 00:13:15.000
+Erik Garrison: Okay, so.
+
+00:13:15.000 --> 00:13:18.000
+Erik Garrison: A bunch of stuff is entangled.
+
+00:13:24.000 --> 00:13:26.000
+Erik Garrison: Yeah, I think.
+
+00:13:32.000 --> 00:13:35.000
+Erik Garrison: It's a bit unclear what's going on.
+
+00:13:36.000 --> 00:13:38.000
+Erik Garrison: Okay, there's that one.
+
+00:13:39.000 --> 00:13:44.000
+Erik Garrison: So it's like I kind of want this figure.
+
+00:13:44.000 --> 00:13:47.000
+Erik Garrison: Six. So forgive me.
+
+00:13:47.000 --> 00:13:48.000
+Erik Garrison: People claim.
+
+00:13:53.000 --> 00:13:56.000
+Erik Garrison: GC conserving, yeah.
+
+00:13:56.000 --> 00:13:59.000
+Erik Garrison: Regressions of conversion intensity.
+
+00:13:59.000 --> 00:14:04.000
+Erik Garrison: from the log 10NE from GC-conserving heterologosity. Okay, here's what we gotta do.
+
+00:14:04.000 --> 00:14:07.000
+Erik Garrison: So the, um, any…
+
+00:14:07.000 --> 00:14:09.000
+Erik Garrison: estimates we have.
+
+00:14:10.000 --> 00:14:18.000
+Erik Garrison: Explain how those are being derived and the GC converging, GC conserving any estimations, how are those?
+
+00:14:19.000 --> 00:14:21.000
+Erik Garrison: How are those being done?
+
+00:14:24.000 --> 00:14:26.000
+Erik Garrison: And he is like…
+
+00:14:26.000 --> 00:14:31.000
+Erik Garrison: Effective population size. And C is the census size. That's bigger.
+
+00:14:31.000 --> 00:14:41.000
+Erik Garrison: So the NE should be related to — the pi should — the diversity, pairs diversity should be coming out of that too. And part of — I mean, the whole thing of Lewin's paradox is that —.
+
+00:14:41.000 --> 00:14:44.000
+Erik Garrison: It should be that any empire like.
+
+00:14:44.000 --> 00:14:51.000
+Erik Garrison: Like lined up that or senses as well should be lined up. But then, you know, you see this pattern like we see that.
+
+00:14:52.000 --> 00:14:55.000
+Erik Garrison: It's not, you know, this is from, this is republished actually.
+
+00:14:55.000 --> 00:14:57.000
+Erik Garrison: Right.
+
+00:14:58.000 --> 00:15:02.000
+Erik Garrison: Okay, and then figure one. Okay, so here we go.
+
+00:15:02.000 --> 00:15:06.000
+Erik Garrison: Two estimators building on each other.
+
+00:15:06.000 --> 00:15:15.000
+Erik Garrison: The survey's pi, the fraction of line columns when individuals two haploid assemblies differ is, under neutral theory, an estimate of 4ne mu.
+
+00:15:15.000 --> 00:15:24.000
+Erik Garrison: And mu is the mutation rate. Yeah. Invert it, n equals pi divided by 4 mu, with mu a constant placeholder.
+
+00:15:24.000 --> 00:15:40.000
+Erik Garrison: Which is a little tricky, by the way. Any is just pi divided by a constant. Every species diversity rescaled. On log axes, any and pi are the same point. Cloud shifts vertically. Every slope at any axis is numerically identical. Pi slope, placeholder cancels differential. OK, yes.
+
+00:15:40.000 --> 00:15:42.000
+Erik Garrison: Yes.
+
+00:15:42.000 --> 00:15:46.000
+Erik Garrison: The theory says GBC suppresses heterogeneity of sites.
+
+00:15:46.000 --> 00:15:56.000
+Erik Garrison: uh, axon, so any build from that is circular. You can't test for GBC, because, like, you're using the GBC effect region regime to then estimate the thing.
+
+00:15:56.000 --> 00:16:00.000
+Erik Garrison: So they're entangled right?
+
+00:16:00.000 --> 00:16:01.000
+Erik Garrison: And so.
+
+00:16:04.000 --> 00:16:05.000
+Erik Garrison: Hmm.
+
+00:16:10.000 --> 00:16:15.000
+Erik Garrison: Yeah, the GC conversion construction. Build any from the sites the bias cannot touch.
+
+00:16:15.000 --> 00:16:20.000
+Erik Garrison: Now, I do think that this is kind of risky, because the sites the bias cannot touch, like…
+
+00:16:21.000 --> 00:16:25.000
+Erik Garrison: I don't know, I just, I mean, I guess if it's not GC.
+
+00:16:31.000 --> 00:16:40.000
+Erik Garrison: I see. So if you stay — so weak — oh, OK, this is important. I get it. It's actually not just the sites. It's also the mutation, right?
+
+00:16:41.000 --> 00:16:48.000
+Erik Garrison: A to T, it should have no impact on the GC of the locus, right? It has no impact. So it's weak to weak.
+
+00:16:49.000 --> 00:16:55.000
+Erik Garrison: Yeah. And so then G and CG, so G to C, also no effect.
+
+00:16:55.000 --> 00:16:59.000
+Erik Garrison: So when you have those heterozygous positions.
+
+00:16:59.000 --> 00:17:01.000
+Erik Garrison: There should be.
+
+00:17:01.000 --> 00:17:03.000
+Erik Garrison: Basically, like…
+
+00:17:03.000 --> 00:17:08.000
+Erik Garrison: Those little regions that are like that, they don't have any GC bias on them.
+
+00:17:08.000 --> 00:17:17.000
+Erik Garrison: So repair picks one at random. So there's no directional force. So it should be that this is like GC converted pi.
+
+00:17:17.000 --> 00:17:21.000
+Erik Garrison: So it's the weak AT plus the strong AT.
+
+00:17:21.000 --> 00:17:24.000
+Erik Garrison: CG heterozygous divided by the line basis.
+
+00:17:26.000 --> 00:17:27.000
+Erik Garrison: And then…
+
+00:17:27.000 --> 00:17:29.000
+Erik Garrison: Yeah, we need this.
+
+00:17:29.000 --> 00:17:33.000
+Erik Garrison: We need this constant placeholder, the transversion rate.
+
+00:17:34.000 --> 00:17:46.000
+Erik Garrison: And then the constant length shifts the log values, not the slope, acts as immunogenicity by construction. The force cannot suppress diversity at sites whose two alleles are the same class. It's the x-axis for the substitution and symmetry. OK.
+
+00:17:48.000 --> 00:17:49.000
+Erik Garrison: Yeah, yeah.
+
+00:17:50.000 --> 00:17:51.000
+Erik Garrison: Hmm.
+
+00:17:55.000 --> 00:17:59.000
+Erik Garrison: Yeah, this is a big problem. The constant mu —.
+
+00:17:59.000 --> 00:18:01.000
+Erik Garrison: Assumption, right?
+
+00:18:02.000 --> 00:18:07.000
+Erik Garrison: Diversity divided by GC converging dispersion to outgroup. Okay.
+
+00:18:08.000 --> 00:18:09.000
+Erik Garrison: Since…
+
+00:18:09.000 --> 00:18:12.000
+Erik Garrison: Okay, it divides out. So you can get rid of mu.
+
+00:18:12.000 --> 00:18:19.000
+Erik Garrison: Except now we have to have divergence time. Oh, it's carrying, sorry. Fish survive it, mammals, marginal birds don't.
+
+00:18:20.000 --> 00:18:22.000
+Erik Garrison: Yeah.
+
+00:18:22.000 --> 00:18:24.000
+Erik Garrison: I see.
+
+00:18:25.000 --> 00:18:29.000
+Erik Garrison: I'd be really interested to see figure, um…
+
+00:18:29.000 --> 00:18:31.000
+Erik Garrison: Figure six.
+
+00:18:32.000 --> 00:18:34.000
+Erik Garrison: or it's now…
+
+00:18:35.000 --> 00:18:50.000
+Erik Garrison: Yeah, it's figure five. Excuse me, but also, I want to see that. I want to see two versions of it in another plot. Maybe figure six should be the two speed genome, so the fast and the slow compartments, and exactly the same.
+
+00:18:50.000 --> 00:18:57.000
+Erik Garrison: analysis run on each independently, showing us exactly the same data points and how they distribute in that context.
+
+00:19:01.000 --> 00:19:03.000
+Erik Garrison: Also, I…
+
+00:19:03.000 --> 00:19:13.000
+Erik Garrison: I'm curious about figure one. Are we extending Buffalo 2021? What are we doing here that's extending it exactly? Please explain.
+
+00:19:17.000 --> 00:19:18.000
+Erik Garrison: Okay.
+
+00:19:19.000 --> 00:19:21.000
+Erik Garrison: Hmmm.
+
+00:19:23.000 --> 00:19:31.000
+Erik Garrison: So you see that the… I don't know if you guys are looking at the text much, or you've seen it, but, I mean, it's, like, extremely dense, and almost…
+
+00:19:32.000 --> 00:19:50.000
+Erik Garrison: I think what's lacking is a clear — it says what the paper establishes. This is something that AI does all the time now. It's always like, oh, what this is. It says what it is. When you write, you should never be saying what it is, except when it's very confusing and you really need to.
+
+00:19:50.000 --> 00:19:57.000
+Erik Garrison: kind of step back. And I think AI is confused much more easily. So it's, you know, things that we should say what it is like all the time. Yeah.
+
+00:19:57.000 --> 00:20:14.000
+Erik Garrison: What we should be saying is, what are the contents of the paper? What's the flow of the work? What's the direction that this takes? What's the narrative arc here? There should be a clear, unified narrative arc, almost an outline embedded into the section. That's for the human reader to understand.
+
+00:20:14.000 --> 00:20:20.000
+Erik Garrison: for any reader, really, to understand what's going to follow. And then the fact that the rest of it ends up going into these kind of.
+
+00:20:20.000 --> 00:20:32.000
+Erik Garrison: you know, focused little, um, vignettes, almost, is okay. Like, papers can be like that. Each section can have a different objective. The problem is, in this particular paper, what's happening is that there's no.
+
+00:20:32.000 --> 00:20:43.000
+Erik Garrison: hierarchy to these phases, right? They're just kind of like things added one after another, which is because of the way that I did the analysis based on, based on the alliance you made, right?
+
+00:20:43.000 --> 00:20:48.000
+Erik Garrison: Um, and so what we need to figure out how to do, um.
+
+00:20:48.000 --> 00:21:03.000
+Erik Garrison: is to return the narrative. But also, I think really the most important thing is to ask these kinds of questions. Why is this like this? Why is this like this? Why is digging in this way, we get to an understanding of the system that was created.
+
+00:21:03.000 --> 00:21:19.000
+Erik Garrison: I understand it because I've ran it, but I don't have all the details because it ran fast. And I gave it a lot of autonomy. I said, go, yes, that sounds reasonable. Go do it. Let's try and see what happens. And there were a number of times that it didn't make sense, a number of things that I had to catch and correct.
+
+00:21:19.000 --> 00:21:25.000
+Erik Garrison: At one point, this figure 4 is an example of this possibly, but it started filtering everything out.
+
+00:21:25.000 --> 00:21:43.000
+Erik Garrison: I was like, why? It's like, oh, I can't use those genomes. Why can't you use them? Well, there's only 10 megabase pair left of the genome to analyze. I was like, what on earth, you know, would lead you to remove everything and then say that that's the correct part? And I had this very complicated explanation, but it was immediately the AI was like, oh.
+
+00:21:44.000 --> 00:21:51.000
+Erik Garrison: Yeah, actually, yeah, that makes that was that was excessive, wasn't it? You know. So there's like this.
+
+00:21:51.000 --> 00:22:06.000
+Erik Garrison: I think what I want to emphasize is that you have to interrogate. Use this system. Use this as a way to interrogate the thing you're creating. But also, what we're doing, passing through the document, they're going to submit this paper next Monday or whatever it is.
+
+00:22:06.000 --> 00:22:08.000
+Erik Garrison: I'm gonna have to make…
+
+00:22:08.000 --> 00:22:12.000
+Erik Garrison: Many, many passes through it where I read it and what I'll be doing.
+
+00:22:12.000 --> 00:22:21.000
+Erik Garrison: Like, the ideal system is actually what we're using right now. Just log what I'm saying, make a transcript later. And so then you can take notes, and the notes would be, like, um…
+
+00:22:21.000 --> 00:22:33.000
+Erik Garrison: I don't like all the bolding in the abstract. I'm not sure if it's really annoying, like, we should just get rid of that, right? And so you can add a series of things like this, or you could be running, um…
+
+00:22:33.000 --> 00:22:46.000
+Erik Garrison: you know, just make a transcript of what you're saying as you go, however you're comfortable doing it, or as you go through, take notes by typing, whatever you want. But imagine that you'll make a pass through, accumulate a lot of stuff.
+
+00:22:47.000 --> 00:23:01.000
+Erik Garrison: But it needs to be specific. You can't just be like, I don't like this. And one thing that doesn't work at all is to then give this to other AI and rely entirely on them. They can do things like find problems.
+
+00:23:01.000 --> 00:23:14.000
+Erik Garrison: But the solutions they're going to suggest will not add coherency in general. It'll actually make it way more dissociated, like, make it very hard to understand. Like, I come to this, and I am still like, I don't know…
+
+00:23:14.000 --> 00:23:19.000
+Erik Garrison: I'll tell you what I think I'm trying to say, which is something like…
+
+00:23:22.000 --> 00:23:24.000
+Erik Garrison: I think this is…
+
+00:23:26.000 --> 00:23:28.000
+Erik Garrison: Kind of, yeah.
+
+00:23:28.000 --> 00:23:33.000
+Erik Garrison: It's about the plateau, yeah. It's actually, so it's about there being a range.
+
+00:23:33.000 --> 00:23:40.000
+Erik Garrison: of the pie, of that is sort of a limit.
+
+00:23:40.000 --> 00:23:44.000
+Erik Garrison: And then everyone's like sliding up into it.
+
+00:23:44.000 --> 00:23:54.000
+Erik Garrison: And we don't really see… what's, I think, really fascinating is we don't see us going past that, either high or in terms of low census size, right? It's…
+
+00:23:54.000 --> 00:23:55.000
+Erik Garrison: um…
+
+00:23:55.000 --> 00:24:03.000
+Erik Garrison: Now, yeah, there does seem to be some association with the diversity and census size. That makes sense.
+
+00:24:03.000 --> 00:24:05.000
+Erik Garrison: It's, um…
+
+00:24:05.000 --> 00:24:15.000
+Erik Garrison: What is it? Oh, this is the slope. This is a fit that's being given, right? You would expect, if the two are directly correlated, log 10 and log 10, there would be a kind of a…
+
+00:24:15.000 --> 00:24:18.000
+Erik Garrison: Practically a straight line on here, I think, right?
+
+00:24:18.000 --> 00:24:20.000
+Erik Garrison: I guess that's like…
+
+00:24:20.000 --> 00:24:35.000
+Erik Garrison: It would be two to one. It would be like this. That's actually here. That's another thing. It could be interesting to have on figure three something that showed the paradox that Lewinson's pointing at, the expected linear relationship.
+
+00:24:35.000 --> 00:24:39.000
+Erik Garrison: between the two things under a fully neutral theory.
+
+00:24:46.000 --> 00:24:49.000
+Erik Garrison: Yeah, and so here you also have this, I mean.
+
+00:24:51.000 --> 00:24:58.000
+Erik Garrison: Yeah, the central ceiling. Hold on. Another question I got to ask. So what is the central ceiling? How is it derived? Where does it come from?
+
+00:25:02.000 --> 00:25:05.000
+Erik Garrison: Yeah, and that's another issue.
+
+00:25:05.000 --> 00:25:07.000
+Erik Garrison: um…
+
+00:25:18.000 --> 00:25:26.000
+Erik Garrison: Central ceiling is the value at the center of the major parameter band, plugging three independent major quantities into the ceiling formula.
+
+00:25:27.000 --> 00:25:28.000
+Erik Garrison: Okay.
+
+00:25:36.000 --> 00:25:38.000
+Erik Garrison: Okay, so there's this…
+
+00:25:38.000 --> 00:25:53.000
+Erik Garrison: this is the ceiling formula. This is actually, there's like lean proofs about this that get built up. But the idea is that actually, I think we're missing this. Maybe I can. Maybe you can get it to build to build this to make it more more clear. Okay, so.
+
+00:25:53.000 --> 00:26:08.000
+Erik Garrison: I think, yeah, there's a bunch of figures actually designed in the paper. It weren't before. Figure 13, where should that, like, do you have a set of figures that you need to put into kind of a supplementary piece? And given that this is going into.
+
+00:26:08.000 --> 00:26:15.000
+Erik Garrison: A Royal Society proceedings B, are there any formatting considerations we should make for the submission?
+
+00:26:15.000 --> 00:26:22.000
+Erik Garrison: Then the other thing that I'd like to see is something that comes out of the formalisms. I want to have visualizations of.
+
+00:26:22.000 --> 00:26:28.000
+Erik Garrison: of the relationships implied by the formulas themselves, right? The ceiling formula.
+
+00:26:28.000 --> 00:26:44.000
+Erik Garrison: how does it look if we turn that around? What if we were to generate species on the ideal curves, or the ideal curves, or kind of patterns that we'd expect to see in the parameter space? I'd like to see visualizations of a number of types that give us intuition into the.
+
+00:26:44.000 --> 00:26:54.000
+Erik Garrison: the formalisms we've built that can provide a visual guide to that. That should be produced, either added to the manuscript or to some supplementary material.
+
+00:26:58.000 --> 00:27:03.000
+Erik Garrison: Yeah, so, I mean, so I guess you guys can appreciate, like, a lot goes into this, because…
+
+00:27:03.000 --> 00:27:08.000
+Erik Garrison: I'm going to say more words that are in this paper to edit it.
+
+00:27:08.000 --> 00:27:10.000
+Erik Garrison: You know, it wasn't, you know.
+
+00:27:10.000 --> 00:27:15.000
+Erik Garrison: That should easily, easily be a standard multiple times. You'll be…
+
+00:27:16.000 --> 00:27:19.000
+Erik Garrison: Seeing, yeah, seeing more, um…
+
+00:27:20.000 --> 00:27:29.000
+Erik Garrison: Yeah, seeing way, way more than comes out, basically. Because that's another key element to all of this is the quality.
+
+00:27:29.000 --> 00:27:32.000
+Erik Garrison: Really depends on how much you guide it.
+
+00:27:38.000 --> 00:27:52.000
+Erik Garrison: I have a question. When you call it fast or slow, what do you mean by fast? I mean, it's like there's two parts of genomes that there'll be parts that have a very — that they will homogenize a lot.
+
+00:27:52.000 --> 00:27:55.000
+Erik Garrison: They're kind of uniform.
+
+00:27:55.000 --> 00:27:57.000
+Erik Garrison: they, uh…
+
+00:27:58.000 --> 00:28:09.000
+Erik Garrison: I don't know if Uniform has already described it, but yeah, they won't have very high diversity. But they'll kind of all be at a very similar diversity level. And then there are some regions that have much higher diversity.
+
+00:28:09.000 --> 00:28:21.000
+Erik Garrison: they're rarer, just a few percent of the genome, but their diversity level might be 10 times the backgrounds, right? And you see them in humans. Examples in humans include the acrocentrics.
+
+00:28:21.000 --> 00:28:22.000
+Erik Garrison: Include, um…
+
+00:28:22.000 --> 00:28:24.000
+Erik Garrison: Uh, the, uh…
+
+00:28:25.000 --> 00:28:30.000
+Erik Garrison: MHC, male Y chromosome, be an example.
+
+00:28:30.000 --> 00:28:46.000
+Erik Garrison: They include the subtelomeric regions as well. Subtelomeric regions in many eukaryotic species would be in the faster speed, right? And so if you group all these together, you get a — but why would they be two speeds?
+
+00:28:46.000 --> 00:28:52.000
+Erik Garrison: Typical thing is that you have higher copy number, so that region is copied. It's present in many places in the genome.
+
+00:28:52.000 --> 00:28:56.000
+Erik Garrison: Another one would be you've lost the ability to do recombination.
+
+00:28:56.000 --> 00:29:00.000
+Erik Garrison: which has this homogenizing impact through GC-Blast gene conversion.
+
+00:29:00.000 --> 00:29:13.000
+Erik Garrison: Um, it also has… it's also kind of like a bottleneck, like, when things stop being recombinable, that can… that can actually, like, select them out, right? Um, and also drift will… will lead to this… they're kind of being, like, uh…
+
+00:29:13.000 --> 00:29:28.000
+Erik Garrison: a coherent pool of things that are related to each other. Anyway, the fact you're mixing everything means that everything starts to look like parts of other stuff and so on, and they all kind of form a coherent mix. When you lose that.
+
+00:29:28.000 --> 00:29:35.000
+Erik Garrison: For whatever reason, then you get this second speed. Oh, you also can get it from balancing selection.
+
+00:29:35.000 --> 00:29:43.000
+Erik Garrison: So you want to have many — the population has an advantage, or individuals even have an advantage to have multiple different versions of some locus.
+
+00:29:43.000 --> 00:29:51.000
+Erik Garrison: that also will tend to cause this. So then you have this second speed. You know that that arises.
+
+00:29:51.000 --> 00:29:53.000
+Erik Garrison: Okay.
+
+00:29:55.000 --> 00:29:57.000
+Erik Garrison: It says, it says of…
+
+00:29:59.000 --> 00:30:02.000
+Erik Garrison: Let's see if we actually have an updated manuscript.
+
+00:30:04.000 --> 00:30:09.000
+Erik Garrison: Oh, yeah. Oh, you like that? OK, good. I like it too.
+
+00:30:09.000 --> 00:30:14.000
+Erik Garrison: OK, so formalism visualized. Panel A shows the crossover family.
+
+00:30:15.000 --> 00:30:19.000
+Erik Garrison: This one weak to strong against any for grid of.
+
+00:30:20.000 --> 00:30:28.000
+Erik Garrison: U sigma, U delta values using the smooth form. Okay, so the question is.
+
+00:30:28.000 --> 00:30:33.000
+Erik Garrison: Uh, what is Udelta? It's, um…
+
+00:30:33.000 --> 00:30:35.000
+Erik Garrison: It's…
+
+00:30:36.000 --> 00:30:43.000
+Erik Garrison: Is that mutation rate? But mu is your mutation rate, so…
+
+00:30:43.000 --> 00:30:50.000
+Erik Garrison: That is required, uh, repaired food, like, with the… yeah.
+
+00:30:51.000 --> 00:30:56.000
+Erik Garrison: That's right, yeah. How often is the DNA repaired, I think.
+
+00:30:56.000 --> 00:30:58.000
+Erik Garrison: How often it's repaired.
+
+00:30:58.000 --> 00:31:04.000
+Erik Garrison: Do you? Yeah. Effective selection coefficient against the AT allele.
+
+00:31:04.000 --> 00:31:11.000
+Erik Garrison: The per-site conversion coverage rate, the probability a given position lies inside a conversion tract in a given generation.
+
+00:31:12.000 --> 00:31:15.000
+Erik Garrison: Initiation rate times track length.
+
+00:31:15.000 --> 00:31:17.000
+Erik Garrison: Hmmm.
+
+00:31:20.000 --> 00:31:26.000
+Erik Garrison: Measured values we use are non-crossover for base rate radiation. Okay, that's from, okay, yeah.
+
+00:31:26.000 --> 00:31:28.000
+Erik Garrison: Okay.
+
+00:31:29.000 --> 00:31:37.000
+Erik Garrison: I was like, I assume I'll switch to aggregate. OK, so we're using things we cite, right? In this case, we plug numbers into it.
+
+00:31:42.000 --> 00:31:46.000
+Erik Garrison: To see everybody over transition rates. Yeah.
+
+00:31:46.000 --> 00:31:54.000
+Erik Garrison: Per perversion gene bias. So people have measured this as well 10 years ago. But whatever, it's OK. It's a good estimate.
+
+00:31:54.000 --> 00:32:01.000
+Erik Garrison: You know, if we're going to have any caveats, it should be in the range of like, maybe these numbers are wrong, but okay.
+
+00:32:01.000 --> 00:32:04.000
+Erik Garrison: And so I guess another thing I want now.
+
+00:32:04.000 --> 00:32:07.000
+Erik Garrison: So now that we see this model.
+
+00:32:07.000 --> 00:32:11.000
+Erik Garrison: and figure one. Figure one.
+
+00:32:11.000 --> 00:32:13.000
+Erik Garrison: A, I guess.
+
+00:32:13.000 --> 00:32:16.000
+Erik Garrison: A little bit misunderstanding the difference between these two.
+
+00:32:16.000 --> 00:32:18.000
+Erik Garrison: Uh, I guess…
+
+00:32:22.000 --> 00:32:26.000
+Erik Garrison: It'd be really interesting to try to fit.
+
+00:32:26.000 --> 00:32:29.000
+Erik Garrison: One of these functions.
+
+00:32:29.000 --> 00:32:32.000
+Erik Garrison: To the data that we have in.
+
+00:32:33.000 --> 00:32:36.000
+Erik Garrison: In, first off, Buffalo, right?
+
+00:32:36.000 --> 00:32:39.000
+Erik Garrison: And also in…
+
+00:32:39.000 --> 00:32:40.000
+Erik Garrison: um…
+
+00:32:40.000 --> 00:32:44.000
+Erik Garrison: Well, I think you're three maybe, but probably…
+
+00:32:44.000 --> 00:32:54.000
+Erik Garrison: Okay, more correctly. Figure 4. Although there's a new problem in Figure 4. Now you show the expected under full neutrality, and it doesn't make any sense, because.
+
+00:32:54.000 --> 00:32:59.000
+Erik Garrison: Now 80% of the image is not plotted.
+
+00:32:59.000 --> 00:33:05.000
+Erik Garrison: You have this saturation band that doesn't make any sense and isn't clear where that… why that's being defined.
+
+00:33:05.000 --> 00:33:21.000
+Erik Garrison: Um, the central ceiling is interesting, maybe that could stay, but the thing needs to have the coordinates of the plots for the points, like the last time that we looked at it. Uh, figure 5 is still completely devoid of any data, no points are present on it.
+
+00:33:21.000 --> 00:33:27.000
+Erik Garrison: It is unclear why we have it. And now the, uh…
+
+00:33:27.000 --> 00:33:34.000
+Erik Garrison: Two-speed genome stuff is kind of interesting. We need to look at this a little more.
+
+00:33:44.000 --> 00:33:47.000
+Erik Garrison: Okay. Hmm.
+
+00:33:48.000 --> 00:33:53.000
+Erik Garrison: So this PGLS, that's like a phylogenetic regression.
+
+00:33:53.000 --> 00:33:55.000
+Erik Garrison: Conversion intensity.
+
+00:33:55.000 --> 00:34:08.000
+Erik Garrison: So relative to the clade it's in, and then you move. So you see that the properties of this species are like the properties of the clade. So it's a regression that uses the other — the clade is controlled, basically.
+
+00:34:08.000 --> 00:34:11.000
+Erik Garrison: Um, and…
+
+00:34:12.000 --> 00:34:16.000
+Erik Garrison: I mean, that makes sense to do, I think. So…
+
+00:34:18.000 --> 00:34:22.000
+Erik Garrison: Is conversion intensity on our log 10 NEE?
+
+00:34:22.000 --> 00:34:26.000
+Erik Garrison: Hold on one second. This is another thing.
+
+00:34:30.000 --> 00:34:40.000
+Erik Garrison: So I want to say something like, would it be beneficial for us to show the NEs that are derived from the GC?
+
+00:34:40.000 --> 00:34:44.000
+Erik Garrison: bias conserved sites.
+
+00:34:44.000 --> 00:34:49.000
+Erik Garrison: that we've done to avoid the circularity of our analysis relative to this.
+
+00:34:50.000 --> 00:34:54.000
+Erik Garrison: Is this a case where we have something like that?
+
+00:34:57.000 --> 00:35:00.000
+Erik Garrison: OK, so it's off doing all these cool things.
+
+00:35:02.000 --> 00:35:08.000
+Erik Garrison: Yeah, and this is the combined thing. So here, it's like we're trying to do two-speed genome.
+
+00:35:09.000 --> 00:35:12.000
+Erik Garrison: The fringe fat, oh, okay, it's a little…
+
+00:35:20.000 --> 00:35:26.000
+Erik Garrison: The census goes up and the fringe fraction falls. It's kind of…
+
+00:35:26.000 --> 00:35:30.000
+Erik Garrison: There's some kind of plot. Most of the data is just here, though.
+
+00:35:30.000 --> 00:35:31.000
+Erik Garrison: Um…
+
+00:35:33.000 --> 00:35:35.000
+Erik Garrison: Oh, the colors, yeah.
+
+00:35:35.000 --> 00:35:50.000
+Erik Garrison: Listen, we have to fix all the figures because the colors that are chosen for the different clays are completely indistinguishable. They are just red and blue, which maybe is okay for some people, but I would strongly suggest using.
+
+00:35:50.000 --> 00:36:04.000
+Erik Garrison: Color brewer spectral type distribution of the colors and assignments so that the points can be distinguished from each other. Right now, it's extremely hard to tell the difference between red, pink, and off red and orange or whatever that you're using.
+
+00:36:12.000 --> 00:36:27.000
+Erik Garrison: And then I would do an improvement about the labeling. I'm not just talking about the axis, but you need to be clear where we're talking about an NE estimated from what. At some point, we should at least be saying, when we say NE, we're talking about this particular one, or when we say —.
+
+00:36:27.000 --> 00:36:33.000
+Erik Garrison: NEGC or whatever annotation should be, that's what we're talking about.
+
+00:36:36.000 --> 00:36:41.000
+Erik Garrison: Is it helpful, you guys, hanging out? I know you're not saying much. I'm sorry. It's probably a little confusing.
+
+00:36:41.000 --> 00:36:46.000
+Erik Garrison: Yeah, I want to show you how I edit because it's not…
+
+00:36:46.000 --> 00:36:52.000
+Erik Garrison: It's a good guess. Yeah, it's, um, yeah, or figure eight, so.
+
+00:36:52.000 --> 00:36:54.000
+Erik Garrison: Ah, the fuck.
+
+00:36:55.000 --> 00:36:59.000
+Erik Garrison: Okay, I got an idea for figure eight. This is ridiculous.
+
+00:36:59.000 --> 00:37:02.000
+Erik Garrison: Figure 8 should just have everything plotted on one.
+
+00:37:02.000 --> 00:37:08.000
+Erik Garrison: on one panel, not 4 separate panels with certain things on different ones. That doesn't make sense to me.
+
+00:37:09.000 --> 00:37:20.000
+Erik Garrison: Do we have specific agent for visualization? No, the ones in Lunar Root all have visual capability, but I don't ask them to — it's kind of weak in a lot. Yeah.
+
+00:37:20.000 --> 00:37:21.000
+Erik Garrison: Okay.
+
+00:37:21.000 --> 00:37:27.000
+Erik Garrison: It could, I mean, tell it to. You need to then look at the output of, uh…
+
+00:37:27.000 --> 00:37:34.000
+Erik Garrison: at many of these things and make sure that they make sense, including this issue about the figure that had no points on it. I've told you about 3 or 4 times.
+
+00:37:34.000 --> 00:37:42.000
+Erik Garrison: And also, you've generated lots and lots of figures, but are they really all in the manuscript? I see you're on figure number 17 now.
+
+00:37:50.000 --> 00:37:51.000
+Erik Garrison: Yeah.
+
+00:38:20.000 --> 00:38:22.000
+Erik Garrison: This is the, um…
+
+00:38:24.000 --> 00:38:26.000
+Erik Garrison: Check this out.
+
+00:38:27.000 --> 00:38:29.000
+Erik Garrison: Cool. Hit it.
+
+00:38:29.000 --> 00:38:31.000
+Erik Garrison: Mm-hmm.
+
+00:38:31.000 --> 00:38:35.000
+Erik Garrison: Okay. It took a picture of us. That's good.
+
+00:38:35.000 --> 00:38:37.000
+Erik Garrison: Yeah.
+
+00:38:37.000 --> 00:38:46.000
+Erik Garrison: It says lights appear off with monitors glowing. What? Multiple people working at the desk. Man in profile wearing a green shirt.
+
+00:38:46.000 --> 00:38:56.000
+Erik Garrison: Middle computer woman in a maroon sweater. So terminal, terminal window in the monitor. How does she see it? It's like so psycho like.
+
+00:38:56.000 --> 00:39:11.000
+Erik Garrison: Oh, oh, it's this is in front of you. I don't see what's going on. And the another person, the khaki green shirt, wearing a blue cap, sitting in a rolling chair, working in a computer, hand in their face, mouth. Oh, my God! Okay.
+
+00:39:11.000 --> 00:39:12.000
+Erik Garrison: I'm sorry. Yeah.
+
+00:39:13.000 --> 00:39:22.000
+Erik Garrison: Yeah, so this is the computer. I'm going to use this to do the — I mean, not to probably disable the —.
+
+00:39:22.000 --> 00:39:30.000
+Erik Garrison: webcam. But I'm going to use that computer to do this computer use stuff that I was talking about as a physical robot.
+
+00:39:30.000 --> 00:39:36.000
+Erik Garrison: Yeah. Virtual robot. That's one of the things we've got to see.
+
+00:39:36.000 --> 00:39:38.000
+Erik Garrison: Oh, oh my.
+
+00:39:38.000 --> 00:39:40.000
+Erik Garrison: Okay.
+
+00:39:40.000 --> 00:39:52.000
+Erik Garrison: All right. Ooh, finally. It's still a little — zoom in a little bit. It could be from —.
+
+00:39:52.000 --> 00:39:57.000
+Erik Garrison: It could be from 4.5 to 9.
+
+00:39:57.000 --> 00:39:58.000
+Erik Garrison: and.
+
+00:39:58.000 --> 00:40:00.000
+Erik Garrison: Negative one, two.
+
+00:40:01.000 --> 00:40:04.000
+Erik Garrison: Negative 3. I mean, you could, yeah.
+
+00:40:04.000 --> 00:40:09.000
+Erik Garrison: So I mean, this is the kind of stuff you have to do. You've probably done it before.
+
+00:40:09.000 --> 00:40:20.000
+Erik Garrison: So, figure 8 looks really good, but I think we can zoom in a little bit. Like, we could have the plot go from, um, negative 1 to, uh, negative 3 point…
+
+00:40:20.000 --> 00:40:26.000
+Erik Garrison: 5 on the y-axis, and 4.5 to the x-axis.
+
+00:40:26.000 --> 00:40:31.000
+Erik Garrison: 9 on the x-axis that would that would highlight the data much better.
+
+00:40:34.000 --> 00:40:35.000
+Erik Garrison: You can just…
+
+00:40:35.000 --> 00:40:52.000
+Erik Garrison: That looks much better. OK, these are — what the hell? It didn't — The color — It's a little better. It's better. Yeah, it's better. The green, though, has no — there's nothing for green. Hold on. It's an amphibian. Yeah, there's no — So why are we not plotting the amphibian?
+
+00:40:53.000 --> 00:40:56.000
+Erik Garrison: And reptilia, um…
+
+00:40:56.000 --> 00:41:00.000
+Erik Garrison: lines on figure 7. What? What is the reason for that?
+
+00:41:11.000 --> 00:41:15.000
+Erik Garrison: So I should probably just set up an automatic pull at this point.
+
+00:41:15.000 --> 00:41:18.000
+Erik Garrison: OK, I still —.
+
+00:41:18.000 --> 00:41:19.000
+Erik Garrison: Hmm.
+
+00:41:19.000 --> 00:41:22.000
+Erik Garrison: Okay, so the thing to say, um…
+
+00:41:52.000 --> 00:41:55.000
+Erik Garrison: I mean, I think that this is crazy.
+
+00:41:55.000 --> 00:41:56.000
+Erik Garrison: um…
+
+00:41:58.000 --> 00:42:01.000
+Erik Garrison: Yeah, and the text meets.
+
+00:42:01.000 --> 00:42:08.000
+Erik Garrison: the jittered somewhat for the point tables, because it's.
+
+00:42:08.000 --> 00:42:09.000
+Erik Garrison: What?
+
+00:42:10.000 --> 00:42:11.000
+Erik Garrison: Okay.
+
+00:42:13.000 --> 00:42:17.000
+Erik Garrison: Oh, it already pushed. Okay, so…
+
+00:42:22.000 --> 00:42:25.000
+Erik Garrison: Okay, yeah.
+
+00:42:29.000 --> 00:42:33.000
+Erik Garrison: You have to do something kind of annoying.
+
+00:42:44.000 --> 00:42:57.000
+Erik Garrison: Identify Wait is a tool, and you can give a directory, and then when it changes, or a file, or the list of files, when any get touched or changed, it then does actions, or, like, it triggers things down. It's a tool on Unix. So I want to do that.
+
+00:42:57.000 --> 00:42:59.000
+Erik Garrison: But with the git repo, yeah.
+
+00:43:24.000 --> 00:43:26.000
+Erik Garrison: Okay.
+
+00:43:26.000 --> 00:43:29.000
+Erik Garrison: We don't know which one is which.
+
+00:43:42.000 --> 00:43:50.000
+Erik Garrison: Did you get radical? This is just — it's OK, but it's a little weird.
+
+00:43:54.000 --> 00:43:59.000
+Erik Garrison: It's OK too. And that's going to be really annoying. This is kind of —.
+
+00:43:59.000 --> 00:44:04.000
+Erik Garrison: Like, we don't need ggplot. Yeah, I'm not going to get involved in that. It's going to.
+
+00:44:08.000 --> 00:44:11.000
+Erik Garrison: It's okay. All right, so let's —.
+
+00:44:14.000 --> 00:44:18.000
+Erik Garrison: So we can go 5.5.
+
+00:44:22.000 --> 00:44:24.000
+Erik Garrison: Figure 8.
+
+00:44:25.000 --> 00:44:26.000
+Erik Garrison: Y axis.
+
+00:44:34.000 --> 00:44:35.000
+Erik Garrison: And…
+
+00:44:45.000 --> 00:44:47.000
+Erik Garrison: It's just confusing.
+
+00:44:48.000 --> 00:44:49.000
+Erik Garrison: Okay.
+
+00:44:55.000 --> 00:44:57.000
+Erik Garrison: Hmm. Hmm.
+
+00:45:01.000 --> 00:45:04.000
+Erik Garrison: We just get rid of everything.
+
+00:45:22.000 --> 00:45:25.000
+Erik Garrison: She's not saying much, you know.
+
+00:45:38.000 --> 00:45:39.000
+Erik Garrison: Oh.
+
+00:45:51.000 --> 00:45:53.000
+Erik Garrison: Okay.
+
+00:46:08.000 --> 00:46:11.000
+Erik Garrison: Oh, there's a supplement, too. Oh, my God.
+
+00:46:14.000 --> 00:46:18.000
+Erik Garrison: Ah. Oh, the other figure, right?
+
+00:46:22.000 --> 00:46:24.000
+Erik Garrison: There are the supplements.
+
+00:46:26.000 --> 00:46:30.000
+Erik Garrison: Now we're going to find all this cool stuff.
+
+00:46:32.000 --> 00:46:33.000
+Erik Garrison: Hmm.
+
+00:46:35.000 --> 00:46:39.000
+Erik Garrison: Cool. This is cool. Yeah, oh, but the fish is, I mean…
+
+00:46:46.000 --> 00:46:56.000
+Erik Garrison: Okay, so, I mean, this really shows you what's going on. Like, it's normal that mammals have to have a lower population size. It's normal that fishes that live in the ocean, three-dimensional, you know, like…
+
+00:46:56.000 --> 00:47:03.000
+Erik Garrison: semi-homogenous environment, right? They can have crazy large population sizes. One of the things that this…
+
+00:47:03.000 --> 00:47:04.000
+Erik Garrison: Okay.
+
+00:47:04.000 --> 00:47:13.000
+Erik Garrison: that this paper is doing is trying to separate the classes from each other and saying, well, within fishes, within this, within birds, and it's kind of not…
+
+00:47:14.000 --> 00:47:18.000
+Erik Garrison: Working great. Also, there's a real problem with this particular…
+
+00:47:19.000 --> 00:47:23.000
+Erik Garrison: Figure 2, I cannot, I can barely see the green bars.
+
+00:47:23.000 --> 00:47:26.000
+Erik Garrison: And the purple ones, because it's like they're all mixed.
+
+00:47:28.000 --> 00:47:30.000
+Erik Garrison: Good thing.
+
+00:47:30.000 --> 00:47:32.000
+Erik Garrison: You're too thin, yeah. Yeah.
+
+00:47:34.000 --> 00:47:36.000
+Erik Garrison: Hmm.
+
+00:47:36.000 --> 00:47:37.000
+Erik Garrison: Mm-hmm.
+
+00:47:39.000 --> 00:47:43.000
+Erik Garrison: But there are not that many of green and…
+
+00:47:43.000 --> 00:47:45.000
+Erik Garrison: Okay.
+
+00:47:48.000 --> 00:47:50.000
+Erik Garrison: I just can't see…
+
+00:48:00.000 --> 00:48:03.000
+Erik Garrison: What if we had this as a vertical page?
+
+00:48:03.000 --> 00:48:10.000
+Erik Garrison: I don't know if the color, like the colors, I kind of, it's kind of okay, but yeah, I don't know. Yes.
+
+00:48:18.000 --> 00:48:20.000
+Erik Garrison: Mm-hmm.
+
+00:48:25.000 --> 00:48:26.000
+Erik Garrison: I mean…
+
+00:48:27.000 --> 00:48:29.000
+Erik Garrison: Mask was up.
+
+00:48:29.000 --> 00:48:31.000
+Erik Garrison: High goes down. It looks pretty.
+
+00:48:31.000 --> 00:48:34.000
+Erik Garrison: Consistent. This one…
+
+00:48:35.000 --> 00:48:37.000
+Erik Garrison: They're all significant.
+
+00:48:37.000 --> 00:48:39.000
+Erik Garrison: Every single one.
+
+00:48:41.000 --> 00:48:43.000
+Erik Garrison: Hmm.
+
+00:48:47.000 --> 00:48:50.000
+Erik Garrison: This is that the alignment. The alignment is…
+
+00:48:50.000 --> 00:48:54.000
+Erik Garrison: Yeah, there's like no really any impact from the direction of the alignment.
+
+00:49:01.000 --> 00:49:04.000
+Erik Garrison: Some kind of crazy stuff it's doing in response to me.
+
+00:49:08.000 --> 00:49:09.000
+Erik Garrison: Okay, it hasn't…
+
+00:49:09.000 --> 00:49:11.000
+Erik Garrison: Stick it to the tunnel.
+
+00:49:21.000 --> 00:49:27.000
+Erik Garrison: It's a very clear — look at this. So the exact one-to-one alignment set.
+
+00:49:27.000 --> 00:49:33.000
+Erik Garrison: is almost complete when your diversity is lowest and in the upper end of this region.
+
+00:49:34.000 --> 00:49:36.000
+Erik Garrison: I don't even know what those might be.
+
+00:49:39.000 --> 00:49:41.000
+Erik Garrison: Okay.
+
+00:49:43.000 --> 00:49:45.000
+Erik Garrison: Order level pi bubbles.
+
+00:49:47.000 --> 00:49:50.000
+Erik Garrison: Mass versus…
+
+00:49:50.000 --> 00:49:54.000
+Erik Garrison: Pi, again, should be really interesting.
+
+00:49:54.000 --> 00:49:56.000
+Erik Garrison: The pile sits at the floor.
+
+00:50:02.000 --> 00:50:04.000
+Erik Garrison: Okay.
+
+00:50:04.000 --> 00:50:07.000
+Erik Garrison: So this is a small bodied species.
+
+00:50:07.000 --> 00:50:12.000
+Erik Garrison: I think these figures should be in the main paper. I don't know why they're in the supplement.
+
+00:50:15.000 --> 00:50:25.000
+Erik Garrison: So I think it's kind of desperate, but we need your sector. So you're still waiting on those to run? Yeah.
+
+00:50:25.000 --> 00:50:32.000
+Erik Garrison: Most time-consuming part is SWIGJ. Yeah, so they're still running.
+
+00:50:33.000 --> 00:50:36.000
+Erik Garrison: But I think you can be finished.
+
+00:50:36.000 --> 00:50:39.000
+Erik Garrison: In two days, long two days.
+
+00:50:39.000 --> 00:50:41.000
+Erik Garrison: Forget it. We try to put in the draft. Yeah.
+
+00:50:42.000 --> 00:50:50.000
+Erik Garrison: J for the large because for cipher alignment, it's after compress is over 100 gigabits.
+
+00:50:50.000 --> 00:50:54.000
+Erik Garrison: So it's a big challenge for Silverchair. Right. Yeah.
+
+00:51:06.000 --> 00:51:09.000
+Erik Garrison: So why doesn't it go in the band, the fit?
+
+00:51:13.000 --> 00:51:15.000
+Erik Garrison: Bing medians.
+
+00:51:19.000 --> 00:51:22.000
+Erik Garrison: Okay, there's like a lot of stuff to say here.
+
+00:51:22.000 --> 00:51:26.000
+Erik Garrison: OK, we're going to give up on this guy.
+
+00:51:27.000 --> 00:51:37.000
+Erik Garrison: Let's see what happens when you spark open. Why not? Let's use it. Oh. Oh, x5. Yeah, I went on thinking x5.
+
+00:51:38.000 --> 00:51:40.000
+Erik Garrison: Okay.
+
+00:51:41.000 --> 00:51:43.000
+Erik Garrison: Um, what am I gonna say?
+
+00:51:43.000 --> 00:51:49.000
+Erik Garrison: Okay, that was going okay. I don't think we want to do a full-on rewrite with…
+
+00:51:49.000 --> 00:52:04.000
+Erik Garrison: 3G plot and color blur, unless it seems easy to do. It looks like everything's being plotted with Python. The only thing I wanted to mention was that rather than writing out PI, we should write the Greek letter PI in the figures, for sure, and wherever we can in the manuscript.
+
+00:52:06.000 --> 00:52:07.000
+Erik Garrison: Let's go in.
+
+00:52:07.000 --> 00:52:08.000
+Erik Garrison: um…
+
+00:52:14.000 --> 00:52:16.000
+Erik Garrison: I don't know what it's done now.
+
+00:52:16.000 --> 00:52:21.000
+Erik Garrison: OK, this figure 13 is pretty cool.
+
+00:52:23.000 --> 00:52:27.000
+Erik Garrison: But I also think that the fit doesn't make…
+
+00:52:27.000 --> 00:52:30.000
+Erik Garrison: sense. What if.
+
+00:52:31.000 --> 00:52:35.000
+Erik Garrison: This is saying it's supposed to be the middle, but what if it actually…
+
+00:52:39.000 --> 00:52:46.000
+Erik Garrison: Okay, another relevant issue is in figure 13, we have, uh…
+
+00:52:46.000 --> 00:52:49.000
+Erik Garrison: Three parameter fit.
+
+00:52:50.000 --> 00:52:53.000
+Erik Garrison: of the hill onto the plateau.
+
+00:52:55.000 --> 00:52:56.000
+Erik Garrison: And…
+
+00:52:57.000 --> 00:53:02.000
+Erik Garrison: It's interesting that we don't get to the refined central ceiling.
+
+00:53:02.000 --> 00:53:07.000
+Erik Garrison: In the tail of this, I think that has something to do with.
+
+00:53:07.000 --> 00:53:16.000
+Erik Garrison: the weighting of how we're fitting it, and also thinking about it as maybe it should be a kind of upper bound of what we expect.
+
+00:53:16.000 --> 00:53:18.000
+Erik Garrison: diversity to be.
+
+00:53:18.000 --> 00:53:25.000
+Erik Garrison: And if it is, then perhaps we'll kind of — or it should have bounds around it or something like that.
+
+00:53:25.000 --> 00:53:30.000
+Erik Garrison: The thing I really don't like about figure 13 is the bin medians.
+
+00:53:30.000 --> 00:53:32.000
+Erik Garrison: There are very few.
+
+00:53:32.000 --> 00:53:39.000
+Erik Garrison: The bins are not really clear. The last bin is kind of —.
+
+00:53:39.000 --> 00:53:53.000
+Erik Garrison: very important. The last one is we go to higher synthesizer because it really shows Lewinson's plateau. That's where it's most clear. It's where the kind of lower pi cases are.
+
+00:53:53.000 --> 00:53:54.000
+Erik Garrison: um…
+
+00:53:56.000 --> 00:53:58.000
+Erik Garrison: Yeah, they're not present, so…
+
+00:53:59.000 --> 00:54:02.000
+Erik Garrison: I really don't know.
+
+00:54:02.000 --> 00:54:05.000
+Erik Garrison: I don't quite want to think about this, but I think…
+
+00:54:05.000 --> 00:54:10.000
+Erik Garrison: I think this figure needs a lot of work and could use visual inspection as well.
+
+00:54:19.000 --> 00:54:41.000
+Erik Garrison: It's kind of — so you guys know — so when you switch the model, what has to happen? You guys know how it works? They will read all the things again. Yeah. Do you know that? No. So the models are looking at the whole context. Every position they're in is referring back to the whole set of things in the past, like a big square, like a half triangle.
+
+00:54:41.000 --> 00:54:45.000
+Erik Garrison: You can think of a half-triangular matrix, where from this position.
+
+00:54:45.000 --> 00:55:01.000
+Erik Garrison: It's got its relationship with all the other positions, right? Going back. And then this position, you know, the same thing. So you get this big triangle. Now, to then go forward, what do you do? You just have to add the next step. And it's attention versus the whole.
+
+00:55:01.000 --> 00:55:03.000
+Erik Garrison: context.
+
+00:55:03.000 --> 00:55:12.000
+Erik Garrison: But so that's fine going forward. And you hold on to that in memory. It's what's called caching of the KV store key value.
+
+00:55:12.000 --> 00:55:16.000
+Erik Garrison: store is this thing that is the attention matrix.
+
+00:55:16.000 --> 00:55:19.000
+Erik Garrison: And you have to…
+
+00:55:20.000 --> 00:55:26.000
+Erik Garrison: You basically have to be able to allow that to grow and to hold on to it.
+
+00:55:27.000 --> 00:55:30.000
+Erik Garrison: But then if you switch the model, where is your store?
+
+00:55:31.000 --> 00:55:38.000
+Erik Garrison: You don't have it anymore because now the model has to rerun from scratch. It can't use another model store. It's completely incompatible.
+
+00:55:38.000 --> 00:55:41.000
+Erik Garrison: So, when I switched the model.
+
+00:55:41.000 --> 00:55:42.000
+Erik Garrison: I…
+
+00:55:43.000 --> 00:55:45.000
+Erik Garrison: um…
+
+00:55:46.000 --> 00:55:48.000
+Erik Garrison: Oh wow, that's crazy to do.
+
+00:55:51.000 --> 00:55:53.000
+Erik Garrison: Huh.
+
+00:55:54.000 --> 00:56:05.000
+Erik Garrison: It's crazy. So I had a glitch in the audio input. So when we switched the model, it's got everything. And that's why it sat there for a while, because it had 300,000 tokens.
+
+00:56:05.000 --> 00:56:14.000
+Erik Garrison: I guess, to process. Now it's cached, it should reply quickly, because the provider on the server, they have this model set up.
+
+00:56:14.000 --> 00:56:21.000
+Erik Garrison: And they have a lot of people who are using it, and all of our open contacts, like our recent conversations, are cached.
+
+00:56:21.000 --> 00:56:30.000
+Erik Garrison: But at some point, there's not enough memory. And so like on Moose, it never gets kicked off. So like on Moose at best.
+
+00:56:30.000 --> 00:56:35.000
+Erik Garrison: Okay, I don't know why this glitched, but what I was saying was…
+
+00:56:35.000 --> 00:56:47.000
+Erik Garrison: I was talking about how figure 13, it should be improved. The fit should, ideally, it should be getting us to this measured kind of upper bound.
+
+00:56:47.000 --> 00:56:54.000
+Erik Garrison: And I think that means that we fit it from the plateau back down the census size.
+
+00:56:54.000 --> 00:57:00.000
+Erik Garrison: ladder. The bins I really don't like, and this kind of…
+
+00:57:00.000 --> 00:57:11.000
+Erik Garrison: I don't understand this. Hill form asymptote NC equals something, something. I don't understand what the completely black line is. If it also…
+
+00:57:11.000 --> 00:57:20.000
+Erik Garrison: Is a 3-form asymptote? The theory form is awesome, but it's like we want to fit the theory form onto the actual data. That's what I'm looking for.
+
+00:57:23.000 --> 00:57:29.000
+Erik Garrison: Yeah, so the question is basically — I think it'll understand this. How do we —.
+
+00:57:29.000 --> 00:57:32.000
+Erik Garrison: you know, fit this onto the…
+
+00:57:32.000 --> 00:57:38.000
+Erik Garrison: onto the data so that we get something kind of reasonable out of it.
+
+00:57:38.000 --> 00:57:39.000
+Erik Garrison: problem.
+
+00:57:43.000 --> 00:57:44.000
+Erik Garrison: Yep.
+
+00:57:45.000 --> 00:57:53.000
+Erik Garrison: I should note that fitting this onto the data probably means discovering the free parameters that are most likely to match.
+
+00:57:53.000 --> 00:57:59.000
+Erik Garrison: what's going on. And then that could feed back into our study as well.
+
+00:58:00.000 --> 00:58:10.000
+Erik Garrison: Can we use Spark as dangerous? Let's see. I can see it's already making mistakes in math. Yeah.
+
+00:58:10.000 --> 00:58:12.000
+Erik Garrison: Let me switch back to GLM.
+
+00:58:12.000 --> 00:58:15.000
+Erik Garrison: We barely can see what he's thinking right now.
+
+00:58:16.000 --> 00:58:20.000
+Erik Garrison: No, this is not good.
+
+00:58:20.000 --> 00:58:21.000
+Erik Garrison: Yeah, because it's kind of.
+
+00:58:21.000 --> 00:58:26.000
+Erik Garrison: That is slower. Oh, wait, it did something. Let's see. It's slower, but —.
+
+00:58:29.000 --> 00:58:33.000
+Erik Garrison: It did not do it. That's OK. OK.
+
+00:58:33.000 --> 00:58:34.000
+Erik Garrison: That's good.
+
+00:58:36.000 --> 00:58:38.000
+Erik Garrison: Didn't want to get desperate.
+
+00:58:41.000 --> 00:58:42.000
+Erik Garrison: Okay.
+
+00:58:43.000 --> 00:58:49.000
+Erik Garrison: Listen, you can try that again. I think that the last model that was working on this didn't understand it at all.
+
+00:58:49.000 --> 00:58:55.000
+Erik Garrison: And what I'm trying to say is that the theory we have gives us a function.
+
+00:58:56.000 --> 00:59:08.000
+Erik Garrison: that we can fit to the data we have. If we do that fit appropriately, we can derive the actual values. The problem with the fit that I'm seeing is that it seems to be…
+
+00:59:08.000 --> 00:59:23.000
+Erik Garrison: It seems to be straight wrong, basically. We're just kind of plastering it into the middle of the data. What this curve, I think what this curve should represent is actually about the ceiling of diversity, assuming no selection might be happening.
+
+00:59:24.000 --> 00:59:34.000
+Erik Garrison: The question is, how would that affect our fit? And if we could account for that appropriately, we would be basically fitting this above most of the points near the top end of the range.
+
+00:59:34.000 --> 00:59:38.000
+Erik Garrison: And then it would like, I mean, another way to say this is like.
+
+00:59:39.000 --> 00:59:45.000
+Erik Garrison: Doesn't Lewington's plateau suggest that there's a regime in which we don't expect to see species?
+
+00:59:45.000 --> 00:59:49.000
+Erik Garrison: And can we define, um…
+
+00:59:49.000 --> 01:00:06.000
+Erik Garrison: a boundary based on our theory, and then fit that boundary to this data to then rederive the parameters which are free, and see if those match the kind of expected ranges we have in the data. And we can also do this across different clades, by the way, to see how those vary.
+
+01:00:12.000 --> 01:00:15.000
+Erik Garrison: I didn't see, didn't repeat that.
+
+01:00:15.000 --> 01:00:18.000
+Erik Garrison: It said, like.
+
+01:00:19.000 --> 01:00:27.000
+Erik Garrison: Then you go to high school, then you go to high school, you go to high school, then you go to high school.
+
+01:00:29.000 --> 01:00:31.000
+Erik Garrison: Oh, I guess.
+
+01:00:37.000 --> 01:00:39.000
+Erik Garrison: Let me show this.
+
+01:00:41.000 --> 01:00:43.000
+Erik Garrison: No, it hasn't.
+
+01:00:44.000 --> 01:00:45.000
+Erik Garrison: Um…
+
+01:00:45.000 --> 01:00:47.000
+Erik Garrison: Hopefully, yeah.
+
+01:00:51.000 --> 01:00:53.000
+Erik Garrison: Let's go back to the last one.
+
+01:01:01.000 --> 01:01:03.000
+Erik Garrison: Okay.
+
+01:01:05.000 --> 01:01:08.000
+Erik Garrison: Okay, let's see what's happening here.
+
+01:01:14.000 --> 01:01:16.000
+Erik Garrison: Okay, one second.
+
+01:01:16.000 --> 01:01:17.000
+Erik Garrison: um…
+
+01:01:20.000 --> 01:01:33.000
+Erik Garrison: Hey, I think it might be time to actually make sure that our installation is supporting what you need to do. Can you tell me if there's anything we need to do in the system or anything you can do to install these packages, standard ones?
+
+01:01:33.000 --> 01:01:44.000
+Erik Garrison: like, explain why you need to write this from scratch. That's so dangerous, my friend. Please don't do that. Please, please use upstream software to do this. It's appropriate.
+
+01:01:44.000 --> 01:01:52.000
+Erik Garrison: Yeah, a lot of AI. You have to watch. When you're doing this kind of interactive stuff, you have to really — Yeah, I see that happens a lot.
+
+01:01:55.000 --> 01:02:01.000
+Erik Garrison: Go ahead. Sometimes I think I don't have the permission to install software, so I…
+
+01:02:01.000 --> 01:02:10.000
+Erik Garrison: Choose to fuel the software from scratch for you. Yeah, yeah. And then it's bad. It's so bad. Very, very bad things can happen from that.
+
+01:02:14.000 --> 01:02:19.000
+Erik Garrison: Anyone else? Let's get off this video. OK, what we got here? OK.
+
+01:02:21.000 --> 01:02:30.000
+Erik Garrison: This is a comment that I need to get. So there's a general problem.
+
+01:02:30.000 --> 01:02:35.000
+Erik Garrison: We desperately need to have much more detailed captions on the supplementary figures.
+
+01:02:37.000 --> 01:02:45.000
+Erik Garrison: We need to understand every single part of the figures and what those are referring to, where they're coming from, the meanings of things being said in the figures. All of this needs to be clear.
+
+01:02:52.000 --> 01:02:57.000
+Erik Garrison: I don't think there should be supplement. I think there should be independent paper.
+
+01:02:58.000 --> 01:03:02.000
+Erik Garrison: Yeah, a little more vigorous in the meantimes. Yeah, yeah, exactly.
+
+01:03:18.000 --> 01:03:20.000
+Erik Garrison: Meanwhile…
+
+01:03:20.000 --> 01:03:21.000
+Erik Garrison: Thank you.
+
+01:03:22.000 --> 01:03:24.000
+Erik Garrison: Weird. Can't do anything for him.
+
+01:03:28.000 --> 01:03:33.000
+Erik Garrison: This should probably just get taken out because there's no line. Yeah.
+
+01:03:33.000 --> 01:03:34.000
+Erik Garrison: Yeah. Okay.
+
+01:03:35.000 --> 01:03:41.000
+Erik Garrison: We need to change figure six in the supplement to be points.
+
+01:03:41.000 --> 01:03:42.000
+Erik Garrison: and not.
+
+01:03:42.000 --> 01:03:45.000
+Erik Garrison: A line, because it's not actually a line.
+
+01:03:46.000 --> 01:03:47.000
+Erik Garrison: Mmhm.
+
+01:04:16.000 --> 01:04:17.000
+Erik Garrison: It patched something.
+
+01:04:25.000 --> 01:04:36.000
+Erik Garrison: Oh, yeah. Okay, um, you're gonna have to do only, um, do only 8 images per request. You can only do up to 16, but you could do 8, you could do 8…
+
+01:04:36.000 --> 01:04:40.000
+Erik Garrison: And then, you know, 10 or whatever to do all the images.
+
+01:04:47.000 --> 01:04:50.000
+Erik Garrison: No, probably years ago, Claude.
+
+01:04:51.000 --> 01:04:53.000
+Erik Garrison: I can't get this issue.
+
+01:04:53.000 --> 01:05:00.000
+Erik Garrison: Very frequently. And once it gets, you have to kill it and reopen a new window. Yeah, that's so bad.
+
+01:05:00.000 --> 01:05:12.000
+Erik Garrison: That's crazy. Okay, that's the best way.
+
+01:05:12.000 --> 01:05:21.000
+Erik Garrison: My model can't read. It should read the arrow itself, right? It's weird. It doesn't see it. Yeah.
+
+01:05:22.000 --> 01:05:24.000
+Erik Garrison: Well, it's…
+
+01:05:27.000 --> 01:05:35.000
+Erik Garrison: OK. Maybe it's time to switch to GRM 5.3. Maybe. We got you. You got your text.
+
+01:05:36.000 --> 01:05:47.000
+Erik Garrison: What I'd like to understand is, yeah, you seem to be running into this API error over and over. I don't know how you stop that. Do we need to, like, clear?
+
+01:05:47.000 --> 01:06:01.000
+Erik Garrison: or change model. And why can't you install quant regression? It seems like pretty easy. Wouldn't we actually be wanting to use the optimization system either in R or elsewhere to fit this?
+
+01:06:05.000 --> 01:06:07.000
+Erik Garrison: It's quite crazy. Yeah.
+
+01:06:20.000 --> 01:06:25.000
+Erik Garrison: My earlier tent piped up with her tail.
+
+01:06:32.000 --> 01:06:35.000
+Erik Garrison: Okay, it's doing really annoying stuff now.
+
+01:06:35.000 --> 01:06:38.000
+Erik Garrison: What do you guys think about this?
+
+01:06:38.000 --> 01:06:47.000
+Erik Garrison: Like, I think — well, I think you can see what I'm trying to say, that if you shifted this up, it would effectively be a ceiling. Yeah. Yeah.
+
+01:06:47.000 --> 01:06:49.000
+Erik Garrison: You know.
+
+01:06:49.000 --> 01:06:53.000
+Erik Garrison: And it's not really meant to be that, but —.
+
+01:06:54.000 --> 01:06:55.000
+Erik Garrison: Yeah.
+
+01:07:02.000 --> 01:07:05.000
+Erik Garrison: This thing is so messed up.
+
+01:07:05.000 --> 01:07:09.000
+Erik Garrison: All right, we got the end. This is still kind of crazy.
+
+01:07:09.000 --> 01:07:11.000
+Erik Garrison: um…
+
+01:07:21.000 --> 01:07:26.000
+Erik Garrison: Maybe we should look at Lewinson's paper, actually. It'd be kind of fun. Here, let's get —.
+
+01:07:26.000 --> 01:07:28.000
+Erik Garrison: Let's get the paper out.
+
+01:07:59.000 --> 01:08:01.000
+Erik Garrison: Come down.
+
+01:08:13.000 --> 01:08:15.000
+Erik Garrison: Who's turned up?
+
+01:08:16.000 --> 01:08:18.000
+Erik Garrison: Hmm. Okay.
+
+01:08:32.000 --> 01:08:34.000
+Erik Garrison: What?
+
+01:08:36.000 --> 01:08:38.000
+Erik Garrison: What? Mm-hmm.
+
+01:08:39.000 --> 01:08:45.000
+Erik Garrison: 21 clones. Wow! A lot of people folks.
+
+01:08:49.000 --> 01:08:52.000
+Erik Garrison: What? Almost 300 pounds.
+
+01:08:52.000 --> 01:08:54.000
+Erik Garrison: What's it?
+
+01:08:59.000 --> 01:09:02.000
+Erik Garrison: What the hell? No.
+
+01:09:03.000 --> 01:09:05.000
+Erik Garrison: Okay.
+
+01:09:05.000 --> 01:09:18.000
+Erik Garrison: Yeah, maybe we can't work in the open anymore. Maybe some model just like search around the GitHub trying to get some idea or some materials. What's going on?
+
+01:09:22.000 --> 01:09:24.000
+Erik Garrison: Cool.
+
+01:09:25.000 --> 01:09:28.000
+Erik Garrison: It thinks it's done, but it's not progressing.
+
+01:09:30.000 --> 01:09:34.000
+Erik Garrison: And what else do we have to do? So let's think. We can actually read the —.
+
+01:09:51.000 --> 01:09:54.000
+Erik Garrison: Just like details, it doesn't actually say what we found, you know?
+
+01:09:54.000 --> 01:09:56.000
+Erik Garrison: Thank you.
+
+01:10:00.000 --> 01:10:02.000
+Erik Garrison: It's overwhelming.
+
+01:10:05.000 --> 01:10:06.000
+Erik Garrison: This is the paper.
+
+01:10:07.000 --> 01:10:09.000
+Erik Garrison: You want to ask ChatGPT for it?
+
+01:10:16.000 --> 01:10:17.000
+Erik Garrison: It's clear here.
+
+01:10:22.000 --> 01:10:24.000
+Erik Garrison: Not really.
+
+01:10:26.000 --> 01:10:27.000
+Erik Garrison: That's crazy.
+
+01:10:29.000 --> 01:10:31.000
+Erik Garrison: All right, here, is this my leg?
+
+01:10:32.000 --> 01:10:42.000
+Erik Garrison: Why is my computer suddenly using Chrome? I don't mind Chrome, but this is actually true. This is correct.
+
+01:10:42.000 --> 01:10:44.000
+Erik Garrison: Lewinsky's Paradox of Variation.
+
+01:10:44.000 --> 01:10:46.000
+Erik Garrison: This is correct.
+
+01:10:47.000 --> 01:10:48.000
+Erik Garrison: Thank you.
+
+01:10:48.000 --> 01:10:50.000
+Erik Garrison: Let's start again.
+
+01:10:55.000 --> 01:10:57.000
+Erik Garrison: Let me install something.
+
+01:11:26.000 --> 01:11:36.000
+Erik Garrison: Why don't you use working graph to work graph? Yeah, that's too complicated. I was managing it. I want to. I think you're right that it would be.
+
+01:11:36.000 --> 01:11:46.000
+Erik Garrison: Yeah, they can do cross-check, maybe, yeah. I'm quite dependent. Yeah, I actually feel like I've been having trouble getting good quality out of the paper since I stopped using it.
+
+01:11:46.000 --> 01:12:00.000
+Erik Garrison: Too many details, or… Yeah, yeah, you need to run… I mean, like, some of it, I think… I think, actually, DeepSeek is very reliable inside of it, but I just, yeah, haven't, um…
+
+01:12:00.000 --> 01:12:03.000
+Erik Garrison: I haven't been using it for some time.
+
+01:12:03.000 --> 01:12:07.000
+Erik Garrison: Yeah, because you you build that beautiful.
+
+01:12:07.000 --> 01:12:09.000
+Erik Garrison: Architecture.
+
+01:12:09.000 --> 01:12:19.000
+Erik Garrison: Yeah, yeah, and it's still there. I've been working on making it so it can be a plugin in Pi, and then it just runs independently, and then…
+
+01:12:19.000 --> 01:12:23.000
+Erik Garrison: then I thought that would be easier to interface with, but I haven't really…
+
+01:12:23.000 --> 01:12:28.000
+Erik Garrison: explored using it. And there's always this problem of like starting it or stopping it.
+
+01:12:28.000 --> 01:12:32.000
+Erik Garrison: Uh, in a given repo, like, I wanted to make it easier to turn it on and off.
+
+01:12:33.000 --> 01:12:41.000
+Erik Garrison: Um, I was struggling a little bit, like, there'd be tasks that really just one agent works a little bit on, and then I would… they would start to use WordCraft.
+
+01:12:41.000 --> 01:12:42.000
+Erik Garrison: And I'm like.
+
+01:12:42.000 --> 01:12:46.000
+Erik Garrison: You understand how to get them to not do that every single time.
+
+01:12:46.000 --> 01:12:48.000
+Erik Garrison: Hmm, okay.
+
+01:12:48.000 --> 01:12:56.000
+Erik Garrison: The test, it just keeps saying the test fails, like, like, like, like, like, okay, so.
+
+01:12:56.000 --> 01:12:58.000
+Erik Garrison: What I'm trying to get at is this, like…
+
+01:12:58.000 --> 01:13:00.000
+Erik Garrison: It's like…
+
+01:13:00.000 --> 01:13:02.000
+Erik Garrison: Oh, this is so fucked up.
+
+01:13:02.000 --> 01:13:06.000
+Erik Garrison: The biggest reason is because I don't have an attitude.
+
+01:13:06.000 --> 01:13:09.000
+Erik Garrison: Just print everything.
+
+01:13:11.000 --> 01:13:17.000
+Erik Garrison: Oh my gosh, this is really bad. That was Muse Spark, huh, Deloitte?
+
+01:14:14.000 --> 01:14:17.000
+Erik Garrison: It's getting stuck over. I may have to reset.
+
+01:14:18.000 --> 01:14:19.000
+Erik Garrison: Definitely.
+
+01:14:23.000 --> 01:14:26.000
+Erik Garrison: Yeah, so then, um…
+
+01:15:18.000 --> 01:15:19.000
+Erik Garrison: Hmmm.
+
+01:15:19.000 --> 01:15:22.000
+Erik Garrison: Oh, hold on. So these are in…
+
+01:15:22.000 --> 01:15:25.000
+Erik Garrison: And see, huh?
+
+01:15:30.000 --> 01:15:33.000
+Erik Garrison: Theories within Annie. Interesting.
+
+01:15:37.000 --> 01:15:38.000
+Erik Garrison: Okay.
+
+01:15:38.000 --> 01:15:40.000
+Erik Garrison: No, I should do compact.
+
+01:15:42.000 --> 01:15:46.000
+Erik Garrison: Yeah, things got out of hand. This is usually corrected.
+
+01:15:57.000 --> 01:15:58.000
+Erik Garrison: Okay. Hmm.
+
+01:15:59.000 --> 01:16:03.000
+Erik Garrison: Oh, did you try my blocking the topic tree?
+
+01:16:03.000 --> 01:16:06.000
+Erik Garrison: No, do you want to try to apply it?
+
+01:16:06.000 --> 01:16:16.000
+Erik Garrison: And you should try it. I think it's perfect. Why don't you do it? I'm using it. No, but for this project, just say, take this paper, and then let's make sure that we're —.
+
+01:16:16.000 --> 01:16:32.000
+Erik Garrison: understanding the context. And what's about like for the literature? Review? Okay, could you use it to make literature? Review topic tree with this? No, like, like, you say, this is a topic, Lewis paradox, right? And then expand it out. Then you get material, and you can say, like.
+
+01:16:32.000 --> 01:16:38.000
+Erik Garrison: Bring that to this particular paper. Is there additional stuff to put into it?
+
+01:16:38.000 --> 01:16:44.000
+Erik Garrison: Like, is it appropriately dealing with things? You know, this kind of stuff. Okay.
+
+01:16:48.000 --> 01:16:50.000
+Erik Garrison: Okay, so then here it's…
+
+01:16:51.000 --> 01:16:54.000
+Erik Garrison: Log10 affects the population size.
+
+01:16:54.000 --> 01:16:56.000
+Erik Garrison: Let's do the screen.
+
+01:16:56.000 --> 01:16:59.000
+Erik Garrison: There's no green line.
+
+01:16:59.000 --> 01:17:02.000
+Erik Garrison: Yeah, but this is… so this is the…
+
+01:17:02.000 --> 01:17:05.000
+Erik Garrison: An unbiased NEA.
+
+01:17:05.000 --> 01:17:08.000
+Erik Garrison: right? And then this is an.
+
+01:17:10.000 --> 01:17:12.000
+Erik Garrison: See.
+
+01:17:12.000 --> 01:17:19.000
+Erik Garrison: And the thing is, the effect we see is in NC, not NE, which makes me think that our unbiased NE is wrong, basically.
+
+01:17:19.000 --> 01:17:21.000
+Erik Garrison: You know.
+
+01:17:21.000 --> 01:17:22.000
+Erik Garrison: Hmm.
+
+01:17:27.000 --> 01:17:30.000
+Erik Garrison: I blamed your viewer.
+
+01:17:37.000 --> 01:17:39.000
+Erik Garrison: Let's start there.
+
+01:17:39.000 --> 01:17:40.000
+Erik Garrison: um…
+
+01:17:59.000 --> 01:18:01.000
+Erik Garrison: Interflow dynex impact.
+
+01:18:03.000 --> 01:18:04.000
+Erik Garrison: Okay.
+
+01:18:24.000 --> 01:18:25.000
+Erik Garrison: Simple.
+
+01:18:26.000 --> 01:18:28.000
+Erik Garrison: It's me crying.
+
+01:18:44.000 --> 01:18:46.000
+Erik Garrison: That seems really strong.
+
+01:18:46.000 --> 01:18:48.000
+Erik Garrison: That's good.
+
+01:19:16.000 --> 01:19:20.000
+Erik Garrison: Right. Well, I probably got finished today, but.
+
+01:19:27.000 --> 01:19:36.000
+Erik Garrison: Yeah, the fact — so it ran around — one of the cool things it got to do was to collect a table of synthesize, which it got from all kinds of sources.
+
+01:19:36.000 --> 01:19:38.000
+Erik Garrison: but it's.
+
+01:19:39.000 --> 01:19:40.000
+Erik Garrison: It's all right.
+
+01:19:40.000 --> 01:19:41.000
+Erik Garrison: um…
+
+01:19:43.000 --> 01:19:45.000
+Erik Garrison: One piece of information.
+
+01:20:23.000 --> 01:20:24.000
+Erik Garrison: Hmm. Okay.
+
+01:20:24.000 --> 01:20:26.000
+Erik Garrison: Simple.
+
+01:20:27.000 --> 01:20:28.000
+Erik Garrison: Okay.
+
+01:21:39.000 --> 01:21:44.000
+Erik Garrison: Very interesting. I wonder if we've lost her.
+
+01:21:44.000 --> 01:21:46.000
+Erik Garrison: Velocity system.
+
+01:21:47.000 --> 01:21:49.000
+Erik Garrison: I need to bring my children.
+
+01:21:50.000 --> 01:21:52.000
+Erik Garrison: Yeah, we…
+
+01:21:53.000 --> 01:21:54.000
+Erik Garrison: from…
+
+01:21:55.000 --> 01:22:02.000
+Erik Garrison: So Lewinson's formulation is in a book, actually. Yeah, I couldn't find the paper.
+
+01:22:21.000 --> 01:22:24.000
+Erik Garrison: I'm going to bring down the Zoom, I guess, because I think.
+
+01:22:25.000 --> 01:22:28.000
+Erik Garrison: I think it's enough.
+
