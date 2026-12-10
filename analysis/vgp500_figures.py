@@ -183,20 +183,28 @@ ax.set_title("π by IUCN category — a mass-independent ordinal census proxy\n"
              "(LC ~ abundant → CR ~ small census; DD/NE uninformative)", fontsize=10)
 save(fig, "fig06_iucn_pi.png")
 
-# ---------------- fig 7: Ne compression ----------------
+# ---------------- fig 7: Ne compression (scatter, not a connecting line) ----------------
 fig, ax = plt.subplots(figsize=(8, 5.5))
 mu = 1e-8
-nes = np.array([r["pi"] / (4 * mu) for r in usable])
 ms = np.array([math.log10(r["mass"]) for r in usable])
-o = np.argsort(ms)
-ax.plot(ms[o], np.log10(nes[o]), lw=1.2, label=f"derived Ne = π/(4μ), μ={mu:.0e}")
-ax.set_xlabel("log10 body mass (g) [~log Nc axis, inverted]")
-ax.set_ylabel("log10 derived Ne")
-ax.axhline(np.log10(nes.min()), ls=":", color="grey")
-ax.axhline(np.log10(nes.max()), ls=":", color="grey")
-ax.text(ms.min(), np.log10(nes.max()) + 0.1, f"Ne span = {np.log10(nes.max())-np.log10(nes.min()):.1f} log10", fontsize=9)
-ax.set_title("the compression: Ne spans ~3.3 orders vs the ~7.7-order mass/census axis", fontsize=10)
-ax.legend(fontsize=8)
+nes = np.array([r["pi"] / (4 * mu) for r in usable])
+for cls in CLASS_COLORS:
+    sel = np.array([r["cls"] == cls for r in usable])
+    if sel.any():
+        ax.scatter(ms[sel], np.log10(nes[sel]), s=14, alpha=0.6,
+                   color=CLASS_COLORS[cls], edgecolors="none", label=cls)
+ax.axhline(np.log10(nes.min()), ls=":", color="grey", lw=1)
+ax.axhline(np.log10(nes.max()), ls=":", color="grey", lw=1)
+ne_span = np.log10(nes.max()) - np.log10(nes.min())
+mass_span = ms.max() - ms.min()
+ax.text(0.02, 0.04,
+        f"derived Ne spans {ne_span:.1f} orders\nbody mass spans {mass_span:.1f} orders",
+        transform=ax.transAxes, fontsize=9,
+        bbox=dict(boxstyle="round", fc="white", ec="grey", alpha=0.85))
+ax.set_xlabel("log10 adult body mass (g)")
+ax.set_ylabel("log10 derived Ne = log10[\u03c0/(4\u03bc)]  (\u03bc = 1e-8)")
+ax.set_title(f"the compression on the mass axis (n={len(usable)} species; each point is a species)", fontsize=10)
+ax.legend(fontsize=8, title="class", title_fontsize=8)
 save(fig, "fig07_ne_compression.png")
 
 # ---------------- fig 8: direction consistency QC ----------------
