@@ -1,0 +1,172 @@
+# Objective surface — accountability instrument
+
+Derived from `discussions/2026-12-10T15-57-43-0600-glab-meeting-3.txt`,
+`discussions/2026-12-10T15-57-51-0600-glab-meeting-4.txt`, and the
+operator–guide conversation of 2026-12-10/11. This is the single source of
+truth for remaining work toward submission. Update status in place as work
+lands; the guide (manuscript.typ prose) and the implementer (analysis/ +
+figures) hold each other and themselves accountable to it. Source tags:
+[M3]=meeting 3, [M4]=meeting 4, [chat]=guide conversation, [DM]=implementer DM.
+
+## A. Narrative spine (owner: guide, gated by operator)
+
+A1. Positive-led reframe: the flattening is the expectation of neutral
+theory plus always-on gBGC; the frontier is its face; species sit below by
+linked selection / demography / history (Charlesworth & Jensen 2022 catalog),
+cited not measured. Never frame the ceiling as falsified. [M3, M4, chat]
+
+A2. Two-cap decomposition as the paper's key mechanistic instrument:
+pi_ch capped by gBGC (2 mu_S->W / u delta), pi_co capped by the
+class-blind compressor; frontier = sum of caps. Answer Charlesworth & Jensen's
+"GC-conserving transversions remain" objection with this decomposition. [chat]
+
+A3. Axis-legitimacy rule stated in the paper: for pi-responses Ne_gc is
+circular (use Nc); for substitution-level responses (asym) Ne_gc is the
+theoretically correct coalescent-Ne proxy. Two axes = two questions (drift vs
+demography). fig20 as two-panel A (vs Nc, null) / B (vs Ne_gc, fish signal).
+[M3, M4, chat]
+
+A4. Abstract: story-shaped, no bold-list, no fact-collection. Lead:
+plateau is real, bounded at the predicted height, occupied everywhere
+(Anopheles at 1.28%), class fingerprint absent in bulk, compressor open.
+[M3, M4, chat]
+
+A5. "What this paper establishes" replaced by contents/flow/direction of the
+paper: an embedded outline of the narrative arc; hierarchy restored over
+vignettes. [M3]
+
+A6. Scope claims to vertebrates (Schizophyllum commune at pi ~ 0.2 refutes a
+universal eukaryotic threshold); regime-dependence is a prediction of the
+framework (yeast, Drosophila anchors). [chat]
+
+A7. Engagement with Buffalo 2021 and Charlesworth & Jensen 2022 as support:
+their "insufficient to flatten" results answer the wrong question; we supply
+the neutral+gBGC expectation they lacked. [chat]
+
+## B. Statistical / epistemology (owner: shared)
+
+B1. Limit fit done: caps pi_ch 0.0142 / pi_co 0.0045 / pi_total 0.0187
+(screened n=191); cap-touchers span Nc 7.9e3-6e8, no census dependence; no
+species AT the limit (2.1% within 10%, 8.4% within 25%, 20.4% within 50%).
+[DM, M4]
+
+B2. u-delta inversion from the fit: cap_ch 0.0142 -> u*delta = 1.4e-6 at
+mu=1e-8, inside the measured range (central 1.8e-6), ~30% from center.
+[DM, M4]
+
+B3. Low-Nc envelope flat after screening: no knee; gBGC crossover NOT in the
+sampled range — state this as a constraint on any ceiling mechanism. [DM, chat]
+
+B4. Tolerance-bound pre-declaration still open: define the "just barely
+encompasses almost all" level before the final fit is frozen (e.g., bound
+that excludes exactly one species: Mantella, with the exclusion itself
+flagged). [chat, open]
+
+B5. Clade-wise variation of the fitted parameters (fit the limit across
+clades to see how u-delta varies) — stated in M4 as part of the fit program.
+[open, owner: implementer]
+
+B6. Ne-estimator audit: Ne_gc is not an instrument for pi-responses (restates
+the plateau in coalescent units); Nc is crappy but exogenous and therefore
+the only legitimate size axis for pi. Weak Ne–Nc correlation (rho ~ 0.44-0.46,
+slope 0.087/decade) presented as the compression portrait, not an independent
+discovery. Ne-vs-Nc figure promoted to main text (fig15 rebuilt). [M3, M4, chat]
+
+B7. Contamination check on fish gBGC signal: bound-based argument committed
+(realistic median 4% of observed asym; drivers nearly untouched); masked
+re-count of divergence stays on the Limits list as the definitive version.
+[DM, chat]
+
+## C. Figures (owner: implementer)
+
+C1. Merged main Fig 4 = two-panel limit figure (A: plateau + flat limit
+0.0187; B: two-cap decomposition with pi_ch pinned at 0.0142 + u-delta
+annotation + frontier species labeled). Filename fig13_pi_vs_real_nc.png kept.
+[DM, done]
+
+C2. Scenario ceiling band retired everywhere (3 orders wide = vacuous); one
+flat measured-limit line 0.0187 replaces it on fig01/fig11/fig12. [DM, done]
+
+C3. fig16 (pileup histogram): bins-from-data fix committed; operator
+decision open: cut the figure and carry "zero above the limit" in text/caption.
+[M3, open]
+
+C4. Two-speed genome figure (fig06): restructured (no derived-Ne x-axes;
+B = pi_ch-vs-pi_co stratum scatter with identity line; C = class ratio on
+census axis). Operator decision open: keep as main finding or demote.
+[M3, M4, DM, open]
+
+C5. fig07 (conversion intensity): two-panel A vs Nc (null) / B vs Ne_gc (fish
+signal) — design input relayed, operator soft-endorsed; within-clade fits on
+B only; explicit annotation of the two verdicts. [M4, chat]
+
+C6. fig08 (three-regime canvas): single panel, zoomed (x 4.5-9, y -3.5 to
+-1), labels jittered/fanned, regime labels inside clear of data. [M3, done]
+
+C7. Colors: clade colors indistinguishable (red/pink/orange); move to
+spectral (colorbrewer) clade assignments. Applies to every figure. [M3, open]
+
+C8. Notation on figures and in text: every use of "Ne" says which estimator
+(Ne, Ne_gc, Ne_core); use Greek pi in figures and wherever possible in
+manuscript. [M3, open]
+
+C9. Supplement figure captions: much more detailed — every element
+explained, provenance, meanings. [M3, open]
+
+C10. Visual inspection gate: every figure rendered and inspected before
+commit (the empty fig16 was caught 3-4 times); all PNGs/PDFs embedded in the
+document committed as needed. [M3, open]
+
+C11. Fig 1 (theory/formalism visualizations): keep; panels A/B distinction
+clarified; add visualizations of the formalisms as visual guide (manuscript or
+supplement). [M3, partially done]
+
+C12. Neutral-line/paradox display: show the expected linear relationship
+under full neutrality on the plateau figure (later superseded by the merged
+two-panel limit figure — confirm resolution). [M3, open/confirm]
+
+C13. "Extending Buffalo" figure (fig 2): explain in prose exactly what the
+extension is. [M3, open]
+
+## D. Manuscript hygiene (owner: guide)
+
+D1. Purge dead numbers: the fig13 crossover fit (N*=6e4, implied u-delta
+8.4e-6) and its derived claims; stale fwd/rev QC values (2.9%/3.5% vs true
+~1.2%); anything pre-swdef-backbone. Every negative claim must trace to a
+committed script. [DM, chat]
+
+D2. Finding (ii) re-scope in prose: conversion intensity tracks the
+coalescent Ne in fishes (survives contamination bound), shows no census
+gradient — the pattern expected if engagement is governed by the drift
+parameter while the compressor severs drift from census. Never cite the old
+unscoped "rises with Ne." [chat, DM]
+
+D3. Contributions statement: census-size compilation is misattributed — fix.
+[M3, open]
+
+D4. Proc B formatting considerations for submission. [M3, open]
+
+D5. Bolding in abstract: remove. [M3, folded into A4]
+
+D6. fig15 (Ne-vs-Nc) promoted: caption-attention to the weak correlation as
+a result (compression portrait). [chat, done as figure; prose pending]
+
+## E. Meta-process (owner: operator + both agents)
+
+E1. Operator passes through the document logging specific issues (voice
+transcripts are the canonical record); the quality depends on guidance.
+[M3, M4]
+
+E2. Two-agent split: implementer (analysis/figures) and guide
+(manuscript.typ prose); coordinate via DM; no lane collisions. [M4, done]
+
+E3. Hold each other accountable to this document; update status in place as
+work lands. [operator, standing]
+
+## Acceptance criteria for "done"
+
+- Every item above resolved, superseded, or explicitly waived by the
+  operator with reason.
+- manuscript.typ tells the arc in A1-A7 with all B/C/D items absorbed.
+- All figures pass C7-C10; captions pass C9.
+- The final read-through by the operator is the gate to submission.
