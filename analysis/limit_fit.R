@@ -1,0 +1,112 @@
+#!/usr/bin/env Rscript
+# The limit fit: barely-encompassing ceilings per stratum, and the u*d space
+# they imply. This is the operator-directed centerpiece analysis.
+#
+# Logic (two-cap model, theory-native quantities):
+#   - The gBGC ceiling from the Lean derivation applies to the GC-changing
+#     stratum:  pi_ch <= 2*mu/(u*delta).  The class-blind compressor caps
+#     what pi_co can add on top.  Total:  pi_total <= cap_ch + cap_co.
+#   - A limit is a bound, not a mean: species experience selection, so no
+#     species sits AT the limit; the limit barely ENCOMPASSES the cloud.
+#     We estimate each cap as the observed stratum envelope (max, with the
+#     q99/q99.5 profile showing how "barely" it encompasses), and the
+#     approach profile (distance below cap) shows the selection gap.
+#   - Inversion:  u*delta = 2*mu / cap_ch  for the mu grid {5e-9, 1e-8, 2e-8}
+#     (same grid as fig16). The implied (u, delta) is a one-parameter family
+#     (curve in (u, delta) space); we report the product and the locus.
+#
+# Inputs:
+#   results/vgp500/v1/variant_classes/species_rates_from_counts.tsv  (authoritative per-species
+#     pi_ch/pi_co recomputed from counts in all.tsv after header-drift decode)
+#   dataset nc_value, class; screen flags from swdef_audit/species_survey_protocol.tsv
+# Output:
+#   results/vgp500/v1/swdef_audit/limit_fit.tsv        (caps + approach)
+#   results/vgp500/v1/swdef_audit/udelta_space.tsv     (implied u*delta per mu, cap definition)
+# Usage: Rscript analysis/limit_fit.R
+
+DS    <- "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
+RATES <- "results/vgp500/v1/variant_classes/species_rates_from_counts.tsv"
+FLAGS <- "results/vgp500/v1/swdef_audit/species_survey_protocol.tsv"
+MU_GRID <- c(5e-9, 1e-8, 2e-8)
+BAND_LO <- 0.0069; BAND_HI <- 0.0181; BAND_CENTRAL <- 0.0110
+MEASURED_U <- 1e-5; MEASURED_DELTA <- 0.18   # from fig16 refined band
+
+n <- function(x) suppressWarnings(as.numeric(x))
+
+d  <- read.delim(DS, sep = "\t", quote = "", stringsAsFactors = FALSE)
+r  <- read.delim(RATES, sep = "\t", quote = "", stringsAsFactors = FALSE)
+fl <- read.delim(FLAGS, sep = "\t", quote = "", stringsAsFactors = FALSE)
+d  <- d[d$species != "?", ]
+key_of <- function(s) vapply(s, function(x) {
+  w <- strsplit(tolower(gsub("[()]", "", x)), "[ _]+")[[1]]
+  paste(w[1], w[2], sep = "_") }, "")
+r$k2  <- key_of(r$species)
+d$k2  <- key_of(d$species)
+fl$k2 <- key_of(fl$species)
+
+m <- merge(r, unique(d[is.finite(n(d$nc_value)), c("k2","nc_value","class")]), by = "k2")
+m$flag <- fl$flag[match(m$k2, fl$k2)]
+m$pi_total <- m$pi_ch + m$pi_co
+m$nc <- n(m$nc_value)
+m <- m[is.finite(m$nc) & m$nc > 0, ]
+cat("species with strata + census:", nrow(m), "\n")
+cat("screen-flagged among them:", sum(m$flag == 1, na.rm = TRUE), "\n\n")
+
+caps <- function(x) { q <- unname(quantile(x, c(.995, .99, .95)))
+  c(max = max(x), q995 = q[1], q99 = q[2], q95 = q[3]) }
+
+# ---- (1) caps, barely-encompassing, per stratum (screened set: flag != 1) ----
+scr <- m[is.na(m$flag) | m$flag != 1, ]
+cap_ch  <- caps(scr$pi_ch);  cap_co <- caps(scr$pi_co)
+cap_tot <- caps(scr$pi_total)
+cat("=== barely-encompassing caps (screened n =", nrow(scr), ") ===\n")
+cat(sprintf("pi_ch  : max %.4f  q99.5 %.4f  q99 %.4f  q95 %.4f\n",
+    cap_ch[["max"]], cap_ch[["q995"]], cap_ch[["q99"]], cap_ch[["q95"]]))
+cat(sprintf("pi_co  : max %.4f  q99.5 %.4f  q99 %.4f  q95 %.4f\n",
+    cap_co[["max"]], cap_co[["q995"]], cap_co[["q99"]], cap_co[["q95"]]))
+cat(sprintf("pi_tot : max %.4f  q99.5 %.4f  q99 %.4f  q95 %.4f\n",
+    cap_tot[["max"]], cap_tot[["q995"]], cap_tot[["q99"]], cap_tot[["q95"]]))
+cat("\nwho touches the caps (top 6 by pi_ch, screened):\n")
+top <- head(scr[order(-scr$pi_ch), c("species","class","nc","pi_ch","pi_co","pi_total")], 6)
+print(top, row.names = FALSE, digits = 3)
+
+# ---- (2) approach profile: how close does the cloud get? ----
+prof <- function(x, cap) c(`within 10%` = mean(x > 0.90 * cap),
+                           `within 25%` = mean(x > 0.75 * cap),
+                           `within 50%` = mean(x > 0.50 * cap))
+cat("\n=== approach profile (fraction of species within X of the cap) ===\n")
+cat("pi_ch  :", sprintf("%s %.3f", names(prof(scr$pi_ch, cap_ch["max"])), prof(scr$pi_ch, cap_ch["max"])), "\n")
+cat("pi_tot :", sprintf("%s %.3f", names(prof(scr$pi_total, cap_tot["max"])), prof(scr$pi_total, cap_tot["max"])), "\n")
+
+# ---- (3) low-Nc envelope shape after screening: knee vs flat ----
+cat("\n=== low-Nc envelope after screening (per half-decade max pi_ch) ===\n")
+scr$lnc <- log10(scr$nc)
+br <- cut(scr$lnc, breaks = seq(1, 9, 1))
+for (b in levels(br)) {
+  v <- scr$pi_ch[which(br == b)]
+  if (length(v) >= 3) cat(sprintf("  Nc 10^%s : n=%2d  max pi_ch %.4f\n",
+      gsub("[\\[\\]()]", "", b), length(v), max(v)))
+}
+
+# ---- (4) u*delta inversion: the space the data allow ----
+out <- do.call(rbind, lapply(MU_GRID, function(mu) {
+  data.frame(mu = mu,
+             udelta_from_max   = 2 * mu / cap_ch[["max"]],
+             udelta_from_q99.5 = 2 * mu / cap_ch[["q995"]])
+}))
+cat("\n=== u*delta implied by the pi_ch cap ===\n")
+print(out, row.names = FALSE, digits = 3)
+cat(sprintf("\nmeasured-parameter central: u*delta = %.2e (u=%.0e, delta=%.2f)\n",
+    MEASURED_U * MEASURED_DELTA, MEASURED_U, MEASURED_DELTA))
+cat(sprintf("measured band [%.4f, %.4f]: u*delta from central %.2e to %.2e/1e-2\n",
+    BAND_LO, BAND_HI, 2 * 1e-8 / BAND_HI, 2 * 1e-8 / BAND_LO))
+write.table(out, "results/vgp500/v1/swdef_audit/udelta_space.tsv",
+            sep = "\t", row.names = FALSE, quote = FALSE)
+caps_out <- data.frame(stratum = c("pi_ch","pi_co","pi_total"),
+                       max = c(cap_ch[["max"]], cap_co[["max"]], cap_tot[["max"]]),
+                       q995 = c(cap_ch[["q995"]], cap_co[["q995"]], cap_tot[["q995"]]),
+                       q99  = c(cap_ch[["q99"]], cap_co[["q99"]], cap_tot[["q99"]]),
+                       n = nrow(scr))
+write.table(caps_out, "results/vgp500/v1/swdef_audit/limit_fit.tsv",
+            sep = "\t", row.names = FALSE, quote = FALSE)
+cat("\nwrote limit_fit.tsv, udelta_space.tsv\n")
