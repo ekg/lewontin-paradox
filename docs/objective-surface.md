@@ -64,18 +64,37 @@ flagged). [chat, open]
 
 B5. Clade-wise variation of the fitted parameters (fit the limit across
 clades to see how u-delta varies) — stated in M4 as part of the fit program.
-[open, owner: implementer]
+[DM, done: caps nearly IDENTICAL — fish cap_ch 0.0118 (uδ 1.70e-6),
+mammalia 0.0137 (1.46e-6), aves 0.0126 (1.58e-6); ~15% spread at mu=1e-8;
+the ceiling height is clade-uniform while the coalescent-axis intensity
+gradient varies — height uniform, strength varying. limit_fit_clades.tsv]
 
 B6. Ne-estimator audit: Ne_gc is not an instrument for pi-responses (restates
 the plateau in coalescent units); Nc is crappy but exogenous and therefore
 the only legitimate size axis for pi. Weak Ne–Nc correlation (rho ~ 0.44-0.46,
 slope 0.087/decade) presented as the compression portrait, not an independent
-discovery. Ne-vs-Nc figure promoted to main text (fig15 rebuilt). [M3, M4, chat]
+discovery. Ne-vs-Nc figure promoted to main text (fig15 rebuilt). [M3, M4, chat,
+done as analysis + figure; prose pending. Also: fig06's compartment-Ne
+axes were mechanically confounded with the ratio's own denominator — retired.]
 
 B7. Contamination check on fish gBGC signal: bound-based argument committed
 (realistic median 4% of observed asym; drivers nearly untouched); masked
 re-count of divergence stays on the Limits list as the definitive version.
-[DM, chat]
+[DM, chat, done: analysis/contamination_check.R; target signal shifted — see B8]
+
+B8. NEW — coalescent-axis substitution signal is MAMMALIAN, not fish:
+within-clade asym ~ log10 Ne_gc on divergence_v2: mammalia +0.0794/decade
+(p=2.3e-4, n=93), aves -0.0464 (p=0.046, n=114), actinopterygii -0.1135
+(p=0.058), teleostei +0.002 (p=0.98), pooled fish -0.082 (p=0.12, n=33).
+The "fish asym~Ne" gradient does NOT reproduce on current data; D2/A3 must
+cite the mammalian gradient (drift-barrier direction). [DM, 2025-02, urgent]
+
+B9. NEW — data integrity: legacy variant_classes/all.tsv has a header/row
+order drift in the tail (counts and rate slots swapped); data intact,
+decoded; authoritative per-species strata rates committed
+(variant_classes/species_rates_from_counts.tsv, 1038/1042 rows pass both
+sum rules). all_swdef.tsv (the stratified test input) verified CLEAN —
+the centerpiece test stands. [DM, done]
 
 ## C. Figures (owner: implementer)
 
@@ -98,13 +117,19 @@ census axis). Operator decision open: keep as main finding or demote.
 
 C5. fig07 (conversion intensity): two-panel A vs Nc (null) / B vs Ne_gc (fish
 signal) — design input relayed, operator soft-endorsed; within-clade fits on
-B only; explicit annotation of the two verdicts. [M4, chat]
+B only; explicit annotation of the two verdicts. [M4, chat, DM: BUILT as
+two-panel; but see B8 — the coalescent signal is mammalian (fish null);
+panel B annotated accordingly; conversion-intensity reading confirmed;
+awaiting operator's final confirmation of the two-panel form]
 
 C6. fig08 (three-regime canvas): single panel, zoomed (x 4.5-9, y -3.5 to
 -1), labels jittered/fanned, regime labels inside clear of data. [M3, done]
 
 C7. Colors: clade colors indistinguishable (red/pink/orange); move to
-spectral (colorbrewer) clade assignments. Applies to every figure. [M3, open]
+spectral (colorbrewer) clade assignments. Applies to every figure. [M3,
+done EXCEPT fig18_nc_plateau.png (supplement) which still uses #cc3311/#ee6677
+red-pink; RECOMMEND RETIREMENT — its 3-param Hill fit is the degenerate
+census-axis fit superseded by merged main Fig 4]
 
 C8. Notation on figures and in text: every use of "Ne" says which estimator
 (Ne, Ne_gc, Ne_core); use Greek pi in figures and wherever possible in
@@ -115,7 +140,9 @@ explained, provenance, meanings. [M3, open]
 
 C10. Visual inspection gate: every figure rendered and inspected before
 commit (the empty fig16 was caught 3-4 times); all PNGs/PDFs embedded in the
-document committed as needed. [M3, open]
+document committed as needed. [M3, done: analysis/verify_figures.py —
+ink fraction + alpha-blended clade-color presence; GATE: PASS on all 21;
+run before every figure commit]
 
 C11. Fig 1 (theory/formalism visualizations): keep; panels A/B distinction
 clarified; add visualizations of the formalisms as visual guide (manuscript or
@@ -123,7 +150,10 @@ supplement). [M3, partially done]
 
 C12. Neutral-line/paradox display: show the expected linear relationship
 under full neutrality on the plateau figure (later superseded by the merged
-two-panel limit figure — confirm resolution). [M3, open/confirm]
+two-panel limit figure — confirm resolution). [M3, DM: proposed resolution —
+the neutral expectation on the census axis is not a displayable line (Ne != Nc;
+the identity line lives on fig15); merged Fig 4 supersedes; state the neutral
+expectation in prose. Confirm with operator]
 
 C13. "Extending Buffalo" figure (fig 2): explain in prose exactly what the
 extension is. [M3, open]
