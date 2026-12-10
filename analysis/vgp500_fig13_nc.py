@@ -1,90 +1,122 @@
 #!/usr/bin/env python3
-"""fig13: pi vs actual census size, with the theory crossover form fitted.
-
-H(N) = 4*N*mu / (1 + N/N*) = 4*N*mu / (1 + 2*N*u*delta): smooth interpolation
-from neutral slope-1 (N << N*) to the ceiling 2*mu/(u*delta) at high N.
-Fit on log10 pi, with the ceiling ANCHORED at the measured central value
-(0.010), so N* is the single free parameter. The band shows the
-pre-declared scenario grid [0.0007, 0.27]; the central ceiling is the
-dashed line.
-"""
-import csv
-import math
+# Main-text Figure 4 (replaces the old crossover-fit fig13): the plateau
+# and its limit on the census axis.
+#
+# Panel A: log10 pi(SNV) vs log10 actual census size, all species with
+#          census (flagged species marked), the barely-encompassing
+#          limit pi_total <= 0.0187 (screened-set cap) as ONE flat line.
+#          No scenario band, no neutral line, no crossover fit: the
+#          envelope is flat (analysis/envelope_fit.R), the limit is flat.
+# Panel B: the two-cap decomposition. pi_ch (GC-changing, the stratum
+#          gBGC touches) vs pi_co (GC-conserving) by census: pi_ch is
+#          pinned at cap 0.0142 regardless of census; pi_co carries the
+#          variation up to its own cap 0.0045. Frontier species labeled.
+#
+# Caps, approach profile, and the u*delta inversion come from
+# analysis/limit_fit.R (outputs: swdef_audit/limit_fit.tsv,
+# udelta_space.tsv). u*delta implied by cap_ch: 2*mu/0.0142 =
+# 1.4e-6 at mu=1e-8, inside the measured-parameter range.
+#
+# Data: species strata recomputed from counts
+#       (variant_classes/species_rates_from_counts.tsv; the legacy
+#       all.tsv header is drift-scrambled, see limit_fit.R docstring),
+#       census + class from the primary dataset, screen flags from
+#       swdef_audit/species_survey_protocol.tsv.
 from pathlib import Path
-from scipy.optimize import curve_fit
-
+import math
+import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-REPO = Path(__file__).resolve().parent.parent
-DS = REPO / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
-OUT = REPO / "results/vgp500/v1/figs/fig13_pi_vs_real_nc.png"
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+DS    = ROOT / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
+RATES = ROOT / "results/vgp500/v1/variant_classes/species_rates_from_counts.tsv"
+FLAGS = ROOT / "results/vgp500/v1/swdef_audit/species_survey_protocol.tsv"
+OUT   = ROOT / "results/vgp500/v1/figs/fig13_pi_vs_real_nc.png"
 
-FLOOR_MIN, FLOOR_MAX, FLOOR_CENTRAL = 0.0007, 0.27, 0.0100
-MU, COLOR = 2e-8, 0.011  # central ceiling = 2*mu/(u*delta) (measured band [0.007, 0.018])
-MU_PLACEHOLDER = 1e-8     # the fully neutral line mu for the Lewontin gap
+CAP_TOT, CAP_CH, CAP_CO = 0.0187, 0.0142, 0.0045
 
-CLASS_COLOR = {"mammalia": "#d7191c", "amphibia": "#abdda4", "aves": "#fdae61",
-               "chondrostei": "#2b83ba", "reptilia": "#7b3294", "actinopterygii": "#2b83ba",
-               "teleostei": "#2b83ba", "elasmobranchii": "#abdda4", "squamata": "#7b3294",
-               "petromyzonti": "#999999", "holocephali": "#abdda4", "myxini": "#999999",
-               "holostei": "#2b83ba", "actinopteri": "#2b83ba"}
+def key_of(s):
+    w = "".join(c for c in s.lower().replace("(", " ").replace(")", "") if c.isalnum() or c == " ").split()
+    return "_".join(w[:2])
 
-rows = []
-with open(DS) as fh:
-    for r in csv.DictReader(fh, delimiter="\t"):
-        try:
-            nc = float(r["nc_value"]); pi = float(r["pi_snv"])
-        except (ValueError, TypeError):
-            continue
-        cls = (r["class"] or "").lower()
-        rows.append((math.log10(nc), math.log10(pi), cls, nc, pi))
+ds = pd.read_csv(DS, sep="\t", dtype=str)
+ds = ds[ds["species"] != "?"]
+ds["k2"] = ds["species"].map(key_of)
+ds["nc"] = pd.to_numeric(ds["nc_value"], errors="coerce")
+lu = ds.dropna(subset=["nc"]).drop_duplicates("k2").set_index("k2")
 
-# theory fit: H(log10 Nc) = log10(4*Nc*MU / (1 + Nc/N*)) where N* is the crossover
-# anchor: N* = NE_STAR via the measured central ceiling
-def h_log(x_log, log10_nstar):
-    n = 10**x_log; ns = 10**log10_nstar
-    return np.log10(4 * MU * n / (1 + n/ns))
+r = pd.read_csv(RATES, sep="\t")
+r["k2"] = r["species"].map(key_of)
+r = r[r["k2"].isin(lu.index)].copy()
+r["nc"] = lu.loc[r["k2"], "nc"].values
+r["class"] = lu.loc[r["k2"], "class"].values
 
-xs = [r[0] for r in rows]; ys = [r[1] for r in rows]
-import numpy as np
-popt, pcov = curve_fit(h_log, np.array(xs), np.array(ys), p0=[7.0])
-log10_nstar = popt[0]; nstar = 10**log10_nstar
-ud = 1/(2*nstar)
-ceil = 4*MU/(2*ud)  # should be 0.011 (anchored) -- print for sanity
-print(f"fitted crossover: log10 N* = {log10_nstar:.2f} (N* = {nstar:.3g}) -> u*delta = {ud:.3g}, ceiling = {ceil:.4f}")
+fl = pd.read_csv(FLAGS, sep="\t")
+fl["k2"] = fl["species"].map(key_of)
+flagmap = fl.set_index("k2")["flag"].to_dict()
+r["flag"] = r["k2"].map(flagmap)
+r["pi_total"] = r["pi_ch"] + r["pi_co"]
+r["lnc"] = r["nc"].map(math.log10)
 
-fig, ax = plt.subplots(figsize=(8.5, 6.5))
-ax.axhspan(math.log10(FLOOR_MIN), math.log10(FLOOR_MAX), color="#76b7b2", alpha=0.14,
-           label=f"pre-declared scenario-grid band [{FLOOR_MIN:.4f}\u2013{FLOOR_MAX:.3f}]")
-ax.axhline(math.log10(FLOOR_CENTRAL), color="#76b7b2", ls="--", lw=1.4,
-           label=f"measured central ceiling {FLOOR_CENTRAL:.4f}")
+POOL = {"actinopterygii": "Fishes", "teleostei": "Fishes", "chondrostei": "Fishes",
+        "holostei": "Fishes", "actinopteri": "Fishes", "elasmobranchii": "Fishes",
+        "mammalia": "Mammalia", "aves": "Aves", "reptilia": "Reptilia",
+        "squamata": "Reptilia", "testudines": "Reptilia", "amphibia": "Amphibia"}
+COLS = {"Fishes": "#2b83ba", "Mammalia": "#d7191c", "Aves": "#fdae61",
+        "Reptilia": "#7b3294", "Amphibia": "#008837", "Other": "#999999"}
+r["clade"] = r["class"].str.lower().map(POOL).fillna("Other")
 
-# fitted theory curve
-xline = [min(xs)-0.5, max(xs)+0.5]
-ax.plot(xline, [h_log(x, log10_nstar) for x in xline], color="#333333", lw=1.8,
-        label=f"theory crossover form H(N): N* = 10^{log10_nstar:.1f}")
+fig, (axA, axB) = plt.subplots(1, 2, figsize=(13.5, 5.6))
 
-# data
-seen = set()
-for x, y, cls, _, _ in rows:
-    label = None
-    if cls not in seen and cls in CLASS_COLOR:
-        label = cls; seen.add(cls)
-    ax.scatter(x, y, s=14, alpha=0.65, color=CLASS_COLOR.get(cls, "#888888"), label=label, edgecolors="none")
+# ---- Panel A: the plateau and its flat limit ----
+scr = r[r["flag"].fillna(0) != 1]
+flg = r[r["flag"].fillna(0) == 1]
+for cl in ["Fishes", "Mammalia", "Aves", "Reptilia", "Amphibia", "Other"]:
+    s = scr[scr["clade"] == cl]
+    axA.scatter(s["lnc"], s["pi_total"].map(math.log10), s=14, alpha=0.65,
+                color=COLS[cl], label=f"{cl} ({len(s)})", edgecolors="none")
+axA.scatter(flg["lnc"], flg["pi_total"].map(math.log10), s=13, alpha=0.5,
+            facecolors="none", edgecolors="#555555", linewidths=0.7,
+            label=f"screen-flagged ({len(flg)})")
+axA.axhline(math.log10(CAP_TOT), color="black", ls="--", lw=1.6)
+axA.annotate(f"limit: π ≤ {CAP_TOT:.4f}\n(no species above; 2% within 10%)",
+             xy=(2.2, math.log10(CAP_TOT)), xytext=(2.2, math.log10(CAP_TOT) + 0.25),
+             fontsize=9, ha="left")
+axA.set_xlabel("log$_{10}$ actual census size $N_c$")
+axA.set_ylabel("log$_{10}$ within-individual π (SNV)")
+axA.set_title(f"A.  The plateau is bounded: π vs census, n={len(r)}")
+axA.legend(fontsize=7.5, loc="lower right", framealpha=0.9)
 
-# OLS for reference (the +0.090)
-n = len(xs); mx = sum(xs)/n; my = sum(ys)/n
-sxx = sum((x - mx)**2 for x in xs)
-slope = sum((x - mx)*(y - my) for x, y in zip(xs, ys)) / sxx
-ax.plot([min(xs), max(xs)], [slope*x + (my - slope*mx) for x in [min(xs), max(xs)]],
-        ls=(0, (4, 2)), color="#666666", lw=1.2, label=f"OLS (slope {slope:+.3f}, n={n})")
+# ---- Panel B: the two-cap decomposition ----
+axB.scatter(scr["lnc"], scr["pi_ch"], s=13, alpha=0.6, color="#d7191c",
+            edgecolors="none", label="π GC-changing (gBGC stratum)")
+axB.scatter(scr["lnc"], scr["pi_co"], s=13, alpha=0.6, color="#666666",
+            edgecolors="none", label="π GC-conserving")
+axB.axhline(CAP_CH, color="#d7191c", ls="--", lw=1.4)
+axB.axhline(CAP_CO, color="#666666", ls=":", lw=1.2)
+axB.annotate(f"π$_{{GC-ch}}$ cap {CAP_CH:.4f}  →  uδ = 2μ/cap",
+             xy=(2.2, CAP_CH), xytext=(2.2, CAP_CH + 0.0012), fontsize=9, color="#d7191c")
+axB.annotate(f"π$_{{GC-co}}$ cap {CAP_CO:.4f}", xy=(2.2, CAP_CO),
+             xytext=(2.2, CAP_CO + 0.0012), fontsize=9, color="#666666")
+front = ["Sardina pilchardus", "Electrona antarctica", "Mantella aurantiaca",
+         "Peromyscus maniculatus", "Tachyglossus aculeatus", "Spea bombifrons"]
+for sp in front:
+    s = scr[scr["species"].str.startswith(sp)]
+    for _, row in s.iterrows():
+        axB.annotate(sp.split()[0], xy=(row["lnc"], row["pi_ch"]),
+                     xytext=(3, 3), textcoords="offset points", fontsize=7.5)
+axB.set_xlabel("log$_{10}$ actual census size $N_c$")
+axB.set_ylabel("within-individual π (SNV)")
+axB.set_title("B.  Two caps: π$_{GC-ch}$ pinned flat; π$_{GC-co}$ carries the rest")
+axB.legend(fontsize=7.5, loc="upper right", framealpha=0.9)
 
-ax.set_xlabel("log10 actual census size Nc")
-ax.set_ylabel("log10 within-species \u03c0 (SNV)")
-ax.set_title(f"\u03c0 vs actual census size across the vertebrates (n={len(rows)} primary species)")
-ax.legend(fontsize=8, loc="upper left", ncol=2)
+fig.suptitle("Lewontin's Plateau and its limit: the ceiling binds at every census size, "
+             "approached by few, occupied by none", fontsize=12, y=1.00)
 fig.tight_layout()
-fig.savefig(OUT, dpi=200)
-print(f"wrote {OUT} (n={len(rows)})")
+fig.savefig(OUT, dpi=200, bbox_inches="tight")
+print(f"wrote {OUT}")
+print(f"n={len(r)} (screened {len(scr)}, flagged {len(flg)}); caps tot/ch/co = "
+      f"{CAP_TOT}/{CAP_CH}/{CAP_CO}")
