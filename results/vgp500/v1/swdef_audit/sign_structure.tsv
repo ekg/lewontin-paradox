@@ -1,0 +1,15 @@
+level	axis	clade	screened	n_contrasts	slope	p
+poly	x_nc	fish	TRUE	32	-0.006914	0.039
+poly	x_nc	mammalia	TRUE	67	0.01405	0.0347
+poly	x_nc	aves	TRUE	62	0.0169	0.306
+asym	x_nc	fish	FALSE	33	0.02752	0.00115
+asym	x_nc	mammalia	FALSE	92	0.003944	0.195
+asym	x_nc	aves	FALSE	113	0.003449	0.328
+asym	x_nc	reptilia	FALSE	14	0.006356	0.316
+asym	x_ne	fish	FALSE	33	0.1744	0.0115
+asym	x_ne	mammalia	FALSE	92	0.03686	0.00498
+asym	x_ne	aves	FALSE	113	0.04414	0.0189
+asym	x_ne	reptilia	FALSE	14	0.03054	0.46
+asym	Rgc	fish	FALSE	33	0.09628	0.0935
+asym	Rgc	mammalia	FALSE	92	0.01861	0.106
+asym	Rgc	aves	FALSE	113	0.01997	0.195
