@@ -83,12 +83,12 @@ xs_fit = np.linspace(x.min(), x.max(), 200)
 ys_fit = b[0] + b[1] * (xs_fit - bx) + b[2] * np.maximum(xs_fit - bx, 0)
 ax.plot(xs_fit, ys_fit, color="black", lw=2, label="two-segment fit")
 ax.axvline(bx, color="grey", ls=":", lw=1)
-# floor band: 2mu/(u*delta) central + range
-floors = [2 * mu / (u * d) for mu in (5e-9, 1e-8, 2e-8) for u in (3e-6, 1e-5, 3e-5) for d in (0.05, 0.18, 0.5)]
-ax.axhspan(math.log10(min(floors)), math.log10(max(floors)), color="#76b7b2", alpha=0.15,
-           label="ceiling 2μ/(uδ) band")
-ax.axhline(math.log10(2 * 1e-8 / (1e-5 * 0.18)), color="#76b7b2", ls="--", lw=1,
-           label="ceiling central 0.011")
+# limit from the limit fit (analysis/limit_fit.R): barely-encompassing cap, one flat line.
+# The old 27-point scenario band (3 orders wide, vacuous) is retired; the
+# measured-parameter band [0.0069, 0.0181] lives in text/caption only.
+LIMIT_TOT = 0.0187
+ax.axhline(math.log10(LIMIT_TOT), color="black", ls="--", lw=1.4,
+           label=f"measured limit π ≤ {LIMIT_TOT:.4f} (no species above)")
 ax.set_xlabel("log10 adult body mass (g)  [inverse census-size proxy]")
 ax.set_ylabel("log10 within-individual π (SNV)")
 ax.set_title(f"π vs body mass — VGP-500 primary set (n={len(usable)})")
@@ -275,8 +275,7 @@ save(fig, "fig10_order_bubbles.png")
 fig, ax = plt.subplots(figsize=(8, 5))
 small = [r["pi"] for r in usable if math.log10(r["mass"]) < 2.0]
 ax.hist([math.log10(p) for p in small], bins=36, color="#76b7b2", alpha=0.7)
-for v, lab, ls in [(min(floors), "ceiling band low", ":"), (max(floors), "ceiling band high", ":"),
-                   (2 * 1e-8 / (1e-5 * 0.18), "ceiling central 0.011", "--")]:
+for v, lab, ls in [(LIMIT_TOT, "measured limit 0.0187", "--")]:
     ax.axvline(math.log10(v), ls=ls, color="black", lw=1)
     ax.text(math.log10(v), ax.get_ylim()[1] * 0.95, f" {lab}", fontsize=7, rotation=90, va="top")
 ax.set_xlabel("log10 π (species under 100 g — the high-Nc side)")
@@ -292,7 +291,7 @@ ax.scatter([math.log10(r["mass"]) for r in usable if r["mass"]],
 ss = [r for r in sens if r["mass"]]
 ax.scatter([math.log10(r["mass"]) for r in ss], [math.log10(r["pi"]) for r in ss],
            s=26, color="#cc3311", marker="D", label=f"triage sensitivity (n={len(ss)})", edgecolors="black", linewidths=0.3)
-ax.axhspan(math.log10(min(floors)), math.log10(max(floors)), color="#76b7b2", alpha=0.12)
+ax.axhline(math.log10(LIMIT_TOT), color="black", ls="--", lw=1.2)
 ax.set_xlabel("log10 mass (g)"); ax.set_ylabel("log10 π")
 ax.set_title("sensitivity set (segdup-screen candidates, direction flags) vs primary cloud")
 ax.legend(fontsize=9)
