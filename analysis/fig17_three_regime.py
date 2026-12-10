@@ -57,13 +57,13 @@ fig, ax = plt.subplots(figsize=(10, 7))
 ax.axvspan(4, DRIFT_MAX, color="#f2f2f2", alpha=0.6, zorder=0)
 ax.axvspan(DRIFT_MAX, DISENGAGED_MAX, color="#e8f4f8", alpha=0.6, zorder=0)
 ax.axvspan(DISENGAGED_MAX, 15, color="#d9f2d9", alpha=0.6, zorder=0)
-ax.text(5.2, -0.4, "drift regime\n(conversion disengaged below the\nlow-Ne crossover)", fontsize=9, color="#555555", ha="center")
-ax.text(7.2, -0.4, "gBGC-disengaged\n(Ne*u*delta << 1)", fontsize=9, color="#555555", ha="center")
-ax.text(10.5, -0.4, "conversion-saturated\n(at the ceiling)", fontsize=9, color="#555555", ha="center")
+ax.text(4.7, -2.0, "drift regime\n(conversion disengaged\nbelow the low-Ne crossover)", fontsize=8, color="#555555", ha="left")
+ax.text(6.3, -2.0, "gBGC-disengaged\n(Ne*u*delta << 1)", fontsize=8, color="#555555", ha="left")
+ax.text(8.2, -2.0, "conversion-saturated\n(at the ceiling)", fontsize=8, color="#555555", ha="left")
 
 # the ceiling
 ax.axhline(math.log10(CEILING), color="#76b7b2", ls="--", lw=1.5)
-ax.text(13.8, math.log10(CEILING)+0.15, "ceiling 2mu/(u*delta) ≈ 0.011", fontsize=9, color="#76b7b2", ha="right")
+ax.text(8.95, math.log10(CEILING)-0.12, "ceiling 2mu/(u*delta) ≈ 0.011", fontsize=8, color="#76b7b2", ha="right")
 
 # vertebrate cloud
 for c, log_nc, log_pi in verts:
@@ -83,7 +83,7 @@ for name, ne, pi in yeast:
 
 ax.set_xlabel("log10 Ne")
 ax.set_ylabel("log10 pi")
-ax.set_xlim(4, 14); ax.set_ylim(-4.5, 0.5)
+ax.set_xlim(4.5, 9); ax.set_ylim(-3.5, -1)
 fig.tight_layout()
 fig.savefig(OUT, dpi=150)
 print(f"wrote {OUT}")
