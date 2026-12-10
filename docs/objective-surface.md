@@ -17,8 +17,11 @@ cited not measured. Never frame the ceiling as falsified. [M3, M4, chat]
 
 A2. Two-cap decomposition as the paper's key mechanistic instrument:
 pi_ch capped by gBGC (2 mu_S->W / u delta), pi_co capped by the
-class-blind compressor; frontier = sum of caps. Answer Charlesworth & Jensen's
-"GC-conserving transversions remain" objection with this decomposition. [chat]
+class-blind compressor; frontier = sum of caps; cap height CLADE-UNIFORM
+(~15% spread). The fingerprint is AT THE FRONTIER (pi_ch pinned at the
+cap for every top-diversity species regardless of census), absent in the
+bulk. Answer Charlesworth & Jensen's "GC-conserving transversions
+remain" objection with this decomposition. [chat, DM]
 
 A3. Axis-legitimacy rule stated in the paper: for pi-responses Ne_gc is
 circular (use Nc); for substitution-level responses (asym) Ne_gc is the
@@ -165,11 +168,18 @@ D1. Purge dead numbers: the fig13 crossover fit (N*=6e4, implied u-delta
 ~1.2%); anything pre-swdef-backbone. Every negative claim must trace to a
 committed script. [DM, chat]
 
-D2. Finding (ii) re-scope in prose: conversion intensity tracks the
-coalescent Ne in fishes (survives contamination bound), shows no census
-gradient — the pattern expected if engagement is governed by the drift
-parameter while the compressor severs drift from census. Never cite the old
-unscoped "rises with Ne." [chat, DM]
+D2. Finding (ii) re-scope in prose — CORRECTED STORY (supersedes earlier
+draft direction): the coalescent-axis substitution gradient is MAMMALIAN
+(+0.0794, p=2.3e-4), not fish; pooled fish null. The mammalian gradient
+is ambiguous between gBGC-approach and mutation-spectrum (sign-structure
+logic: mammals show +/+ at the two levels -> mutation-spectrum reading;
+CpG-exclusion partially favors gBGC); the fish null is CONSISTENT with the
+ceiling model for clades past the crossover (asym ~ equilibrium, flat).
+Fish engagement evidence must be restated from current data (the finch
+footprint is avian). Engagement heterogeneity is the honest picture:
+mammals +, birds -, fish ~0 on the coalescent axis. C&J engagement cites
+the mammalian coalescent gradient as the substitution-level datum.
+[DM, chat]
 
 D3. Contributions statement: census-size compilation is misattributed — fix.
 [M3, open]
