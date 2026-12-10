@@ -71,15 +71,15 @@ for c, log_nc, log_pi in verts:
     ax.scatter(log_nc, log_pi, s=12, alpha=0.5, color=col, edgecolors="none", zorder=2)
 
 # anchors
-for name, ne, pi in drosophilids:
+for i, (name, ne, pi) in enumerate(drosophilids):
     ax.scatter(ne, math.log10(pi), s=60, color="#2b83ba", zorder=3)
-    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6, 4), fontsize=8)
-for name, ne, pi in anopheles:
+    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6 + i*14, 4 + i*7), fontsize=8)
+for i, (name, ne, pi) in enumerate(anopheles):
     ax.scatter(ne, math.log10(pi), s=60, color="#fdae61", zorder=3)
-    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6, 4), fontsize=8)
-for name, ne, pi in yeast:
+    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6 + i*16, 4 + i*8), fontsize=8)
+for i, (name, ne, pi) in enumerate(yeast):
     ax.scatter(ne, math.log10(pi), s=60, color="#d7191c", zorder=3)
-    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6, 4), fontsize=8)
+    ax.annotate(name, (ne, math.log10(pi)), textcoords="offset points", xytext=(6 + i*18, 4 + i*9), fontsize=8)
 
 ax.set_xlabel("log10 Ne")
 ax.set_ylabel("log10 pi")
