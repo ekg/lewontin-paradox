@@ -107,7 +107,7 @@ for name in ["Electrona antarctica", "Sardina pilchardus", "Mantella aurantiaca"
 axB.set_xlabel("log₁₀ actual census size $N_c$")
 axB.set_ylabel("deficit from the plateau  −log₁₀(π / L)  (log units)")
 axB.set_title("B.  The deficit is structured: falls with census size")
-fig.suptitle("Every species has a metric: how far below the neutral-plus-gBGC plateau it sits", y=1.00, fontsize=12)
+fig.suptitle("Every species has a metric: how far below Lewontin's Plateau it sits", y=1.00, fontsize=12)
 fig.tight_layout()
 fig.savefig(OUT, dpi=200, bbox_inches="tight")
 print(f"wrote {OUT}")
