@@ -505,7 +505,7 @@ overlap on the census-bearing survey; 0.56% of the full screened
 vertebrate survey — two census-less species — inside the pre-declared
 1--2%). The cap implies $u delta approx 1.6 times 10^(-6)$ at $mu =
 10^(-8)$, within 12% of the measured-parameter central value. The caps
-themselves are $pi_"ch" approx 0.0127$ and $pi_"co" approx 0.0038,
+themselves are $pi_"ch" approx 0.0127$ and $pi_"co" approx 0.0038$,
 summing to the total cap $approx 0.0164$. Every
 species therefore has a distance below the plateau: the neutrality
 deficit $D = -log_(10)(pi \/ L)$ (@fig_deficit). The median species
