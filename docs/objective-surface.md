@@ -63,9 +63,14 @@ species: Coilia 0.0195, Nannobrachium 0.0176) inside the pre-declared
 0.0112 at Nc 8.8e12), Mantella, Fringilla — flat across census, no knee.
 Approach profile: 1.0% within 10% of the total cap. [DM, done]
 
-B2. u-delta inversion from the fit: cap_ch 0.0127 (core) -> u*delta =
-1.58e-6 at mu=1e-8, within 12% of the measured-parameter central value
-(1.8e-6). PUT IN the Magnitude section. [DM, done: in prose]
+B2. u-delta inversion from the fit (SUPERSEDED by R3 central-convention
+correction): cap_ch 0.0127 (core) at μ_S→W = 1e-8 -> u*delta = 7.9e-7,
+a factor ≈1.78 below the cited-midpoint central 1.40e-6 (u 7.875e-6 ×
+δ 0.178); the central W/S ceiling is 0.0071 at the same μ; the full
+measured range [0.004,0.018] at μ=1e-8 is unchanged; total-π converted
+central 0.0071/0.76 = 0.0093 (converted interval [0.0053,0.0237]).
+Calibrated cap 0.00955 = 1.35× central. [in prose, verified by
+implementer]
 
 B3. Low-Nc envelope flat after screening on core strata: still no knee;
 the crossover lies inside the sampled range — the cap binds the frontier
@@ -509,11 +514,14 @@ REMOVED (Spea 0.01266 vs Electrona 0.01118; pi_co both ~0.0038; both
 strata elevated, maxima roughly flat, GC-changing not saturating in bulk;
 only Spea touches 0.0127, top-10 span ~0.0090-0.0127); "within 12%"
 REMOVED -> height budget (corrected W/S ceiling at μ=1e-8 spans
-[0.004,0.018] over full u/δ ranges; total-π quantities compare to the
-stratum-converted [0.0053,0.0237] at f_ch≈0.76; cap inversion 7.9e-7 =
-2.3× below central 1.8e-6; wild-only concordance 1.33 closes ~1/3 of the
-central gap; u-underestimation cuts the WRONG way; remainder μ
-definition, CpG inflation (10-26%), species u/δ, compressor). Cap-ratio
+[0.004,0.018] over full u/δ ranges; central 0.0071 from the cited
+midpoints u=7.875e-6, δ=0.178 -> uδ=1.40e-6; total-π quantities
+compare to the stratum-converted [0.0053,0.0237] at f_ch≈0.76,
+central equivalent 0.0093; cap inversion 7.9e-7 = 1.78× below central;
+wild-only concordance factor ~1.4 (median 1.33) reduces the discrepancy
+from ≈1.78× to ≈1.35× (no fractional claim); u-underestimation cuts the
+WRONG way; remainder μ definition, CpG inflation (10-26%), species u/δ,
+compressor). Cap-ratio
 quotient RETIRED (maxima from different species) -> frontier species
 1.14-1.33× own nulls (median 1.21) + CpG-free sensitivity 10-26%.
 Clade-uniformity RETIRED -> core cap_ch fish 0.0112 / mammalia 0.0122 /
@@ -550,11 +558,12 @@ be a new analysis, not a sync); supplement becomes S1-S11
 
 R6. Estimator calibration (5b): within-individual heterozygosity is not
 population π; current-backbone 19-species concordance median 1.37,
-wild-only 1.33 (10/16 within 0.7-1.5×; captive flagged finch 2.30,
-zebrafish 1.97, chicken 1.11). Height budget propagates r=1.33: cap_ch
-0.0096 = 1.71× corrected central (closes ~1/3). Concordance-subset /
-captive-inbred-exclusion robustness still to run. [analysis: sensitivity
-run + prose: LANDED in VGP section + Magnitude; robustness check open].
+wild-only ~1.4 (median 1.33; 10/16 within 0.7-1.5×; captive flagged
+finch 2.30, zebrafish 1.97, chicken 1.11). Height budget propagates the
+factor: cap_ch/1.33 = 0.00955 = 1.35× the corrected central 0.0071;
+the concordance subset contains NO frontier species, so frontier height
+is uncalibrated by direct comparison (budget item, not correction).
+[analysis: sensitivity run + prose: LANDED in VGP section + Magnitude].
 
 R7. Lean import wording: MutationSelectionDrift has no finite-N drift
 model; wsDiversityStrong/equilibriumAT/s_eff are definitions (imports),

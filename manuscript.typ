@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox -- neutral diversity varying ~2 orders of magnitude across metazoans whose census sizes span ~7 -- is the object: a plateau. Neutral theory with always-on GC-biased gene conversion predicts a ceiling at $mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum -- $0.0056$ at measured central parameters, $[0.004, 0.018]$ over their full ranges -- and the survey's flat maximum is consistent with that range, with its owner open. A uniform within-individual heterozygosity survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, nothing silently excluded -- measures the plateau on actual census sizes. Per-bin maxima above $N_c approx 10^4$ are approximately flat while the upper quantile rises ($+0.065$ per decade, $p = 0.006$); $L approx 0.0165$ on core strata is the census-bearing sample maximum plus a margin; two of 354 screened vertebrates exceed it (both census-less). Both strata are elevated at the frontier; the GC-changing stratum does not saturate in the bulk: the stratified test rejects the single-site mechanism, and tract-coupled rescue is a hypothesis. The cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ at $mu = 10^(-8)$, a factor $approx 2.3$ below the measured central value -- but inside the measured W/S range $[0.004, 0.018]$ (the total cap and pile compare against its $f_(c h)$-converted equivalent $[0.0053, 0.0237]$) -- and wild-only estimator calibration reduces the discrepancy from $approx 2.3 times$ to $approx 1.7 times$ the corrected central. Pairwise GC asymmetry rises with the pair's coalescent-$N_e$ difference (pooled PGLS $+0.054$ per decade, $p = 3.7 times 10^(-9)$, $n = 325$ pairs); per-clade attribution is method-dependent, and the fish polymorphism class-ratio gradient is suggestive. The median census-bearing screened species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Can a transmission bias whose direction is set by GC-changing mismatches shorten genealogies across enough surrounding sequence to account for the compression in both classes?
+  *Abstract.* Lewontin's paradox -- neutral diversity varying ~2 orders of magnitude across metazoans whose census sizes span ~7 -- is the object: a plateau. Neutral theory with always-on GC-biased gene conversion predicts a ceiling at $mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum -- $0.0071$ at measured central parameters, $[0.004, 0.018]$ over their full ranges -- and the survey's flat maximum is consistent with that range, with its owner open. A uniform within-individual heterozygosity survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, nothing silently excluded -- measures the plateau on actual census sizes. Per-bin maxima above $N_c approx 10^4$ are approximately flat while the upper quantile rises ($+0.065$ per decade, $p = 0.006$); $L approx 0.0165$ on core strata is the census-bearing sample maximum plus a margin; two of 354 screened vertebrates exceed it (both census-less). Both strata are elevated at the frontier; the GC-changing stratum does not saturate in the bulk: the stratified test rejects the single-site mechanism, and tract-coupled rescue is a hypothesis. The cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ at $mu = 10^(-8)$, a factor $approx 1.78$ below the measured central $u delta = 1.40 times 10^(-6)$ -- but inside the measured W/S range $[0.004, 0.018]$ (the total cap and pile compare against its $f_(c h)$-converted equivalent $[0.0053, 0.0237]$) -- and wild-only estimator calibration reduces the discrepancy from $approx 1.78 times$ to $approx 1.35 times$ the corrected central. Pairwise GC asymmetry rises with the pair's coalescent-$N_e$ difference (pooled PGLS $+0.054$ per decade, $p = 3.7 times 10^(-9)$, $n = 325$ pairs); per-clade attribution is method-dependent, and the fish polymorphism class-ratio gradient is suggestive. The median census-bearing screened species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Can a transmission bias whose direction is set by GC-changing mismatches shorten genealogies across enough surrounding sequence to account for the compression in both classes?
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -97,9 +97,10 @@ surrounding sequence to account for the compression in both classes?
   decouple. _Panel C_ shows the W/S ceiling $mu \/ (u delta)$ as a
   function of $delta$ over the full measured ranges ($u$ 7.0--8.75
   $times 10^(-6)$ per bp per generation, $delta$ 0.08--0.28), spanning
-  $[0.004, 0.018]$ at $mu = 10^(-8)$, with the central value 0.0056
-  marked (total-$pi$ equivalent $approx 0.0074$ at $f_(c h) approx
-  0.76$). _Panel D_ is the tract-level
+  $[0.004, 0.018]$ at $mu = 10^(-8)$, with the observed high-$N_c$
+  pile median (0.0056) marked; the central W/S ceiling is 0.0071
+  (total-$pi$ equivalent $approx 0.0093$ at $f_(c h) approx 0.76$).
+  _Panel D_ is the tract-level
   reading, as a 2x2: two short pairs side by side, each two haplotypes
   times two sites in one conversion tract. Site 1 is always the G/A W/S
   mismatch; biased repair always favors the G-bearing (top) haplotype's
@@ -297,55 +298,59 @@ GC bias is measured as a 67.6–68% transmission rate of the GC allele
 $delta = 0.176$–$0.18$. With a GC → AT mutation rate of
 $approx 0.6 times (1.2$–$1.45) times 10^(-8)$ per site per generation,
 
-$ mu_(S arrow W) \/ (u delta) approx 0.0056 quad [0.004, 0.018], $
+For all cap and inversion arithmetic below I use $mu_(S arrow W) =
+10^(-8)$ (the scale of the cap-implied inversion); the
+measured-rate alternative is part of the budget item below. The
+midpoints of the cited conversion and bias ranges give $u delta approx
+7.875 times 10^(-6) times 0.178 approx 1.40 times 10^(-6)$, so
+
+$ mu_(S arrow W) \/ (u delta) approx 0.0071 quad [0.004, 0.018], $
 
 where the bracket spans the full measured parameter ranges ($u$
 7.0--8.75 $times 10^(-6)$; $delta$ 0.08--0.28 from the 58--78%
-transmission CI at $mu = 10^(-8)$). The pre-declared scenario-grid band
-$[0.0007, 0.27]$ is retained as the sensitivity test. The observed high-$N_c$ pile sits at this W/S-stratum
-central value, but the pile is *total* $pi$ while the ceiling is
-W/S-stratum: with the GC-changing fraction $f_(c h) approx 0.76$, the
-total-$pi$ equivalent of the ceiling is $approx 0.0056 \/ 0.76 approx
-0.0074$, and the pile sits below it -- consistent with the bound,
-not evidence of agreement at the two-significant-digit level.
+transmission CI at the same $mu$). The pre-declared scenario-grid band
+$[0.0007, 0.27]$ is retained as the sensitivity test. The observed
+high-$N_c$ pile is *total* $pi$, not W/S-stratum: with the GC-changing
+fraction $f_(c h) approx 0.76$, the total-$pi$ equivalent of the
+central W/S ceiling is $approx 0.0071 \/ 0.76 approx 0.0093$, and the
+pile (median $pi approx 0.0049$) sits below it -- consistent with the
+bound, not evidence of agreement at the two-significant-digit level.
 
 The core cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9
-times 10^(-7)$ at $mu = 10^(-8)$ -- a factor $approx 2.3$ *below* the
-measured-parameter central $1.8 times 10^(-6)$. Over the full measured
-the full-range interval is W/S-stratum at $mu = 10^(-8)$; converting
-to total $pi$ by $f_(c h) approx 0.76$ gives $[0.0053, 0.0237]$: the
-total cap sits inside that converted measured parameter uncertainty,
-and the pile ($0.0049$) sits just below it -- consistent with the
-bound. The
-W/S-stratum cap $0.0127$ compares directly against the W/S interval
-$[0.004, 0.018]$ (and sits inside it). The point-central agreement is gone; the
-consistency claim is now the full-range one, and the remaining budget
-is explicit. The direction of one candidate must be stated correctly:
-underestimating $u$ (silent conversions leave no molecular footprint)
-lowers the true ceiling further and therefore *worsens* the central gap;
-the bias cannot run downward to rescue the agreement. The
-calibration factor is estimable from the 19-species published-$pi$
-concordance subset ($approx 1.4$ wild-only on the strata-bearing set;
-median 1.33; 10/16 within 0.7--1.5×; full-set median 1.37), and
-dividing the cap by that factor brings it to $0.0127 \/ 1.33 approx
-0.0096$ -- still $1.71 times$ the corrected central: the discrepancy
-reduced from $approx 2.3 times$ to $approx 1.7 times$, not a point
-agreement. But no frontier species has a published population estimate,
-so the frontier height itself is uncalibrated by direct comparison --
-the factor enters the budget with that limitation, not as a correction.
-The remainder is the $mu$ definition (W/S-stratum versus
-genome-wide), CpG inflation of the measured $pi_(c h)$ ($approx
-10$--$26%$ on the CpG-free sensitivity), species-varying $u$ and $delta$
-(Clessin et al. 2025), and -- the open compressor -- the class-blind
-forces owning the cap. Quantifying $u$ across the genome (from, e.g.,
-UK Biobank local-heterozygosity versus detected-tract-rate regressions,
-or the multi-individual IBD inference of Browning & Browning 2025)
-remains the key remaining empirical input.
+times 10^(-7)$ at the same $mu$ -- a factor $approx 1.78$ *below* the
+measured central $1.40 times 10^(-6)$. The W/S cap $0.0127$ compares
+directly against the full W/S interval $[0.004, 0.018]$ and sits inside
+it; converting that interval to total $pi$ by $f_(c h) approx 0.76$
+gives $[0.0053, 0.0237]$ (central equivalent $0.0093$): the total cap
+(0.0165) sits inside, and the pile sits just below it. The
+point-central agreement is gone; full-range consistency is the claim,
+and the remaining budget is explicit. The direction of one candidate
+must be stated correctly: underestimating $u$ (silent conversions leave
+no molecular footprint) lowers the true ceiling further and therefore
+*worsens* the central gap; the bias cannot run downward to rescue the
+agreement. The calibration factor is estimable from the 19-species
+published-$pi$ concordance subset ($approx 1.4$ wild-only on the
+strata-bearing set; median 1.33; 10/16 within 0.7--1.5×; full-set median
+1.37), and dividing the cap by that factor brings it to $0.0127 \/
+1.33 approx 0.0096$ -- $1.35 times$ the corrected central $0.0071$: the
+discrepancy reduced from $approx 1.78 times$ to $approx 1.35 times$,
+not a point agreement. But no frontier species has a published
+population estimate, so the frontier height itself is uncalibrated by
+direct comparison -- the factor enters the budget with that limitation,
+not as a correction. The remainder is the $mu$ definition (W/S-stratum
+versus genome-wide, including the $0.6 times (1.2$--$1.45) times
+10^(-8)$ GC → AT estimate), CpG inflation of the measured $pi_(c h)$
+($approx 10$--$26%$ on the CpG-free sensitivity), species-varying $u$
+and $delta$ (Clessin et al. 2025), and -- the open compressor -- the
+class-blind forces owning the cap. Quantifying $u$ across the genome
+(e.g., UK Biobank local-heterozygosity versus detected-tract-rate
+regressions, or the multi-individual IBD inference of Browning &
+Browning 2025) remains the key remaining empirical input.
 
-The implied crossover $N_e^* approx 1 \/ (4 u delta) approx 1.4 times
+The implied crossover $N_e^* approx 1 \/ (4 u delta) approx 1.8 times
 10^(5)$ from the measured central parameters (cap-implied $N_e^* approx
-"cap"_(c h) \/ (4 mu) approx 3.2 times 10^(5)$) still sits above almost
-the entire sampled derived-$N_e$ range -- yet cap-touchers exist at
+"cap"_(c h) \/ (4 mu) approx 3.2 times 10^(5)$) sits above most of the
+sampled derived-$N_e$ range -- yet cap-touchers exist at
 derived $N_e$ far below it: Mantella's derived $N_e approx 8 times
 10^(4)$ is four times below the cap-implied crossover, yet it sits at the
 cap. Either the true coalescent $N_e$ of cap-touchers is much higher than
@@ -480,11 +485,12 @@ treated ordinally.
 #figure(
   image("results/vgp500/v1/figs/fig01_money_plot.png", width: 100%),
   caption: [$pi$ vs adult body mass (inverse census-size proxy) for the 434
-  triage-passing species with mass data, colored by class. Black: two-segment
-  fit. Teal band: the measured W/S-stratum range $[0.004, 0.018]$ at
-  $mu = 10^(-8)$, converted to the total-$pi$ interval $[0.0053,
-  0.0237]$ shown; dashed line: the W/S central value $approx 0.0056$
-  (total-$pi$ equivalent $approx 0.0074$).],
+  triage-passing species with mass data, colored by class. Black:
+  two-segment fit; dashed: measured core limit $pi <= 0.0165$ (no
+  species above). The measured W/S-stratum range $[0.004, 0.018]$ at
+  $mu = 10^(-8)$ converts to the total-$pi$ interval $[0.0053, 0.0237]$
+  (central equivalent $approx 0.0093$ at $f_(c h) approx 0.76$), quoted
+  in text/caption; the interval is not drawn.],
 )
 
 The strongest single piece of evidence is class-internal. Within fishes
@@ -530,8 +536,8 @@ $p = 0.001$).
   Spea (0.01266) and Electrona (0.01118) show almost all their difference
   in the GC-changing stratum (GC-conserving: 0.00377 and 0.00379); the
   fitted cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx
-  7.9 times 10^(-7)$, a factor $approx 2.3$ below the measured central
-  $1.8 times 10^(-6)$ -- a height budget within the measured parameter
+  7.9 times 10^(-7)$, a factor $approx 1.78$ below the measured central
+  $1.40 times 10^(-6)$ -- a height budget within the measured parameter
   uncertainty, not a point-central agreement. Frontier species
   labeled.],
 ) <fig_pi_vs_nc>
@@ -583,8 +589,8 @@ unity: the compression of $N_e$ relative to $N_c$ is phylogenetically
 real, in every class, on both trees. Total survey $pi$ is not the
 W/S stratum, so no "fraction above the ceiling" is quoted: the
 composition-aware statement is the height budget -- the frontier cap
-sits $approx 2.3$ times above the measured W/S central value $0.0056$,
-$1.7$ times after wild-only estimator calibration -- and the taxa with
+sits $approx 1.78$ times above the measured W/S central value $0.0071$,
+$1.35$ times after wild-only estimator calibration -- and the taxa with
 the most extreme census sizes (lanternfish, $N_c approx 10^(12)$--
 $10^(13)$) arrive at height. The reading consistent with all of this is
 a plateau approached from below, with the cap's owner open.
@@ -951,7 +957,7 @@ population estimates ($0.017$) for the same species.
   caption: [The three-regime canvas, schematic. *Top left:* drosophilids
   (dark blue) have gBGC disengaged ($4 N_e u_"eff" delta < 1$). *Top
   right:* vertebrates (green) sit at the dashed W/S ceiling line $mu \/
-  (u delta) approx 0.0056$. *Bottom left:* yeast (magenta; drift- and
+  (u delta) approx 0.0071$. *Bottom left:* yeast (magenta; drift- and
   admixture-dominated) is unconstrained by any ceiling. *Bottom right:*
   all anchors together—our yeast modality, drosophilid literature values,
   and our own _Anopheles coluzzii_ pri/alt pair. Each
@@ -1014,10 +1020,10 @@ construction and now testable against the same 515-species dataset:
 
 - *Effective $u$* remains the one unmeasured parameter of the ceiling;
   the core cap implies $u delta approx 7.9 times 10^(-7)$ at $mu =
-  10^(-8)$, a factor $approx 2.3$ below the measured central $1.8 times
+  10^(-8)$, a factor $approx 1.78$ below the measured central $1.40 times
   10^(-6)$ -- yet inside the full measured parameter range $[0.004,
-  0.018]$. The implied crossover sits above almost the entire sampled
-  derived-$N_e$ range ($N_e^* approx 1 \/ (4 u delta) approx 1.4 times
+  0.018]$. The implied crossover sits above most of the sampled
+  derived-$N_e$ range ($N_e^* approx 1 \/ (4 u delta) approx 1.8 times
   10^(5)$ from the measured central parameters) -- yet cap-touchers
   exist at derived $N_e$ far below it (Mantella), so either their true
   coalescent $N_e$ is much higher than the GC-conserving-derived value,
