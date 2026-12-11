@@ -418,7 +418,15 @@ pi_co +0.3029), with the gBGC-direction composition residue in the
 ratio. Chicken mostly between-chr (within-chr pi_ch +0.12 p=0.046,
 pi_co +0.05 n.s.); stickleback null/weak (pi_ch +0.21 p=0.06). Finch
 local-footprint engagement leg REVIVED in within-chromosome form;
-abstract-leg decision is guide's. Commits a6015be + 0c2ae79]
+abstract-leg decision is guide's. Commits a6015be + 0c2ae79]. GUIDE
+EXECUTION: the within-genome section rewritten as the quartet with the
+side-by-side (pooled and within-chr, both strata + ratio, GC-adjusted,
+all numbers from g3_pooled_vs_within.tsv); the finch framed as both
+faces of the paper's two forces visible together (class-blind magnitude
+relief + composition-level gBGC residue = the tract-coupling reading);
+the local-scale quantitative integration flagged open; abstract
+unchanged (the finch stays in the section; the coalescent-axis
+all-clades gradients + fish poly clause are the robust legs).
 
 G4. Tract argument brought forward into the introduction; Fig 1 (with
 corrected D) embedded beside it; Fig 6B framed as an observation worth
