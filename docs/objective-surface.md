@@ -552,7 +552,11 @@ vgp500_fig13_nc.py comments 0.0187/0.0142 -> implementer;
 analysis_ne/results.md stale +0.158/aves-null -> implementer archive;
 fig20 REBUILT pair-level (f16e791), caption finalized; Fig 6 caption
 "PGLS slope annotations" (figure annotates, does not draw fits);
-supplement Figs 11-12 verified core 0.0165; Fig 19 STALE (old
+money-plot caption (main Fig 3): whole-genome survey π plotted for 434
+species, dashed line is the CORE-strata limit 0.0165; Coilia (0.0218)
+and Nannobrachium (0.0179) exceed it on whole-genome π (both
+census-less) — figure legend fixed in 9a38f00, caption states the
+distinction; supplement Figs 11-12 verified core 0.0165; Fig 19 STALE (old
 per-species contrast diagnostics; main text now pooled pairwise ΔNe
 PGLS) — retire recommended (pair-level contrast/LOO diagnostics would
 be a new analysis, not a sync); supplement becomes S1-S11
