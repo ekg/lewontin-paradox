@@ -108,12 +108,28 @@ census axis (anti-gBGC mutation-spectrum signal — the old +0.076 was the
 mechanical Ne_core-axis version) with asym positive too = drift-barrier
 both-forces; aves poly n.s. with asym positive. [DM, done]
 
-B11. RESOLVED (operator call 2025-02): tolerance = ZERO exclusions, and
-the limit drawn as tight as possible while overlapping at most 1-2% of
-all points. FROZEN in limit_fit.R: L = 0.0187 with permanent assertions
-(0 screened species above; 0.0% of all 273 species overlap — tighter
-than the criterion). Mantella real, reported as ceiling-toucher.
-[done, frozen]
+B11. RESOLVED and RE-FROZEN ON CORE STRATA (operator call + integrity
+sweep): tolerance = ZERO exclusions, limit as tight as possible
+(<=1-2% overlap). The sweep found whole-genome strata-sums junk-inflated
+(retained-haplotig species: great white 0.0956; 30 false exceeders) and
+the census-bearing subset too narrow a claim. The limit is now defined
+on CORE strata (two-compartment partition, junk excluded — the theory's
+native object): L = 0.0165, zero census-bearing screened exclusions,
+0.0% overlap; 0.56% of the full screened vertebrate survey (Coilia,
+Nannobrachium — both census-less, inside the 1-2% clause). Caps
+pi_ch 0.0127 / pi_co 0.0038 / pi_total 0.0164; u-delta inversion
+1.58e-6 at mu=1e-8 (12% from measured central 1.8e-6); clade caps
+1.65-2.10e-6 (~uniform); deficit median 0.72 log units, rho=-0.435,
+Electrona #2 closest to plateau. Commit 86ad276. [done, frozen, core]
+
+B13. NEW (sweep catches for prose): (a) non-vertebrate rows in the
+survey claims — 4 Ascidiacea, 1 Asteroidea (starfish), 1 class-NA;
+"515 vertebrate species" needs reconciliation with the actual
+vertebrate-only count; (b) screen hole — flag=FALSE means passed, but
+the dirty-fraction threshold misses retained-haplotig cases (great
+white 11.6% dirty, pi 0.07; Telmatherina 58% dirty passed); core-strata
+rework makes the limit immune, but Methods should credit the partition,
+not the screen, with junk handling. [open: guide, numbers delivered]
 
 B12. NEW (operator-directed): the neutrality-deficit metric — every
 species' distance below the plateau, D = -log10(pi/L). Results
