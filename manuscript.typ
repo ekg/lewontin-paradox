@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the plateau in the single-site account; they do not set the theoretical ceiling. The ceiling governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the gBGC ceiling in the single-site account; they do not set the theoretical ceiling. The ceiling governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -506,10 +506,10 @@ treated ordinally.
 
 The strongest single piece of evidence is class-internal. Within fishes
 ($n = 134$), $pi$ is unrelated to mass ($rho = -0.015$, $p = 0.86$) across a
-$10^6$-fold mass range, with median $pi = 0.008$—exactly the pattern the
-ceiling predicts for a clade whose members are essentially all in the
-high-$N_c$ regime: once every member is past the selection-efficiency
-threshold, census-size differences stop translating into $pi$ differences.
+$10^6$-fold mass range, with median $pi = 0.008$—the pattern expected
+for a clade whose members are essentially all in the high-$N_c$
+regime: once every member is past the selection-efficiency threshold,
+census-size differences stop translating into $pi$ differences.
 Within mammals ($n = 119$) the high-$N_c$ segment is flat ($p = 0.13$) with
 a weakly declining low-$N_c$ arm.
 
@@ -634,17 +634,19 @@ question made quantitative.
 
 #figure(
   image("results/vgp500/v1/figs/fig_deficit_ranking.png", width: 100%),
-  caption: [The neutrality deficit. _Panel A:_ every screened species
-  ($n = 193$, census-bearing screened set) as one point, ordered by realized fraction of the
-  pre-declared limit ($L = 0.0165$ on core strata, zero census-bearing
-  exclusions); frontier species labeled; the tail is the
-  _Panel B:_ plateau-deficit ($-log_(10)(pi \/ L)$, log units below the
-  limit) against $log_(10)$ census size: the deficit falls with census
-  size (Spearman $rho = -0.435$); the same species' deficit from
-  census-neutrality is annotated -- orders of magnitude larger -- the
-  plateau-deficit is what needs explaining. Deficit = selection +
-  demography + structure + census error (the Charlesworth & Jensen
-catalog).],
+  caption: [The neutrality deficit: distance below Lewontin's Plateau.
+  _Panel A:_ every screened species ($n = 193$, census-bearing screened
+  set) as one point, ordered by realized fraction of the empirical
+  limit $L = 0.0165$ on core strata (the census-bearing sample maximum
+  plus a margin); frontier species labeled. _Panel B:_ $D =
+  -log_(10)(pi \/ L)$, log units below the empirical upper edge, against
+  $log_(10)$ census size: the deficit falls with census size (Spearman
+  $rho = -0.435$); the same species' deficit from census-neutrality is
+  annotated -- orders of magnitude larger -- the plateau-deficit is
+  what needs explaining. The deficit measures distance below the
+  empirical plateau, not evidence for any particular ceiling
+  mechanism; candidate forces are selection, demography, structure and
+  census error (the Charlesworth & Jensen catalog).],
 ) <fig_deficit>
 
 *Every genome is two-speed.* Rather than excluding suspect windows, we
