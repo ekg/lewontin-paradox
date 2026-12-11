@@ -117,8 +117,8 @@ axB.set_ylabel("within-individual π (SNV)")
 axB.set_title("B.  π by GC stratum: both elevated at the frontier; maxima ≈ flat across census")
 axB.legend(fontsize=7.5, loc="upper right", framealpha=0.9)
 
-fig.suptitle("Lewontin's Plateau and its limit: the ceiling binds at every census size, "
-             "approached by few, occupied by none", fontsize=12, y=1.00)
+fig.suptitle("Lewontin's Plateau: core heterozygosity vs census size "
+             "(approached by few, occupied by none)", fontsize=12, y=1.00)
 fig.tight_layout()
 fig.savefig(OUT, dpi=200, bbox_inches="tight")
 print(f"wrote {OUT}")
