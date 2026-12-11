@@ -339,17 +339,30 @@ repair, the persistence of linkage, and their effect on coalescence.
 Intro closer, shape paragraph, and abstract closer updated. [operator,
 guide, done]
 
-F6. Empirical discriminators to check (implementer queue): (a) the
-cap-height ratio (pi_ch 0.0127 / pi_co 0.0038 ~ 3.3) vs the mutation-
-class ratio (6 GC-changing classes : 2 GC-conserving = 3:1) -- suggestive
-coincidence or one-mechanism signature?; (b) the finch fine-scale local
-pi_co vs recombination: under tract-coupling, pi_co should ALSO deplete
-locally (weaker, proportional?) where recombination is intense -- the
-within-genome test of the tract-coupling prediction (single-site gBGC
-predicts pi_co unaffected locally); (c) the martingale/marginal-Kingman
+F6. Empirical discriminators to check (implementer queue): [a+b DONE, commit
+6e7545c + fig_theory_ceiling panel D] (a) DONE: cap ratio 3.34 = 1.04x the
+mutation-spectrum composition null (median f_gc_changing 0.763 -> null
+ratio 3.22, IQR 2.66-3.85) — the frontier strata sit at composition
+equilibrium; observed excesses small (+0.006 to +0.039); NOT a
+one-mechanism gBGC signature — consistent with proportional
+(tract-coupled) suppression preserving the null ratio. (b) DONE:
+f6b_within_genome_triad.R — the depletion version of the prediction is
+REJECTED, and the result is better for the paper: both strata RISE with
+recombination, class-blindly (partial-GC: finch pi_ch +0.24 / pi_co
++0.22; chicken +0.34/+0.28; stickleback n.s. after GC), no local W/S
+suppression anywhere (single-site gBGC local prediction rejected); and
+the class-ratio "gBGC footprint" (finch raw -0.20 p=6e-4) is GC-content
+covariance, not conversion (partial-GC: finch +0.002 p=0.97, stickleback
+-0.06, chicken +0.03, all null) — THE ZEBRA-FINCH LOCAL-FOOTPRINT
+ENGAGEMENT LEG IN THE ABSTRACT IS DEAD and must be revised; also note
+the birds' small polymorphism-level gradient is n.s. on current data
+(sign-structure aves poly +0.017 p=0.31). SURVIVING engagement legs:
+coalescent-axis substitution-asym PGLS gradients (fish +0.075 p=0.005,
+mammalia +0.039 p=0.002, aves +0.045 p=0.015) and the fish polymorphism
+class-mix on census (-0.0069 p=0.039). (c) the martingale/marginal-Kingman
 caveat: the Wiuf-Hein result is for UNBIASED conversion; the biased-ARG
 marginal at coupled sites is the open theory extension. [open:
-implementer a+b; shared c]
+shared c]
 
 F7. Lean: two-mismatch phase-reversal lemma (the seed of the
 extension); the biased-ARG extension program (frequency of joint repair,
