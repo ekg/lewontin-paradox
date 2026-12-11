@@ -409,6 +409,19 @@ Full derivation and sensitivity fits: Methods and Supplementary Fig. 12.
   `results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv`.],
 ) <fig_gbgc_fit>
 
+A power-law scaling of effective size with census, $N_e = a N_c^b$,
+does not rescue a global bound either. Substituting it into the
+neutral-plus-gBGC expectation gives $pi_(c h) = A (N_c \/ K)^b \/ (1 +
+(N_c \/ K)^b)$ with $A = mu \/ (u delta)$ and $K^b = 1 \/ (4 u delta a)$.
+The one-sided fit with $b$ free returns $b approx 2.28$ and
+$N_e approx 1.8 times 10^(12)$ at $N_c = 10^6$ -- an effective size
+far above census, the opposite of the compression the survey measures.
+Fixing $b = 1$ requires $N_e approx 2{,}479 N_c$ throughout, and fixing
+$b = 0.087$ (the derived-$N_e$–census slope) drives $K$ to a boundary:
+the curve is flat and the scaling normalization is unidentified. No
+physically meaningful single scaling law covers the survey
+(Supplementary Fig. 13).
+
 = A test against compiled cross-species data
 
 Using Buffalo's (2021) combined dataset of 172 metazoan taxa (census
@@ -1283,6 +1296,30 @@ which is parameter non-identifiability, not support. Script and full
 sensitivity table (thresholds, screened/all, nonviolators, free-$mu$):
 #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/central_gbgc_fit.py")[analysis/central_gbgc_fit.py],
 #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv")[central_gbgc_fit.tsv].
+
+== Power-law $N_e$–$N_c$ scaling fit. The census-axis substitution
+diagnostic generalizes to $N_e = a N_c^b$:
+
+$ pi_(c h)(N_c) = A (N_c \/ K)^b \/ (1 + (N_c \/ K)^b), quad
+ A = mu \/ (u delta), quad K^b = 1 \/ (4 u delta a), $
+
+with $mu = 10^(-8)$. We fit $A$, $K$ and $b$ one-sidedly: $A$ is
+profiled out as the exact minimum that puts every point on or below the
+curve, and the remaining parameters minimize mean log-slack. The
+free-$b$ fit returns $b = 2.276$, $A = 0.01269$ (so $u delta = 7.9
+times 10^(-7)$), $K = 1.08 times 10^(3)$, and $a = 0.0393$, implying
+$N_e = 1.8 times 10^(12)$ at $N_c = 10^6$ and $N_e = 8.0 times
+10^(25)$ at $N_c = 10^(12)$ -- an effective size orders of magnitude
+above census, the opposite of the measured $N_e$–$N_c$ compression.
+Fixing $b = 1$ requires $N_e = 2{,}479 N_c$ everywhere; fixing
+$b = 0.087$ (the slope of the derived-$N_e$–census regression) drives
+$K$ to the lower boundary of the fit, where the curve is effectively
+flat and the scaling normalization is unidentified. The one-sided
+upper-envelope criterion therefore does not identify a physical scaling
+law; it identifies the low-census points as the binding constraint.
+Script and full parameter table:
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/central_gbgc_scaling_fit.py")[analysis/central_gbgc_scaling_fit.py],
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/results/vgp500/v1/swdef_audit/central_gbgc_scaling_fit.tsv")[central_gbgc_scaling_fit.tsv].
 
 == Census sizes. Actual $N_c$ values are compiled from global abundance
 models (birds: Callaghan et al. 2021; land mammals: Greenspoon et al.

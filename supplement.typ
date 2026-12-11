@@ -187,3 +187,27 @@
     point, not support for the theory. `analysis/central_gbgc_fit.py`;
     `results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv`.],
 )
+
+#figure(
+  image("results/vgp500/v1/figs/fig_central_gbgc_scaling_fit.png", width: 100%),
+  caption: [Power-law $N_e$–$N_c$ scaling sensitivity for the one-sided
+    census-axis fit. Substituting $N_e = a N_c^b$ into the
+    neutral-plus-gBGC W/S expectation gives $pi_(c h) = A (N_c \/ K)^b
+    \/ (1 + (N_c \/ K)^b)$ with $A = mu \/ (u delta)$, $K^b = 1 \/ (4
+    u delta a)$, and $mu = 10^(-8)$. _Panel A:_ core $pi_(c h)$ against
+    $N_c$ with three one-sided envelopes: free $b$ (black, $b = 2.276$),
+    $b = 1$ (red dashed; $N_e$ proportional to $N_c$), and $b = 0.087$ (green
+    dotted, the derived-$N_e$–census regression slope); all points are
+    on or below by construction. _Panel B:_ the corresponding implied
+    $N_e = a N_c^b$ against $N_c$, with the identity line $N_e = N_c$.
+    The free fit needs $N_e = 1.8 times 10^(12)$ at $N_c = 10^6$ and
+    $8.0 times 10^(25)$ at $N_c = 10^(12)$ -- effective sizes orders of
+    magnitude above census, the opposite of the measured compression.
+    $b = 1$ requires $N_e = 2{,}479 N_c$ throughout. The measured-slope
+    fit drives $K$ to the lower boundary ($approx 0.01$), where the
+    curve is effectively flat and the scaling normalization is
+    unidentified. No physically meaningful single power-law scaling
+    rescues the global census-axis bound; the low-census points are the
+    binding constraint. `analysis/central_gbgc_scaling_fit.py`;
+    `results/vgp500/v1/swdef_audit/central_gbgc_scaling_fit.tsv`.],
+)

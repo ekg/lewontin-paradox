@@ -662,6 +662,19 @@ keeps a short result + figure and points to S12. Nonviolator-fit
 central uδ; W/S ceiling 0.0298 is 4.2× ABOVE central 0.0071; total
 0.0392). [guide: DONE; reviewer final verification]
 
+U6. Power-law Ne~Nc scaling sensitivity (operator question): the Hill
+family N_e=aN_c^b substituted into the neutral-plus-gBGC expectation
+(A=mu/(uδ), K^b=1/(4uδ a), W/S face, one-sided envelope). Free fit
+returns b=2.276, A=0.01269, uδ=7.88e-7, K=1084, a=0.0393 -> Ne≈1.8e12
+at Nc=1e6 and ≈8.0e25 at Nc=1e12: effective sizes orders of magnitude
+ABOVE census, the opposite of the measured compression. b=1 requires
+Ne≈2,479 Nc; b=0.087 (derived-Ne-census slope) pushes K to the lower
+boundary with the curve effectively flat and the normalization
+unidentified. Therefore no physically meaningful single power-law
+scaling rescues a global census-axis bound; the low-census points are
+the binding constraint. Scripts/tables: central_gbgc_scaling_fit.py +
+TSV; new supplement S13. [guide: committed; reviewer verification]
+
 ## Acceptance criteria for "done"
 
 - Every item above resolved, superseded, or explicitly waived by the
