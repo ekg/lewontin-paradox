@@ -328,7 +328,10 @@ published-$pi$ concordance subset the wild-only median ratio is $1.33$
 (10/16 within 0.7--1.5×; full-set median 1.37), and dividing the cap by
 that factor brings it to $0.0127 \/ 1.33 approx 0.0096$ -- still
 $1.71 times$ the corrected central, closing about one-third of the
-central gap. The remainder is the $mu$ definition (W/S-stratum versus
+central gap. The concordance subset contains no frontier species
+(published-$pi$ species are moderate-diversity), so the frontier height
+cannot be directly checked by concordance; the factor $approx 1.4$
+enters the budget with that limitation, not as a correction. The remainder is the $mu$ definition (W/S-stratum versus
 genome-wide), CpG inflation of the measured $pi_(c h)$ ($approx
 10$--$26%$ on the CpG-free sensitivity), species-varying $u$ and $delta$
 (Clessin et al. 2025), and -- the open compressor -- the class-blind
@@ -930,7 +933,7 @@ admixture-dominated, and it is.
 The dipteran anchor is sharper still. Drosophila mutation rates ($approx
 2.8$--$5.5 times 10^(-9)$) against directly measured non-crossover
 conversion rates ($approx 2.1 times 10^(-8)$ per site) leave selection
-against weak alleles ineffective ($N_e u delta < 1$): gBGC never engages,
+against weak alleles ineffective ($4 N_e u delta < 1$): gBGC never engages,
 consistent with its published absence in _D. melanogaster_. Drosophilid
 and culicid literature $pi$ values ($0.001$--$0.033$) sit where the
 drift regime puts them, unconstrained by any ceiling. As a within-modality
