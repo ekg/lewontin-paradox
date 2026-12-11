@@ -128,13 +128,12 @@ pi_ch 0.0127 / pi_co 0.0038 / pi_total 0.0164; u-delta inversion
 Electrona #2 closest to plateau. Commit 86ad276. [done, frozen, core]
 
 B13. NEW (sweep catches for prose): (a) non-vertebrate rows in the
-survey claims — 4 Ascidiacea, 1 Asteroidea (starfish), 1 class-NA;
-"515 vertebrate species" needs reconciliation with the actual
-vertebrate-only count; (b) screen hole — flag=FALSE means passed, but
-the dirty-fraction threshold misses retained-haplotig cases (great
-white 11.6% dirty, pi 0.07; Telmatherina 58% dirty passed); core-strata
-rework makes the limit immune, but Methods should credit the partition,
-not the screen, with junk handling. [open: guide, numbers delivered]
+survey claims — RESOLVED: abstract and survey section now state 509
+vertebrates + six non-vertebrate/unclassified rows; Methods excludes the
+six rows from all vertebrate claims; (b) screen hole — RESOLVED: Methods
+now states the screen is a coarse triage, not a junk filter, and credits
+the compartment partition with junk handling (great white 11.6% dirty,
+Telmatherina 58% dirty passed). [done]
 
 B12. NEW (operator-directed): the neutrality-deficit metric — every
 species' distance below the plateau, D = -log10(pi/L). Results
