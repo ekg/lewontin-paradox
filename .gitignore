@@ -36,3 +36,9 @@ analysis/guix-profile*
 .env
 __pycache__/
 supplement.pdf
+
+# large PSMC run output (359 GB): never commit
+results/vgp500/v1/psmc/
+
+# throwaway pilot windows
+results/vgp500/v1/psmc_tasks*.tsv

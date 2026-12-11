@@ -169,7 +169,7 @@
     is the extreme witness), so $N_e := N_c$ fails at low census and no
     positive $u delta$ exists. For $N_c >= 10^7$ the tight fit is
     $u delta = 8.23 times 10^(-7)$ (W/S ceiling 0.01215; total-$pi$
-    equivalent 0.01599 at $f_(c h) = 0.76$), binding on _Peromyscus
+    binding species' own total 0.01448), binding on _Peromyscus
     maniculatus_ (0.012145 at $N_c = 4.0 times 10^8$); all 82 screened
     species in the regime sit on or below it, and all 109 give the same
     value. This is consistent with the height budget's cap-implied
@@ -178,7 +178,7 @@
     witnesses does not restore a global fit: the tight fit over the
     remaining 242 species is $u delta = 3.35 times 10^(-7)$, $4.2 times$
     *below* the measured central $u delta = 1.40 times 10^(-6)$; the
-    implied W/S ceiling 0.0298 (total 0.0392) is $4.2 times$ *above*
+    implied W/S ceiling 0.0298 (total 0.0357) is $4.2 times$ *above*
     the central ceiling 0.0071. Mid-census species constrain it. Panel B: the
     free-$mu$, free-$u delta$ envelope of total core $pi$ recovers the
     empirical limit ($A = 0.01646$, $K = 1.06 times 10^(3)$) only at

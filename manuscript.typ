@@ -64,8 +64,9 @@ edge, not a featureless narrow range.
   image("results/vgp500/v1/figs/fig01_plateau.pdf", width: 100%),
   caption: [Lewontin's Plateau. Core heterozygosity against census size for
   the 275 species with compiled census data. _A:_ the survey, with the
-  empirical limit $L = 0.0165$ (dashed) and the neutral-plus-gBGC ceiling
-  fitted to the upper quantile (solid). _B:_ the fitted asymptote against the
+  empirical limit $L = 0.0165$ (dashed) and a one-parameter envelope with
+  the neutral-plus-gBGC functional form, fitted to the upper quantile of
+  total $pi$ (solid); the theory's own object is the W/S-stratum fit, $0.0122$. _B:_ the fitted asymptote against the
   quantile level. _C:_ cumulative distribution of core $pi$, locating the
   measured-parameter prediction, the fitted ceiling and the limit.],
 ) <fig_pi_vs_nc>

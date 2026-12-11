@@ -36,7 +36,7 @@ the cited conversion and bias ranges), 0.004 to 0.018 over their full
 ranges at mu_(S→W) = 1e-8. The core cap implies u-delta = mu_(S→W) /
 cap_ch ~ 7.9e-7, a factor ~1.78 below the measured central 1.40e-6,
 with total-pi quantities compared against the f_ch-converted interval
-(0.0053–0.0237 at f_ch ~ 0.76). The neutrality deficit -- every
+(0.0048–0.0216 at f_ch 0.835). The neutrality deficit -- every
 species' distance below the plateau -- is structured: the median
 census-bearing screened species realizes ~19% of the limit, the deficit
 falls with census size, and the census-tail lanternfish, at ~90%, is

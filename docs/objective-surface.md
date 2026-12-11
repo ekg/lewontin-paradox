@@ -68,7 +68,7 @@ correction): cap_ch 0.0127 (core) at μ_S→W = 1e-8 -> u*delta = 7.9e-7,
 a factor ≈1.78 below the cited-midpoint central 1.40e-6 (u 7.875e-6 ×
 δ 0.178); the central W/S ceiling is 0.0071 at the same μ; the full
 measured range [0.004,0.018] at μ=1e-8 is unchanged; total-π converted
-central 0.0071/0.76 = 0.0093 (converted interval [0.0053,0.0237]).
+central 0.0071/0.835 = 0.0085 (converted interval [0.0048,0.0216]).
 Calibrated cap 0.00955 = 1.35× central. [in prose, verified by
 implementer]
 
@@ -104,7 +104,7 @@ B8. RESOLVED (superseded my own urgent claim): the raw-OLS "fish null" was a
 census-subset, no-phylogeny artifact. AUTHORITATIVE per-clade PGLS (official
 tree; contrast_share_swdef.tsv): coalescent axis POSITIVE IN ALL THREE major
 clades — fish +0.0750 p=0.0049 n=139 (top1 17.3%, LOO robust), mammalia
-+0.0392 p=0.0024 n=109, aves +0.0453 p=0.0146 n=116. The old abstract's
++0.0357 p=0.0024 n=109, aves +0.0453 p=0.0146 n=116. The old abstract's
 fish +0.101 was this test pre-divergence-v2; current number +0.075. Census
 axis (two-axis subset): fish +0.0275 p=0.0012 (drift-leak; fish census
 tracks Ne, rho=0.69), mammals/birds flat n.s. Mu-free (Rgc) signs preserved,
@@ -261,7 +261,7 @@ Remaining: contributions fix (D3, needs operator input on attribution).
 D2. Finding (ii) re-scope in prose — FINAL STORY (supersedes both earlier
 draft directions; entries from swdef_audit/sign_structure.tsv, commit
 a592e3e): SUBSTITUTION coalescent axis all three major clades positive
-(fish +0.0750 p=0.0049 n=139 distributed; mammalia +0.0392 p=0.0024 n=109
+(fish +0.0750 p=0.0049 n=139 distributed; mammalia +0.0357 p=0.0024 n=109
 concentrated top1 54.8%; aves +0.0453 p=0.0146 n=116); census axis flat in
 mammals/birds, small drift-leak in fish (+0.0275 p=0.0012) where census
 tracks Ne (rho=0.69); mu-free proxy preserves all signs (not a mutation-
@@ -295,7 +295,7 @@ overclaims removed: two-cap, 12% central agreement, clade-uniform
 height, terminal-branch/every-clade). Current abstract anchors: L =
 0.0165 sample-max + margin (2/354 exceed, both census-less); central
 W/S ceiling 0.0071 at measured midpoints (uδ=1.40e-6) and full range
-[0.004,0.018] at μ=1e-8, total-π converted [0.0053,0.0237]; cap/central
+[0.004,0.018] at μ=1e-8, total-π converted [0.0048,0.0216]; cap/central
 1.78, calibrated 1.35 (no fractional claim); pairwise ΔNe PGLS
 +0.054/decade; deficit close (19% qualified census-bearing screened,
 lanternfish ~90%). Keywords line added; cover-letter.md drafted at
@@ -524,8 +524,8 @@ only Spea touches 0.0127, top-10 span ~0.0090-0.0127); "within 12%"
 REMOVED -> height budget (corrected W/S ceiling at μ=1e-8 spans
 [0.004,0.018] over full u/δ ranges; central 0.0071 from the cited
 midpoints u=7.875e-6, δ=0.178 -> uδ=1.40e-6; total-π quantities
-compare to the stratum-converted [0.0053,0.0237] at f_ch≈0.76,
-central equivalent 0.0093; cap inversion 7.9e-7 = 1.78× below central;
+compare to the stratum-converted [0.0048,0.0216] at f_ch=0.835,
+central equivalent 0.0085; cap inversion 7.9e-7 = 1.78× below central;
 wild-only concordance factor ~1.4 (median 1.33) reduces the discrepancy
 from ≈1.78× to ≈1.35× (no fractional claim); u-underestimation cuts the
 WRONG way; remainder μ definition, CpG inflation (10-26%), species u/δ,
@@ -611,7 +611,7 @@ scoped to the single-site model with empirical ownership left open;
 single-site mechanism "does not account for" sampled-range compression
 (not absolute "cannot explain"); consistency stated with the right
 denominators (W/S cap 0.0127 in [0.004,0.018]; total edge 0.0165 in
-converted [0.0053,0.0237]) — agreement, not ownership. Mirror fixes in
+converted [0.0048,0.0216]) — agreement, not ownership. Mirror fixes in
 cover letter. [guide: compiled clean; reviewer final verification]
 
 ## U. Central-figure restoration + one-sided fit audit (operator: the fit figure was missing)
@@ -632,12 +632,12 @@ screened) have π_ch > 4Ncμ, extreme witness corroboree frog (Nc=100,
 substitution at low census (bottlenecks, admixture, current census <<
 long-term Ne), NOT of the ceiling, which constrains via Ne. Dropping
 the witnesses does not rescue the global fit: tight uδ on the
-remaining 242 = 3.35e-7, W/S ceiling 0.0298, total 0.0392 (4.2× below
+remaining 242 = 3.35e-7, W/S ceiling 0.0298, total 0.0357 (4.2× below
 the measured central 0.0071). [done, committed TSV]
 
 U3. High-census fit: Nc >= 1e7 (n=82 screened; all 109 gives the same
 value) tight uδ = 8.23e-7, W/S ceiling 0.01215, total-equivalent
-0.01599 at f_ch=0.76, binding Peromyscus maniculatus (π_ch 0.012145 at
+W/S face 0.01215, ratio 1.71x (species own total 0.01448), binding Peromyscus maniculatus (π_ch 0.012145 at
 Nc=4.0e8); all points in the regime on/below. Consistent with the
 height budget's cap-implied 7.9e-7 and measured central 1.40e-6 — not
 an independent parameter estimate (the substitution remains an
@@ -660,7 +660,7 @@ subsection ("Census-axis substitution fit"), while the Results section
 keeps a short result + figure and points to S12. Nonviolator-fit
 4.2-times stated direction-explicit (uδ=3.35e-7 is 4.2× BELOW measured
 central uδ; W/S ceiling 0.0298 is 4.2× ABOVE central 0.0071; total
-0.0392). [guide: DONE; reviewer final verification]
+0.0357). [guide: DONE; reviewer final verification]
 
 U6. Power-law Ne~Nc scaling sensitivity (operator question): the Hill
 family N_e=aN_c^b substituted into the neutral-plus-gBGC expectation
