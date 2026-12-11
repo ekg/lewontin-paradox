@@ -291,6 +291,72 @@ D5. Bolding in abstract: remove. [M3, folded into A4]
 D6. fig15 (Ne-vs-Nc) promoted: caption-attention to the weak correlation as
 a result (compression portrait). [chat, done as figure; prose pending]
 
+## F. Tract-level reframing (operator read-through 2026-02; owner: shared)
+
+F1. The scale error named: the bias has a direction at a mismatch; what
+gets inherited is a TRACT of sequence. GC-conserving variants are not an
+unaffected control -- the "immune stratum" assumption is exactly what
+the hypothesis calls into question. Two-mismatch phase-reversal example:
+the allele transmitted at the second site rides along with whichever
+homolog repair favors at the first, regardless of the second site's GC
+class; reversing the phase reverses the rider; no consistent preference
+at the second site despite repeated dependence on biased repair nearby.
+A GC-specific molecular bias with genealogical consequences across both
+classes. [operator read-through]
+
+F2. Molecular precedent: Lesecque et al. 2013 (MBE 30:1409-1419, DOI
+10.1093/molbev/mst056) -- yeast crossover dataset: mismatches at the
+ENDS of a conversion tract predict which donor haplotype is copied,
+carrying internal mismatches regardless of composition; gBGC associated
+with crossovers, longer tracts, driven by alleles at tract extremities.
+Later tetrad study: Liu H et al. 2017 (Nat Ecol Evol 1:1650) -- no
+overall GC bias in yeast tetrads; prevalence/strength remain empirical
+questions. REFS ADDED to manuscript. [guide, done]
+
+F3. Fig 1B: keep as the single-site prediction; put the two-mismatch
+phase-reversal example BESIDE it -- a reader can then see exactly which
+assumption changes when repair acts on tracts. Fig 1B currently assigns
+GC-conserving diversity the trajectory (1-X)4Ne mu; the stratified-test
+section calls that class "structurally immune" -- the coupling is what
+its equations leave out. [implementer: companion panel; guide: caption]
+
+F4. Stratified-test reframe in prose: the near-1:1 scaling of Fig 6B is
+compatible with both classes sharing the genealogical consequences of
+biased tract transmission; coupling also arises under ordinary shared
+demography; the figure leaves explanations open. The decisive-test
+framing was wrong: the stratified test decides the single-site
+mechanism, not the tract-level one. Section header and body revised;
+"structurally immune" language revised. [guide, done]
+
+F5. Sharper question as the paper's center (bioRxiv positioning): can a
+transmission bias whose direction is set by GC-changing mismatches
+shorten genealogies across enough surrounding sequence to account for
+the compression in both classes? RESERVE the claim that tract-level
+bias quantitatively explains the height of the genome-wide plateau. The
+single-site calculation gives a scale for directly biased mismatches;
+extending to whole-genome diversity requires the frequency of joint
+repair, the persistence of linkage, and their effect on coalescence.
+Intro closer, shape paragraph, and abstract closer updated. [operator,
+guide, done]
+
+F6. Empirical discriminators to check (implementer queue): (a) the
+cap-height ratio (pi_ch 0.0127 / pi_co 0.0038 ~ 3.3) vs the mutation-
+class ratio (6 GC-changing classes : 2 GC-conserving = 3:1) -- suggestive
+coincidence or one-mechanism signature?; (b) the finch fine-scale local
+pi_co vs recombination: under tract-coupling, pi_co should ALSO deplete
+locally (weaker, proportional?) where recombination is intense -- the
+within-genome test of the tract-coupling prediction (single-site gBGC
+predicts pi_co unaffected locally); (c) the martingale/marginal-Kingman
+caveat: the Wiuf-Hein result is for UNBIASED conversion; the biased-ARG
+marginal at coupled sites is the open theory extension. [open:
+implementer a+b; shared c]
+
+F7. Lean: two-mismatch phase-reversal lemma (the seed of the
+extension); the biased-ARG extension program (frequency of joint repair,
+persistence of linkage, effect on coalescence) as the formalization's
+next module -- flagged open, not over-claimed. [open: shared -- operator
+decision on timing vs bioRxiv]
+
 ## E. Meta-process (owner: operator + both agents)
 
 E1. Operator passes through the document logging specific issues (voice
