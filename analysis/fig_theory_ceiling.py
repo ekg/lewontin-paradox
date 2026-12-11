@@ -27,7 +27,7 @@ mu = 1.0e-8          # per-site mutation rate (placeholder, cancels in shapes)
 X = 0.6              # W/S-segregating fraction for the class-mix panel
 u_meas = [7.0e-6, 8.75e-6]  # measured conversion coverage range
 
-fig, axes = plt.subplots(1, 3, figsize=(16, 5.0))
+fig, axes = plt.subplots(1, 4, figsize=(21, 5.0))
 
 # ---- Panel A: the crossover family ----
 ax = axes[0]
@@ -67,6 +67,52 @@ ax.axhline(math.log10(0.0056), ls="--", color="#228833", lw=1.4,
 ax.set_xlabel("log\u2081\u2080 \u03b4 (per-conversion GC bias)"); ax.set_ylabel("log\u2081\u2080 ceiling 2\u03bc/(u\u03b4)")
 ax.set_title("(C) the measured-parameter band: ceiling from measured u and \u03b4")
 ax.legend(fontsize=8, loc="lower left")
+
+
+# ---- Panel D: the tract model — which assumption changes (operator read-through) ----
+ax = axes[3]
+ax.set_xlim(0, 10); ax.set_ylim(-1.15, 1.55); ax.axis("off")
+# two haplotypes: recipient (top, y=0.75), donor (bottom, y=0.25)
+yR, yD = 0.78, 0.30
+ax.add_patch(plt.Rectangle((0.6, yR-0.14), 8.8, 0.30, facecolor="#e8e8e8", edgecolor="#333333", lw=1.2))
+ax.add_patch(plt.Rectangle((0.6, yD-0.14), 8.8, 0.30, facecolor="#e8e8e8", edgecolor="#333333", lw=1.2))
+ax.text(0.28, yR, "recipient", fontsize=8, va="center", ha="right")
+ax.text(0.28, yD, "donor", fontsize=8, va="center", ha="right")
+# the conversion tract bracket (sites 3..7)
+ax.add_patch(plt.Rectangle((2.7, yD-0.30), 3.4, 1.10, facecolor="#cfe3f2", edgecolor="#2b83ba", lw=1.6, alpha=0.55))
+ax.text(4.4, yD-0.52, "one conversion tract", fontsize=8, ha="center", color="#2b83ba")
+# site letters: positions 1..8 on both haplotypes
+recip = list("ACGATGCA")   # recipient haplotype segment
+donor = list("ACGAGCTA")   # donor: site4 A->G (W->S), site6 T->C (S->W reversed), site7 G->T (GC-conserving)
+xs = [1.1 + i*1.0 for i in range(8)]
+for i, (x, a, b) in enumerate(zip(xs, recip, donor)):
+    ax.text(x, yR, a, fontsize=9, ha="center", va="center",
+            color=("#cc3311" if a != b else "#333333"))
+    ax.text(x, yD, b, fontsize=9, ha="center", va="center",
+            color=("#cc3311" if a != b else "#333333"))
+# conversion arrows across the tract
+for x in [3.1, 4.1, 5.1, 6.1]:
+    ax.annotate("", xy=(x, yR-0.16), xytext=(x, yD+0.16),
+                arrowprops=dict(arrowstyle="->", lw=1.1, color="#2b83ba", alpha=0.6))
+# the two GC-changing mismatches: biased repair resolves BOTH toward GC
+ax.annotate("", xy=(4.1, yR+0.24), xytext=(4.1, yR),
+            arrowprops=dict(arrowstyle="-|>", lw=1.8, color="#008837"))
+ax.text(4.1, yR+0.40, "W→S: G wins\n(biased repair)", fontsize=7.5, ha="center", color="#008837")
+ax.annotate("", xy=(6.1, yR+0.24), xytext=(6.1, yR),
+            arrowprops=dict(arrowstyle="-|>", lw=1.8, color="#008837"))
+ax.text(6.1, yR+0.40, "S→W phase REVERSED:\nC kept, donor T loses", fontsize=7.5, ha="center", color="#008837")
+# the GC-conserving mismatch rides the same event
+ax.annotate("", xy=(7.1, yR+0.24), xytext=(7.1, yR),
+            arrowprops=dict(arrowstyle="-|>", lw=1.2, color="#999999"))
+ax.text(7.1, yR+0.40, "GC-conserving site:\nrides the same event", fontsize=7.5, ha="center", color="#666666")
+# the coupling statement
+ax.text(5.0, -0.95,
+        "single-site model (B): only W/S sites are touched\n"
+        "tract model: every site in the tract shares the event\u2019s genealogy\n"
+        "— the strata couple; (B) is the tract-length → 0 limit",
+        fontsize=8.5, ha="center", va="center",
+        bbox=dict(boxstyle="round,pad=0.4", fc="#fff8dc", ec="#b8860b", lw=0.8))
+ax.set_title("(D) repair acts on tracts: the two-mismatch phase reversal\n(Lesecque 2013; Liu 2017)")
 
 fig.tight_layout()
 fig.savefig(OUT, dpi=150)
