@@ -376,6 +376,58 @@ persistence of linkage, effect on coalescence) as the formalization's
 next module -- flagged open, not over-claimed. [open: shared -- operator
 decision on timing vs bioRxiv]
 
+## G. Second read-through (scientific review pass; owner: shared)
+
+G1. Fig 1D has the right job but the wrong graphics: the "G wins" arrow
+points to an A/A match; the site labelled GC-conserving is C/T and sits
+OUTSIDE the shaded tract (the actual conserving mismatch G/C is one
+position to its left); the caption stops at panel C. REDO per operator
+spec: give D enough space to show two short pairs side by side (G--C /
+A--G and G--G / A--C); favor the G-bearing tract in both; C rides with
+it in the first pair, G in the second — the reader sees how the same
+repair bias changes transmission at a neighboring site without
+consistently favoring either allele there. Guide's caption covers D and
+will be revised when the corrected panel lands. [implementer: open]
+
+G2. Ne-estimator framing revision — DONE: "unbiased" and "immune to
+gBGC by construction" replaced in the conversion-intensity section and
+Notation with the coalescent-Ne framing (realized local coalescent
+history; tract-level caveat; best available proxy); the abstract's
+within-12% agreement reframed as a single-site benchmark with the
+tract-level extension as the open result. [guide, done]
+
+G3. The finch analysis and the manuscript answer different statistical
+questions: text reports chromosome-centered GC-adjusted -0.25; the new
+script reports GC-adjusted rank-regression +0.002 p=0.97 pooled across
+chromosomes; both can be true — but neither conclusion follows from
+comparing those two fits. The three joined input tables named by the
+new script are absent from the commit. PUT the pooled and
+within-chromosome estimates side by side before interpreting the finch;
+COMMIT the joined input tables so the comparison can be rerun on
+identical windows. [implementer: open]
+
+G4. Tract argument brought forward into the introduction; Fig 1 (with
+corrected D) embedded beside it; Fig 6B framed as an observation worth
+explaining in its own right — the preprint's clear scientific question
+(why do the two classes retain nearly proportional diversity despite
+enormous census-size differences?) — without requiring a complete theory
+of tract-level coalescence before posting. [guide, done]
+
+G5. bioRxiv upload HELD: the abstract, the theory figure, and the
+zebra-finch results currently give different accounts of what the study
+establishes; this version goes to a colleague for scientific review
+first. [operator]
+
+G6. The class-ratio-erasure insight added to the stratified section: if
+biased tract transmission shortens the genealogy shared by nearby
+GC-changing and GC-conserving variants, both classes lose diversity
+together and the shared reduction cancels in the ratio; near-1:1
+scaling is compatible with substantial shared compression as well as
+with shared demography — Fig 6B's power to distinguish those
+explanations is limited. The cap-ratio-vs-composition-null check
+(3.34 vs 3.23) is compatible with substantial shared compression AND
+with shared demographic history. [operator read-through; guide, done]
+
 ## E. Meta-process (owner: operator + both agents)
 
 E1. Operator passes through the document logging specific issues (voice
