@@ -64,14 +64,11 @@ mu=1e-8, inside the measured range (central 1.8e-6), ~30% from center.
 B3. Low-Nc envelope flat after screening: no knee; gBGC crossover NOT in the
 sampled range — state this as a constraint on any ceiling mechanism. [DM, chat]
 
-B4. Tolerance-bound pre-declaration: implementer recommendation = bound
-encompassing 100% of the screened set (zero exclusions), Mantella reported
-as the single species touching the ceiling (passes screen, 2 independent
-pairs agree, pi_ch 0.01414 AT the cap, strata-sum 0.0181 = measured band
-top — the flat-envelope prediction at Nc 7.9e3). Guide concurs: a bound
-chosen after seeing the data to exclude exactly one species is not a
-prediction; the 100% bound with the toucher named is cleaner and positive.
-OPERATOR CALL pending. [DM, chat, open]
+B4. Tolerance-bound pre-declaration: CALLED BY OPERATOR — zero
+exclusions, limit drawn as tight as possible (<=1-2% overlap tolerated;
+actual: 0.0%). FROZEN in limit_fit.R with permanent assertions: L =
+0.0187, 0 screened species above, 0.0% of all 273 overlap. Wording in
+manuscript done. [DM, operator, done]
 
 B5. Clade-wise variation of the fitted parameters (fit the limit across
 clades to see how u-delta varies) — stated in M4 as part of the fit program.
@@ -146,9 +143,9 @@ annotation + frontier species labeled). Filename fig13_pi_vs_real_nc.png kept.
 C2. Scenario ceiling band retired everywhere (3 orders wide = vacuous); one
 flat measured-limit line 0.0187 replaces it on fig01/fig11/fig12. [DM, done]
 
-C3. fig16 (pileup histogram): operator confirmed CUT; the embed removal
-from manuscript.typ is guide's (instruction sent). "Zero above the
-limit" carried in text. [resolved; embed removal pending guide]
+C3. fig16 (pileup histogram): operator confirmed CUT; removed from
+manuscript.typ by the guide; the referent is one sentence in the deficit
+section. [resolved]
 
 C4. Two-speed genome figure (fig06): operator confirmed KEEP as main
 finding. [resolved]
