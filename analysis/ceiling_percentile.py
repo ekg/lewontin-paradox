@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Where does the theory-predicted gBGC ceiling sit in the observed distribution?
+"""Where does the measured-parameter central value sit in the observed distribution?
 
-The measured-parameter W/S ceiling is mu_SW/(u*delta) = 0.0071 at mu = 1e-8
-(central), with the measured ranges spanning [0.004, 0.018]. A ceiling is an
-upper envelope, so the quantity to compare it against is not the median of the
-survey but its upper tail. This script reports, without any fitting:
+The measured-parameter W/S central value is mu_SW/(u*delta) = 0.0071 at mu =
+1e-8, with the measured ranges spanning [0.004, 0.018]. EPISTEMICS: it is a
+PERCENTILE statement, not a bound -- exceedance is the upper tail crossing
+the central value, and its rise with census says the tail crosses at high
+census, NOT that species approach a bound from below. The cap-vs-central
+factor (0.0127 / 0.0071 = 1.78) is the height budget's own tension re-shown,
+not resolved. This script reports, without any fitting:
 
-  (1) the weighted percentile at which the predicted ceiling falls in the
-      observed distribution of the W/S stratum pi_ch;
-  (2) the fraction of species exceeding the predicted central value and the
-      observed envelope, by census tier;
-  (3) the same by census decade -- the approach-from-below signature.
+  (1) the weighted percentile at which the measured central value falls in
+      the observed distribution of the W/S stratum pi_ch;
+  (2) the fraction of species exceeding the measured central value and the
+      exact fitted envelope, by census tier;
+  (3) the same by census decade (tail-crossing profile, not approach).
 
 Two weightings are reported: uniform, and w = log10(Nc), a mild emphasis on
 equilibrated high-census populations (effective sample size 257/275, so it is
@@ -33,9 +36,13 @@ DS = ROOT / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 RATES = ROOT / "results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv"
 OUT = ROOT / "results/vgp500/v1/figs/fig_ceiling_percentile.png"
 TSV = ROOT / "results/vgp500/v1/swdef_audit/ceiling_percentile.tsv"
-CEIL_CENTRAL = 0.0071      # measured-parameter W/S central, mu_SW = 1e-8
+CEIL_CENTRAL = 0.0071      # measured-parameter central VALUE (not a bound)
 CEIL_LO, CEIL_HI = 0.004, 0.018
-ENVELOPE = 0.0121          # fitted upper envelope (Nc>=1e7 one-sided / tau=.99)
+ENVELOPE = 0.012154652     # EXACT fitted one-sided envelope (Nc>=1e7,
+                           # screened); at the cap 0.01265858 zero species
+                           # are above by construction; with the exact
+                           # envelope only Spea is above (1/275) -- the
+                           # rounded 0.0121 wrongly counted Peromyscus
 
 def key_of(s):
     w = "".join(c for c in s.lower().replace("(", " ").replace(")", "")
@@ -97,7 +104,7 @@ p_uni = pct_of(y, np.ones_like(y), CEIL_CENTRAL) * 100
 p_log = pct_of(y, w_log, CEIL_CENTRAL) * 100
 above = y > CEIL_CENTRAL
 print(f"n = {len(y)}; median pi_ch = {np.median(y):.5f}; max = {y.max():.5f}")
-print(f"measured central ceiling {CEIL_CENTRAL} sits at weighted percentile: "
+print(f"measured central value {CEIL_CENTRAL} sits at weighted percentile: "
       f"uniform {p_uni:.1f}%, log10Nc {p_log:.1f}%")
 print(f"species above it: {above.sum()} = {100*above.mean():.1f}% "
       f"(median Nc above {np.median(nc[above]):.3g}, below {np.median(nc[~above]):.3g})")
@@ -117,20 +124,20 @@ CL = {"Aves": "#ee6677", "Mammalia": "#cc3311", "Actinopterygii": "#4477aa",
       "Chondrostei": "#228833", "Holostei": "#228833", "Myxini": "#bbbbbb",
       "Petromyzonti": "#bbbbbb"}
 ax.axhspan(CEIL_LO, CEIL_HI, color="#76b7b2", alpha=0.14,
-           label="measured ceiling range [0.004, 0.018]")
+           label="measured-parameter range [0.004, 0.018]")
 ax.scatter(nc[~above], y[~above], s=13, alpha=0.5, color="#9fc3da",
            edgecolors="none", label=f"below central ({int((~above).sum())})")
 ax.scatter(nc[above], y[above], s=26, alpha=0.9, color="#cc3311",
            edgecolors="white", linewidths=0.4,
            label=f"above central ({int(above.sum())})")
 ax.axhline(CEIL_CENTRAL, color="#0b6e62", ls="--", lw=1.9,
-           label=f"measured central ceiling {CEIL_CENTRAL}")
+           label=f"measured central value {CEIL_CENTRAL}")
 ax.axhline(ENVELOPE, color="#333333", ls=":", lw=1.4,
-           label=f"observed envelope {ENVELOPE}")
+           label=f"fitted one-sided envelope {ENVELOPE:.4f}")
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xlabel("actual census size $N_c$")
 ax.set_ylabel("core $\\pi_{GC-ch}$ (W/S stratum)")
-ax.set_title("A.  The predicted ceiling is an upper envelope")
+ax.set_title("A.  The central value is a percentile, not a bound")
 ax.legend(fontsize=6.9, loc="lower right", framealpha=0.93)
 
 o = np.argsort(y)
@@ -148,7 +155,7 @@ for val, lab, col in [(CEIL_CENTRAL, f"{CEIL_CENTRAL}", "#0b6e62"),
 ax2.set_xscale("log")
 ax2.set_xlabel("core $\\pi_{GC-ch}$ (W/S stratum)")
 ax2.set_ylabel("cumulative percent of species")
-ax2.set_title("B.  Ceiling sits at the ~90th percentile")
+ax2.set_title("B.  The central value sits at the ~90th percentile")
 ax2.legend(fontsize=7.4, loc="upper left", framealpha=0.93)
 ax2.set_ylim(0, 101)
 
@@ -165,12 +172,12 @@ for x, f, nn in zip(xs, fr, ns):
 ax3.set_xticks(xs)
 ax3.set_xticklabels([f"$\\geq10^{{{int(np.log10(t))}}}$" for t in tiers], fontsize=8)
 ax3.set_xlabel("census tier ($N_c$ at or above)")
-ax3.set_ylabel("% above the central ceiling")
-ax3.set_title("C.  Excess rises with the census tier")
+ax3.set_ylabel("% above the central value")
+ax3.set_title("C.  The upper tail crosses the central value at high census")
 ax3.set_ylim(0, max(fr) * 1.45)
 
-fig.suptitle("The measured gBGC ceiling falls at the 90th percentile of observed "
-             "W/S diversity, and its exceedances concentrate at high census",
-             fontsize=12.5)
+fig.suptitle("The measured central value falls at the ~90th percentile of "
+             "observed W/S diversity; its exceedances (the upper tail "
+             "crossing it) concentrate at high census", fontsize=12.5)
 fig.savefig(OUT, dpi=200, bbox_inches="tight")
 print(f"\nwrote {OUT}\nwrote {TSV}")
