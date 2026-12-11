@@ -1007,7 +1007,7 @@ construction and now testable against the same 515-species dataset:
 
 = The formalization
 
-The argument is machine-checked in a 17-module Lean 4 library (depending
+The argument is machine-checked in a 19-module Lean 4 library (depending
 on Mathlib) at #link("https://github.com/ekg/lewontin-paradox/tree/main/lean/src/LewontinParadox")[`lean/src/LewontinParadox`].
 It contains, with no `sorry`, the marginal-coalescent invariance
 (neutrality of unbiased conversion), the gBGC
@@ -1016,7 +1016,22 @@ self-limiting saturation, the mutation–selection–drift crossover, the
 asymmetric-mutation case showing that the ceiling is set by the GC → AT rate
 alone, the linkage-based distinction between repeat and single-copy
 diversity, the genome-mix flatness theorem, and the recombination-homology
-feedback. The
+feedback. The two-mismatch phase reversal (Fig. 1D) is a proved lemma set
+(`PhaseReversal.lean`): orientation irrelevance (the W→S-phase and S→W-phase
+configurations are indistinguishable at the outcome level); the opposite-
+phase pair inside one tract nets the recipient $2 delta$ expected GC (neutral-
+drift contributions cancel, the pure bias doubles); the general $k_W$/$k_S$
+tract decomposition ($E["recipient GC gain"] = (k_W - k_S)/2 + (k_W + k_S) delta$);
+under phase balance the drift term cancels exactly and the gain is the pure
+bias $2k dot delta$ -- the bias term is phase-blind, the drift term is not,
+which is why gBGC survives orientation averaging as a selection-like force;
+and the per-covered-site bias contribution $u dot delta$ is the selection
+coefficient the library already identifies (`biasTerm_eq_selectionCoeff`) --
+the tract-level phase reversal is the mechanistic seed of the $s_"eff" = u
+delta$ coefficient. The joint-transmission program at coupled sites (the
+frequency of joint repair, the persistence of linkage, coalescence at
+coupled sites) remains the open next module -- the seed of the extension,
+not the extension. The
 single imported hypothesis is the Kingman mean $E[T_"MRCA"] = 2 N_e$;
 everything else is proven. The build is reproducible from two committed lock
 files (`lean-toolchain` for the Lean release, `lake-manifest.json` for the
