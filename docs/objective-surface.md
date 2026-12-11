@@ -153,6 +153,17 @@ decoded; authoritative per-species strata rates committed
 sum rules). all_swdef.tsv (the stratified test input) verified CLEAN —
 the centerpiece test stands. [DM, done]
 
+B14. Crossover-claim reconciliation (sweep catch): the manuscript's
+magnitude section said the crossover is "inside the sampled range" while
+Limits said "above the sampled range" — contradiction. Gamma arithmetic
+delivered to guide: Ne* = 1/(2*u*delta) = 3.2e5; derived-Ne range 2.5e3 to
+5.3e5 (2/511 = 0.4% past it); cap-touchers (Mantella, derived Ne ~8e4)
+sit at the cap 4x below the crossover — the cap binds where gBGC should
+not be saturated; the height-agreement question at its sharpest.
+Plus: quote cap_co 0.0038 / cap_tot 0.0164 numerically; CpG caveat
+(pi_ch includes CpG transitions; divergence asym excludes CpG).
+[open: guide; arithmetic delivered]
+
 ## C. Figures (owner: implementer)
 
 C1. Merged main Fig 4 = two-panel limit figure (A: plateau + flat limit
