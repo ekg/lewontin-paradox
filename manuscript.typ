@@ -260,11 +260,16 @@ scenario-grid band $[0.0007, 0.27]$ is retained as the primary, deliberately
 conservative test; this measured-parameter band is a refinement of it,
 0.42 orders wide against 2.6. The observed high-$N_e$ pile sits at about
 half the refined band's central value (median $pi approx 0.0056$). The
-limit fit locates the crossover inside the sampled range — the cap
-binds the frontier species at every census size (section 8; Fig 4B),
-while the bulk sits on the rising arm — and returns $u delta approx 1.6
-times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter
-central value. The ceiling magnitude
+fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$,
+within 12% of the measured-parameter central value. The implied
+crossover $N_e^* approx 1 / (2 u delta) approx 3.2 times 10^(5)$ sits at
+the top of the sampled derived-$N_e$ range (two of 511 species past
+it) -- yet cap-touchers exist at derived $N_e$ far below it: Mantella's
+derived $N_e approx 8 times 10^(4)$ is four times below $N_e^*$, yet it
+sits at the cap. Either the true coalescent $N_e$ of cap-touchers is
+much higher than the GC-conserving-derived value, or the cap's owner is
+the class-blind compressor coinciding with $2 mu_(S arrow W) \/ (u
+delta)$. The ceiling magnitude
 remains sensitive to $u$, the one parameter not directly measured: most
 conversion tracts fall in IBD sequence and leave no molecular footprint,
 so published rates are lower bounds on the true per-site coverage and the
@@ -499,7 +504,9 @@ strata satisfies both (zero census-bearing screened exclusions; 0.0%
 overlap on the census-bearing survey; 0.56% of the full screened
 vertebrate survey — two census-less species — inside the pre-declared
 1--2%). The cap implies $u delta approx 1.6 times 10^(-6)$ at $mu =
-10^(-8)$, within 12% of the measured-parameter central value. Every
+10^(-8)$, within 12% of the measured-parameter central value. The caps
+themselves are $pi_"ch" approx 0.0127$ and $pi_"co" approx 0.0038,
+summing to the total cap $approx 0.0164$. Every
 species therefore has a distance below the plateau: the neutrality
 deficit $D = -log_(10)(pi \/ L)$ (@fig_deficit). The median species
 realizes $approx 19%$ of the limit (median deficit $0.72$ log units;
@@ -874,10 +881,20 @@ construction and now testable against the same 515-species dataset:
   (ancient saturated polymorphisms look like junk on the spectrum
   statistic).
 
+- *CpG asymmetry in the strata:* the polymorphism $pi_"ch"$ includes
+  CpG transitions -- the fastest W→S class -- while the divergence
+  asymmetry excludes CpG and the composition nulls are CpG-excluded
+  approximations; the measured cap_ch therefore carries CpG
+  hypermutability that the pure gBGC-tract theory object does not, and
+  the cap-vs-ceiling height comparison inherits a CpG-content caveat.
+
 - *Effective $u$* remains the one unmeasured parameter of the ceiling;
-  the ceiling's magnitude is moot while the stratified test shows the
-  crossover lies above the sampled range, but $u$ sets where that
-  crossover is.
+  the fit returns $u delta$ within 12% of the measured central value,
+  and the implied crossover sits at the top of the sampled derived-$N_e$
+  range (two of 511 species past it) -- yet cap-touchers exist at derived
+  $N_e$ far below it (Mantella), so either their true coalescent $N_e$ is
+  much higher than the GC-conserving-derived value, or the cap's owner
+  is the class-blind compressor coinciding with $2 mu_(S arrow W) \/ (u delta)$.
 
 - *The mammal mutation-spectrum gradient* (class ratio rising with
   census size at $+0.014$ per decade, opposite to gBGC's sign) is a finding
