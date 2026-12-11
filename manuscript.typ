@@ -383,9 +383,11 @@ envelope is $u delta = 8.23 times 10^(-7)$, with W/S ceiling $0.01215$
 and total-$pi$ equivalent $0.0160$ at $f_(c h) = 0.76$, binding on
 _Peromyscus maniculatus_ and with every point in the regime on or below
 it. That value is consistent with the cap-implied $u delta = 7.9 times
-10^(-7)$ and sits $approx 1.7$ times above the measured-parameter
-central $1.40 times 10^(-6)$ -- the same modest tension the percentile
-comparison shows. A free-$mu$ envelope recovers the empirical limit
+10^(-7)$. The fitted W/S ceiling $0.01215$ is $1.71 times$ the central
+ceiling $0.0071$, while $u delta = 8.23 times 10^(-7)$ is $1.70 times$
+*below* the measured central $u delta = 1.40 times 10^(-6)$ -- the same
+modest tension the percentile comparison shows, stated in both
+directions. A free-$mu$ envelope recovers the empirical limit
 only at parameter values hundreds of times the measured ones, which is
 non-identifiability rather than support. Full derivation, sensitivity
 fits and the power-law scaling check: Methods and Supplementary

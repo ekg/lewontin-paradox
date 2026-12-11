@@ -229,7 +229,7 @@
   weighted by $log_(10) N_c$ (dashed; effective sample size 257 of 275,
   so a mild emphasis on equilibrated populations, not a concentration).
   The central value sits near the 90th percentile (89.7% below it
-  weighted, 91.8% unweighted) and the envelope at the 99.5th; the two
+  weighted, 91.8% unweighted) and the envelope at the 99.6th; the two
   weightings agree, so the statement does not depend on a weighting
   choice. _Panel C:_ the fraction of species above the central value by
   census tier, rising from 8.6% at $N_c >= 10^4$ to 9.7% at $>= 10^5$,
