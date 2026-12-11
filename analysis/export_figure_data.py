@@ -49,8 +49,10 @@ out = pd.DataFrame({
 })
 out["pi_ch"] = out.pi_total - out.pi_co
 out["ratio_core"] = ratio_core.values
-for c, src in [("f_core", "f_core"), ("f_fringe", "f_fringe"), ("f_junk", "f_junk")]:
-    out[c] = pd.to_numeric(r[src], errors="coerce").values
+for c in ["f_core", "f_fringe", "f_junk", "pi_core", "pi_fringe", "pi_junk",
+          "ts_core", "ts_fringe", "ts_junk", "n_win", "aligned"]:
+    out[c] = pd.to_numeric(r[c], errors="coerce").values
+out["Ne_gc"] = out.pi_co / (4 * 1e-8)
 
 fl = pd.read_csv(FLAGS, sep="\t")
 fl["k2"] = fl.species.map(key_of)
@@ -71,8 +73,10 @@ out["has_mass"] = out.mass_g.notna()
 out = out[out.pi_total.notna() & (out.pi_total > 0)]
 out = out.sort_values("nc", na_position="last")
 cols = ["species", "species_short", "clade", "clade_raw", "nc", "mass_g",
-        "pi_total", "pi_ch", "pi_co", "ratio_core", "f_core", "f_fringe",
-        "f_junk", "flag", "has_census", "has_mass"]
+        "Ne_gc", "pi_total", "pi_ch", "pi_co", "ratio_core",
+        "pi_core", "pi_fringe", "pi_junk", "ts_core", "ts_fringe", "ts_junk",
+        "f_core", "f_fringe", "f_junk", "n_win", "aligned",
+        "flag", "has_census", "has_mass"]
 out[cols].to_csv(OUT, sep="\t", index=False, float_format="%.10g")
 print(f"wrote {OUT}: {len(out)} species; "
       f"{out.has_census.sum()} with census; {out.has_mass.sum()} with mass")

@@ -281,3 +281,46 @@
     axis is a derived $N_e$ and the vertical axis a $pi$-derived quantity, so
     this panel is illustrative of the regimes rather than an independent test.],
 ) <fig_anchor_supp>
+
+#figure(
+  image("results/vgp500/v1/figs/fig03_ceiling_quantile_fit.pdf", width: 100%),
+  caption: [The upper-quantile fit behind main-text Fig. 1B, shown on the
+    theory's own stratum. _Panel A:_ core $pi_"GC-ch"$ against actual $N_c$
+    for all 275 species, with the same one-free-scale curve fitted at
+    $tau = 0.99$ and weights $log_(10) N_c$; here the asymptote is the W/S
+    ceiling $0.0122$ ($u delta = 8.2 times 10^(-7)$ at $mu = 10^(-8)$), the
+    dashed line is the measured-parameter central value $0.0071$ and the teal
+    band the measured range $[0.004, 0.018]$. The pale grey points are the
+    GC-conserving stratum, shown so that the two strata of the same survey are
+    visible; the theory bounds the GC-changing stratum only. _Panel B:_ the
+    fitted ceiling as a function of the quantile level -- fitting to the
+    median understates a bound ($0.0030$), and the estimate converges upward
+    to $0.0122$ by $tau = 0.99$. _Panel C:_ cumulative distribution of
+    $pi_"GC-ch"$, weighted, locating both values: the measured central value
+    sits near the 90th percentile and the fitted ceiling near the 99.6th, so
+    the central value is not itself a bound and its exceedances concentrate
+    at high census. `analysis/ceiling_quantile_fit.py`;
+    `results/vgp500/v1/swdef_audit/ceiling_quantile_fit.tsv`.],
+) <fig_quantile_fit>
+
+#figure(
+  table(
+    columns: (auto, auto, auto),
+    align: center,
+    table.header([*quantile level $tau$*], [*fitted $A$ (total $pi$)*], [*fraction above the curve*]),
+    [0.50], [0.0037], [0.51],
+    [0.60], [0.0046], [0.41],
+    [0.70], [0.0056], [0.31],
+    [0.80], [0.0070], [0.23],
+    [0.90], [0.0103], [0.15],
+    [0.95], [0.0118], [0.11],
+    [0.99], [0.0150], [0.08],
+  ),
+  caption: [Quantile sweep on total core $pi$ (main-text Fig. 1B), one free scale
+    per row, weights $log_(10) N_c$. Fitting to the median puts the ceiling at
+    $0.0037$, far below the empirical limit $L = 0.0165$, because a bound
+    fitted to a typical value tracks the typical value; the estimate converges
+    as the level rises and reaches $A = 0.015$ at $tau = 0.99$, $0.91 L$.
+    `analysis/fig01_plateau.R`;
+    `results/vgp500/v1/swdef_audit/ceiling_total_quantile_fit.tsv`.],
+) <tab_quantile_sweep>

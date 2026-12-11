@@ -53,17 +53,23 @@ the census axis. The empirical object is therefore a rise to an upper
 edge, not a featureless narrow range.
 
 #figure(
-  image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
-  caption: [The empirical pattern that motivates the paper. Core
-  heterozygosity against actual census size for the VGP-500 survey.
-  Typical diversity rises with census size, but per-bin maxima above
-  $N_c approx 10^4$ are approximately flat; the limit $L = 0.0165$ is
-  the census-bearing sample maximum plus a margin. _Spea bombifrons_
-  (0.0164 at $N_c = 5.5 times 10^5$) and _Electrona antarctica_ (0.0150
-  at $N_c = 8.8 times 10^(12)$) show that the upper edge is not a
-  clade-specific or low-census artifact. _Panel B:_ the two strata at
-  the frontier; both are elevated, and the GC-changing stratum does not
-  saturate in the bulk. The plateau is an upper edge, not the average.],
+  image("results/vgp500/v1/figs/fig01_plateau.pdf", width: 100%),
+  caption: [Lewontin's Plateau on ordinary core heterozygosity. _Panel A:_
+  core $pi$ against actual census size for the 275 primary species with
+  compiled $N_c$. Typical diversity rises with census size while the upper
+  edge stays approximately flat above $N_c approx 10^4$; the dashed line is
+  the empirical limit $L = 0.0165$, the census-bearing sample maximum plus a
+  margin. _Spea bombifrons_ ($0.0164$ at $N_c = 5.5 times 10^5$) and
+  _Electrona antarctica_ ($0.0150$ at $N_c = 8.8 times 10^(12)$) show the edge
+  is neither clade-specific nor a low-census artifact. _Panel B:_ the same
+  data with the neutral-plus-gBGC ceiling fitted to its upper quantile
+  (solid curve, one free scale at $tau = 0.99$ with weights $log_(10) N_c$;
+  asymptote $A = 0.015$), the empirical limit (dashed), and the
+  measured-parameter prediction converted to this axis (teal band
+  $[0.005, 0.022]$, central $0.009$; conversion uses the median GC-changing
+  share $f_("ch") = 0.835$). The fitted asymptote is $0.91 L$ and the theory's
+  central value sits $approx 1.8$ times below it, inside the band.
+  Colour = clade throughout.],
 ) <fig_pi_vs_nc>
 
 Across the vertebrates we surveyed, heterozygosity rises with census
@@ -373,63 +379,40 @@ compressor, coinciding in magnitude with $mu_(S arrow W) \/ (u delta)$.
 == The ceiling fitted to the upper quantile
 
 The neutral-plus-gBGC expectation reaches the census axis through the
-substitution $N_e := N_c$, giving one free parameter:
-$pi_(c h)(N_c) = 4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$,
-which rises and then flattens at the W/S ceiling $mu \/ (u delta)$. A
-ceiling is an upper envelope, so we fit it to an upper quantile of the
-observed $pi_(c h)$ rather than to the middle of the cloud (Methods);
-each species is weighted by $log_(10) N_c$, a mild preference for the
-more equilibrated large-census populations that leaves 257 of 275
-species effectively in play. Fitting to the median instead ($tau = 0.5$)
-returns $u delta = 3.3 times 10^(-6)$ and a ceiling of $0.0030$, below
-the measured range: that is what a bound fitted to a typical value does.
-As the quantile level rises the estimate converges, and at
-$tau = 0.99$ -- just short of the one-sided envelope -- the fit is
-$u delta = 8.2 times 10^(-7)$, a W/S ceiling of $0.0122$ and a
-total-$pi$ equivalent of $0.0160$ at $f_(c h) = 0.76$ (Fig. 3A, B).
+substitution $N_e := N_c$, giving one free parameter,
+$4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$, a curve that rises and
+then flattens. A ceiling is an upper envelope, so we fit it to an upper
+quantile of the observed diversity rather than to the middle of the cloud
+(Methods); each species is weighted by $log_(10) N_c$, a mild preference
+for the more equilibrated large-census populations, which leaves 257 of
+275 species effectively in play. The fit is made on total core $pi$
+(Fig. 1B), the quantity the survey and the paradox are both about, so no
+conversion enters it. Its asymptote is $A = 0.015$, which is $0.91 L$:
+the fitted ceiling and the empirical limit are the same number to within
+one part in ten.
 
-That ceiling sits $approx 1.7$ times above the measured-parameter
-central ceiling $0.0071$ ($u delta = 1.40 times 10^(-6)$), and inside
-the measured range $[0.004, 0.018]$. Equivalently the data's envelope
-implies a conversion strength about two-thirds of the measured central
-value. The same factor appears from three directions -- the cap at the
-frontier ($u delta = 7.9 times 10^(-7)$), the high-census one-sided
+Fitting to the median instead ($tau = 0.5$) returns $A = 0.0037$, far
+below the limit, because a bound fitted to a typical value tracks the
+typical value. The estimate rises with the quantile level and converges
+by $tau = 0.99$ (Supplementary Table 1); the same fit on the theory's own
+stratum, with its cumulative distribution, is Supplementary Fig. 17.
+
+On the theory's own stratum the same fit gives the W/S ceiling
+$mu \/ (u delta) = 0.0122$, i.e. $u delta = 8.2 times 10^(-7)$ (Methods;
+Supplementary Fig. 12). The measured-parameter central value is
+$mu \/ (u delta) = 0.0071$ at $u delta = 1.40 times 10^(-6)$, spanning
+$[0.004, 0.018]$ over the full measured ranges, which converts to
+$[0.005, 0.022]$ -- central $0.009$ -- on the total-$pi$ axis at the
+median GC-changing share $f_("ch") = 0.835$. The empirical envelope is
+therefore $approx 1.7$--$1.8$ times the measured-parameter central
+prediction, and the prediction's band contains it. Equivalently: the
+data's envelope implies a conversion strength about two-thirds of the
+measured central value. Three routes agree on that factor -- the cap at
+the frontier ($u delta = 7.9 times 10^(-7)$), the high-census one-sided
 envelope ($8.2 times 10^(-7)$) and this quantile fit ($8.2 times
 10^(-7)$) -- so the height budget is not an artifact of one estimator,
-and it does not close: the frontier is a bit higher than the measured
-central prediction, inside the measured uncertainty.
-
-One property of the observed distribution belongs with the fit. The
-measured central value $0.0071$ is not itself a bound: 23 of 275
-species (8.4%; 10.4% of the weighted mass) lie above it, at the ~90th
-percentile (Fig. 3C), and that excess concentrates at high census
-rather than diminishing with it. A central parameter value exceeded
-preferentially by large populations is set low for them; it is not a
-level they approach from below. The envelope is the quantity the data
-constrain.
-
-#figure(
-  image("results/vgp500/v1/figs/fig03_ceiling_quantile_fit.pdf", width: 100%),
-  caption: [The neutral-plus-gBGC ceiling fitted to the upper quantile of
-  the observed W/S stratum. _Panel A:_ core $pi_(c h)$ against actual
-  $N_c$ for all 275 species with strata and census, coloured by class.
-  The black curve is $4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$
-  fitted by weighted upper-quantile regression at $tau = 0.99$ with
-  weights $log_(10) N_c$ (effective sample size 257 of 275), giving
-  $u delta = 8.2 times 10^(-7)$ and a W/S ceiling of $0.0122$ (dotted);
-  the dashed line is the measured-parameter central value $0.0071$ and
-  the teal band the measured range $[0.004, 0.018]$. _Panel B:_ the
-  fitted ceiling as a function of the quantile level. Fitting to the
-  median ($tau = 0.5$) understates a bound ($0.0030$, below the measured
-  range); the estimate converges upward as $tau$ rises, reaching
-  $0.0122$ at $tau = 0.99$, $approx 1.7$ times the measured central
-  value and inside the measured range. _Panel C:_ cumulative distribution
-  of $pi_(c h)$ (weighted), locating both values: the measured central
-  value sits near the 90th percentile and the fitted ceiling at the
-  99.6th, so the central value is not itself a bound. Fit:
-  `analysis/ceiling_quantile_fit.py`;
-  `results/vgp500/v1/swdef_audit/ceiling_quantile_fit.tsv`.],
-) <fig_quantile_fit>
+and it does not close: the frontier sits a little above the central
+measured prediction, inside the measured uncertainty.
 
 == The census-axis fit and its substitution
 
