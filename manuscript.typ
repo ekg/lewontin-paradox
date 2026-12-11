@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the gBGC ceiling in the single-site account; they do not set the theoretical ceiling. The ceiling governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the gBGC ceiling in the single-site account; they do not set the theoretical ceiling. That ceiling falls at the 90th percentile of observed GC-changing diversity -- nine species in ten below it, one in ten above, and the exceedances concentrated at high census, exactly the approach from below the model predicts. Whether the ceiling also governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -370,58 +370,100 @@ compressor, coinciding in magnitude with $mu_(S arrow W) \/ (u delta)$.
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/ObservableFraction.lean")[`ObservableFraction.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Bounds.lean")[`Bounds.lean`].)
 
-== The census-axis substitution diagnostic
+== Where the ceiling falls in the observed distribution
+
+A ceiling is an upper envelope, so the quantity to compare it against is
+not the median of the survey but its upper tail. The measured-parameter
+W/S ceiling at $mu_(S arrow W) = 10^(-8)$ is $mu \/ (u delta) = 0.0071$
+(central), with the measured ranges spanning $[0.004, 0.018]$. In the
+observed distribution of $pi_(c h)$ that value sits at the *90th
+percentile* -- 89.7% of species lie below it when each is weighted by
+$log_(10) N_c$, 91.8% unweighted, so the statement does not depend on a
+weighting choice (Fig. 3B).
+
+The 8.4% of species above it are not scattered at random: they are the
+high-census ones. The fraction exceeding the central ceiling rises
+monotonically with the census tier, from 8.6% at $N_c >= 10^4$ to 9.7%
+at $>= 10^5$, 11.2% at $>= 10^6$, 15.6% at $>= 10^7$ and 24.4% at
+$>= 10^8$ (Fig. 3C); the median census of species above the ceiling is
+$6.3 times 10^7$ against $2.0 times 10^6$ for those below. That is the
+approach-from-below signature the model predicts: as effective size
+grows, diversity rises toward the ceiling and species begin to crowd
+against it. Almost nothing passes *above* the envelope itself: species
+exceeding $0.0121$ number two of 275 (0.6--2.4% depending on tier),
+and the survey maximum is $0.0127$.
+
+This also resolves the apparent height discrepancy. Comparing the
+predicted ceiling with the survey median compares a bound against a
+typical value, and the two differ by construction; comparing it with
+the upper tail, the measured-parameter prediction and the data agree
+closely. The remaining question is not why the median sits below the
+ceiling -- the suppressors in the Discussion explain that -- but what
+sets the envelope's exact height, which the one-sided fit below and the
+height budget in the Discussion address.
+
+#figure(
+  image("results/vgp500/v1/figs/fig_ceiling_percentile.png", width: 100%),
+  caption: [Where the theory-predicted ceiling falls in the observed
+  distribution of the W/S stratum. _Panel A:_ core $pi_(c h)$ against
+  actual $N_c$ for all 275 species with strata and census. The dashed
+  line is the measured-parameter central ceiling $mu \/ (u delta) =
+  0.0071$ at $mu_(S arrow W) = 10^(-8)$; the teal band is the measured
+  range $[0.004, 0.018]$; the dotted line is the observed envelope
+  $0.0121$. Species above the central ceiling (red, 23 of 275) sit at
+  the high-census end. _Panel B:_ cumulative distribution of
+  $pi_(c h)$, unweighted and weighted by $log_(10) N_c$; the central
+  ceiling falls at the 90th percentile (89.7% weighted, 91.8%
+  unweighted) and the envelope at the 99.5th. _Panel C:_ the fraction
+  of species above the central ceiling rises monotonically with the
+  census tier, from 8.6% at $N_c >= 10^4$ to 24.4% at $>= 10^8$ --
+  the approach-from-below signature. Computed by
+  `analysis/ceiling_percentile.py`;
+  `results/vgp500/v1/swdef_audit/ceiling_percentile.tsv`.],
+) <fig_ceiling_pct>
+
+== The census-axis fit and its substitution
 
 The neutral-plus-gBGC expectation reaches the census axis only through
-the substitution $N_e := N_c$ (Methods). Under that substitution the
-all-census fit is infeasible: 33 species (20 screened) have
-$pi_(c h) > 4 N_c mu$, so no positive $u delta$ puts every species
-below the curve. This is a failure of current census as a proxy for
-long-term effective size, not of the ceiling, which acts through
-$N_e$. In the high-census regime ($N_c >= 10^7$; 82 screened species,
-109 overall) the tight fit is $u delta = 8.23 times 10^(-7)$, with
-W/S ceiling $0.01215$ and total-$pi$ equivalent $0.0160$ at
-$f_(c h) = 0.76$, binding on _Peromyscus maniculatus_; all 82 points lie
-on or below it. The free-$mu$ envelope in panel B recovers the
-empirical total limit only at $mu = 3.87 times 10^(-6)$ and
-$u delta = 2.35 times 10^(-4)$ -- non-identifiability, not support.
-Full derivation and sensitivity fits: Methods and Supplementary Fig. 12.
+the substitution $N_e := N_c$ (Methods). Fitting it as a one-sided
+envelope makes the limits of that substitution explicit: 33 species
+(20 screened) have $pi_(c h) > 4 N_c mu$, so no positive $u delta$ puts
+every species below the curve, and their current censuses are small
+while their long-term effective sizes are not. In the high-census
+regime ($N_c >= 10^7$; 82 screened species, 109 overall) the tight
+envelope is $u delta = 8.23 times 10^(-7)$, with W/S ceiling $0.01215$
+and total-$pi$ equivalent $0.0160$ at $f_(c h) = 0.76$, binding on
+_Peromyscus maniculatus_ and with every point in the regime on or below
+it. That value is consistent with the cap-implied $u delta = 7.9 times
+10^(-7)$ and sits $approx 1.7$ times above the measured-parameter
+central $1.40 times 10^(-6)$ -- the same modest tension the percentile
+comparison shows. A free-$mu$ envelope recovers the empirical limit
+only at parameter values hundreds of times the measured ones, which is
+non-identifiability rather than support. Full derivation, sensitivity
+fits and the power-law scaling check: Methods and Supplementary
+Figs. 12--13.
 
 #figure(
   image("results/vgp500/v1/figs/fig_central_gbgc_fit.png", width: 100%),
-  caption: [The neutral-plus-gBGC expectation fitted against census
-  size. _Panel A:_ core $pi_(c h)$ (the W/S stratum) against actual
-  $N_c$ for all 275 species with strata and census. The black curve is
-  $H(N_c) = 4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$ with
-  $u delta = 8.23 times 10^(-7)$, the tight one-sided fit for
-  $N_c >= 10^7$ (all 82 screened points in the regime on or below it;
-  all 109 gives the same value). Red circles mark the 33 species with
-  $pi_(c h) > 4 N_c mu$ (20 screened), for which no positive $u delta$
-  exists; corroboree frog is the extreme witness. The W/S ceiling is
-  $mu \/ (u delta) = 0.01215$ and the total-$pi$ equivalent is
-  $0.0160$ at $f_(c h) = 0.76$. _Panel B:_ the free-$mu$,
+  caption: [The neutral-plus-gBGC expectation fitted against census size
+  under the explicit substitution $N_e := N_c$. _Panel A:_ core
+  $pi_(c h)$ (the W/S stratum) against actual $N_c$ for all 275 species.
+  The black curve is $4 N_c mu \/ (1 + 4 N_c u delta)$ at
+  $mu = 10^(-8)$ with $u delta = 8.23 times 10^(-7)$, the tight
+  one-sided envelope for $N_c >= 10^7$ (every point in the regime on or
+  below it; all 109 species give the same value), implying a W/S ceiling
+  of $0.01215$ and a total-$pi$ equivalent of $0.0160$ at $f_(c h) =
+  0.76$. Red circles mark the 33 species with $pi_(c h) > 4 N_c mu$, for
+  which no positive $u delta$ exists; the corroboree frog
+  ($N_c = 100$) is the extreme witness. _Panel B:_ the free-$mu$,
   free-$u delta$ envelope of total core $pi$ recovers the empirical
-  limit ($A = 0.01646$, $K = 1.06 times 10^(3)$) only at $mu =
-  3.87 times 10^(-6)$ and $u delta = 2.35 times 10^(-4)$, about 387
-  and 168 times the measured scales: parameter non-identifiability,
-  not support. Fits and sensitivity table:
+  limit ($A = 0.01646$) only at $mu = 3.87 times 10^(-6)$ and
+  $u delta = 2.35 times 10^(-4)$, about 387 and 168 times the measured
+  scales -- non-identifiability, not support. Fit and sensitivity table:
   `analysis/central_gbgc_fit.py`,
   `results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv`.],
 ) <fig_gbgc_fit>
 
-A power-law scaling of effective size with census, $N_e = a N_c^b$,
-does not rescue a global bound either. Substituting it into the
-neutral-plus-gBGC expectation gives $pi_(c h) = A (N_c \/ K)^b \/ (1 +
-(N_c \/ K)^b)$ with $A = mu \/ (u delta)$ and $K^b = 1 \/ (4 u delta a)$.
-The one-sided fit with $b$ free returns $b approx 2.28$ and
-$N_e approx 1.8 times 10^(12)$ at $N_c = 10^6$ -- an effective size
-far above census, the opposite of the compression the survey measures.
-Fixing $b = 1$ requires $N_e approx 2{,}479 N_c$ throughout, and fixing
-$b = 0.087$ (the retired derived-$N_e$–census slope, used illustratively
-because that axis is circular for a $pi$ response) drives $K$ to a
-boundary: the curve is flat and the scaling normalization is
-unidentified. No physically meaningful single power-law scaling
-rescues the global census-axis bound (Supplementary Fig. 13).
 
 = A test against compiled cross-species data
 
