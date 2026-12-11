@@ -4,7 +4,7 @@
 Reads the corrected primary dataset (analysis_dataset_primary_swdef.tsv:
 pi_snv replaced by the SweepGA-default survey protocol pi, clean-core for
 flagged species) and renders the high-census pi distribution against the
-theoretical saturation band 2*mu/(u*delta) (band [0.0069, 0.0181], central
+saturation band mu/(u*delta), corrected genic normalization (band [0.0035, 0.0090], central
 0.011). Reproducible replacement for the in-session original.
 """
 import csv
@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 DS = Path(__file__).resolve().parent.parent / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT = Path("/moosefs/erikg/lewontin-paradox/results/vgp500/v1/figs/fig16_nc_floor_pileup.png")
 
-BAND_LO, BAND_HI, CENTRAL = 0.0069, 0.0181, 0.011
+BAND_LO, BAND_HI, CENTRAL = 0.0053, 0.0237, 0.0093  # total-pi face: W/S [0.004,0.018] / f_ch 0.76
 NC_MIN = 1e7
 
 pis = []

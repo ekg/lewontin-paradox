@@ -9,7 +9,7 @@
 #          envelope is flat (analysis/envelope_fit.R), the limit is flat.
 # Panel B: the two-cap decomposition. pi_ch (GC-changing, the stratum
 #          gBGC touches) vs pi_co (GC-conserving) by census: pi_ch is
-#          pinned at cap 0.0142 regardless of census; pi_co carries the
+#          pinned at cap 0.0127 regardless of census; pi_co carries the
 #          variation up to its own cap 0.0045. Frontier species labeled.
 #
 # Caps, approach profile, and the u*delta inversion come from

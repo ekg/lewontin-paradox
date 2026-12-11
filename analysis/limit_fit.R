@@ -4,14 +4,15 @@
 #
 # Logic (two-cap model, theory-native quantities):
 #   - The gBGC ceiling from the Lean derivation applies to the GC-changing
-#     stratum:  pi_ch <= 2*mu/(u*delta).  The class-blind compressor caps
+#     stratum:  pi_ch <= mu/(u*delta) (corrected genic normalization;
+#     the genic coefficient is 2*u*delta).  The class-blind compressor caps
 #     what pi_co can add on top.  Total:  pi_total <= cap_ch + cap_co.
 #   - A limit is a bound, not a mean: species experience selection, so no
 #     species sits AT the limit; the limit barely ENCOMPASSES the cloud.
 #     We estimate each cap as the observed stratum envelope (max, with the
 #     q99/q99.5 profile showing how "barely" it encompasses), and the
 #     approach profile (distance below cap) shows the selection gap.
-#   - Inversion:  u*delta = 2*mu / cap_ch  for the mu grid {5e-9, 1e-8, 2e-8}
+#   - Inversion:  u*delta = mu / cap_ch  for the mu grid {5e-9, 1e-8, 2e-8}
 #     (same grid as fig16). The implied (u, delta) is a one-parameter family
 #     (curve in (u, delta) space); we report the product and the locus.
 #
@@ -34,8 +35,11 @@ COMP  <- "results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv"
 # sums are junk-inflated for retained-haplotig species (e.g. great white
 # 0.0956, mouse 0.0465) whose CORE strata are normal.
 MU_GRID <- c(5e-9, 1e-8, 2e-8)
-BAND_LO <- 0.0069; BAND_HI <- 0.0181; BAND_CENTRAL <- 0.0110
-MEASURED_U <- 1e-5; MEASURED_DELTA <- 0.18   # from fig16 refined band
+BAND_LO <- 0.004; BAND_HI <- 0.018; BAND_CENTRAL <- 0.0071
+MEASURED_U <- 7.875e-6; MEASURED_DELTA <- 0.178
+# u: midpoint of the cited estimates (7.0, 8.75e-6); delta: measured central;
+# u*delta = 1.40e-6 -> ceiling central mu/(u*delta) = 0.0071 at mu = 1e-8.
+# Full range from the u and delta endpoints: [0.004, 0.018].
 
 n <- function(x) suppressWarnings(as.numeric(x))
 
@@ -116,15 +120,15 @@ for (b in levels(br)) {
 # ---- (4) u*delta inversion: the space the data allow ----
 out <- do.call(rbind, lapply(MU_GRID, function(mu) {
   data.frame(mu = mu,
-             udelta_from_max   = 2 * mu / cap_ch[["max"]],
-             udelta_from_q99.5 = 2 * mu / cap_ch[["q995"]])
+             udelta_from_max   = mu / cap_ch[["max"]],
+             udelta_from_q99.5 = mu / cap_ch[["q995"]])
 }))
 cat("\n=== u*delta implied by the pi_ch cap ===\n")
 print(out, row.names = FALSE, digits = 3)
-cat(sprintf("\nmeasured-parameter central: u*delta = %.2e (u=%.0e, delta=%.2f)\n",
+cat(sprintf("\nmeasured-parameter central: u*delta = %.2e (u=%.3e, delta=%.3f)\n",
     MEASURED_U * MEASURED_DELTA, MEASURED_U, MEASURED_DELTA))
-cat(sprintf("measured band [%.4f, %.4f]: u*delta from central %.2e to %.2e/1e-2\n",
-    BAND_LO, BAND_HI, 2 * 1e-8 / BAND_HI, 2 * 1e-8 / BAND_LO))
+cat(sprintf("measured band [%.4f, %.4f]: implied u*delta %.2e to %.2e\n",
+    BAND_LO, BAND_HI, 1e-8 / BAND_HI, 1e-8 / BAND_LO))
 write.table(out, "results/vgp500/v1/swdef_audit/udelta_space.tsv",
             sep = "\t", row.names = FALSE, quote = FALSE)
 # ---- (5) clade-wise caps and u*delta variation [B5] ----
@@ -141,7 +145,7 @@ cl_out <- do.call(rbind, lapply(c("fish","mammalia","aves"), function(cl) {
   if (nrow(s) < 25) return(NULL)
   cc <- caps(s$pi_ch); tc <- caps(s$pi_total)
   data.frame(clade = cl, n = nrow(s), cap_ch = cc[["max"]], cap_tot = tc[["max"]],
-             udelta_mu1e8 = 2 * 1e-8 / cc[["max"]])
+             udelta_mu1e8 = 1e-8 / cc[["max"]])
 }))
 if (!is.null(cl_out)) {
   print(cl_out, row.names = FALSE, digits = 3)

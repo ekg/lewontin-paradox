@@ -1,17 +1,18 @@
 #!/usr/bin/env Rscript
 # The census-axis ceiling, estimated as the upper envelope of the survey.
 #
-# What we look for: the theory (gBGC ceiling 2*mu/(u*delta), or any
+# What we look for: the theory (gBGC ceiling mu/(u*delta) under the
+# corrected genic normalization (s = 2*u*delta), or any
 # compressor of Ne against census) predicts that within-species diversity
 # saturates at high census size. On the CENSUS axis the theory's low-N
 # limb (slope 1) does not apply — Ne/Nc itself falls with Nc — so the
 # identifiable prediction is the asymptote, not the crossover.
 #
-# Result (checked before committing to a parametric form): the binned
-# upper envelope of log10(pi) is FLAT from census 1e4 to 1e9.5, its top
-# (max pi 0.0192, per-bin maxima 0.015-0.019) touching the measured-
-# parameter ceiling band [0.0069, 0.0181]: one species exceeds the band
-# top, none exceed 0.02. The ceiling holds as a BOUND. It is not thereby
+# Result: the per-bin MAXIMA are flat (0.015-0.019 across the census
+# range); the q90 envelope RISES gently (+0.065/decade, p=0.006) — the
+# bulk approaches from below (the deficit structure). The corrected
+# measured-parameter band, total-pi face [0.0053, 0.0237] central 0.0093 (genic
+# normalization). The ceiling holds as a BOUND. It is not thereby
 # the compressor of the bulk: across the cloud the GC-changing stratum
 # scales like the GC-conserving one (ws_stratified_ceiling.R), so gBGC
 # saturation does not hold the average species down. A 3-parameter Hill
@@ -24,15 +25,17 @@
 #   (1) binned envelope (q50 / q90 / max per half-decade of census),
 #   (2) weighted regression of the bin q90 on log10(census): slope and CI,
 #   (3) the envelope top vs the measured-parameter ceiling band
-#       [0.0069, 0.0181] (2*mu/(u*delta) over the refined u,delta grid,
-#       central 0.011) from analysis/fig16_nc_pileup.py.
+#       [0.0035, 0.0090] (mu/(u*delta) over the refined u,delta grid,
+#       W/S central 0.0071 / f_ch 0.76), corrected genic normalization.
 #
 # Usage: Rscript analysis/envelope_fit.R
 suppressPackageStartupMessages({ library(quantreg) })
 
 DS    <- "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT   <- "results/vgp500/v1/swdef_audit/envelope_census.tsv"
-BAND_LO <- 0.0069; BAND_HI <- 0.0181; BAND_CENTRAL <- 0.0110
+BAND_LO <- 0.0053; BAND_HI <- 0.0237; BAND_CENTRAL <- 0.0093
+# total-pi face: W/S ceiling [0.004, 0.018] central 0.0071 at mu = 1e-8,
+# divided by the frontier ch-share f_ch = 0.76 (envelope maxima are total-pi).
 
 d <- read.delim(DS, sep = "\t", quote = "", stringsAsFactors = FALSE)
 d$nc <- suppressWarnings(as.numeric(d$nc_value))
@@ -61,6 +64,9 @@ cat(sprintf("bins with n>=4: %d, covering census 10^%.1f to 10^%.1f\n",
 cat(sprintf("envelope q90 slope: %+.4f per census decade (95%% CI %+.4f to %+.4f), p = %.2e\n",
             coef(s)[2, 1], coef(s)[2, 1] - 1.96 * coef(s)[2, 2],
             coef(s)[2, 1] + 1.96 * coef(s)[2, 2], coef(s)[2, 4]))
+cat("NOTE: the per-bin MAXIMA are flat (0.015-0.019 across the census range);\n")
+cat("the q90 envelope RISES gently (the bulk approaches from below — the deficit\n")
+cat("structure). State both; do not call the envelope 'flat' without the q90 caveat.\n")
 cat(sprintf("envelope q90 total rise across sampled range: %.2f log units\n",
             max(env$q90) - min(env$q90)))
 cat(sprintf("max observed pi anywhere: %.4f (log10 %.2f)\n\n", 10^max(d$lpi), max(d$lpi)))

@@ -98,24 +98,26 @@ ax.set_xlabel("log₁₀ π GC-conserving (compartment)")
 ax.set_ylabel("log₁₀ π GC-changing (compartment)")
 ax.set_title("(B) strata track each other in both compartments\n(no saturation; derived Nₑ axes retired)")
 
-# (C) class ratio on the census axis
+# (C) class ratio on the census axis — PGLS slopes annotated from the
+# committed sign-structure table (results/.../sign_structure.tsv; official
+# VGP tree, independent contrasts; birds n.s. under PGLS — the raw OLS
+# 'birds fall' was a phylogenetic artifact and is NOT drawn).
 ax = axes[2]
+PGLS = {"fish": (-0.0069, 0.039), "mammalia": (+0.0141, 0.035), "aves": (+0.017, 0.31)}
 for g in ["fish", "mammalia", "aves"]:
     pts = [(r["nc"], r["log_ratio_core"]) for r in rows
            if r["clade"] == g and r["log_ratio_core"] is not None]
     if len(pts) < 5: continue
     xs, ys = zip(*[(math.log10(n), y) for n, y in pts])
     ax.scatter(xs, ys, s=14, alpha=0.6, color=COLORS[g], label=f"{g} ({len(pts)})", edgecolors="none")
-    n_ = len(xs); mx = sum(xs)/n_; my = sum(ys)/n_
-    sxx = sum((x-mx)**2 for x in xs)
-    if sxx > 0:
-        slope = sum((x-mx)*(y-my) for x, y in zip(xs, ys)) / sxx
-        icpt = my - slope*mx
-        xl = [min(xs), max(xs)]
-        ax.plot(xl, [slope*x+icpt for x in xl], lw=1.8, color=COLORS[g])
+for g, (sl, pv) in PGLS.items():
+    star = "⁺" if pv < 0.05 else "ⁿ·ˢ·"
+    ax.annotate(f"{g} PGLS {sl:+.4f}/dec{star} (p={pv:.2f})",
+                xy=(0.03, 0.22 - 0.10 * ["fish", "mammalia", "aves"].index(g)),
+                xycoords="axes fraction", fontsize=8, color=COLORS[g])
 ax.set_xlabel("log₁₀ actual census size N_c")
 ax.set_ylabel("log₁₀ GC-changing / GC-conserving ratio (core)")
-ax.set_title("(C) class mix vs census —\nmammals rise (mutation-spectrum), birds fall (gBGC-direction)")
+ax.set_title("(C) class mix vs census — PGLS per clade\n(fish −, mammals +; birds n.s.)")
 
 for ax in axes: ax.legend(fontsize=8, loc="best")
 fig.tight_layout()

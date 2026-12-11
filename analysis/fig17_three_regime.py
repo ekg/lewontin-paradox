@@ -20,7 +20,7 @@ DS = REPO / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT = REPO / "results/vgp500/v1/figs/fig17_anchor_panel.png"
 
 MU = 1e-8
-CEILING = 0.011  # 2mu/(u*delta) central value
+CEILING = 0.0071  # mu/(u*delta) central: 1e-8/(7.875e-6*0.178)
 
 # regime boundaries (in log10 Ne)
 DRIFT_MAX = 6.5       # yeast sits below this
@@ -63,7 +63,7 @@ ax.text(6.9, -1.6, "conversion-saturated\n(at the ceiling)", fontsize=8, color="
 
 # the ceiling
 ax.axhline(math.log10(CEILING), color="#76b7b2", ls="--", lw=1.5)
-ax.text(7.45, math.log10(CEILING)-0.14, "ceiling 2μ/(uδ) ≈ 0.011", fontsize=8, color="#76b7b2", ha="right")
+ax.text(7.45, math.log10(CEILING)-0.14, "ceiling μ/(uδ) ≈ 0.0071", fontsize=8, color="#76b7b2", ha="right")
 
 # vertebrate cloud
 for c, log_nc, log_pi in verts:
