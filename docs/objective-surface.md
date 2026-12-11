@@ -268,8 +268,15 @@ D3. Contributions statement: RESOLVED (operator attribution, 2025-02) —
 all authors wrote the manuscript; E.G. conceived the study, designed the
 theoretical model and data analysis, and compiled the census sizes;
 Shuo Cao developed the alignments from which the within-genome diversity
-is derived. Statement kept general; specifics live in Methods. [resolved;
-guide to execute in manuscript.typ]
+is derived. Statement kept general; specifics live in Methods.
+[resolved; executed in manuscript.typ]
+
+D3a. FLAG FOR READ-THROUGH: the F.S. clause ("contributed the
+segmental-duplication exclusion methodology") was carried over from the
+previous statement — not part of the operator's dictation. Plausibly
+right; operator eyeball requested at the read-through (implementer
+flag). The E.G. expansion (measurement pipeline + Lean formalization)
+reads as a fair unpacking of "theoretical model and data analysis."
 
 D4. Proc B formatting: DONE — abstract halved to ~225 words (four
 must-survive numbers kept: L=0.0165 core zero exclusions, two-cap
