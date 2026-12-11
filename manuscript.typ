@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata; the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade (and, in fishes, shows a small gBGC-direction polymorphism gradient) -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the sharper form of that question.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size; the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata, and the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value -- a single-site benchmark; the tract-level reading supplies a mechanism by which the influence could extend beyond directly biased mismatches, and the magnitude of that extension is the open result. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade (and, in fishes, shows a small gBGC-direction polymorphism gradient) -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the sharper form of that question.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -60,19 +60,51 @@ Cole et al. 2012):
 a copying mechanism that pastes a donor sequence onto a recipient, and
 whose repair is GC-biased. That bias makes conversion act like a weak,
 persistent selection at every site where the two genome copies differ in
-GC class. The question this paper answers is what that force does to
-equilibrium diversity: the standard mutation–selection–drift balance at
-W/S sites under gBGC saturates in large populations to an $N_e$-independent
-ceiling, with the recombination requirement supplying the evolutionary
-reason the relevant parameters are maintained. Sections 2-6 derive that ceiling and its magnitude at the single-site
-scale; the survey then measures it -- the plateau, its limit, and the
-frontier fingerprint. The single-site calculation gives a scale for
-directly biased mismatches; extending it to whole-genome diversity
-requires the frequency of joint repair, the persistence of linkage,
-and their effect on coalescence. The sharper question the survey
-frames: can a transmission bias whose direction is set by GC-changing
-mismatches shorten genealogies across enough surrounding sequence to
-account for the compression in both classes?
+GC class. What repair biases is the direction at a mismatch; what gets
+inherited is a stretch of sequence. In a conversion tract carrying two
+mismatches, the allele transmitted at the second site rides along with
+whichever homolog repair favors at the first, regardless of the second
+site's GC class; reversing the phase reverses the rider (@fig_theory,
+panel D). The second site can therefore show no consistent preference
+for either allele even though its transmission repeatedly depends on
+biased repair nearby -- a GC-specific molecular bias with genealogical
+consequences across both classes, with a concrete molecular precedent
+(Lesecque et al. 2013; Liu et al. 2017). Across birds, mammals, and
+fishes, the two classes retain nearly proportional diversity despite
+enormous differences in census size (@fig_two_speed, panel B) -- the
+observation this paper takes as its question. The standard
+mutation–selection–drift balance at W/S sites under gBGC saturates in
+large populations to an $N_e$-independent ceiling, with the
+recombination requirement supplying the evolutionary reason the
+relevant parameters are maintained. Sections 2-6 derive that ceiling
+and its magnitude at the single-site scale; the single-site calculation
+gives a scale for directly biased mismatches -- the magnitude of the
+extension to neighboring sequence is the open result. The sharper
+question the survey frames: can a transmission bias whose direction is
+set by GC-changing mismatches shorten genealogies across enough
+surrounding sequence to account for the compression in both classes?
+
+#figure(
+  image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
+  caption: [The formalism, visualized. _Panel A_ shows the crossover
+  family: $pi_(W/S)$ (log-log) against $N_e$ for a grid of $u delta$
+  values, using the smooth form $H(N_e) = 4 N_e mu \/ (1 + 2 N_e u delta)$
+  — neutral slope-1 rise below the crossover $N_e approx 1 \/ (2 u delta)$,
+  flattening to the ceiling $2 mu \/ (u delta)$ above it. _Panel B_
+  shows the discriminating prediction at the single-site scale: through
+  the crossover, the GC-changing component saturates at $X dot 2 mu \/ (u delta)$ while the
+  GC-conserving component keeps its $4 N_e mu$ scaling — the strata
+  decouple. _Panel C_ shows how the measured-parameter band arises: the
+  ceiling as a function of $delta$ for the measured $u$ range
+  (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
+  high-$N_c$ pile median (0.0056) marked. _Panel D_ is the tract-level
+  reading: a two-mismatch phase-reversal example — the allele transmitted
+  at the second site rides along with whichever homolog repair favors at
+  the first, regardless of the second site's GC class; reversing the
+  phase reverses the rider; a GC-conserving site shares the event's
+  genealogy — the assumption that changes when repair acts on tracts
+  rather than at single sites (Lesecque et al. 2013; Liu et al. 2017).],
+) <fig_theory>
 
 == The shape of the paper
 
@@ -237,28 +269,6 @@ hence that heterozygosity is bounded by $2 mu_(S arrow W) \/ (u delta)$
 (`heterozygosity_le_ceiling`); see also
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/MutationSelectionDrift.lean")[`MutationSelectionDrift.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Composition.lean")[`Composition.lean`].)
-
-#figure(
-  image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
-  caption: [The formalism, visualized. _Panel A_ shows the crossover
-  family: $pi_(W/S)$ (log-log) against $N_e$ for a grid of $u delta$
-  values, using the smooth form $H(N_e) = 4 N_e mu \/ (1 + 2 N_e u delta)$
-  — neutral slope-1 rise below the crossover $N_e approx 1 \/ (2 u delta)$,
-  flattening to the ceiling $2 mu \/ (u delta)$ above it. _Panel B_
-  shows the discriminating prediction: through the crossover, the
-  GC-changing component saturates at $X dot 2 mu \/ (u delta)$ while the
-  GC-conserving component keeps its $4 N_e mu$ scaling — the strata
-  decouple. _Panel C_ shows how the measured-parameter band arises: the
-  ceiling as a function of $delta$ for the measured $u$ range
-  (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
-  high-$N_c$ pile median (0.0056) marked. _Panel D_ is the tract-level
-  reading: a two-mismatch phase-reversal example — the allele transmitted
-  at the second site rides along with whichever homolog repair favors at
-  the first, regardless of the second site's GC class; reversing the
-  phase reverses the rider; a GC-conserving site shares the event's
-  genealogy — the assumption that changes when repair acts on tracts
-  rather than at single sites (Lesecque et al. 2013; Liu et al. 2017).],
-) <fig_theory>
 
 = Magnitude and the effective conversion rate
 
@@ -637,19 +647,24 @@ axis in the paper; every $N_e$ is derived from $pi$.
   demographic variable, and never an x-axis for $pi$-derived responses.],
 ) <fig_ne_nc>
 
-== Conversion intensity against an unbiased effective size
+== Conversion intensity against a coalescent effective size
 
 The model's own prediction here is a *scaling* prediction: where conversion
-engages, GC-biased conversion intensity should rise with $N_e$. Testing it
-requires an $N_e$ axis that conversion cannot bias. An $N_e$ built from
-sites where gBGC acts is circular by construction, because conversion
-suppresses heterozygosity exactly where conversion is strongest. We
-therefore used heterozygosity at GC-conserving sites only,
+engages, GC-biased conversion intensity should rise with $N_e$. Testing
+it requires an $N_e$ axis. An $N_e$ built from sites where the
+directional gBGC force acts is circular by construction. Heterozygosity
+at GC-conserving sites is immune to the directional force at the
+single-site scale -- but under the tract-level reading it is one of the
+quantities that can respond to biased tract transmission; it remains
+informative as a measure of realized local coalescent history, and
+treating it as an independent demographic baseline would assume away the
+effect we want to measure. We therefore used it as the best available
+proxy for the coalescent $N_e$:
 $pi_"gc" = (n_"AT" + n_"CG") \/ n_"aligned"$, where $n_"aligned"$ counts
 aligned bases, and set
 $N_e = pi_"gc" \/ (4 mu_"gc")$ with the transversion rate $mu_"gc"$; a
 constant placeholder ($mu = 10^(-8)$) enters as a log-scale offset and
-cancels from every slope. This yields an unbiased $N_e$ scale for 510
+cancels from every slope. This yields a coalescent-$N_e$ scale for 510
 species without a population-size trajectory. Intensity is the CpG-excluded
 terminal-branch substitution asymmetry
 $ "asym" = (n_"GCinc" - n_"GCdec") \/ (n_"GCinc" + n_"GCdec") $
@@ -786,7 +801,13 @@ precedent. Under this reading the near-one-to-one scaling of the stratum
 scatter (@fig_two_speed, panel B) is compatible with both classes
 sharing the genealogical consequences of biased tract transmission;
 their coupling also arises under ordinary shared demography, so the
-figure leaves those explanations open. The stratified test decides the
+figure leaves those explanations open -- and the ratio itself can erase
+the effect it is used to look for: if biased tract transmission shortens
+the genealogy shared by nearby GC-changing and GC-conserving variants,
+both classes lose diversity together and the shared reduction cancels
+in the ratio, so near-one-to-one scaling is compatible with substantial
+shared compression as well as with shared demography. The stratified
+test decides the
 single-site mechanism, not the tract-level one.
 
 The class mix is clade-specific on the census axis (the honest axis for
@@ -1004,8 +1025,11 @@ means the effective size derived from total within-individual heterozygosity:
 $N_e = pi \/ (4 mu)$ with $mu = 10^(-8)$. $N_e"gc"$ means the effective size
 derived from GC-conserving heterozygosity only:
 $pi_"gc" = (n_"AT" + n_"CG") \/ n_"aligned"$, $N_e"gc" = pi_"gc" \/ (4 mu_"gc")$ —
-the sites the conversion bias cannot act on, so the axis is immune to gBGC
-by construction. $N_e"core"$ means the effective size derived from the
+the sites the directional conversion bias cannot act on at the
+single-site scale -- the axis is immune to the directional force, though
+under tract-level coupling it may inherit the genealogical consequences
+of biased transmission nearby; it remains the best available proxy for
+the coalescent $N_e$. $N_e"core"$ means the effective size derived from the
 orthologous-core compartment's $pi_"gc"$ (the compartment partition
 above). Every regression and figure caption states which estimator it uses.
 
