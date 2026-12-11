@@ -128,9 +128,11 @@ native object): L = 0.0165, zero census-bearing screened exclusions,
 0.0% overlap; 0.56% of the full screened vertebrate survey (Coilia,
 Nannobrachium — both census-less, inside the 1-2% clause). Caps
 pi_ch 0.0127 / pi_co 0.0038 / pi_total 0.0164; u-delta inversion
-1.58e-6 at mu=1e-8 (12% from measured central 1.8e-6); clade caps
-1.65-2.10e-6 (~uniform); deficit median 0.72 log units, rho=-0.435,
-Electrona #2 closest to plateau. Commit 86ad276. [done, frozen, core]
+(SUPERSEDED convention) now 7.9e-7 at mu=1e-8, 1.78x below the
+cited-midpoint central 1.40e-6; per-clade maxima vary (see R3; the
+"~uniform" reading is retired); deficit median 0.72 log units,
+rho=-0.435, Electrona #2 closest to plateau. Commit 86ad276.
+[done, frozen, core; central-convention sweep applied]
 
 B13. (a) non-vertebrate rows — RESOLVED: 509 vertebrates + six rows
 stated, Methods excludes them; (b) screen hole — RESOLVED: triage-not-
