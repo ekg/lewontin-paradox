@@ -153,16 +153,20 @@ decoded; authoritative per-species strata rates committed
 sum rules). all_swdef.tsv (the stratified test input) verified CLEAN —
 the centerpiece test stands. [DM, done]
 
-B14. Crossover-claim reconciliation (sweep catch): the manuscript's
-magnitude section said the crossover is "inside the sampled range" while
-Limits said "above the sampled range" — contradiction. Gamma arithmetic
-delivered to guide: Ne* = 1/(2*u*delta) = 3.2e5; derived-Ne range 2.5e3 to
-5.3e5 (2/511 = 0.4% past it); cap-touchers (Mantella, derived Ne ~8e4)
-sit at the cap 4x below the crossover — the cap binds where gBGC should
-not be saturated; the height-agreement question at its sharpest.
-Plus: quote cap_co 0.0038 / cap_tot 0.0164 numerically; CpG caveat
-(pi_ch includes CpG transitions; divergence asym excludes CpG).
-[open: guide; arithmetic delivered]
+B14. Crossover-claim reconciliation (sweep catch): RESOLVED — the
+magnitude section now carries the two-clause form (crossover $N_e^*$
+$approx 3.2 times 10^(5)$ at the TOP of the sampled derived-$N_e$
+range, two of 511 past it; yet cap-touchers exist at derived $N_e$ far
+below it — Mantella $approx 8 times 10^(4)$, 4x below $N_e^*$, sits AT
+the cap — either the true coalescent $N_e$ of cap-touchers is much
+higher than the GC-conserving-derived value, or the cap's owner is the
+class-blind compressor coinciding with $2 mu_(S arrow W) \/ (u
+delta)$); the Limits effective-u bullet carries the same statement (the
+'moot' clause removed). Caps quoted numerically in the deficit section
+(pi_ch 0.0127, pi_co 0.0038, total 0.0164). CpG caveat added as a
+Limits bullet (pi_ch includes CpG transitions; divergence asym excludes
+CpG; cap-vs-ceiling height comparison inherits a CpG-content caveat;
+CpG-free cap re-derivation available if wanted). [done]
 
 ## C. Figures (owner: implementer)
 
