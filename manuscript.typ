@@ -1067,10 +1067,13 @@ U01HG013760, U01DA057530, U41HG010972, and R01HG013017; computational
 resources were supported by the UTHSC Center for Integrative and
 Translational Genomics. We thank the Vertebrate Genomes Project and the
 G10K consortium for producing the assemblies and the alignment resource
-surveyed here. S.C. developed the census-size compilation; F.S.
-contributed the segmental-duplication exclusion methodology; E.G.
-developed the theory, the formalization, the measurement pipeline, and
-the analyses.
+surveyed here. All authors wrote the manuscript. E.G. conceived the
+study, designed the theoretical model and the data analysis, developed
+the measurement pipeline and the Lean formalization, and compiled the
+census sizes. S.C. developed the alignments from which the
+within-genome diversity information is derived (the whole-genome
+assembly alignment pipeline). F.S. contributed the segmental-
+duplication exclusion methodology.
 
 = Data availability
 
