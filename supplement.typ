@@ -215,28 +215,32 @@
 
 #figure(
   image("results/vgp500/v1/figs/fig_ceiling_percentile.png", width: 100%),
-  caption: [Where the measured-parameter gBGC ceiling falls in the observed
-    distribution of the W/S stratum. No fit is involved. _Panel A:_ core
-    $pi_(c h)$ against actual census size $N_c$ for all 275 species with
-    strata and census. The dashed line is the measured-parameter central
-    ceiling $mu_(S arrow W) \/ (u delta) = 0.0071$ at
-    $mu_(S arrow W) = 10^(-8)$ (midpoints of the cited conversion and
-    bias ranges: $u = 7.875 times 10^(-6)$, $delta = 0.178$); the teal
-    band is the measured range $[0.004, 0.018]$; the dotted line is the
-    observed envelope $0.0121$. The 23 species above the central ceiling
-    (red) are the high-census ones. _Panel B:_ cumulative distribution of
-    $pi_(c h)$, unweighted (solid) and weighted by $log_(10) N_c$
-    (dashed; effective sample size 257 of 275, so the weighting is a mild
-    emphasis on equilibrated populations and not a concentration). The
-    central ceiling falls at the 90th percentile -- 89.7% of species below
-    it weighted, 91.8% unweighted -- and the observed envelope at the
-    99.5th. The agreement of the two weightings is the point: the
-    statement does not depend on a weighting choice. _Panel C:_ the
-    fraction of species above the central ceiling by census tier, rising
-    monotonically from 8.6% at $N_c >= 10^4$ to 9.7% at $>= 10^5$, 11.2%
-    at $>= 10^6$, 15.6% at $>= 10^7$ and 24.4% at $>= 10^8$: the
-    approach-from-below signature. Two of 275 species exceed the envelope
-    $0.0121$; the survey maximum is $0.0127$. Computed by
-    `analysis/ceiling_percentile.py`;
-    `results/vgp500/v1/swdef_audit/ceiling_percentile.tsv`.],
-)
+  caption: [Where the measured-parameter central value falls in the
+  observed distribution of the W/S stratum -- a percentile statement, not
+  a bound. _Panel A:_ core $pi_(c h)$ against actual $N_c$ for all 275
+  species with strata and census. The dashed line is the
+  measured-parameter central value $mu_(S arrow W) \/ (u delta) = 0.0071$
+  at $mu_(S arrow W) = 10^(-8)$ (midpoints of the cited conversion and
+  bias ranges: $u = 7.875 times 10^(-6)$, $delta = 0.178$); the teal band
+  is the measured range $[0.004, 0.018]$; the dotted line is the fitted
+  one-sided envelope $0.012155$. The 23 species above the central value
+  (red; 8.4%, 10.4% of the weighted mass) are the high-census ones.
+  _Panel B:_ cumulative distribution of $pi_(c h)$, unweighted (solid) and
+  weighted by $log_(10) N_c$ (dashed; effective sample size 257 of 275,
+  so a mild emphasis on equilibrated populations, not a concentration).
+  The central value sits near the 90th percentile (89.7% below it
+  weighted, 91.8% unweighted) and the envelope at the 99.5th; the two
+  weightings agree, so the statement does not depend on a weighting
+  choice. _Panel C:_ the fraction of species above the central value by
+  census tier, rising from 8.6% at $N_c >= 10^4$ to 9.7% at $>= 10^5$,
+  11.2% at $>= 10^6$, 15.6% at $>= 10^7$ and 24.4% at $>= 10^8$ -- the
+  upper tail crossing the central value at high census, i.e. a central
+  prediction set too low for large populations rather than one they
+  approach from below. Only one of 275 species (Spea) exceeds the fitted
+  envelope $0.012155$; the survey maximum is $0.012659$ and no species
+  exceeds it by construction. The ratio of envelope to central value,
+  $approx 1.7$--$1.8$, is numerically the height budget's own tension,
+  restated distributionally and not resolved. Computed by
+  `analysis/ceiling_percentile.py`;
+  `results/vgp500/v1/swdef_audit/ceiling_percentile.tsv`.],
+) <fig_ceiling_pct>
