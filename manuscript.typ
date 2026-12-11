@@ -417,10 +417,11 @@ The one-sided fit with $b$ free returns $b approx 2.28$ and
 $N_e approx 1.8 times 10^(12)$ at $N_c = 10^6$ -- an effective size
 far above census, the opposite of the compression the survey measures.
 Fixing $b = 1$ requires $N_e approx 2{,}479 N_c$ throughout, and fixing
-$b = 0.087$ (the derived-$N_e$–census slope) drives $K$ to a boundary:
-the curve is flat and the scaling normalization is unidentified. No
-physically meaningful single scaling law covers the survey
-(Supplementary Fig. 13).
+$b = 0.087$ (the retired derived-$N_e$–census slope, used illustratively
+because that axis is circular for a $pi$ response) drives $K$ to a
+boundary: the curve is flat and the scaling normalization is
+unidentified. No physically meaningful single power-law scaling
+rescues the global census-axis bound (Supplementary Fig. 13).
 
 = A test against compiled cross-species data
 

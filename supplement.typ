@@ -197,8 +197,9 @@
     u delta a)$, and $mu = 10^(-8)$. _Panel A:_ core $pi_(c h)$ against
     $N_c$ with three one-sided envelopes: free $b$ (black, $b = 2.276$),
     $b = 1$ (red dashed; $N_e$ proportional to $N_c$), and $b = 0.087$ (green
-    dotted, the derived-$N_e$–census regression slope); all points are
-    on or below by construction. _Panel B:_ the corresponding implied
+    dotted, the retired derived-$N_e$–census regression slope, used
+    illustratively only — that axis is circular for a $pi$ response);
+    all points are on or below by construction. _Panel B:_ the corresponding implied
     $N_e = a N_c^b$ against $N_c$, with the identity line $N_e = N_c$.
     The free fit needs $N_e = 1.8 times 10^(12)$ at $N_c = 10^6$ and
     $8.0 times 10^(25)$ at $N_c = 10^(12)$ -- effective sizes orders of
