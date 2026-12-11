@@ -132,7 +132,7 @@
     (mass < 100 g — the high-census side of the mass proxy). Histogram
     of log₁₀ π (36 bins). The dashed vertical line is the
     measured core-strata limit π ≤ 0.0165 from the limit fit
-    (main-text Fig. 4; `analysis/limit_fit.R`; the histogram shows
+    (main-text Fig. 1; `analysis/limit_fit.R`; the histogram shows
     survey π including unclassified windows, so the line marks where the
     classifiable-strata envelope sits). The distribution
     packs against the region below the limit rather than spreading to

@@ -31,58 +31,48 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox -- neutral diversity varying ~2 orders of magnitude across metazoans whose census sizes span ~7 -- is the object: a plateau. Neutral theory with always-on GC-biased gene conversion predicts a ceiling at $mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum -- $0.0071$ at measured central parameters, $[0.004, 0.018]$ over their full ranges -- and the survey's flat maximum is consistent with that range, with its owner open. A uniform within-individual heterozygosity survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, nothing silently excluded -- measures the plateau on actual census sizes. Per-bin maxima above $N_c approx 10^4$ are approximately flat while the upper quantile rises ($+0.065$ per decade, $p = 0.006$); $L approx 0.0165$ on core strata is the census-bearing sample maximum plus a margin; two of 354 screened vertebrates exceed it (both census-less). Both strata are elevated at the frontier; the GC-changing stratum does not saturate in the bulk: the stratified test rejects the single-site mechanism, and tract-coupled rescue is a hypothesis. The cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ at $mu = 10^(-8)$, a factor $approx 1.78$ below the measured central $u delta = 1.40 times 10^(-6)$ -- but inside the measured W/S range $[0.004, 0.018]$ (the total cap and pile compare against its $f_(c h)$-converted equivalent $[0.0053, 0.0237]$) -- and wild-only estimator calibration reduces the discrepancy from $approx 1.78 times$ to $approx 1.35 times$ the corrected central. Pairwise GC asymmetry rises with the pair's coalescent-$N_e$ difference (pooled PGLS $+0.054$ per decade, $p = 3.7 times 10^(-9)$, $n = 325$ pairs); per-clade attribution is method-dependent, and the fish polymorphism class-ratio gradient is suggestive. The median census-bearing screened species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Can a transmission bias whose direction is set by GC-changing mismatches shorten genealogies across enough surrounding sequence to account for the compression in both classes?
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$: a plateau. Neutral theory with always-on GC-biased gene conversion supplies a candidate limit of exactly this kind: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling we call *Lewontin's Plateau*. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below that limit; they do not set it. The limit governs $pi$ as an upper bound. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism cannot explain the compression of typical diversity. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the empirical ceiling, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
 
 = Introduction
 
-Neutral theory predicts equilibrium diversity $pi = 4 N_e mu$ at a neutral
-site, scaling linearly with effective population size $N_e$. Yet across
-metazoans, while census sizes $N$ span roughly $10^2$ to $10^(10)$,
-within-species $pi$ ranges only ~$10^(-4)$ to $10^(-2)$—the
-"paradox of variation" first noted by #link("https://archive.org/details/geneticbasisofev00lewo")[Lewontin (1974)], _The Genetic Basis of Evolutionary Change_. The leading
-candidate resolution, selection at linked sites (hitchhiking and background
-selection), has recently been shown quantitatively insufficient to flatten
-the relationship (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021]); weak genetic draft
-from sparse sweeps gives a sub-linear but not flat scaling
-(#link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023]).
-Charlesworth & Jensen (2022) catalog the forces and conclude linked
-selection is insufficient. Under the reading developed here, no force in
-their catalog needs to flatten anything: the flattening is the
-neutral-plus-gBGC expectation, and their catalog explains the distance
-below the frontier.
+Lewontin's paradox may be a pattern rather than a paradox. In a uniform
+survey of phased assembly pairs, diversity rises toward an upper edge at
+the low-$N_c$ end, and that edge is approximately flat above
+$N_c approx 10^4$ (@fig_pi_vs_nc). A plains spadefoot toad
+with an estimated census of $5.5 times 10^5$ has core heterozygosity
+$0.0164$; an Antarctic lanternfish with an estimated census of
+$8.8 times 10^(12)$ has $0.0150$. These are not typical values -- they
+are among the highest in the survey -- and they sit at opposite ends of
+the census axis. The empirical object is therefore a rise and a
+plateau, not a featureless narrow range.
 
-Non-crossover gene conversion is a pervasive, essential feature of
-meiosis (#link("https://doi.org/10.1093/genetics/155.1.451")[Wiuf & Hein 2000];
-Cole et al. 2012):
-a copying mechanism that pastes a donor sequence onto a recipient, and
-whose repair is GC-biased. That bias makes conversion act like a weak,
-persistent selection at every site where the two genome copies differ in
-GC class. What repair biases is the direction at a mismatch; what gets
-inherited is a stretch of sequence. In a conversion tract carrying two
-mismatches, the allele transmitted at the second site rides along with
-whichever homolog repair favors at the first, regardless of the second
-site's GC class; reversing the phase reverses the rider (@fig_theory,
-panel D). The second site can therefore show no consistent preference
-for either allele even though its transmission repeatedly depends on
-biased repair nearby -- a GC-specific molecular bias with genealogical
-consequences across both classes, with a concrete molecular precedent
-(Lesecque et al. 2013; Liu et al. 2017). Across birds, mammals, and
-fishes, the two classes retain nearly proportional diversity despite
-enormous differences in census size (@fig_two_speed, panel B) -- the
-observation this paper takes as its question. The standard
-mutation–selection–drift balance at W/S sites under gBGC saturates in
-large populations to an $N_e$-independent ceiling, with the
-recombination requirement supplying the evolutionary reason the
-relevant parameters are maintained. Sections 2-6 derive that ceiling
-and its magnitude at the single-site scale; the single-site calculation
-gives a scale for directly biased mismatches -- the magnitude of the
-extension to neighboring sequence is the open result. The sharper
-question the survey frames: can a transmission bias whose direction is
-set by GC-changing mismatches shorten genealogies across enough
-surrounding sequence to account for the compression in both classes?
+#figure(
+  image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
+  caption: [The empirical pattern that motivates the paper. Core
+  heterozygosity against actual census size for the VGP-500 survey.
+  Typical diversity rises with census size, but per-bin maxima above
+  $N_c approx 10^4$ are approximately flat; the limit $L = 0.0165$ is
+  the census-bearing sample maximum plus a margin. _Spea bombifrons_
+  (0.0164 at $N_c = 5.5 times 10^5$) and _Electrona antarctica_ (0.0150
+  at $N_c = 8.8 times 10^(12)$) show that the upper edge is not a
+  clade-specific or low-census artifact. _Panel B:_ the two strata at
+  the frontier; both are elevated, and the GC-changing stratum does not
+  saturate in the bulk. The plateau is an upper edge, not the average.],
+) <fig_pi_vs_nc>
+
+What sets that edge? Neutral theory with always-on GC-biased gene
+conversion supplies a candidate. At a weak/strong (W/S) site, biased
+repair makes conversion selection-like, with genic coefficient
+$s = 2 u delta$; mutation--selection--drift balance gives
+$pi_(W/S) approx 4 N_e mu$ when $4 N_e u delta << 1$ and
+$pi_(W/S) approx mu_(S arrow W) \/ (u delta)$ when
+$4 N_e u delta >> 1$, with crossover $N_e approx 1 \/ (4 u delta)$.
+The strong-regime ceiling is $N_e$-independent. We call it
+*Lewontin's Plateau*: a bound on diversity at directly affected sites,
+not a claim that typical diversity is flat.
 
 #figure(
   image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
@@ -112,19 +102,30 @@ surrounding sequence to account for the compression in both classes?
   2017).],
 ) <fig_theory>
 
-== The shape of the paper
+Everything that suppresses diversity then has a defined place. Linked
+selection, weak genetic draft, demography, structure, and census error
+move species *below* the limit; they do not set it
+(#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021];
+#link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023];
+Charlesworth & Jensen 2022). Two distinctions keep the claim honest.
+First, the ceiling applies to GC-changing sites; total diversity also
+includes GC-conserving sites, so the empirical upper edge is the sum of
+a W/S ceiling and whatever caps the other stratum. Second, repair biases
+a mismatch but inheritance transmits a tract. In a conversion tract
+carrying two mismatches, the allele transmitted at the second site rides
+with whichever homolog repair favors at the first, regardless of the
+second site's GC class; reversing the phase reverses the rider
+(@fig_theory, panel D). A GC-specific molecular bias can therefore have
+genealogical consequences in both classes (Lesecque et al. 2013; Liu et
+al. 2017). How far that coupling extends, and whether it accounts for
+the height of the empirical ceiling, is the open question.
 
-The argument runs: the flattening is the expectation -- sections 2-5
-derive the neutral-plus-gBGC ceiling and section 6 puts its magnitude
-where the data are, from measured parameters; section 7 shows why the
-compiled-data literature could not see it (under-identified fits);
-section 8 measures it -- the plateau and its limit, the compression
-portrait, the two-speed genome, the two-axis engagement test, the
-stratified test and its scale assumption, the within-genome
-recombination gradients, and the regime anchors, with the neutrality
-deficit making the open question quantitative; section 10 machine-checks
-the theory. The open question: whether tract-level biased transmission
-quantitatively explains the height of the genome-wide plateau.
+The next sections derive the ceiling and its magnitude at the
+single-site scale, confront it with compiled data and the VGP-500
+survey -- separating the upper edge from the bulk and testing the
+single-site prediction -- and machine-check the algebra. The empirical
+upper edge is real. Whether gBGC sets its height, alone or through
+tract-coupled inheritance, is what the paper asks.
 
 = Unbiased gene conversion is a martingale: the marginal coalescent
 
@@ -517,31 +518,19 @@ census proxy must be, and our $N_c$ values agree with the independent
 estimates of Buffalo et al. (2021) for the 27 shared species ($rho = 0.60$,
 $p = 0.001$).
 
-#figure(
-  image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
-  caption: [Lewontin's plateau and its limit. _Panel A:_ $pi$ vs actual
-  census size $N_c$ for the primary species with compiled $N_c$ values
-  (model-based abundance estimates, stock assessments, and literature
-  totals; sub-global values excluded; screen-flagged species marked). The
-  flat line at $pi approx 0.0165$ is the limit on core strata (the
-  saturated-junk compartment excluded by the partition): the sample
-  maximum of the census-bearing screened set plus a margin, with zero
-  census-bearing exclusions and 0.56% exceedance on the full screened
-  vertebrate survey (two census-less species above $L$). Per-bin maxima on the
-  core strata (bins with $n >= 4$) are approximately flat at
-  $approx 0.0069$--$0.0164$ above $N_c approx 10^4$; the two
-  census-less exceeders reach 0.0195 (inside the pre-declared 1--2%
-  overlap); the q90 envelope rises ($+0.065$ per decade, $p = 0.006$).
-  _Panel B:_ the two-cap decomposition — both strata are elevated at the
-  frontier and the GC-changing stratum does not saturate in the bulk.
-  Spea (0.01266) and Electrona (0.01118) show almost all their difference
-  in the GC-changing stratum (GC-conserving: 0.00377 and 0.00379); the
-  fitted cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx
-  7.9 times 10^(-7)$, a factor $approx 1.78$ below the measured central
-  $1.40 times 10^(-6)$ -- a height budget within the measured parameter
-  uncertainty, not a point-central agreement. Frontier species
-  labeled.],
-) <fig_pi_vs_nc>
+The limit is constructed on core strata (the saturated-junk compartment
+excluded): $L = 0.0165$ is the census-bearing sample maximum plus a
+margin, with zero census-bearing exclusions and $2 slash 354 = 0.56%$
+exceedance on the full screened vertebrate survey (Coilia and
+Nannobrachium, both census-less). Per-bin maxima on core strata are
+approximately flat at $approx 0.0069$--$0.0164$ above
+$N_c approx 10^4$; the q90 envelope rises ($+0.065$ per decade,
+$p = 0.006$). The frontier is not one-stratum: Spea (GC-changing 0.01266,
+GC-conserving 0.00377) and Electrona (0.01118 and 0.00379) show almost
+all their difference in the GC-changing stratum, while both strata are
+elevated in both species. The core cap implies
+$u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ --
+a height budget, not a point-central agreement.
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
 $+0.090$, $p = 3.4 times 10^(-18)$). Because class membership is
@@ -920,7 +909,8 @@ in one species at fine scale, but it is one species: the stickleback
 the same 6 Mb scale, and the chicken's pooled signal is mostly
 between-chromosome. Tract coupling is a plausible interpretation of
 the finch, not a demonstrated one. The local scale leaves the
-quantitative integration of the compression open (section 9).
+quantitative integration of the compression open (Discussion and
+Limits).
 
 == Reference anchors: yeast and insects live in different regimes
 
@@ -969,6 +959,46 @@ population estimates ($0.017$) for the same species.
 The vertebrate ceiling is thus a prediction about a parameter regime, not a
 universal constant—and the taxa that live outside that regime land
 where the theory says they should.
+
+= Discussion: the limit, the upper edge, and the bulk
+
+Three objects must stay distinct. The *theoretical ceiling* is the
+strong-gBGC mutation--selection--drift balance at W/S sites:
+$pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$.
+That is Lewontin's Plateau, and it governs $pi$ as an upper bound. The *empirical upper edge* is the
+approximately flat set of per-bin maxima of core heterozygosity above
+$N_c approx 10^4$, with $L = 0.0165$ the census-bearing sample maximum
+plus a margin. The *bulk* is everything below it: typical diversity
+rises with census size, and the median and upper quantiles rise with it.
+A shallow average slope does not establish a ceiling, and a flat maximum
+does not show that gBGC sets it. Evidence for one object is not evidence
+for the others.
+
+The survey establishes that the upper edge exists and is not a
+clade-specific artifact, and that its height lies inside the measured
+parameter range of the gBGC ceiling. It does not establish who owns the
+edge. The single-site mechanism predicts that the GC-changing stratum
+should stop growing while the GC-conserving stratum continues; the bulk
+shows the opposite, with both strata scaling together. At the frontier
+both strata are elevated. The W/S cap may therefore be only one term in
+a sum whose other term is set by a class-blind compressor, or biased
+tract transmission may extend the reach of gBGC beyond directly
+affected mismatches. The present data do not decide between those
+possibilities.
+
+Everything that suppresses diversity has a place in this framing:
+linked selection, weak genetic draft, demography, structure, and census
+error move species below the frontier; they do not set it. The
+recombination requirement explains why the bias and conversion rate are
+maintained, not why the cap has its observed height. The decisive
+theoretical step is tract-level -- the frequency of joint repair, the
+persistence of linkage, and coalescence at coupled sites -- and the
+decisive empirical steps are correspondingly specific: CpG-free caps,
+more than one individual per species, pair-level asymmetry, and
+within-genome recombination maps. Until those land, the plateau is a
+measured bound and a candidate mechanism, not a demonstrated
+resolution. The question is no longer why diversity is nearly constant,
+but why there is an upper edge and why species sit below it.
 
 = Limits and open questions
 
@@ -1058,7 +1088,7 @@ self-limiting saturation, the mutation–selection–drift crossover, the
 asymmetric-mutation case showing that the ceiling is set by the GC → AT rate
 alone, the linkage-based distinction between repeat and single-copy
 diversity, the genome-mix flatness theorem, and the recombination-homology
-feedback. The two-mismatch phase reversal (Fig. 1D) is a proved lemma set
+feedback. The two-mismatch phase reversal (Fig. 2D) is a proved lemma set
 (`PhaseReversal.lean`): orientation irrelevance (the W→S-phase and S→W-phase
 configurations are indistinguishable at the outcome level); the opposite-
 phase pair inside one tract nets the recipient $2 delta$ expected GC (neutral-
