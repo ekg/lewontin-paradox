@@ -127,13 +127,17 @@ pi_ch 0.0127 / pi_co 0.0038 / pi_total 0.0164; u-delta inversion
 1.65-2.10e-6 (~uniform); deficit median 0.72 log units, rho=-0.435,
 Electrona #2 closest to plateau. Commit 86ad276. [done, frozen, core]
 
-B13. NEW (sweep catches for prose): (a) non-vertebrate rows in the
-survey claims — RESOLVED: abstract and survey section now state 509
-vertebrates + six non-vertebrate/unclassified rows; Methods excludes the
-six rows from all vertebrate claims; (b) screen hole — RESOLVED: Methods
-now states the screen is a coarse triage, not a junk filter, and credits
-the compartment partition with junk handling (great white 11.6% dirty,
-Telmatherina 58% dirty passed). [done]
+B13. (a) non-vertebrate rows — RESOLVED: 509 vertebrates + six rows
+stated, Methods excludes them; (b) screen hole — RESOLVED: triage-not-
+junk-filter, partition credited. UPDATE (reviewer round 2): (c) the
+all.tsv drift is ROW-ERODED, not uniform — only 188/1042 rows have the
+f21-consistent layout; the two authoritative sum rules pass 1038/1042;
+species_rates_from_counts.tsv remains the only safe reader. (d) RETIRED
+per reviewer: the cap-ratio-vs-null quotient (max/max over a median
+null — no clean composition interpretation) and the 'clade-uniform
+height' claim (per-clade maxima, n=32/65/75). Report instead: frontier
+own-null ratios (~1.21x), the CpG-free sensitivity (10-26% lower), and
+clade cap RANGES. [updated; writer has the addendum]
 
 B12. NEW (operator-directed): the neutrality-deficit metric — every
 species' distance below the plateau, D = -log10(pi/L). Results
