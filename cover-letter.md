@@ -19,16 +19,18 @@ We suggest that the paradox is a pattern with a limit. In a uniform
 survey of within-individual heterozygosity from 527 phased assembly
 pairs spanning 515 species (509 vertebrates; VGP-500), diversity rises
 toward an upper edge at the low-census end, and that edge is
-approximately flat above N_c ~ 10^4. Neutral theory with always-on
-GC-biased gene conversion supplies a candidate limit for it: at
-GC-changing sites, mutation--selection--drift balance caps
-heterozygosity at mu_(S→W) / (u delta), an N_e-independent ceiling we
-call Lewontin's Plateau. The paper derives this ceiling,
-machine-checks the algebra in a 19-module Lean 4 library (with the
-modeling assumptions explicitly imported), and confronts it with the
-survey. Forces that suppress diversity -- linked selection, demography,
-structure, census error -- move species below the limit; they do not
-set the theoretical ceiling. The limit governs the GC-changing stratum as an upper bound; whether it governs total pi is part of the open question.
+approximately flat above N_c ~ 10^4. We call this upper limit
+Lewontin's Plateau. Neutral theory with always-on GC-biased gene
+conversion supplies a candidate explanation for it: at GC-changing
+sites, mutation--selection--drift balance caps heterozygosity at
+mu_(S→W) / (u delta), an N_e-independent gBGC ceiling. The paper
+derives this ceiling, machine-checks the algebra in a 19-module Lean 4
+library (with the modeling assumptions explicitly imported), and
+confronts it with the survey. Forces that suppress diversity -- linked
+selection, demography, structure, census error -- move species below
+the plateau in the single-site account; they do not set the
+theoretical ceiling. The ceiling governs the GC-changing stratum as an
+upper bound; whether it governs total pi is part of the open question.
 
 The measured ceiling is 0.0071 at the central parameters (midpoints of
 the cited conversion and bias ranges), 0.004 to 0.018 over their full
@@ -44,8 +46,8 @@ saturate in the bulk, so the single-site mechanism does not account for
 the compression of typical diversity in the sampled range. Repair biases a mismatch, but
 inheritance transmits a tract; biased conversion can therefore affect
 neighboring GC-conserving variation as well. How far that coupling
-extends, and whether it accounts for the height of the empirical
-ceiling, is the question the survey leaves open.
+extends, and whether it accounts for the height of the plateau, is
+the question the survey leaves open.
 
 All analysis code, the machine-checked Lean formalization, and
 per-species result tables are archived at

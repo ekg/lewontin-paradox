@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$: a plateau. Neutral theory with always-on GC-biased gene conversion supplies a candidate limit for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling we call *Lewontin's Plateau*. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below that limit in the single-site account; they do not set the theoretical ceiling. The limit governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the empirical ceiling, is the question the survey leaves open.
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the plateau in the single-site account; they do not set the theoretical ceiling. The ceiling governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -49,8 +49,8 @@ with an estimated census of $5.5 times 10^5$ has core heterozygosity
 $0.0164$; an Antarctic lanternfish with an estimated census of
 $8.8 times 10^(12)$ has $0.0150$. These are not typical values -- they
 are among the highest in the survey -- and they sit at opposite ends of
-the census axis. The empirical object is therefore a rise and a
-plateau, not a featureless narrow range.
+the census axis. The empirical object is therefore a rise to an upper
+edge, not a featureless narrow range.
 
 #figure(
   image("results/vgp500/v1/figs/fig13_pi_vs_real_nc.png", width: 100%),
@@ -66,16 +66,20 @@ plateau, not a featureless narrow range.
   saturate in the bulk. The plateau is an upper edge, not the average.],
 ) <fig_pi_vs_nc>
 
-What sets that edge? Neutral theory with always-on GC-biased gene
+Across the vertebrates we surveyed, heterozygosity rises with census
+size, yet its observed upper edge changes little. We call this upper
+limit *Lewontin's Plateau*.
+
+What sets the plateau? Neutral theory with always-on GC-biased gene
 conversion supplies a candidate. At a weak/strong (W/S) site, biased
 repair makes conversion selection-like, with genic coefficient
 $s = 2 u delta$; mutation--selection--drift balance gives
 $pi_(W/S) approx 4 N_e mu$ when $4 N_e u delta << 1$ and
 $pi_(W/S) approx mu_(S arrow W) \/ (u delta)$ when
 $4 N_e u delta >> 1$, with crossover $N_e approx 1 \/ (4 u delta)$.
-The strong-regime ceiling is $N_e$-independent. We call it
-*Lewontin's Plateau*: a bound on diversity at directly affected sites,
-not a claim that typical diversity is flat.
+The strong-regime ceiling is $N_e$-independent. We call it the *gBGC
+ceiling*: a bound on diversity at directly affected sites, not a claim
+that typical diversity is flat.
 
 #figure(
   image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
@@ -107,9 +111,9 @@ not a claim that typical diversity is flat.
 
 Everything that suppresses diversity then has a defined place. Linked
 selection, weak genetic draft, demography, structure, and census error
-move species *below* the limit; within the single-site model they do not
-set its height, and whether one of them owns the empirical edge is a
-separate question
+move species *below* the plateau; within the single-site model they do
+not set its height, and whether one of them owns the empirical edge is
+a separate question
 (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021];
 #link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023];
 Charlesworth & Jensen 2022). Two distinctions keep the claim honest.
@@ -123,7 +127,7 @@ second site's GC class; reversing the phase reverses the rider
 (@fig_theory, panel D). A GC-specific molecular bias can therefore have
 genealogical consequences in both classes (Lesecque et al. 2013; Liu et
 al. 2017). How far that coupling extends, and whether it accounts for
-the height of the empirical ceiling, is the open question.
+the height of the plateau, is the open question.
 
 The next sections derive the ceiling and its magnitude at the
 single-site scale, confront it with compiled data and the VGP-500
@@ -967,15 +971,16 @@ where the theory says they should.
 
 = Discussion: the limit, the upper edge, and the bulk
 
-Three objects must stay distinct. The *theoretical ceiling* is the
-strong-gBGC mutation--selection--drift balance at W/S sites:
-$pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$.
-That is Lewontin's Plateau: an upper bound on the GC-changing stratum;
-whether it bounds total $pi$ is the question. The *empirical upper edge* is the
-approximately flat set of per-bin maxima of core heterozygosity above
-$N_c approx 10^4$, with $L = 0.0165$ the census-bearing sample maximum
-plus a margin. The *bulk* is everything below it: typical diversity
-rises with census size, and the median and upper quantiles rise with it.
+Three objects must stay distinct. *Lewontin's Plateau* is the empirical
+upper edge: the approximately flat set of per-bin maxima of core
+heterozygosity above $N_c approx 10^4$, with $L = 0.0165$ the
+census-bearing sample maximum plus a margin. The *gBGC ceiling* is the
+theoretical strong-gBGC mutation--selection--drift balance at W/S sites:
+$pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$ --
+an upper bound on the GC-changing stratum; whether it bounds total
+$pi$ is the question. The *bulk* is everything below the edge: typical
+diversity rises with census size, and the median and upper quantiles
+rise with it.
 A shallow average slope does not establish a ceiling, and a flat maximum
 does not show that gBGC sets it. Evidence for one object is not evidence
 for the others.
