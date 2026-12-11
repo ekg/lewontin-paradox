@@ -40,10 +40,14 @@ Panel B is a separate object: a FREE-mu, free-u*delta EMPIRICAL
 envelope of core pi_total of the same functional form (asymptote A,
 half-saturation K). It is not the theory curve; it recovers the
 empirical limit (A = 0.01646 ~ L = 0.0165) at a formal parameter cost
-(mu ~ 400x measured, u*delta ~ 170x central), i.e. the plateau HEIGHT
-is real even for a curve with no parameter interpretation. Its labels
-use the total face with the ch-share = f_ch * A (correct direction for
-a total-face asymptote).
+(mu ~ 400x measured, u*delta ~ 170x central). EPISTEMICS: A is
+essentially the sample maximum by construction, so the free fit is a
+NON-IDENTIFIABILITY demonstration (the form can match the height at
+absurd parameter values), not independent support for the height; the
+high-census constrained fit is a descriptive one-sided envelope on the
+SUBSTITUTED axis (N_e := N_c), not a theory test. Its labels use the
+total face with the ch-share = f_ch * A (correct direction for a
+total-face asymptote).
 
 Outputs:
   results/vgp500/v1/figs/fig_central_gbgc_fit.png
@@ -123,7 +127,7 @@ for subset, d in [("all", r), ("screened", r[r.flag != 1])]:
         if len(dd) == 0:
             continue
         out = fit_subset(dd)
-        out.update(subset=subset, nc_min=thr, n=len(dd))
+        out.update(subset=subset, nc_min=thr, n=len(dd), mu=MU)
         rows.append(out)
 res = pd.DataFrame(rows)
 res.to_csv(TSV, sep="\t", index=False)
@@ -139,6 +143,14 @@ print(f"\nfigure fit (W/S face): u*delta = {ud_fit:.4g}, W/S ceiling {fit.ceilin
       f"total ceiling {fit.ceiling_total:.4g} (= W/S / f_ch), binding {fit.binding_species}")
 n_scr = int(((r.pi_ch > 4*r.nc*MU) & (r.flag != 1)).sum())
 print(f"pi_ch > 4*Nc*mu (substitution-infeasible): {len(viol)} all / {n_scr} screened")
+# authoritative witness table (pi_ch face) — replaces the earlier draft's
+# total-face central_bound_violators.tsv (different schema, do not cite)
+VT = ROOT / "results/vgp500/v1/swdef_audit/central_bound_violators.tsv"
+vt = viol[["species_full", "class", "nc", "pi_ch", "neutral", "flag"]].copy()
+vt["implied_Ne"] = vt.pi_ch / (4 * MU)
+vt = vt.rename(columns={"species_full": "species"})
+vt.to_csv(VT, sep="\t", index=False)
+print(f"wrote witness table {VT} (pi_ch face, n={len(vt)})")
 
 # ---- free-mu all-point envelope (diagnostic only; not drawn) --------
 from scipy.optimize import differential_evolution
@@ -163,19 +175,34 @@ free = free_mu_fit(r)
 print(f"free-mu all-point envelope (diagnostic): A={free['A_total']:.6g}, "
       f"K={free['K']:.6g}, mu={free['mu']:.4g}, "
       f"u*delta={free['u_delta']:.4g}, binding={free['binding']}")
-free_rows = [{"subset": "all_free_mu", "nc_min": 0, "n": len(r),
-              "u_delta": free["u_delta"], "mu": free["mu"],
-              "ceiling_total": free["A_total"],
-              "ceiling_ws": F_CH * free["A_total"],
-              "binding_species": free["binding"],
-              "max_ratio": free["max_ratio"]},
-             {"subset": "nonviolators", "nc_min": 0,
-              "n": int((r.ud_max > 0).sum()), "u_delta": 1.5422e-7,
-              "ceiling_total": MU / 1.5422e-7,
-              "ceiling_ws": F_CH * MU / 1.5422e-7,
-              "binding_species": "Spea bombifrons", "max_ratio": 1.0}]
-pd.DataFrame(free_rows).to_csv(TSV, sep="\t", index=False,
-                                mode="a", header=False)
+# nonviolator all-census fit, computed (not hardcoded): even after
+# dropping the substitution-infeasible witnesses, the tight global
+# u*delta stays far below the measured central -- mid-census species
+# constrain it, so the N_c substitution does not rescue a global fit.
+nv = r[r.ud_max > 0]
+nv_fit = fit_subset(nv)
+free_rows = [
+    {"subset": "all_free_mu", "nc_min": 0, "n": len(r),
+     "u_delta": free["u_delta"], "mu": free["mu"],
+     "ceiling_total": free["A_total"],
+     "ceiling_ws": F_CH * free["A_total"],
+     "binding_species": free["binding"],
+     "max_ratio": free["max_ratio"]},
+    {"subset": "nonviolators", "nc_min": 0, "n": len(nv),
+     "u_delta": nv_fit["u_delta"], "mu": MU,
+     "ceiling_ws": nv_fit.get("ceiling_ws", np.nan),
+     "ceiling_total": nv_fit.get("ceiling_total", np.nan),
+     "binding_species": nv_fit["binding_species"],
+     "binding_nc": nv_fit.get("binding_nc", np.nan),
+     "binding_pi": nv_fit.get("binding_pi", np.nan),
+     "max_ratio": nv_fit.get("max_ratio", np.nan)}]
+res = pd.concat([res, pd.DataFrame(free_rows)], ignore_index=True)
+res = res[["subset", "nc_min", "n", "u_delta", "mu", "ceiling_ws",
+           "ceiling_total", "binding_species", "binding_nc", "binding_pi",
+           "max_ratio", "mean_log_slack", "n_binding"]]
+res.to_csv(TSV, sep="\t", index=False)
+print(f"nonviolator all-census fit: u*delta={nv_fit['u_delta']:.3g}, "
+      f"binding {nv_fit['binding_species']}")
 
 # ------------------------------- figure -------------------------------
 CL = {"Aves": "#ee6677", "Mammalia": "#cc3311", "Actinopterygii": "#4477aa",
@@ -217,20 +244,25 @@ ax.set_title("A.  Measured μ: no single $u\\delta$ caps all species "
              "on the $N_e := N_c$ substitution")
 ax.legend(fontsize=6.7, loc="lower right", framealpha=0.92)
 
-h = r[(r.flag != 1) & (r.nc >= 1e7)].copy()
-for cl in sorted(h["class"].dropna().unique()):
-    s = h[h["class"] == cl]
-    ax2.scatter(s.nc, s.pi_ch, s=22, alpha=0.75,
+A = free["A_total"]; K = free["K"]
+for cl in sorted(r["class"].dropna().unique()):
+    sc = r[r["class"] == cl]
+    ax2.scatter(sc.nc, sc.pi_total, s=15, alpha=0.6,
                 color=CL.get(cl, "#888888"), edgecolors="none")
-ax2.plot(nc_line, curve(nc_line, ud_hi), color="black", lw=2.4)
-ax2.axhline(MU / ud_hi, color="#228833", ls="--", lw=1.2,
-            label=f"W/S ceiling μ/(uδ) = {MU/ud_hi:.4f} "
-                  f"(total ÷$f_{{ch}}$ ≈ {(MU/ud_hi)/F_CH:.4f})")
+ax2.plot(nc_line, A * nc_line / (K + nc_line), color="black", lw=2.4,
+         label=f"free-μ envelope: A={A:.4g}, K={K:.0f}")
+ax2.axhline(A, color="#228833", ls="--", lw=1.2,
+            label=f"total asymptote A = {A:.4g} (≈ the empirical limit)")
 ax2.set_xscale("log"); ax2.set_yscale("log")
-ax2.set_xlim(8e6, 2e13); ax2.set_ylim(1e-4, 0.04)
 ax2.set_xlabel("actual census size $N_c$")
-ax2.set_ylabel("core π$_{GC-ch}$ (the W/S stratum)")
-ax2.set_title(f"B.  High-census fit ($N_c\\geq10^7$, n={len(h)}): all points below")
+ax2.set_ylabel("core π (total)")
+ax2.set_title("B.  Free-μ envelope of total π — non-identifiability, not support")
+ax2.text(0.03, 0.03,
+         f"μ = {free['mu']:.2g}  (≈{free['mu']/1e-8:.0f}× $10^{{-8}}$)\n"
+         f"uδ = {free['u_delta']:.2g}  (≈{free['u_delta']/1.4e-6:.0f}× cited central)\n"
+         f"W/S = $f_{{ch}}$·A = {F_CH*A:.4g}",
+         transform=ax2.transAxes, fontsize=8.2, va="bottom",
+         bbox=dict(boxstyle="round,pad=0.35", fc="white", ec="#999999", alpha=0.92))
 ax2.legend(fontsize=7.5, loc="lower left", framealpha=0.92)
 
 fig.suptitle("Neutral+gBGC W/S expectation against $N_c$ — the fit and its domain",

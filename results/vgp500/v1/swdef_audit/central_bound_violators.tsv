@@ -1,0 +1,34 @@
+species	class	nc	pi_ch	neutral	flag	implied_Ne
+Balaenoptera ricei (Rice's whale)	Mammalia	51.0	3.024658356555361e-05	2.04e-06	True	756.1645891388403
+Pseudophryne corroboree (corroboree frog)	Amphibia	100.0	0.0010991662326400777	4e-06	False	27479.15581600194
+Strigops habroptila (Kakapo)	Aves	164.0	0.0005324326213581795	6.56e-06	False	13310.815533954488
+Porphyrio hochstetteri (South Island takahe)	Aves	270.0	0.00021045820801141501	1.08e-05	True	5261.455200285375
+Cyclura pinguis (lizards & snakes)	Reptilia	391.0	7.366992048208612e-05	1.564e-05	False	1841.748012052153
+Eubalaena glacialis (North Atlantic right whale)	Mammalia	409.0	0.0003064129202643535	1.636e-05	True	7660.323006608837
+Psittacula echo (Mauritius parakeet)	Aves	450.0	0.001044778691149938	1.8e-05	True	26119.46727874845
+Gavialis gangeticus (Gharial)	Reptilia	650.0	0.0002292827223280082	2.6000000000000002e-05	True	5732.068058200205
+Mesoplodon bidens (Sowerby's beaked whale)	Mammalia	1266.0	0.0014669835086517057	5.064e-05	True	36674.58771629264
+Apteryx mantelli (North Island brown kiwi)	Aves	1833.0	0.0014019022264448473	7.332e-05	True	35047.55566112118
+Lemur catta (Ring-tailed lemur)	Mammalia	2200.0	0.002555429737376153	8.8e-05	True	63885.74343440382
+Gopherus flavomarginatus (Mexican gopher tortoise)	Reptilia	2500.0	0.001331092467076551	0.0001	False	33277.31167691377
+Tapirus indicus (Asiatic tapir)	Mammalia	3750.0	0.0009127557304285757	0.00015000000000000001	False	22818.89326071439
+Diceros bicornis minor (black rhinoceros)	Mammalia	4880.0	0.0008646390436206182	0.0001952	False	21615.976090515454
+Balaenoptera musculus (blue whale)	Mammalia	5000.0	0.0025598338450605715	0.0002	False	63995.84612651428
+Amblyopsis spelaea (northern cavefish)	Teleostei	5600.0	0.003915554991416175	0.000224	False	97888.87478540436
+Lycaon pictus (African hunting dog)	Mammalia	6600.0	0.000526909144942301	0.000264	False	13172.728623557525
+Mantella aurantiaca (frogs & toads)	Amphibia	7866.0	0.011118289568176065	0.00031464	False	277957.2392044016
+Lepisosteus oculatus (spotted gar)	Teleostei	8198.0	0.0029763797334826773	0.00032792	False	74409.49333706693
+Coregonus lavaretus (common whitefish)	Actinopterygii	10000.0	0.0014529123769733959	0.0004	False	36322.8094243349
+Lampetra fluviatilis (European river lamprey)	Petromyzonti	10000.0	0.006705853580717007	0.0004	False	167646.33951792517
+Saimiri boliviensis (Bolivian squirrel monkey)	Mammalia	10000.0	0.000408981344147589	0.0004	True	10224.533603689724
+Archocentrus centrarchus (flier cichlid)	Teleostei	10000.0	0.0016744037680007226	0.0004	False	41860.094200018066
+Leuciscus leuciscus (common dace)	Teleostei	10000.0	0.003939831311923898	0.0004	False	98495.78279809744
+Callithrix jacchus (white-tufted-ear marmoset)	Mammalia	10000.0	0.0012599314846931141	0.0004	False	31498.287117327855
+Pongo abelii (Sumatran orangutan)	Mammalia	13846.0	0.002642833719179365	0.00055384	True	66070.84297948412
+Heliangelus exortis (birds)	Aves	16937.0	0.005746355039170033	0.00067748	False	143658.87597925082
+Cetorhinus maximus (sharks & rays)	Elasmobranchii	18200.0	0.002680685381159656	0.000728	True	67017.13452899139
+Eretmochelys imbricata (hawksbill sea turtle)	Reptilia	20000.0	0.0013847130636424408	0.0008	False	34617.82659106102
+Falco cherrug (Saker falcon)	Aves	21000.0	0.0011912678813379518	0.00084	True	29781.697033448796
+Aegotheles albertisi (birds)	Aves	37592.0	0.005239886091989605	0.00150368	False	130997.15229974013
+Rhynochetos jubatus (kagu)	Aves	45613.0	0.003000834868337642	0.00182452	True	75020.87170844106
+Elgaria multicarinata webbii (lizards & snakes)	Reptilia	100000.0	0.0065133211858682625	0.004	False	162833.02964670656
