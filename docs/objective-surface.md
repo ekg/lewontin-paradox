@@ -387,7 +387,10 @@ A--G and G--G / A--C); favor the G-bearing tract in both; C rides with
 it in the first pair, G in the second — the reader sees how the same
 repair bias changes transmission at a neighboring site without
 consistently favoring either allele there. Guide's caption covers D and
-will be revised when the corrected panel lands. [implementer: open]
+will be revised when the corrected panel lands. [implementer: DONE —
+panel rebuilt to spec (two pairs G--C/A--G and G--G/A--C, G-bearing tract
+favored in both, C rides / G rides; 2x2 layout, D gets a quadrant; OCR-
+verified; commit 0c2ae79). Guide: caption revision pending]
 
 G2. Ne-estimator framing revision — DONE: "unbiased" and "immune to
 gBGC by construction" replaced in the conversion-intensity section and
@@ -404,7 +407,18 @@ comparing those two fits. The three joined input tables named by the
 new script are absent from the commit. PUT the pooled and
 within-chromosome estimates side by side before interpreting the finch;
 COMMIT the joined input tables so the comparison can be rerun on
-identical windows. [implementer: open]
+identical windows. [implementer: DONE — g3_pooled_vs_within.R,
+side-by-side TSV committed (g3_pooled_vs_within.tsv); three joined
+input tables COMMITTED (zf3/stick3/ch3_swdef_joined.tsv). RESULT: the
+two statistics reconciled — pooled-GC ratio +0.002 (p=0.97) vs
+within-chr-GC ratio -0.229 (p=4.3e-4) in the finch: both true, different
+questions; the manuscript's chromosome-centered -0.25 scale CONFIRMED
+(-0.229); the within-chr class-blind lift is exact (pi_ch +0.3022 vs
+pi_co +0.3029), with the gBGC-direction composition residue in the
+ratio. Chicken mostly between-chr (within-chr pi_ch +0.12 p=0.046,
+pi_co +0.05 n.s.); stickleback null/weak (pi_ch +0.21 p=0.06). Finch
+local-footprint engagement leg REVIVED in within-chromosome form;
+abstract-leg decision is guide's. Commits a6015be + 0c2ae79]
 
 G4. Tract argument brought forward into the introduction; Fig 1 (with
 corrected D) embedded beside it; Fig 6B framed as an observation worth
