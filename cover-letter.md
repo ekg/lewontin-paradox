@@ -20,8 +20,8 @@ survey of within-individual heterozygosity from 527 phased assembly
 pairs spanning 515 species (509 vertebrates; VGP-500), diversity rises
 toward an upper edge at the low-census end, and that edge is
 approximately flat above N_c ~ 10^4. Neutral theory with always-on
-GC-biased gene conversion supplies a candidate limit of exactly this
-kind: at GC-changing sites, mutation--selection--drift balance caps
+GC-biased gene conversion supplies a candidate limit for it: at
+GC-changing sites, mutation--selection--drift balance caps
 heterozygosity at mu_(S→W) / (u delta), an N_e-independent ceiling we
 call Lewontin's Plateau. The paper derives this ceiling,
 machine-checks the algebra in a 19-module Lean 4 library (with the
