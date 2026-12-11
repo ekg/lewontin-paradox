@@ -204,7 +204,9 @@ OPERATOR ENDORSED the retirement (agreed with all recommendations, 2025-02).
 
 C8. Notation on figures and in text: every use of "Ne" says which estimator
 (Ne, Ne_gc, Ne_core); use Greek pi in figures and wherever possible in
-manuscript. [M3, open]
+manuscript. [M3, done: figures verified (all generators label estimators,
+Greek pi throughout; final sweep PASS); prose side landed with the caption
+and Notation rewrites. [resolved]]
 
 C9. Supplement figure captions: much more detailed — every element
 explained, provenance, meanings. [M3, done: supplement.typ rewritten
@@ -231,7 +233,9 @@ expectation in prose. OPERATOR CONFIRMED (agreed with all implementer
 recommendations, 2025-02). [resolved]
 
 C13. "Extending Buffalo" figure (fig 2): explain in prose exactly what the
-extension is. [M3, open]
+extension is. [M3, mostly done: the caption explains both panels, both
+predictions, and the result; optional one-clause addition on the relation
+to Buffalo's original analysis (guide's call). [resolved-with-option]]
 
 ## D. Manuscript hygiene (owner: guide)
 
@@ -263,7 +267,10 @@ everywhere. [DM, chat]
 D3. Contributions statement: census-size compilation is misattributed — fix.
 [M3, open]
 
-D4. Proc B formatting considerations for submission. [M3, open]
+D4. Proc B formatting: CONCRETE AND OPEN — abstract is 392 words vs the
+~200-word Proc B guidance (needs halving); keywords absent; no cover
+letter file. Data-availability statement present. [open: guide (abstract
+cut, keywords) + operator (cover letter sign-off)]
 
 D5. Bolding in abstract: remove. [M3, folded into A4]
 
