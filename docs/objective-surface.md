@@ -546,7 +546,7 @@ supplement Figs 11-12 verified core 0.0165; Fig 19 STALE (old
 per-species contrast diagnostics; main text now pooled pairwise ΔNe
 PGLS) — retire recommended (pair-level contrast/LOO diagnostics would
 be a new analysis, not a sync); supplement becomes S1-S11
-[implementer: execute retire].
+[guide: RETIRED in supplement.typ; implementer notified].
 
 R6. Estimator calibration (5b): within-individual heterozygosity is not
 population π; current-backbone 19-species concordance median 1.37,
