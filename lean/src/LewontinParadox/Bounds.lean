@@ -3,9 +3,9 @@
 
 From `Selection.lean`, a selection-like force with scaled strength `γ`
 reduces diversity by a factor `exp(−γ)`; to compress by a factor `F ≥ 1`
-requires `γ ≥ ln(F)`. For gBGC, `γ = 4·Nₑ·u·δ`, so the requirement is
+requires `γ ≥ ln(F)`. For gBGC, `γ = 8·Nₑ·u·δ` (genic `s = 2·u·δ`), so the requirement is
 
-    u·δ ≥ ln(F) / (4·Nₑ).
+    u·δ ≥ ln(F) / (8·Nₑ).
 
 Order-of-magnitude implication (in prose, since `ln` is transcendental):
 with the *genome-wide* conversion-coverage rate `u ≈ c·L ≈ 1.8×10⁻³` and
@@ -37,23 +37,22 @@ open LewontinParadox.Selection (scaledSelection reductionFactor required_per_sit
 open LewontinParadox.GBGC (strength selectionCoeff)
 
 /-- To compress diversity by a factor `F` at population size `Nₑ` via
-gBGC requires `u·δ ≥ ln(F)/(4·Nₑ)`. -/
+gBGC requires `u·δ ≥ ln(F)/(8·Nₑ)` (genic `s = 2·u·δ`). -/
 theorem required_product (Nₑ F u δ : ℝ) (hN : 0 < Nₑ) (hF : 1 ≤ F) :
-    reductionFactor (strength Nₑ u δ) ≤ 1 / F ↔ 4 * Nₑ * (u * δ) ≥ Real.log F := by
-  have key : strength Nₑ u δ = scaledSelection Nₑ (u * δ) := by
-    dsimp [strength, scaledSelection]; ring
+    reductionFactor (strength Nₑ u δ) ≤ 1 / F ↔ 8 * Nₑ * (u * δ) ≥ Real.log F := by
+  have key : strength Nₑ u δ = scaledSelection Nₑ (2 * u * δ) := rfl
   rw [key]
-  exact required_per_site_selection Nₑ (u * δ) F hN hF
+  convert required_per_site_selection Nₑ (2 * u * δ) F hN hF using 1 <;> ring
 
 /-- For a fixed bias `δ` and coverage `u`, gBGC strength grows linearly
 with `Nₑ`: large populations face disproportionately strong gBGC. -/
 theorem strength_grows_with_Nₑ (u δ Nₑ₁ Nₑ₂ : ℝ) (hN : 0 < Nₑ₂)
     (hδ : 0 < δ) (hu : 0 < u) :
     strength Nₑ₂ u δ ≥ strength Nₑ₁ u δ ↔ Nₑ₂ ≥ Nₑ₁ := by
-  dsimp [strength]
-  have h4uδ : 0 < 4 * u * δ := by nlinarith
+  dsimp [strength, selectionCoeff]
+  have h8uδ : 0 < 8 * u * δ := by nlinarith
   constructor
-  · intro h; nlinarith [h4uδ]
-  · intro h; nlinarith [h4uδ]
+  · intro h; nlinarith [h8uδ]
+  · intro h; nlinarith [h8uδ]
 
 end LewontinParadox.Bounds

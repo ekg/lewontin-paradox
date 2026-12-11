@@ -132,12 +132,15 @@ theorem balancedTract_gain (δ k : ℝ) :
   ring
 
 /-- **Connection to the selection-like framing.** The per-covered-site
-bias contribution to the expected change is `δ`, so at conversion
-coverage `u` the per-site per-generation bias contribution is `u·δ` —
-exactly `GBGC.selectionCoeff`. The tract-level phase reversal is the
-mechanistic seed of the `s_eff = u·δ` selection-like coefficient. -/
-theorem biasTerm_eq_selectionCoeff (u δ : ℝ) :
-    u * δ = selectionCoeff u δ := by
+bias contribution to the expected change is `δ` — the per-generation
+*drive* `u·δ`. The allele-frequency dynamics give the *genic* selection
+coefficient as twice the drive (a W/S heterozygote transmits the strong
+allele with probability `1/2 + δ` conditional on conversion, `1/2 + u·δ`
+per generation, hence `Δp = 2uδ·pq`): the
+tract-level phase reversal is the mechanistic seed of the selection-like
+coefficient, with the standard drive-to-selection factor of 2. -/
+theorem genicCoeff_eq_double_drive (u δ : ℝ) :
+    2 * u * δ = selectionCoeff u δ := by
   rfl
 
 end

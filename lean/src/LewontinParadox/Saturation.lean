@@ -7,7 +7,7 @@ substrate shrinks and the rate → 0. This is the irony: gBGC "wins" by
 driving everything to GC, at which point it has no substrate left and
 stops. So gBGC cannot drive `π → 0` on its own; combined with mutation
 (which regenerates AT), it reaches the composition equilibrium
-`f* = μ/(u·δ)` (`Composition.lean`), not zero.
+`f* = μ/(2·u·δ)` (`Composition.lean`), not zero.
 
 This self-limitation is why the naive `exp(−γ)` over-suppression
 (`Selection.lean`) does not actually occur: the effective rate is
@@ -55,10 +55,10 @@ theorem substrate_nonneg {f : ℝ} (h0 : 0 ≤ f) (h1 : f ≤ 1) :
     0 ≤ substrate f :=
   LewontinParadox.Heterozygosity.het_nonneg h0 h1
 
-/-- The gBGC removal term `(u·δ)·f·(1−f)` in the composition dynamics
+/-- The gBGC removal term `(2·u·δ)·f·(1−f)` in the composition dynamics
 (`Composition.dAT`) is exactly the saturated rate: it vanishes at `f = 0`
 and `f = 1`, so gBGC cannot push `f` to either fixation alone — mutation
-must balance it, giving `f* = μ/(u·δ) > 0`. -/
+must balance it, giving `f* = μ/(2·u·δ) > 0`. -/
 theorem removal_term_vanishes_at_fixation (u δ f : ℝ) (hf : f = 0 ∨ f = 1) :
     selectionCoeff u δ * f * (1 - f) = 0 := by
   rcases hf with rfl | rfl
