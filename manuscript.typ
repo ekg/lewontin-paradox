@@ -56,20 +56,26 @@ edge, not a featureless narrow range.
   image("results/vgp500/v1/figs/fig01_plateau.pdf", width: 100%),
   caption: [Lewontin's Plateau on ordinary core heterozygosity. _Panel A:_
   core $pi$ against actual census size for the 275 primary species with
-  compiled $N_c$. Typical diversity rises with census size while the upper
-  edge stays approximately flat above $N_c approx 10^4$; the dashed line is
-  the empirical limit $L = 0.0165$, the census-bearing sample maximum plus a
-  margin. _Spea bombifrons_ ($0.0164$ at $N_c = 5.5 times 10^5$) and
-  _Electrona antarctica_ ($0.0150$ at $N_c = 8.8 times 10^(12)$) show the edge
-  is neither clade-specific nor a low-census artifact. _Panel B:_ the same
-  data with the neutral-plus-gBGC ceiling fitted to its upper quantile
-  (solid curve, one free scale at $tau = 0.99$ with weights $log_(10) N_c$;
-  asymptote $A = 0.015$), the empirical limit (dashed), and the
-  measured-parameter prediction converted to this axis (teal band
-  $[0.005, 0.022]$, central $0.009$; conversion uses the median GC-changing
-  share $f_("ch") = 0.835$). The fitted asymptote is $0.91 L$ and the theory's
-  central value sits $approx 1.8$ times below it, inside the band.
-  Colour = clade throughout.],
+  compiled $N_c$, coloured by class. Typical diversity rises with census size
+  while the upper edge stays approximately flat above $N_c approx 10^4$. The
+  dashed line is the empirical limit $L = 0.0165$ (census-bearing sample
+  maximum plus a margin); the black curve is the neutral-plus-gBGC ceiling
+  fitted to the upper quantile of these data (one free scale, $tau = 0.99$,
+  weights $log_(10) N_c$), with asymptote $A = 0.0150$, which is $0.91 L$; the
+  teal band is the measured-parameter prediction converted to this axis
+  ($[0.005, 0.022]$ at the median GC-changing share $f_("ch") = 0.835$), its
+  central value $0.009$ marked by the green dashed line. _Spea bombifrons_
+  ($0.0164$ at $N_c = 5.5 times 10^5$) and _Electrona antarctica_ ($0.0150$ at
+  $8.8 times 10^(12)$) show the edge is neither clade-specific nor a
+  low-census artifact. _Panel B:_ the fitted asymptote as a function of the
+  quantile level. Fitting to the median puts the ceiling at $0.0037$, far
+  below the limit, because a bound fitted to a typical value tracks the
+  typical value; the estimate converges as the level rises, reaching $0.0150$
+  at $tau = 0.99$. _Panel C:_ cumulative distribution of core $pi$, locating
+  the three thresholds: the measured central prediction sits at the 91st
+  percentile, the fitted ceiling at the 99.6th, and the empirical limit above
+  both. The prediction is therefore not itself a bound; the envelope is what
+  the data constrain. Vector figure; code `analysis/fig01_plateau.R`.],
 ) <fig_pi_vs_nc>
 
 Across the vertebrates we surveyed, heterozygosity rises with census
