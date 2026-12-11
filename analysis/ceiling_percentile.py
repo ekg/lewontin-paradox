@@ -133,11 +133,11 @@ ax.scatter(nc[above], y[above], s=26, alpha=0.9, color="#cc3311",
 ax.axhline(CEIL_CENTRAL, color="#0b6e62", ls="--", lw=1.9,
            label=f"measured central value {CEIL_CENTRAL}")
 ax.axhline(ENVELOPE, color="#333333", ls=":", lw=1.4,
-           label=f"fitted one-sided envelope {ENVELOPE:.4f}")
+           label=f"fitted one-sided envelope {ENVELOPE:.6f}")
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xlabel("actual census size $N_c$")
 ax.set_ylabel("core $\\pi_{GC-ch}$ (W/S stratum)")
-ax.set_title("A.  The central value is a percentile, not a bound")
+ax.set_title("A.  A percentile, not a bound")
 ax.legend(fontsize=6.9, loc="lower right", framealpha=0.93)
 
 o = np.argsort(y)
@@ -148,14 +148,14 @@ ax2.plot(y[o], 100 * cwl, color="#cc3311", lw=2.0, ls="--", label="weighted by $
 for val, lab, col in [(CEIL_CENTRAL, f"{CEIL_CENTRAL}", "#0b6e62"),
                       (ENVELOPE, f"{ENVELOPE}", "#333333")]:
     ax2.axvline(val, color=col, ls=":", lw=1.4)
-    ax2.annotate(f"{lab}  (p{pct_of(y, w_log, val)*100:.0f})",
+    ax2.annotate(f"{lab}  (p{pct_of(y, w_log, val)*100:.1f})",
                  xy=(val, pct_of(y, w_log, val) * 100),
                  xytext=(-6, -30), textcoords="offset points",
                  fontsize=7.4, color=col, ha="right")
 ax2.set_xscale("log")
 ax2.set_xlabel("core $\\pi_{GC-ch}$ (W/S stratum)")
 ax2.set_ylabel("cumulative percent of species")
-ax2.set_title("B.  The central value sits at the ~90th percentile")
+ax2.set_title("B.  The central value sits near p90")
 ax2.legend(fontsize=7.4, loc="upper left", framealpha=0.93)
 ax2.set_ylim(0, 101)
 
@@ -173,7 +173,7 @@ ax3.set_xticks(xs)
 ax3.set_xticklabels([f"$\\geq10^{{{int(np.log10(t))}}}$" for t in tiers], fontsize=8)
 ax3.set_xlabel("census tier ($N_c$ at or above)")
 ax3.set_ylabel("% above the central value")
-ax3.set_title("C.  The upper tail crosses the central value at high census")
+ax3.set_title("C.  The tail crosses it at high census")
 ax3.set_ylim(0, max(fr) * 1.45)
 
 fig.suptitle("The measured central value falls at the ~90th percentile of "
