@@ -223,7 +223,7 @@ scatter_all(ax)
 ud_hi = res[(res.subset == "screened") & (res.nc_min == 1e7)].iloc[0].u_delta
 ax.plot(nc_line, curve(nc_line, ud_hi), color="black", lw=2.3,
         label=f"$N_c\\geq10^7$ fit: $u\\delta$={ud_hi:.3g}, W/S ceiling "
-              f"{MU/ud_hi:.4f}")
+              f"{MU/ud_hi:.6f}")
 viol = r[r.ud_max <= 0]
 ax.scatter(viol.nc, viol.pi_ch, s=32, facecolors="none",
            edgecolors="#cc3311", linewidths=0.9,
@@ -232,16 +232,15 @@ ax.scatter(viol.nc, viol.pi_ch, s=32, facecolors="none",
 witness = viol[viol.species_full.str.contains("Pseudophryne", na=False)]
 if len(witness):
     w = witness.iloc[0]
-    ax.annotate("corroboree frog (implied $N_e \\gg N_c$)",
+    ax.annotate("corroboree frog\n($N_e \\gg N_c$)",
                 xy=(w.nc, w.pi_ch),
-                xytext=(w.nc * 4, w.pi_ch * 2.0), fontsize=7.5,
+                xytext=(30, -34), textcoords="offset points", fontsize=7.5,
                 color="#cc3311",
                 arrowprops=dict(arrowstyle="-", color="#cc3311", lw=0.7))
 ax.set_xscale("log"); ax.set_yscale("log")
 ax.set_xlabel("actual census size $N_c$")
 ax.set_ylabel("core π$_{GC-ch}$ (the W/S stratum)")
-ax.set_title("A.  Measured μ: no single $u\\delta$ caps all species "
-             "on the $N_e := N_c$ substitution")
+ax.set_title("A.  No single $u\\delta$ caps all species ($N_e := N_c$)")
 ax.legend(fontsize=6.7, loc="lower right", framealpha=0.92)
 
 A = free["A_total"]; K = free["K"]
