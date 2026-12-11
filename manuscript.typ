@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau -- and neutral theory with always-on GC-biased gene conversion predicts exactly this, at $mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.0056$ from measured parameters), not continued growth. A uniform within-individual heterozygosity survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing silently excluded -- measures the plateau directly on actual census sizes. Per-bin maxima are approximately flat across the census range while the upper quantile rises ($+0.065$ per decade, $p = 0.006$); $L approx 0.0165$ on core strata is the census-bearing sample maximum plus a margin, and two of 354 screened vertebrates exceed it (both census-less). Both strata are elevated at the frontier; the GC-changing stratum does not saturate in the bulk: the stratified test rejects the single-site mechanism, and tract-coupled rescue is a hypothesis. The core cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ at $mu = 10^(-8)$, a factor $approx 2.3$ below the measured central $1.8 times 10^(-6)$ -- yet inside the measured parameter uncertainty: the corrected W/S-stratum ceiling at $mu = 10^(-8)$ spans $[0.004, 0.018]$ over the full $u$/$delta$ ranges, and the total-$pi$ quantities sit inside its stratum-converted equivalent ($[0.0053, 0.0237]$ at $f_(c h) approx 0.76$) -- and wild-only estimator calibration closes about a third of the central gap. Pairwise GC asymmetry rises with the coalescent-$N_e$ difference between compared species (pooled PGLS $+0.054$ per decade, $p = 3.7 times 10^(-9)$, $n = 325$ pairs); per-clade attribution is method-dependent, and the fish polymorphism class-ratio gradient is suggestive. The median census-bearing screened species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the open question.
+  *Abstract.* Lewontin's paradox -- neutral diversity varying ~2 orders of magnitude across metazoans whose census sizes span ~7 -- is the object: a plateau, and neutral theory with always-on GC-biased gene conversion predicts exactly this, at $mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.0056$ from measured parameters), not continued growth. A uniform within-individual heterozygosity survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, nothing silently excluded -- measures the plateau on actual census sizes. Per-bin maxima above $N_c approx 10^4$ are approximately flat while the upper quantile rises ($+0.065$ per decade, $p = 0.006$); $L approx 0.0165$ on core strata is the census-bearing sample maximum plus a margin; two of 354 screened vertebrates exceed it (both census-less). Both strata are elevated at the frontier; the GC-changing stratum does not saturate in the bulk: the stratified test rejects the single-site mechanism, and tract-coupled rescue is a hypothesis. The cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ at $mu = 10^(-8)$, a factor $approx 2.3$ below the measured central value -- but inside the measured W/S range $[0.004, 0.018]$ (the total cap and pile compare against its $f_(c h)$-converted equivalent $[0.0053, 0.0237]$) -- and wild-only estimator calibration closes about a third of the central gap. Pairwise GC asymmetry rises with the pair's coalescent-$N_e$ difference (pooled PGLS $+0.054$ per decade, $p = 3.7 times 10^(-9)$, $n = 325$ pairs); per-clade attribution is method-dependent, and the fish polymorphism class-ratio gradient is suggestive. The median census-bearing screened species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Can a transmission bias whose direction is set by GC-changing mismatches shorten genealogies across enough surrounding sequence to account for the compression in both classes?
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -313,9 +313,11 @@ measured-parameter central $1.8 times 10^(-6)$. Over the full measured
 ranges ($u$ 7.0--8.75 $times 10^(-6)$; $delta$ 0.08--0.28 from the
 58--78% transmission CI), the corrected W/S-stratum ceiling at $mu =
 10^(-8)$ spans $[0.004, 0.018]$; converting to total $pi$ by
-$f_(c h) approx 0.76$ gives $[0.0053, 0.0237]$, and the cap, the total
-cap and the pile all sit inside that converted measured parameter
-uncertainty. The point-central agreement is gone; the
+$f_(c h) approx 0.76$ gives $[0.0053, 0.0237]$: the total cap sits
+inside that converted measured parameter uncertainty, and the pile
+($0.0049$) sits just below it -- consistent with the bound. The
+W/S-stratum cap $0.0127$ compares directly against the W/S interval
+$[0.004, 0.018]$ (and sits inside it). The point-central agreement is gone; the
 consistency claim is now the full-range one, and the remaining budget
 is explicit. The direction of one candidate must be stated correctly:
 underestimating $u$ (silent conversions leave no molecular footprint)
@@ -510,10 +512,10 @@ $p = 0.001$).
   flat line at $pi approx 0.0165$ is the limit on core strata (the
   saturated-junk compartment excluded by the partition): the sample
   maximum of the census-bearing screened set plus a margin, with zero
-  census-bearing exclusions and 0.56% overlap on the full screened
-  vertebrate survey (two census-less species). Per-bin maxima on the
+  census-bearing exclusions and 0.56% exceedance on the full screened
+  vertebrate survey (two census-less species above $L$). Per-bin maxima on the
   core strata (bins with $n >= 4$) are approximately flat at
-  $approx 0.0069$--$0.0164$ across the census range; the two
+  $approx 0.0069$--$0.0164$ above $N_c approx 10^4$; the two
   census-less exceeders reach 0.0195 (inside the pre-declared 1--2%
   overlap); the q90 envelope rises ($+0.065$ per decade, $p = 0.006$).
   _Panel B:_ the two-cap decomposition — both strata are elevated at the
@@ -890,15 +892,20 @@ stickleback $-0.06$ ($p = 0.64$); chicken $+0.03$ ($p = 0.70$).
 $-0.2289$ ($p = 4.3 times 10^(-4)$), GC-adjusted -- a composition-level
 signature on top of the class-blind magnitude lift, which is exactly the
 tract-coupling reading: proportional suppression of both strata
-(magnitude) with a differential W/S residue (composition).
+(magnitude) with a differential W/S residue (composition). The sign is
+robust to window coarsening (3 Mb $-0.229$, $p = 4.3 times 10^(-4)$;
+6 Mb $-0.360$, $p = 1.3 times 10^(-4)$); rank statistics are
+transform-invariant, and finer windows await the raw LDhelmet map.
 
 The finch now shows the cleanest local gBGC evidence in the paper, and
 it is a composition-level signature (the ratio) on top of a class-blind
 magnitude lift -- both faces of the paper's two forces visible together
-in one species at fine scale. The chicken's pooled signal is mostly
-between-chromosome; the stickleback is null/weak both ways. The local
-scale leaves the quantitative integration of the compression open
-(section 9).
+in one species at fine scale, but it is one species: the stickleback
+($-0.123$, $p = 0.48$) and chicken ($+0.043$, $p = 0.66$) are null at
+the same 6 Mb scale, and the chicken's pooled signal is mostly
+between-chromosome. Tract coupling is a plausible interpretation of
+the finch, not a demonstrated one. The local scale leaves the
+quantitative integration of the compression open (section 9).
 
 == Reference anchors: yeast and insects live in different regimes
 

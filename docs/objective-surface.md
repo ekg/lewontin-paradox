@@ -524,20 +524,21 @@ exceed L (both census-less), L=sample max+margin (tolerance rule).
 [prose: LANDED; abstract re-read by reviewer before posting].
 
 R4. Envelope wording: q90 rises (+0.065/decade p=0.006 pooled; core
-screened +0.064 p=0.011; median +0.17); only per-bin MAXIMA flat (core
-maxima ~0.0069-0.0164 in n≥4 bins; 2 census-less 0.0195) — NOT "flat
-across nine orders". [prose: LANDED; caption + envelope script
+screened +0.064 p=0.011; median +0.17); only per-bin MAXIMA above
+Nc≈1e4 flat (core maxima ~0.0069-0.0164 in n≥4 bins; 2 census-less
+0.0195) — NOT "flat across nine orders"; 0.56% exceedance (two
+census-less above L), Drosophila condition 4Ne·uδ<1 (fig17 caption). [prose: LANDED; caption + envelope script
 updated]. Prereg amendment 1 (e70a114): P1 FAILED for q90; flat max
 envelope is post hoc; amendment A1-A6 cited in Methods — no
 confirmation claimed; partition supersedes flag-and-exclude; P3 GC3
 cut; P4 PSMC blocked; data-integrity records. [prose: LANDED].
 
 R5. Figure/caption sync: fig06 panel C now PGLS (caption says PGLS,
-birds n.s.); supplement figs 11-12 old whole-genome 0.0187 ->
-implementer; vgp500_fig13_nc.py comments 0.0187/0.0142 -> implementer;
+birds n.s.); supplement figs 11-12 now core 0.0165 (verified);
+vgp500_fig13_nc.py comments 0.0187/0.0142 -> implementer;
 analysis_ne/results.md stale +0.158/aves-null -> implementer archive;
-fig20 rebuild to pair-level ΔNe (caption currently says display panels +
-pooled result; implementer to confirm figure design). [in flight].
+fig20 REBUILT pair-level (f16e791) — caption to be finalized against
+the regenerated figure [implementer: confirm design; guide: caption].
 
 R6. Estimator calibration (5b): within-individual heterozygosity is not
 population π; current-backbone 19-species concordance median 1.37,
