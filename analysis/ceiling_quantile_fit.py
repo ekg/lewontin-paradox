@@ -14,7 +14,7 @@ reproduces the "through the middle of the cloud" fit that understates a bound;
 tau -> 1 approaches the one-sided envelope.
 
 Result at tau = 0.99: u*delta = 8.2e-7, W/S ceiling 0.0122 (total-pi
-equivalent 0.0146 at the median diversity share f_ch = 0.8347). For comparison the measured-parameter
+descriptive central equivalent only at the median diversity share 0.8347 (not a bound; no constant-share column in the TSV)). For comparison the measured-parameter
 central is u*delta = 1.40e-6 -> ceiling 0.0071, spanning [0.004, 0.018] over
 the full measured ranges. The fitted ceiling is therefore ~1.7x ABOVE the
 measured central ceiling (equivalently the fitted u*delta is ~1.7x BELOW the
@@ -83,18 +83,18 @@ for tau in [0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]:
     res = y[:, None] - f
     loss = np.sum(w[:, None] * np.maximum(tau * res, (tau - 1) * res), axis=0)
     ud = UD[np.argmin(loss)]
+    # W/S FACE ONLY: no constant-share total equivalent for a fitted
+    # envelope (shares vary; a median share is not a bound)
     rows.append({"tau": tau, "u_delta": ud, "ceiling_ws": MU / ud,
-                 "ceiling_total": (MU / ud) / F_CH,
                  "frac_above": float(np.sum(w[y > curve(nc, ud)])),
                  "ess_species": 1.0 / np.sum(w ** 2), "n": len(nc)})
 res = pd.DataFrame(rows)
 res.to_csv(TSV, sep="\t", index=False)
 hit = res[np.isclose(res.tau, TAU)].iloc[0]
 print(res.round(5).to_string(index=False))
-print(f"\nfitted ceiling at tau={TAU}: {hit.ceiling_ws:.4f} "
+print(f"\nfitted W/S ceiling at tau={TAU}: {hit.ceiling_ws:.4f} "
       f"(u*d={hit.u_delta:.3g}); central {CEIL_CENTRAL} -> ratio "
-      f"{hit.ceiling_ws/CEIL_CENTRAL:.2f}x; total-pi equivalent "
-      f"{hit.ceiling_total:.4f}")
+      f"{hit.ceiling_ws/CEIL_CENTRAL:.2f}x (W/S face only)")
 
 # ------------------------------ figure ------------------------------
 fig = plt.figure(figsize=(14.4, 5.7))
