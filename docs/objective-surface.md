@@ -600,6 +600,20 @@ claims flagged suggestive (abstract fish clause); "13% exceed" sentence
 removed (replaced by height budget); Ahuja maintenance hypothesis
 reframed. [prose: LANDED].
 
+R10. Framing pass (reviewer 4f40c1e + 9d377cc): observation-first intro
+(census figure = Fig 1; theory = Fig 2; formalization references Fig 2D),
+new ~190-word abstract (rise to upper edge, theory candidate, single-site
+rejection + tract question), new Discussion separating theoretical
+ceiling / empirical upper edge / bulk, detailed two-cap + height budget
+stays in Results. Guide review fixes applied: the W/S ceiling bounds the
+GC-changing stratum, not total π by assertion; "forces do not set it"
+scoped to the single-site model with empirical ownership left open;
+single-site mechanism "does not account for" sampled-range compression
+(not absolute "cannot explain"); consistency stated with the right
+denominators (W/S cap 0.0127 in [0.004,0.018]; total edge 0.0165 in
+converted [0.0053,0.0237]) — agreement, not ownership. Mirror fixes in
+cover letter. [guide: compiled clean; reviewer final verification]
+
 ## Acceptance criteria for "done"
 
 - Every item above resolved, superseded, or explicitly waived by the
