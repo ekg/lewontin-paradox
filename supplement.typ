@@ -152,3 +152,38 @@
     primary cloud — nothing excluded was about to escape the limit; the
     screen removed technical noise, not biology.],
 )
+
+#figure(
+  image("results/vgp500/v1/figs/fig_central_gbgc_fit.png", width: 100%),
+  caption: [Central fit diagnostic: the neutral-plus-gBGC W/S expectation
+    against actual census size, under the explicit substitution
+    $N_e := N_c$ (Panel A) and the empirical total-$pi$ envelope with
+    free parameters (Panel B). Panel A: core $pi_(c h)$ (the
+    GC-changing stratum) against $N_c$ for all 275 species with strata
+    and census. For fixed $mu = 10^(-8)$, $H(N_c) = 4 N_c mu \/ (1 +
+    4 N_c u delta)$ is decreasing in $u delta$, so the tightest
+    one-sided envelope has the largest admissible $u delta$: $u delta
+    <= mu \/ pi_(c h,i) - 1 \/ (4 N_(c,i))$ for every species in the
+    fitted set. The all-census fit is infeasible: 33 species (20
+    screened) have $pi_(c h) > 4 N_c mu$ (red circles; corroboree frog
+    is the extreme witness), so $N_e := N_c$ fails at low census and no
+    positive $u delta$ exists. For $N_c >= 10^7$ the tight fit is
+    $u delta = 8.23 times 10^(-7)$ (W/S ceiling 0.01215; total-$pi$
+    equivalent 0.01599 at $f_(c h) = 0.76$), binding on _Peromyscus
+    maniculatus_ (0.012145 at $N_c = 4.0 times 10^8$); all 82 screened
+    species in the regime sit on or below it, and all 109 give the same
+    value. This is consistent with the height budget's cap-implied
+    $u delta = 7.9 times 10^(-7)$ and measured central $1.40 times
+    10^(-6)$, not an independent parameter estimate. Dropping the 33
+    witnesses does not restore a global fit: the tight fit over the
+    remaining 242 species is $u delta = 3.35 times 10^(-7)$, $4.2 times$
+    *below* the measured central $u delta = 1.40 times 10^(-6)$; the
+    implied W/S ceiling 0.0298 (total 0.0392) is $4.2 times$ *above*
+    the central ceiling 0.0071. Mid-census species constrain it. Panel B: the
+    free-$mu$, free-$u delta$ envelope of total core $pi$ recovers the
+    empirical limit ($A = 0.01646$, $K = 1.06 times 10^(3)$) only at
+    $mu = 3.87 times 10^(-6)$ and $u delta = 2.35 times 10^(-4)$, about
+    387 and 168 times the measured scales; the parameter cost is the
+    point, not support for the theory. `analysis/central_gbgc_fit.py`;
+    `results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv`.],
+)
