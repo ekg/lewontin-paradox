@@ -314,11 +314,11 @@ overall GC bias in yeast tetrads; prevalence/strength remain empirical
 questions. REFS ADDED to manuscript. [guide, done]
 
 F3. Fig 1B: keep as the single-site prediction; put the two-mismatch
-phase-reversal example BESIDE it -- a reader can then see exactly which
-assumption changes when repair acts on tracts. Fig 1B currently assigns
-GC-conserving diversity the trajectory (1-X)4Ne mu; the stratified-test
-section calls that class "structurally immune" -- the coupling is what
-its equations leave out. [implementer: companion panel; guide: caption]
+phase-reversal example BESIDE it. DONE — Panel D built by implementer
+(the two-mismatch schematic: recipient/donor haplotypes, conversion
+tract bracket, W->S + phase-reversed S->W mismatches, GC-conserving
+rider, coupling statement box, Lesecque/Liu attribution); caption added
+by guide; fig_theory_ceiling.png now 4 panels. [done]
 
 F4. Stratified-test reframe in prose: the near-1:1 scaling of Fig 6B is
 compatible with both classes sharing the genealogical consequences of
@@ -359,10 +359,16 @@ the birds' small polymorphism-level gradient is n.s. on current data
 (sign-structure aves poly +0.017 p=0.31). SURVIVING engagement legs:
 coalescent-axis substitution-asym PGLS gradients (fish +0.075 p=0.005,
 mammalia +0.039 p=0.002, aves +0.045 p=0.015) and the fish polymorphism
-class-mix on census (-0.0069 p=0.039). (c) the martingale/marginal-Kingman
-caveat: the Wiuf-Hein result is for UNBIASED conversion; the biased-ARG
-marginal at coupled sites is the open theory extension. [open:
-shared c]
+class-mix on census (-0.0069 p=0.039). GUIDE EXECUTION: the halved
+abstract was already clean of the finch leg; the body's within-genome
+section rewritten with the triad (class-blind local lift = the
+compressor's local face; no local W/S suppression; footprint-as-
+covariance; the local-global tension for tract-coupling flagged); the
+abstract engagement clause now carries the two surviving legs (all-clades
+coalescent-axis substitution gradients + fish poly clause). (c) the
+martingale/marginal-Kingman caveat: the Wiuf-Hein result is for UNBIASED
+conversion; the biased-ARG marginal at coupled sites is the open theory
+extension. [open: shared c]
 
 F7. Lean: two-mismatch phase-reversal lemma (the seed of the
 extension); the biased-ARG extension program (frequency of joint repair,
