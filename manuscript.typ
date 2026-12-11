@@ -38,7 +38,10 @@
 
 = Introduction
 
-Lewontin's paradox may be a pattern rather than a paradox. In a uniform
+Lewontin's paradox -- census sizes spanning roughly seven orders of
+magnitude while neutral diversity spans about two -- may be a pattern
+rather than a paradox (#link("https://archive.org/details/geneticbasisofev00lewo")[Lewontin 1974],
+_The Genetic Basis of Evolutionary Change_). In a uniform
 survey of phased assembly pairs, diversity rises toward an upper edge at
 the low-$N_c$ end, and that edge is approximately flat above
 $N_c approx 10^4$ (@fig_pi_vs_nc). A plains spadefoot toad
