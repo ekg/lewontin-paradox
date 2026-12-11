@@ -744,10 +744,10 @@ mutation-spectrum evolution under the drift-barrier hypothesis
 spectrum of new mutations) rather than with gBGC, which predicts the
 opposite sign; fishes show a small gBGC-direction gradient ($-0.007$,
 $p = 0.039$); birds show none ($p = 0.31$). The sign structure across
-the two levels reads: fishes polymorphism($-$) + substitution($+$) =
-gBGC engaged; mammals ($+$) + ($+$) = mutation-spectrum and gBGC both
+the two levels reads: fishes polymorphism(negative) + substitution(positive) =
+gBGC engaged; mammals (positive) + (positive) = mutation-spectrum and gBGC both
 present (weak gBGC lost to drift in small-$N_e$ mammals); birds
-(n.s.) + ($+$) = substitution-level gBGC without the polymorphism
+(n.s.) + (positive) = substitution-level gBGC without the polymorphism
 gradient. Genome-wide GC content is flat against census size (pooled
 PGLS $+0.0008$, $p = 0.075$; mammals $+0.0009$, $p = 0.033$—trivially
 small; birds null; range 0.386–0.457 across 89 species spanning eleven
