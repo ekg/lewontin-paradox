@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata; the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the sharper form of that question.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata; the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade (and, in fishes, shows a small gBGC-direction polymorphism gradient) -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the sharper form of that question.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -251,7 +251,13 @@ hence that heterozygosity is bounded by $2 mu_(S arrow W) \/ (u delta)$
   decouple. _Panel C_ shows how the measured-parameter band arises: the
   ceiling as a function of $delta$ for the measured $u$ range
   (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
-  high-$N_c$ pile median (0.0056) marked.],
+  high-$N_c$ pile median (0.0056) marked. _Panel D_ is the tract-level
+  reading: a two-mismatch phase-reversal example — the allele transmitted
+  at the second site rides along with whichever homolog repair favors at
+  the first, regardless of the second site's GC class; reversing the
+  phase reverses the rider; a GC-conserving site shares the event's
+  genealogy — the assumption that changes when repair acts on tracts
+  rather than at single sites (Lesecque et al. 2013; Liu et al. 2017).],
 ) <fig_theory>
 
 = Magnitude and the effective conversion rate
@@ -521,7 +527,14 @@ vertebrate survey — two census-less species — inside the pre-declared
 1--2%). The cap implies $u delta approx 1.6 times 10^(-6)$ at $mu =
 10^(-8)$, within 12% of the measured-parameter central value. The caps
 themselves are $pi_"ch" approx 0.0127$ and $pi_"co" approx 0.0038$,
-summing to the total cap $approx 0.0164$. Every
+summing to the total cap $approx 0.0164$. The cap ratio ($approx 3.3$)
+sits at the mutation-spectrum composition null (3.22, CpG-excluded;
+median $f_"gc changing" = 0.763$, $n = 297$; IQR 2.66--3.85; $1.04$
+times the null): the frontier strata are at composition equilibrium --
+consistent with proportional (tract-coupled) suppression preserving the
+mutation-spectrum ratio, not a one-mechanism directional signature. The
+observed $f_"ch"$ excesses at the frontier are small ($+0.006$
+Peromyscus to $+0.039$ Electrona). Every
 species therefore has a distance below the plateau: the neutrality
 deficit $D = -log_(10)(pi \/ L)$ (@fig_deficit). The median species
 realizes $approx 19%$ of the limit (median deficit $0.72$ log units;
@@ -794,51 +807,48 @@ small; birds null; range 0.386–0.457 across 89 species spanning eleven
 orders of $N_c$), so the composition route to the ceiling is absent as
 well.
 
-== Within-genome recombination gradients
+== Within-genome recombination gradients: the compressor's local face
 
-The conversion mechanism makes one prediction that survives every
-between-species confound by construction: within a single genome, windows
-that recombine more should carry a *lower* GC-class-changing share of
-within-individual heterozygosity, because biased repair erases
-GC-changing heterozygotes locally. We tested this in the three species for
-which a recombination map could be joined to our assemblies: zebra finch
+Within a single genome, recombination's local effects on diversity are
+the compressor's local face, and the three species for which a
+recombination map could be joined to our assemblies -- zebra finch
 (_Taeniopygia guttata_; population LDhelmet maps,
 #link("https://doi.org/10.1126/science.aad0843")[Singhal et al. 2015]),
 three-spined stickleback (_Gasterosteus aculeatus_; a dense linkage map,
 #link("https://doi.org/10.1038/s41437-022-00585-3")[Kivikoski et al. 2022];
 assembly of #link("https://doi.org/10.1093/jhered/esx058")[Peichel et al. 2017]), and chicken (_Gallus gallus_; pedigree linkage maps,
-#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]). Each map was lifted onto the same
+#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]) -- give a three-way test. Each map was lifted onto the same
 assembly our windows are keyed on by whole-genome alignment (the
-stickleback reference was verified to be the map's exact build), and the
-statistic is the GC-changing to GC-conserving substitution ratio per 3 Mb
-window, CpG-heavy windows excluded. All windowed statistics are computed on
-the corrected one-to-one alignment backbone (SweepGA default filtering),
-and every association is evaluated three ways: pooled, within-chromosome
-centered, and centered with window GC content partialled out.
+stickleback reference was verified to be the map's exact build); the
+statistics are per-window $pi_"ch"$ and $pi_"co"$ and their ratio,
+CpG-heavy windows excluded, on the corrected one-to-one alignment
+backbone (SweepGA default filtering), evaluated pooled,
+within-chromosome centered, and centered with window GC content
+partialled out (analysis/f6b_within_genome_triad.R). A practical
+caution: the one-to-one blocks carry on the order of 1--3 Mb of
+ountable sequence per 3 Mb window, so windows cannot shrink much below
+this scale without losing countable substitutions -- and a small genome
+then yields few windows per chromosome.
 
-Two cautions matter as much as the test itself. First,
-chromosome-level composition gradients run *opposite* to the local effect
-and can cancel or invert it at the pooled scale. Second, the one-to-one
-blocks carry on the order of 1--3 Mb of countable sequence per 3 Mb window,
-so windows cannot shrink much below this scale without losing countable
-substitutions—and a small genome then yields few windows per chromosome.
+Both strata rise with recombination, class-blindly: partial-GC finch
+$pi_"ch"$ $+0.24$ / $pi_"co"$ $+0.22$ (both $p < 4 times 10^(-6)$);
+chicken $+0.34$ / $+0.28$ (both $p < 3 times 10^(-6)$); stickleback
+n.s. after the GC control. This is the relief of linked selection (the
+class-blind compressor) by recombination -- the local face of the
+force the census-axis survey measures between species. No local W/S
+suppression appears anywhere: the single-site gBGC local prediction
+($pi_"ch"$ depletes where recombination is intense) is rejected in all
+three species. And the class-ratio association that had read as a local
+gBGC footprint is GC-content covariance, not conversion: the finch's
+raw ratio-rho correlation ($-0.20$, $p = 5.8 times 10^(-4)$) falls to
+$+0.002$ ($p = 0.97$) under the GC control; stickleback $-0.06$ ($p =
+0.64$); chicken $+0.03$ ($p = 0.70$).
 
-The results are heterogeneous. The zebra finch—the one species with a fine-scale population recombination map—shows
-the predicted local signature, and it survives every control: pooled
-$rho = -0.20$ ($p = 5.8 times 10^(-4)$), within-chromosome centered
-$rho = -0.27$ ($p = 1.1 times 10^(-5)$; 252 windows over 17 chromosome-scale
-contigs), and centered with window GC partialled out $rho = -0.25$
-($p = 4.6 times 10^(-5)$). The stickleback's pooled association
-($-0.175$, $p = 0.032$) does not survive within-chromosome centering
-($-0.121$, $p = 0.145$) or the GC control—an apparent signal we
-attribute to composition. The chicken is the demonstration of the caution:
-its naive pooled association is strongly *positive* ($+0.30$,
-$p = 5 times 10^(-8)$) and remains positive within chromosomes, but falls
-exactly to zero under the GC control ($+0.04$, $p = 0.53$)—a pure
-composition gradient masquerading as a recombination effect. The local
-conversion footprint is detectable where a
-fine-scale population map exists and undetectable, or composition-
-confounded, elsewhere in this design.
+The triad leaves the tract-coupling reading open at the local scale:
+locally, the relief of linked selection dominates (both classes lift
+with recombination), while the compression is a genome-wide
+integration in which the conversion-mediated shortening could dominate
+-- whether it does so quantitatively is the open question (section 9).
 
 == Reference anchors: yeast and insects live in different regimes
 
