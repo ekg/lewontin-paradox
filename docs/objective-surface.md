@@ -654,7 +654,13 @@ central to omit from the main text, contrary to the supplementary-only
 suggestion) and supplement S12 with full formula/caption. The prose
 states the substitution/non-identifiability caveats: the figure is a
 diagnostic of the N_e:=N_c substitution, not a test of the
-ceiling-through-N_e itself. [guide: DONE; reviewer final verification]
+ceiling-through-N_e itself. Retitled "The census-axis substitution
+diagnostic"; the derivation/sensitivity details live in a Methods
+subsection ("Census-axis substitution fit"), while the Results section
+keeps a short result + figure and points to S12. Nonviolator-fit
+4.2-times stated direction-explicit (uδ=3.35e-7 is 4.2× BELOW measured
+central uδ; W/S ceiling 0.0298 is 4.2× ABOVE central 0.0071; total
+0.0392). [guide: DONE; reviewer final verification]
 
 ## Acceptance criteria for "done"
 

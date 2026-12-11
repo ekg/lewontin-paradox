@@ -370,6 +370,45 @@ compressor, coinciding in magnitude with $mu_(S arrow W) \/ (u delta)$.
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/ObservableFraction.lean")[`ObservableFraction.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Bounds.lean")[`Bounds.lean`].)
 
+== The census-axis substitution diagnostic
+
+The neutral-plus-gBGC expectation reaches the census axis only through
+the substitution $N_e := N_c$ (Methods). Under that substitution the
+all-census fit is infeasible: 33 species (20 screened) have
+$pi_(c h) > 4 N_c mu$, so no positive $u delta$ puts every species
+below the curve. This is a failure of current census as a proxy for
+long-term effective size, not of the ceiling, which acts through
+$N_e$. In the high-census regime ($N_c >= 10^7$; 82 screened species,
+109 overall) the tight fit is $u delta = 8.23 times 10^(-7)$, with
+W/S ceiling $0.01215$ and total-$pi$ equivalent $0.0160$ at
+$f_(c h) = 0.76$, binding on _Peromyscus maniculatus_; all 82 points lie
+on or below it. The free-$mu$ envelope in panel B recovers the
+empirical total limit only at $mu = 3.87 times 10^(-6)$ and
+$u delta = 2.35 times 10^(-4)$ -- non-identifiability, not support.
+Full derivation and sensitivity fits: Methods and Supplementary Fig. 12.
+
+#figure(
+  image("results/vgp500/v1/figs/fig_central_gbgc_fit.png", width: 100%),
+  caption: [The neutral-plus-gBGC expectation fitted against census
+  size. _Panel A:_ core $pi_(c h)$ (the W/S stratum) against actual
+  $N_c$ for all 275 species with strata and census. The black curve is
+  $H(N_c) = 4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$ with
+  $u delta = 8.23 times 10^(-7)$, the tight one-sided fit for
+  $N_c >= 10^7$ (all 82 screened points in the regime on or below it;
+  all 109 gives the same value). Red circles mark the 33 species with
+  $pi_(c h) > 4 N_c mu$ (20 screened), for which no positive $u delta$
+  exists; corroboree frog is the extreme witness. The W/S ceiling is
+  $mu \/ (u delta) = 0.01215$ and the total-$pi$ equivalent is
+  $0.0160$ at $f_(c h) = 0.76$. _Panel B:_ the free-$mu$,
+  free-$u delta$ envelope of total core $pi$ recovers the empirical
+  limit ($A = 0.01646$, $K = 1.06 times 10^(3)$) only at $mu =
+  3.87 times 10^(-6)$ and $u delta = 2.35 times 10^(-4)$, about 387
+  and 168 times the measured scales: parameter non-identifiability,
+  not support. Fits and sensitivity table:
+  `analysis/central_gbgc_fit.py`,
+  `results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv`.],
+) <fig_gbgc_fit>
+
 = A test against compiled cross-species data
 
 Using Buffalo's (2021) combined dataset of 172 metazoan taxa (census
@@ -1211,6 +1250,39 @@ f21-consistent layout); every read therefore uses
 `species_rates_from_counts.tsv`, built on the two authoritative sum rules
 (1038/1042 rows pass), not positional columns. Code:
 #link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/ws_stratified_ceiling.R")[analysis/ws\_stratified\_ceiling.R].
+
+== Census-axis substitution fit. With $N_e := N_c$, the
+neutral-plus-gBGC expectation is the one-parameter W/S-stratum curve
+$H(N_c) = 4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$. For a
+chosen set of species, a one-sided fit requires $pi_(c h,i) <=
+H(N_(c,i))$ for every species; because $H$ decreases in $u delta$, the
+tightest such curve has the largest admissible value,
+
+$ u delta <= mu \/ pi_(c h,i) - 1 \/ (4 N_(c,i)) quad "for every" i, $
+
+and the optimum is the minimum right-hand side over the set. The
+all-census fit is infeasible: 33 species (20 screened) have
+$pi_(c h) > 4 N_c mu$, so no positive $u delta$ exists. Dropping the
+33 witnesses does not restore a global fit -- the tight fit over the
+remaining 242 species is $u delta = 3.35 times 10^(-7)$, with W/S
+ceiling 0.0298 and total-$pi$ equivalent 0.0392, $4.2 times$ *below*
+the measured central $u delta = 1.40 times 10^(-6)$ and $4.2 times$
+*above* the central ceiling 0.0071; mid-census species constrain it.
+For the high-census regime the tight fit is $u delta = 8.23 times
+10^(-7)$ at $N_c >= 10^7$ (82 screened species; all 109 give the same
+value), binding on _Peromyscus maniculatus_ ($pi_(c h) = 0.012145$ at
+$N_c = 4.0 times 10^8$), with W/S ceiling $mu \/ (u delta) = 0.01215$
+and total-$pi$ equivalent $0.0160$ at $f_(c h) = 0.76$. This is
+consistent with the height budget, not an independent estimate: the
+high-census arm constrains the ratio $mu \/ (u delta)$, and the
+substitution remains an assumption even there. A free-$mu$,
+free-$u delta$ envelope of total core $pi$ recovers the empirical limit
+$A = 0.01646$ only at $mu = 3.87 times 10^(-6)$ and $u delta = 2.35
+times 10^(-4)$ ($approx 387$ and $168 times$ the measured scales),
+which is parameter non-identifiability, not support. Script and full
+sensitivity table (thresholds, screened/all, nonviolators, free-$mu$):
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/analysis/central_gbgc_fit.py")[analysis/central_gbgc_fit.py],
+#link("https://github.com/livingcodeslab/lewontin-paradox/blob/main/results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv")[central_gbgc_fit.tsv].
 
 == Census sizes. Actual $N_c$ values are compiled from global abundance
 models (birds: Callaghan et al. 2021; land mammals: Greenspoon et al.
