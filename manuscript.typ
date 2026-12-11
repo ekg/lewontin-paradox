@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata; the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range -- and neutral theory with always-on GC-biased gene conversion predicts exactly this: a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum ($approx 0.01$ from measured parameters), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species (509 vertebrates; VGP-500) -- one pipeline, one alignment modality, nothing excluded -- measures the plateau directly on actual census sizes. The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set, is $L approx 0.0165$ on core strata; the fitted cap implies $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter central value. The bound binds as a sum of two caps -- the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the census-tail lanternfish, at $approx 90%$, is among the closest to neutral. Who sets the class-blind cap is the open question this survey frames -- and the survey is the instrument to answer it. Whether a transmission bias whose direction is set by GC-changing mismatches can shorten genealogies across enough surrounding sequence to account for the compression in both classes is the sharper form of that question.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -64,10 +64,15 @@ GC class. The question this paper answers is what that force does to
 equilibrium diversity: the standard mutation–selection–drift balance at
 W/S sites under gBGC saturates in large populations to an $N_e$-independent
 ceiling, with the recombination requirement supplying the evolutionary
-reason the relevant parameters are maintained. Sections
-2-6 derive that ceiling and its magnitude; the survey then measures it --
-the plateau, its limit, and the two-cap decomposition that separates the
-gBGC cap from the class-blind compressor.
+reason the relevant parameters are maintained. Sections 2-6 derive that ceiling and its magnitude at the single-site
+scale; the survey then measures it -- the plateau, its limit, and the
+frontier fingerprint. The single-site calculation gives a scale for
+directly biased mismatches; extending it to whole-genome diversity
+requires the frequency of joint repair, the persistence of linkage,
+and their effect on coalescence. The sharper question the survey
+frames: can a transmission bias whose direction is set by GC-changing
+mismatches shorten genealogies across enough surrounding sequence to
+account for the compression in both classes?
 
 == The shape of the paper
 
@@ -75,12 +80,13 @@ The argument runs: the flattening is the expectation -- sections 2-5
 derive the neutral-plus-gBGC ceiling and section 6 puts its magnitude
 where the data are, from measured parameters; section 7 shows why the
 compiled-data literature could not see it (under-identified fits);
-sections 8-12 measure it -- the plateau and its limit, the compression
+section 8 measures it -- the plateau and its limit, the compression
 portrait, the two-speed genome, the two-axis engagement test, the
-stratified test and its frontier fingerprint, the within-genome
-recombination gradients, and the regime anchors; section 13
-machine-checks the theory; and the open question -- who sets the
-class-blind cap -- is made quantitative by the neutrality deficit.
+stratified test and its scale assumption, the within-genome
+recombination gradients, and the regime anchors, with the neutrality
+deficit making the open question quantitative; section 10 machine-checks
+the theory. The open question: whether tract-level biased transmission
+quantitatively explains the height of the genome-wide plateau.
 
 = Unbiased gene conversion is a martingale: the marginal coalescent
 
@@ -109,7 +115,14 @@ frequency: a copying event across a heterozygous site reshuffles which
 copy lands in which gamete, and the binomial sampling of gametes
 re-averages it away in the next generation. The diversity ceiling derived
 below cannot come from conversion alone—it exists only because the
-repair bias $delta > 0$ breaks this neutrality. (Lean:
+repair bias $delta > 0$ breaks this neutrality. The bias also breaks the
+neutrality of the reshuffling itself: within a conversion tract, the
+genealogy of a GC-conserving site is coupled to the direction repair
+takes at a nearby GC-changing mismatch -- the marginal genealogy at a
+single site remains Kingman under unbiased conversion, but the joint
+genealogies within tracts are biased, with consequences for both
+classes' diversity that the single-site calculation leaves out (the
+stratified test, section 8). (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Transmission.lean")[`Transmission.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Coalescent.lean")[`Coalescent.lean`].)
 
@@ -711,32 +724,57 @@ deviation of $0.075$. The force engages—nowhere does it saturate.
   $"asym" = 0$. Forces engage with drift, not demography.],
 ) <fig_gbgc_ne>
 
-== The stratified test: the ceiling's own prediction, run
+== The stratified test: a prediction at the single-site scale
 
 The mechanism can compress diversity only at sites where the GC class
-can flip, so its discriminating prediction is stratum-specific: the
-GC-changing component of standing diversity must stop growing with
-population size while the GC-conserving component (structurally immune to
-the conversion bias) keeps scaling. We measured both components for every
+can flip -- under the single-site assumption. Its discriminating
+prediction is stratum-specific: the GC-changing component of standing
+diversity must stop growing with population size while the
+GC-conserving component (immune to the directional force at the
+single-site scale) keeps scaling. We measured both components for every
 species from the same census: $pi_"ch"$ (AG+CT+AC+GT mismatches per
 aligned column) and $pi_"co"$ (AT+CG per aligned column), clean set,
 phylogenetically corrected.
 
-The prediction fails in every clade. On the theory-native axis—the
-conversion-immune $N_e$ built from $pi_"co"$—the GC-changing component
-scales one-to-one with the immune component in fishes ($+0.94$ per
-decade, $p = 2 times 10^(-82)$), mammals ($+1.02$, $p = 5 times
-10^(-73)$) and birds ($+0.91$, $p = 2 times 10^(-31)$): the class *mix*
-of standing variation is conserved along the entire population-size
-axis, where the ceiling requires the touchable class to decouple. Against
-census size, the touchable stratum rises *steeper* than the immune one
-($+0.158$ vs $+0.136$ per decade) and does not attenuate at high $N_c$
-(high-$N_c$ segment $+0.154$, $p = 0.001$, vs $+0.102$, $p = 0.031$).
-Nothing saturates in the bulk. The limit fit locates the cap's
-fingerprint at the frontier rather than in the bulk: the GC-changing
-stratum of every top-diversity species sits pinned at the cap
-regardless of census size (@fig_pi_vs_nc, panel B), while the bulk
-scales proportionally — a mostly-below-cap cloud.
+Under the single-site assumption the prediction fails in every clade.
+On the theory-native axis—the conversion-immune $N_e$ built from
+$pi_"co"$—the GC-changing component scales one-to-one with the immune
+component in fishes ($+0.94$ per decade, $p = 2 times 10^(-82)$),
+mammals ($+1.02$, $p = 5 times 10^(-73)$) and birds ($+0.91$, $p = 2
+times 10^(-31)$): the class *mix* of standing variation is conserved
+along the entire population-size axis, where the single-site ceiling
+requires the touchable class to decouple. Against census size, the
+touchable stratum rises *steeper* than the immune one ($+0.158$ vs
+$+0.136$ per decade) and does not attenuate at high $N_c$ (high-$N_c$
+segment $+0.154$, $p = 0.001$, vs $+0.102$, $p = 0.031$). Nothing
+saturates in the bulk. The limit fit locates the cap's fingerprint at
+the frontier rather than in the bulk: the GC-changing stratum of every
+top-diversity species sits pinned at the cap regardless of census size
+(@fig_pi_vs_nc, panel B), while the bulk scales proportionally -- a
+mostly-below-cap cloud.
+
+The single-site assumption is, however, exactly what the tract-level
+reading calls into question. What repair biases is the direction at a
+mismatch; what gets inherited is a stretch of sequence. In a conversion
+tract carrying two mismatches, the allele transmitted at the second
+site rides along with whichever homolog repair favors at the first,
+regardless of the second site's GC class; reversing the phase reverses
+the rider. The second site can therefore show no consistent preference
+for either allele even though its transmission repeatedly depends on
+biased repair nearby -- a GC-specific molecular bias with genealogical
+consequences across both classes. Lesecque et al. (2013) found in a
+yeast crossover dataset that the mismatches at the ends of a conversion
+tract predict which donor haplotype is copied, carrying the internal
+mismatches with it regardless of base composition; a later tetrad
+analysis found no overall GC bias in its yeast data (Liu et al. 2017),
+so the prevalence and strength of the mechanism remain empirical
+questions -- but the tract-level hypothesis has a concrete molecular
+precedent. Under this reading the near-one-to-one scaling of the stratum
+scatter (@fig_two_speed, panel B) is compatible with both classes
+sharing the genealogical consequences of biased tract transmission;
+their coupling also arises under ordinary shared demography, so the
+figure leaves those explanations open. The stratified test decides the
+single-site mechanism, not the tract-level one.
 
 The class mix is clade-specific on the census axis (the honest axis for
 a $pi$-derived response; see Notation): mammals show a gradient
@@ -1108,6 +1146,8 @@ data are available from the corresponding author on reasonable request.
   - McTavish EJ et al. (2025). A complete and dynamic tree of birds. _PNAS_ 122: e2409658122. \
   - Rabosky DL et al. (2018). An inverse clade-age--richness effect suffices to slow the diversification of ray-finned fishes. _Nat. Ecol. Evol._ 2: 1312. \
   - Cole F, Jasin M, Keeney S (2012). Preaching about the converted. _DNA Repair_ 11: 617. \
+  - Lesecque Y, Mouchiroud D, Duret L (2013). GC-biased gene conversion in yeast is specifically associated with crossovers: molecular mechanisms and evolutionary significance. _Mol Biol Evol_ 30: 1409--1419. \
+  - Liu H et al. (2017). Tetrad analysis in plants and fungi finds large differences in gene conversion rates but no GC bias. _Nat Ecol Evol_ 1: 1650. \
   - Halldorsson BV et al. (2016). The rate of meiotic gene conversion varies by sex and age. _Nat Genet_ 48: 1377--1384. \
   - Williams AL et al. (2015). Non-crossover gene conversions show strong GC bias and unexpected clustering in humans. _eLife_ 4: e04637. \
   - Narasimhan VM et al. (2017). Estimating the human mutation rate from autozygous segments reveals population differences in human mutational processes. _Nat Commun_ 8: 303. \
