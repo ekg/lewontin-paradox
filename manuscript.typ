@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$: a plateau. Neutral theory with always-on GC-biased gene conversion supplies a candidate limit of exactly this kind: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling we call *Lewontin's Plateau*. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below that limit; they do not set it. The limit governs $pi$ as an upper bound. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism cannot explain the compression of typical diversity. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the empirical ceiling, is the question the survey leaves open.
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$: a plateau. Neutral theory with always-on GC-biased gene conversion supplies a candidate limit for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling we call *Lewontin's Plateau*. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below that limit in the single-site account; they do not set the theoretical ceiling. The limit governs the GC-changing stratum as an upper bound; whether it governs total $pi$ is part of the open question. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the empirical ceiling, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
@@ -107,7 +107,9 @@ not a claim that typical diversity is flat.
 
 Everything that suppresses diversity then has a defined place. Linked
 selection, weak genetic draft, demography, structure, and census error
-move species *below* the limit; they do not set it
+move species *below* the limit; within the single-site model they do not
+set its height, and whether one of them owns the empirical edge is a
+separate question
 (#link("https://doi.org/10.7554/eLife.67509")[Buffalo 2021];
 #link("https://doi.org/10.1101/2023.07.19.549703")[Achaz & Schertzer 2023];
 Charlesworth & Jensen 2022). Two distinctions keep the claim honest.
@@ -968,7 +970,8 @@ where the theory says they should.
 Three objects must stay distinct. The *theoretical ceiling* is the
 strong-gBGC mutation--selection--drift balance at W/S sites:
 $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$.
-That is Lewontin's Plateau, and it governs $pi$ as an upper bound. The *empirical upper edge* is the
+That is Lewontin's Plateau: an upper bound on the GC-changing stratum;
+whether it bounds total $pi$ is the question. The *empirical upper edge* is the
 approximately flat set of per-bin maxima of core heterozygosity above
 $N_c approx 10^4$, with $L = 0.0165$ the census-bearing sample maximum
 plus a margin. The *bulk* is everything below it: typical diversity
@@ -977,10 +980,12 @@ A shallow average slope does not establish a ceiling, and a flat maximum
 does not show that gBGC sets it. Evidence for one object is not evidence
 for the others.
 
-The survey establishes that the upper edge exists and is not a
-clade-specific artifact, and that its height lies inside the measured
-parameter range of the gBGC ceiling. It does not establish who owns the
-edge. The single-site mechanism predicts that the GC-changing stratum
+The survey establishes that per-bin maxima above $N_c approx 10^4$ are
+approximately flat and not one clade's artifact, and that the W/S cap
+($0.0127$) lies inside the measured W/S range $[0.004, 0.018]$, while
+the total upper edge ($0.0165$) lies inside its stratum-converted
+equivalent $[0.0053, 0.0237]$. That is consistency, not ownership. It
+does not establish who owns the edge. The single-site mechanism predicts that the GC-changing stratum
 should stop growing while the GC-conserving stratum continues; the bulk
 shows the opposite, with both strata scaling together. At the frontier
 both strata are elevated. The W/S cap may therefore be only one term in
@@ -991,8 +996,9 @@ possibilities.
 
 Everything that suppresses diversity has a place in this framing:
 linked selection, weak genetic draft, demography, structure, and census
-error move species below the frontier; they do not set it. The
-recombination requirement explains why the bias and conversion rate are
+error move species below the frontier within the single-site model;
+they do not set the theoretical ceiling, and whether one owns the
+empirical edge is open. The recombination requirement explains why the bias and conversion rate are
 maintained, not why the cap has its observed height. The decisive
 theoretical step is tract-level -- the frequency of joint repair, the
 persistence of linkage, and coalescence at coupled sites -- and the

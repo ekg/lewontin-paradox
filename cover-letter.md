@@ -28,7 +28,7 @@ machine-checks the algebra in a 19-module Lean 4 library (with the
 modeling assumptions explicitly imported), and confronts it with the
 survey. Forces that suppress diversity -- linked selection, demography,
 structure, census error -- move species below the limit; they do not
-set it. The limit governs pi as an upper bound.
+set the theoretical ceiling. The limit governs the GC-changing stratum as an upper bound; whether it governs total pi is part of the open question.
 
 The measured ceiling is 0.0071 at the central parameters (midpoints of
 the cited conversion and bias ranges), 0.004 to 0.018 over their full
@@ -40,8 +40,8 @@ species' distance below the plateau -- is structured: the median
 census-bearing screened species realizes ~19% of the limit, the deficit
 falls with census size, and the census-tail lanternfish, at ~90%, is
 among the closest to neutral. But the GC-changing stratum does not
-saturate in the bulk, so the single-site mechanism cannot explain the
-compression of typical diversity. Repair biases a mismatch, but
+saturate in the bulk, so the single-site mechanism does not account for
+the compression of typical diversity in the sampled range. Repair biases a mismatch, but
 inheritance transmits a tract; biased conversion can therefore affect
 neighboring GC-conserving variation as well. How far that coupling
 extends, and whether it accounts for the height of the empirical
