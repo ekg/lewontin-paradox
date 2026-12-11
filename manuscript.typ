@@ -295,12 +295,12 @@ GC bias is measured as a 67.6–68% transmission rate of the GC allele
 $delta = 0.176$–$0.18$. With a GC → AT mutation rate of
 $approx 0.6 times (1.2$–$1.45) times 10^(-8)$ per site per generation,
 
-$ mu_(S arrow W) \/ (u delta) approx 0.0056 quad [0.0035, 0.0090], $
+$ mu_(S arrow W) \/ (u delta) approx 0.0056 quad [0.004, 0.018], $
 
-where the bracket propagates the measurement ranges. The pre-declared
-scenario-grid band $[0.0007, 0.27]$ is retained as the sensitivity test;
-the measured-parameter band is a refinement of it, 0.42 orders wide
-against 2.6. The observed high-$N_c$ pile sits at this W/S-stratum
+where the bracket spans the full measured parameter ranges ($u$
+7.0--8.75 $times 10^(-6)$; $delta$ 0.08--0.28 from the 58--78%
+transmission CI at $mu = 10^(-8)$). The pre-declared scenario-grid band
+$[0.0007, 0.27]$ is retained as the sensitivity test. The observed high-$N_c$ pile sits at this W/S-stratum
 central value, but the pile is *total* $pi$ while the ceiling is
 W/S-stratum: with the GC-changing fraction $f_(c h) approx 0.76$, the
 total-$pi$ equivalent of the ceiling is $approx 0.0056 \/ 0.76 approx
@@ -310,12 +310,11 @@ not evidence of agreement at the two-significant-digit level.
 The core cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9
 times 10^(-7)$ at $mu = 10^(-8)$ -- a factor $approx 2.3$ *below* the
 measured-parameter central $1.8 times 10^(-6)$. Over the full measured
-ranges ($u$ 7.0--8.75 $times 10^(-6)$; $delta$ 0.08--0.28 from the
-58--78% transmission CI), the corrected W/S-stratum ceiling at $mu =
-10^(-8)$ spans $[0.004, 0.018]$; converting to total $pi$ by
-$f_(c h) approx 0.76$ gives $[0.0053, 0.0237]$: the total cap sits
-inside that converted measured parameter uncertainty, and the pile
-($0.0049$) sits just below it -- consistent with the bound. The
+the full-range interval is W/S-stratum at $mu = 10^(-8)$; converting
+to total $pi$ by $f_(c h) approx 0.76$ gives $[0.0053, 0.0237]$: the
+total cap sits inside that converted measured parameter uncertainty,
+and the pile ($0.0049$) sits just below it -- consistent with the
+bound. The
 W/S-stratum cap $0.0127$ compares directly against the W/S interval
 $[0.004, 0.018]$ (and sits inside it). The point-central agreement is gone; the
 consistency claim is now the full-range one, and the remaining budget
@@ -480,8 +479,10 @@ treated ordinally.
   image("results/vgp500/v1/figs/fig01_money_plot.png", width: 100%),
   caption: [$pi$ vs adult body mass (inverse census-size proxy) for the 434
   triage-passing species with mass data, colored by class. Black: two-segment
-  fit. Teal band: the measured-parameter range $[0.0035, 0.0090]$; dashed
-  line: central value $approx 0.0056$ (W/S stratum).],
+  fit. Teal band: the measured W/S-stratum range $[0.004, 0.018]$ at
+  $mu = 10^(-8)$, converted to the total-$pi$ interval $[0.0053,
+  0.0237]$ shown; dashed line: the W/S central value $approx 0.0056$
+  (total-$pi$ equivalent $approx 0.0074$).],
 )
 
 The strongest single piece of evidence is class-internal. Within fishes
