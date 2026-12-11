@@ -409,7 +409,7 @@ level they approach from below. The envelope is the quantity the data
 constrain.
 
 #figure(
-  image("results/vgp500/v1/figs/fig_ceiling_quantile_fit.png", width: 100%),
+  image("results/vgp500/v1/figs/fig03_ceiling_quantile_fit.pdf", width: 100%),
   caption: [The neutral-plus-gBGC ceiling fitted to the upper quantile of
   the observed W/S stratum. _Panel A:_ core $pi_(c h)$ against actual
   $N_c$ for all 275 species with strata and census, coloured by class.
@@ -467,18 +467,6 @@ Buffalo's own regression framework by adding a saturating model and a
 recombination-residual sign test that discriminates gBGC from background
 selection (BGS).
 
-#figure(
-  image("analysis/fig_extend_buffalo.png", width: 100%),
-  caption: [Extending Buffalo (2021). _Left:_ $log_(10) pi$ vs $log_(10) N_c$
-  for 172 metazoans, with the power law (dashed) and a saturating power law
-  (solid). The relationship is a rising-then-plateau: the low-$N_c$ half has
-  slope $+0.118$ ($p=0.002$), the high-$N_c$ half slope $+0.018$ ($p=0.58$,
-  flat). _Right:_ $pi$ residual (from the power law) against genetic map
-  length, both residualized for $N_c$. BGS predicts a positive residual
-  (recombination protects diversity); gBGC predicts a negative one (biased
-  repair erodes it). The partial correlation is negative ($r=-0.22$), in the
-  gBGC direction, though underpowered ($n=39$, $p=0.17$).],
-) <fig_buffalo>
 
 *Model comparison (AIC).* On the 172 taxa:
 
@@ -495,7 +483,7 @@ selection (BGS).
   $Delta "AIC" approx 0$, statistically *tied* with the flat power law.
 
 *The structure.* A descriptive split suggests a rising-then-flat pattern
-(@fig_buffalo), but the saturating model is statistically tied with a power
+(Supplementary Fig. 15), but the saturating model is statistically tied with a power
 law. A high-$N_c$ plateau would be compatible with gBGC saturation if $B =
 4 N_e b$ grows with $N_e$; it is not specific evidence for that mechanism.
 Likewise the shallow low-$N_c$ rise is compatible with $N_e/N_c$ reduction
@@ -528,7 +516,8 @@ $pi$ (the saturation should be sharp at W/S sites and absent at non-W/S
 sites, a qualitative prediction not defeated by scatter) together with
 *GC-content saturation* (gBGC's hallmark: equilibrium GC plateaus with
 $N_e$) — and both are what the primary survey below measures. (Code and fits: `analysis/extend_buffalo.py`; data
-from #link("https://github.com/vsbuffalo/paradox_variation")[`vsbuffalo/paradox_variation`].)
+from #link("https://github.com/vsbuffalo/paradox_variation")[`vsbuffalo/paradox_variation`].
+Fits and figure: Supplementary Fig. 15.)
 
 
 = VGP-500: a primary-data survey of within-individual diversity
@@ -1044,22 +1033,12 @@ check we aligned the primary and alternate haplotype assemblies of a
 single _Anopheles coluzzii_ individual: $pi = 0.0128$, matching published
 population estimates ($0.017$) for the same species.
 
-#figure(
-  image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
-  caption: [The three-regime canvas, schematic. *Top left:* drosophilids
-  (dark blue) have gBGC disengaged ($4 N_e u_"eff" delta < 1$). *Top
-  right:* vertebrates (green) sit at the dashed W/S ceiling line $mu \/
-  (u delta) approx 0.0071$. *Bottom left:* yeast (magenta; drift- and
-  admixture-dominated) is unconstrained by any ceiling. *Bottom right:*
-  all anchors together—our yeast modality, drosophilid literature values,
-  and our own _Anopheles coluzzii_ pri/alt pair. Each
-  regime follows from cited, independently measured lineage parameters,
-  not from fitting.],
-)
 
 The vertebrate ceiling is thus a prediction about a parameter regime, not a
 universal constant—and the taxa that live outside that regime land
-where the theory says they should.
+where the theory says they should. The regime canvas is shown as
+Supplementary Fig. 16; note that it plots a $pi$-derived quantity against
+a derived $N_e$, so it illustrates the regimes rather than testing them.
 
 = Discussion: the limit, the upper edge, and the bulk
 

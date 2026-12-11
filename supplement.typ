@@ -244,3 +244,40 @@
   `analysis/ceiling_percentile.py`;
   `results/vgp500/v1/swdef_audit/ceiling_percentile.tsv`.],
 ) <fig_ceiling_pct>
+
+#figure(
+  image("analysis/fig_extend_buffalo.png", width: 100%),
+  caption: [Extending Buffalo (2021) on the compiled cross-species data --
+    a *different* dataset from the survey in the main text: 172 metazoan taxa
+    with census sizes inferred from body mass and range, and pairwise diversity
+    from Leffler et al. (2012), Corbett-Detig et al. (2015) and Romiguier et
+    al. (2014). _Left:_ $log_(10) pi$ vs $log_(10) N_c$ with the power-law fit
+    (dashed) and a saturating power law (solid). The relationship rises then
+    flattens: the low-$N_c$ half has slope $+0.118$ ($p = 0.002$), the
+    high-$N_c$ half $+0.018$ ($p = 0.58$). _Right:_ the $pi$ residual from the
+    power law against genetic map length, both residualised for $N_c$;
+    background selection predicts a positive residual, gBGC a negative one, and
+    the observed partial correlation is $-0.22$ ($n = 39$, $p = 0.17$,
+    underpowered). On these data the saturating model is statistically tied
+    with the power law ($Delta "AIC" approx 0$), which is the motivation for
+    the primary survey: total-$pi$ compiled data are under-identified for this
+    question. Code `analysis/extend_buffalo.py`; data
+    `vsbuffalo/paradox_variation`.],
+) <fig_buffalo_supp>
+
+#figure(
+  image("results/vgp500/v1/figs/fig17_anchor_panel.png", width: 100%),
+  caption: [The three-regime canvas, schematic -- kept as a consistency check
+    rather than a result. The ceiling $mu/(u delta)$ is built from
+    lineage-specific parameters, so taxa in different conversion or mutation
+    regimes should sit in visibly different places. *Top left:* drosophilids
+    (dark blue) have gBGC disengaged ($4 N_e u_"eff" delta < 1$). *Top right:*
+    vertebrates (green) sit at the dashed W/S ceiling $approx 0.0071$.
+    *Bottom left:* yeast (magenta; drift- and admixture-dominated) is
+    unconstrained by any ceiling. *Bottom right:* all anchors together -- the
+    yeast modality, drosophilid literature values, and our own _Anopheles
+    coluzzii_ pri/alt pair. Each regime follows from cited, independently
+    measured lineage parameters, not from fitting. Note that the horizontal
+    axis is a derived $N_e$ and the vertical axis a $pi$-derived quantity, so
+    this panel is illustrative of the regimes rather than an independent test.],
+) <fig_anchor_supp>
