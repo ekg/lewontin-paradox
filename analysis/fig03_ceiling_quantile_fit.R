@@ -40,13 +40,7 @@ pA <- ggplot(dc, aes(nc, pi_ch)) +
   clade_scale +
   labs(x = expression(paste("actual census size ", italic(N)[c])),
        y = "core \u03c0 per aligned column",
-       title = "A  The ceiling fitted to the upper quantile of the GC-changing stratum",
-       subtitle = sprintf(paste0("dotted: fitted ceiling %.4f (u\u03b4 = %.1e)\n",
-                                 "dashed: measured central value %.4f   \u00b7   ",
-                                 "band: measured range [%.3f, %.3f]   \u00b7   ",
-                                 "pale grey: GC-conserving stratum"),
-                          CEIL_FIT_WS, UD, CEIL_WS_CENTRAL,
-                          CEIL_WS_LO, CEIL_WS_HI)) +
+       title = "A  The ceiling fitted to the upper quantile of the GC-changing stratum",) +
   theme_lewontin()
 
 ## ---------------- Panel B: estimate vs quantile level -------------------
@@ -62,8 +56,7 @@ pB <- ggplot(tau_tab, aes(tau, ceiling_ws)) +
                      limits = c(0.47, 1.03), expand = c(0, 0)) +
   labs(x = expression(paste("quantile level ", tau, "   (1 = one-sided envelope)")),
        y = "implied W/S ceiling \u03bc/(u\u03b4)",
-       title = "B  Ceiling estimate vs quantile level",
-       subtitle = sprintf("dashed: measured central value %.4f", CEIL_WS_CENTRAL)) +
+       title = "B  Ceiling estimate vs quantile level",) +
   theme_lewontin()
 
 ## ---------------- Panel C: where the two values sit --------------------
@@ -82,9 +75,7 @@ pC <- ggplot(ecdf_d, aes(x, y)) +
   coord_cartesian(ylim = c(0, 101)) +
   labs(x = expression(paste("core ", pi[GC-ch], " (W/S stratum)")),
        y = "cumulative percent of species",
-       title = "C  Where the two values sit in the survey",
-       subtitle = sprintf("central at p%.0f   \u00b7   fitted ceiling at p%.1f",
-                          pct_central, pct_fit)) +
+       title = "C  Where the two values sit in the survey",) +
   theme_lewontin()
 
 ## ---------------- compose: A over (B | C) ------------------------------

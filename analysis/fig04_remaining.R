@@ -24,9 +24,7 @@ p4a <- ggplot(dc, aes(rank, pi_total / L)) +
   clade_scale +
   labs(x = "species rank (closest to the plateau first)",
        y = expression(paste("realised fraction of ", L)),
-       title = "A  Every species sits below the plateau",
-       subtitle = sprintf("n = %d;  median %.0f%% of L", nrow(dc),
-                          100 * median(dc$pi_total / L))) +
+       title = "A  Every species sits below the plateau",) +
   theme_lewontin()
 
 cc <- cor.test(dc$nc, dc$deficit, method = "spearman")
@@ -39,9 +37,7 @@ p4b <- ggplot(dc, aes(nc, deficit)) +
   clade_scale +
   labs(x = expression(paste("actual census size ", italic(N)[c])),
        y = expression(paste("deficit  ", -log[10](pi / L))),
-       title = "B  The distance below is structured",
-       subtitle = sprintf("ρ = %.2f (p = %.0e): small-census species sit farthest below",
-                          unname(cc$estimate), cc$p.value)) +
+       title = "B  The distance below is structured",) +
   theme_lewontin()
 
 f4 <- (p4a | p4b) + plot_layout(guides = "collect") &
@@ -67,9 +63,7 @@ p5a <- ggplot(dm, aes(nc, f_fringe)) +
   clade_scale +
   labs(x = expression(paste("actual census size ", italic(N)[c])),
        y = "fast fringe as a fraction of aligned sequence",
-       title = "A  The fringe shrinks as census grows",
-       subtitle = sprintf("n = %d;  ρ = %.2f", nrow(dm),
-                          unname(cor.test(dm$nc, dm$f_fringe, method = "spearman")$estimate))) +
+       title = "A  The fringe shrinks as census grows",) +
   theme_lewontin()
 
 cmp <- rbind(
@@ -80,13 +74,14 @@ cmp <- cmp[is.finite(cmp$pi) & cmp$pi > 0, ]
 cmp$comp <- factor(cmp$comp, levels = c("core", "fringe", "junk"))
 
 p5b <- ggplot(cmp, aes(comp, pi)) +
-  geom_line(aes(group = species), colour = "grey80", linewidth = 0.18) +
+  geom_line(aes(group = species, colour = clade), alpha = 0.30,
+            linewidth = 0.22, key_glyph = "point") +
   geom_boxplot(outlier.size = 0.4, width = 0.55, fill = NA,
-               colour = "grey25", linewidth = 0.35) +
+               colour = "grey15", linewidth = 0.4) +
+  clade_scale +
   scale_y_log10(labels = label_log()) +
   labs(x = NULL, y = expression(paste("heterozygosity ", pi, " within the compartment")),
-       title = "B  The same species, measured three ways",
-       subtitle = sprintf("n = %d; each grey line is one species", length(unique(cmp$species)))) +
+       title = "B  The same species, measured three ways",) +
   theme_lewontin()
 
 f5 <- (p5a | p5b) + plot_layout(guides = "collect") &
@@ -112,10 +107,7 @@ p6 <- ggplot(dn, aes(nc, Ne_gc)) +
   coord_cartesian(clip = "off") +
   labs(x = expression(paste("actual census size ", italic(N)[c])),
        y = expression(paste("derived coalescent ", italic(N)[e])),
-       title = "The compression, on the derived axis",
-       subtitle = sprintf("n = %d;  ρ = %.2f;  derived Nₑ spans %.1f orders against %.1f for census",
-                          nrow(dn), unname(rr$estimate),
-                          diff(range(log10(dn$Ne_gc))), diff(range(log10(dn$nc))))) +
+       title = "The compression, on the derived axis",) +
   theme_lewontin() + theme(legend.position = "bottom", legend.direction = "horizontal")
 save_fig(p6, "results/vgp500/v1/figs/fig06_ne_vs_nc.pdf", width_mm = 180, height_mm = 100)
 
@@ -150,9 +142,7 @@ p7 <- ggplot(dv, aes(dNe, asym)) +
   clade_scale +
   labs(x = expression(paste("difference in log", ""[10], " ", italic(N)[e], " (query - outgroup)")),
        y = "pairwise GC asymmetry (non-CpG)",
-       title = "Conversion intensity tracks the coalescent axis",
-       subtitle = sprintf("one row per pair, n = %d;  slope %+.3f per decade (p = %.1e);  dashed: the no-bias null",
-                          nrow(dv), coef(lmfit)[2], ss$coefficients[2, 4])) +
+       title = "Conversion intensity tracks the coalescent axis",) +
   theme_lewontin() + theme(legend.position = "bottom", legend.direction = "horizontal")
 save_fig(p7, "results/vgp500/v1/figs/fig07_conversion.pdf", width_mm = 180, height_mm = 95)
 

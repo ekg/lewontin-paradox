@@ -70,13 +70,8 @@ pa <- ggplot(dc, aes(nc, pi_total)) +
   clade_scale +
   coord_cartesian(clip = "off") +
   labs(x = expression(paste("actual census size ", italic(N)[c])),
-       y = expression(paste("core heterozygosity ", pi)),
-       title = "A  Lewontin's Plateau: observation and upper-quantile fit",
-       subtitle = sprintf(paste0("n = %d species   \u00b7   dashed: empirical limit %.4f   ",
-                                 "\u00b7   line: fitted ceiling %.4f\n",
-                                 "band: measured-parameter prediction [%.3f, %.3f]   ",
-                                 "\u00b7   green dashed: its central value"),
-                          nrow(dc), L, A, th_lo, th_hi)) +
+       y = expression(paste("within-individual heterozygosity ", pi)),
+       title = "A  Lewontin's Plateau: observation and upper-quantile fit",) +
   theme_lewontin()
 
 ## ---- B: tau sweep -------------------------------------------------------
@@ -92,8 +87,7 @@ pb <- ggplot(tau_tab, aes(tau, A)) +
                      limits = c(0.47, 1.03), expand = c(0, 0)) +
   labs(x = expression(paste("quantile level ", tau)),
        y = "fitted ceiling (total core ", pi, ")",
-       title = "B  Ceiling estimate vs the quantile fitted",
-       subtitle = "the median understates a bound; the upper tail converges") +
+       title = "B  Ceiling estimate vs the quantile fitted",) +
   theme_lewontin()
 
 ## ---- C: cumulative distribution ----------------------------------------
@@ -109,18 +103,16 @@ pc <- ggplot(ecdf_d, aes(x, y)) +
   geom_vline(xintercept = L, linetype = "dashed", linewidth = 0.45) +
   scale_x_log10(labels = label_log()) +
   coord_cartesian(ylim = c(0, 101)) +
-  labs(x = expression(paste("core heterozygosity ", pi)),
+  labs(x = expression(paste("within-individual heterozygosity ", pi)),
        y = "cumulative percent of species",
-       title = "C  Where the limit and the fit sit",
-       subtitle = sprintf("measured prediction at p%.0f   \u00b7   fitted ceiling at p%.1f",
-                          pct(th_central), pct(A))) +
+       title = "C  Where the limit and the fit sit",) +
   theme_lewontin()
 
 fig <- (pa / (pb | pc)) + plot_layout(heights = c(1, 1), guides = "collect") &
   theme(legend.position = "bottom", legend.direction = "horizontal",
         legend.spacing.x = unit(1.5, "mm"))
 
-save_fig(fig, "results/vgp500/v1/figs/fig01_plateau.pdf", width_mm = 180,
-         height_mm = 175)
+save_fig(fig, "results/vgp500/v1/figs/fig01_plateau.pdf", width_mm = 190,
+         height_mm = 200)
 cat(sprintf("wrote fig01_plateau (3 panels, vector): f_ch median %.3f; fitted A %.4f (%.2f L); measured total central %.4f\n",
             fch_med, A, A / L, th_central))

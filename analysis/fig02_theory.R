@@ -24,40 +24,39 @@ pA <- ggplot(dA, aes(ne, pi, colour = ud)) +
            hjust = 0, size = 2.3, colour = "grey35") +
   geom_line(linewidth = 0.6) +
   scale_x_log10(labels = label_log()) + scale_y_log10(labels = label_log()) +
-  scale_colour_viridis_d(option = "D", direction = -1, end = 0.85) +
+  scale_colour_viridis_d(option = "D", direction = -1, end = 0.85,
+                         guide = guide_legend(nrow = 2)) +
   labs(x = expression(italic(N)[e]), y = expression(paste(pi, " at W/S sites")),
        title = "A  The crossover family",
-       subtitle = "each curve plateaus at \u03bc/(u\u03b4) beyond N\u2091 = 1/(4u\u03b4)",
        colour = expression(u*delta)) +
-  theme_lewontin() + theme(legend.position = "right")
+  theme_lewontin()
 
 ## ---- B: stratum prediction ----------------------------------------------
 X <- 0.6; ud_b <- 1e-7; ne_b <- 10^seq(1, 15, length.out = 300)
 dB <- rbind(
   data.frame(ne = ne_b, pi = X * 4 * ne_b * MU / (1 + 4 * ne_b * ud_b),
-             stratum = "GC-changing (saturates)"),
+             stratum = "GC-changing"),
   data.frame(ne = ne_b, pi = (1 - X) * 4 * ne_b * MU,
-             stratum = "GC-conserving (keeps scaling)"))
+             stratum = "GC-conserving"))
 
 pB <- ggplot(dB, aes(ne, pi, colour = stratum, linetype = stratum)) +
   geom_vline(xintercept = 1 / (4 * ud_b), linetype = "dotted",
              colour = "grey40", linewidth = 0.4) +
   geom_line(linewidth = 0.65) +
   scale_x_log10(labels = label_log()) + scale_y_log10(labels = label_log()) +
-  scale_colour_manual(values = c("GC-changing (saturates)" = CLADE_COL[["Mammals"]],
-                                 "GC-conserving (keeps scaling)" = CLADE_COL[["Fish"]])) +
-  scale_linetype_manual(values = c("GC-changing (saturates)" = "solid",
-                                   "GC-conserving (keeps scaling)" = "22")) +
+  scale_colour_manual(values = c("GC-changing" = CLADE_COL[["Mammals"]],
+                                 "GC-conserving" = CLADE_COL[["Fish"]])) +
+  scale_linetype_manual(values = c("GC-changing" = "solid",
+                                   "GC-conserving" = "22")) +
   labs(x = expression(italic(N)[e]), y = expression(paste(pi, " per aligned column")),
-       title = "B  The single-site prediction",
-       subtitle = "through the crossover the strata decouple: the touchable class saturates") +
-  theme_lewontin() + theme(legend.position = "right")
+       title = "B  The single-site prediction",) +
+  theme_lewontin()
 
 ## ---- C: measured-parameter band ----------------------------------------
 dd <- data.frame(delta = seq(0.04, 0.50, length.out = 300))
 dC <- do.call(rbind, lapply(U_MEAS, function(u) data.frame(
   delta = dd$delta, ceiling = MU / (u * dd$delta), u = factor(u))))
-dC$lab <- factor(sprintf("u = %.2e per bp per gen", as.numeric(as.character(dC$u))))
+dC$lab <- factor(sprintf("u = %.2e", as.numeric(as.character(dC$u))))
 
 pC <- ggplot(dC, aes(delta, ceiling, colour = lab)) +
   annotate("rect", xmin = D_MEAS[1], xmax = D_MEAS[2], ymin = 0, ymax = Inf,
@@ -73,9 +72,8 @@ pC <- ggplot(dC, aes(delta, ceiling, colour = lab)) +
   scale_colour_manual(values = c(CLADE_COL[["Fish"]], CLADE_COL[["Mammals"]])) +
   labs(x = expression(paste("per-conversion GC bias ", delta)),
        y = expression(paste("W/S ceiling ", mu/(u*delta))),
-       title = "C  Where the measured parameters put the ceiling",
-       subtitle = "dashed: measured central 0.0071   \u00b7   dotted: fitted 0.0122") +
-  theme_lewontin() + theme(legend.position = "right")
+       title = "C  Where the measured parameters put the ceiling",) +
+  theme_lewontin()
 
 ## ---- D: tract phase reversal (two columns, minimal text) ---------------
 col <- function(cx, s2) {
@@ -114,13 +112,16 @@ pD <- ggplot() +
   annotate("text", x = 1.55, y = 1.20, label = c1$ride, size = 2.3) +
   annotate("text", x = 4.05, y = 1.20, label = c2$ride, size = 2.3) +
   coord_cartesian(xlim = c(0.35, 5.25), ylim = c(0.95, 3.65)) +
-  labs(title = "D  Repair acts on tracts",
-       subtitle = "same bias at site 1, different conserved allele riding at site 2") +
+  labs(title = "D  Repair acts on tracts") +
   theme_lewontin() +
   theme(axis.text = element_blank(), axis.title = element_blank(),
         axis.ticks = element_blank(), panel.grid = element_blank(),
         panel.border = element_blank())
 
-fig <- (pA | pB) / (pC | pD) + plot_layout(heights = c(1, 1))
-save_fig(fig, "results/vgp500/v1/figs/fig02_theory.pdf", width_mm = 180, height_mm = 150)
+fig <- (pA | pB) / (pC | pD) +
+  plot_layout(heights = c(1, 1), guides = "collect") &
+  theme(legend.position = "bottom", legend.direction = "horizontal",
+        legend.spacing.x = unit(1.6, "mm"), legend.text = element_text(size = 6.5),
+        legend.key.width = unit(3.5, "mm"))
+save_fig(fig, "results/vgp500/v1/figs/fig02_theory.pdf", width_mm = 190, height_mm = 185)
 cat("wrote fig02_theory (vector, 4 panels)\n")

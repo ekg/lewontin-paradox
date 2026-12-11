@@ -19,8 +19,7 @@ pa <- ggplot(dm, aes(mass_g, pi_total)) +
   scale_x_log10(labels = label_log()) + scale_y_log10(labels = label_log()) +
   clade_scale +
   labs(x = "adult body mass (g)", y = expression(paste("core heterozygosity ", pi)),
-       title = "A  Diversity vs body mass",
-       subtitle = sprintf("n = %d", nrow(dm))) +
+       title = "A  Diversity vs body mass",) +
   theme_lewontin()
 
 pb <- ggplot(dc, aes(mass_g, nc)) +
@@ -29,9 +28,7 @@ pb <- ggplot(dc, aes(mass_g, nc)) +
   scale_x_log10(labels = label_log()) + scale_y_log10(labels = label_log()) +
   clade_scale +
   labs(x = "adult body mass (g)", y = expression(paste("actual census size ", italic(N)[c])),
-       title = "B  Mass vs census size",
-       subtitle = sprintf("n = %d;  \u03c1 = %.2f (p = %.0e)",
-                          nrow(dc), unname(pc$estimate), pc$p.value)) +
+       title = "B  Mass vs census size",) +
   theme_lewontin()
 
 pcn <- ggplot(subset(dm, !is.na(Ne_gc)), aes(mass_g, Ne_gc)) +
@@ -40,9 +37,7 @@ pcn <- ggplot(subset(dm, !is.na(Ne_gc)), aes(mass_g, Ne_gc)) +
   scale_x_log10(labels = label_log()) + scale_y_log10(labels = label_log()) +
   clade_scale +
   labs(x = "adult body mass (g)", y = expression(paste("derived ", italic(N)[e], " from GC-conserving ", pi)),
-       title = "C  Mass vs derived N\u2091",
-       subtitle = sprintf("n = %d;  \u03c1 = %.2f (p = %.0e)",
-                          sum(!is.na(dm$Ne_gc)), unname(pn$estimate), pn$p.value)) +
+       title = "C  Mass vs derived N\u2091",) +
   theme_lewontin()
 
 fig <- (pa | pb | pcn) + plot_layout(guides = "collect") &
