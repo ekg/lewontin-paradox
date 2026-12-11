@@ -8,7 +8,7 @@ becomes a positive per-species measurement ("everyone has a distance").
 
 Panel A: the ranking. Every screened species (n = 191) as one point,
     ordered by realized fraction of the pre-declared limit
-    (L = 0.0187, zero exclusions, frozen in limit_fit.R). The frontier
+    (L = 0.0165, zero exclusions, frozen in limit_fit.R). The frontier
     species (Spea, Mantella, Peromyscus, Sardina, ...) top the ranking;
     the tail is the selection/demography/structure deficit.
 Panel B: the deficit is structured, not uniform: plateau-deficit
@@ -35,7 +35,7 @@ import matplotlib.pyplot as plt
 REPO = Path(__file__).resolve().parent.parent
 DEF = REPO / "results/vgp500/v1/swdef_audit/deficit_ranking.tsv"
 OUT = REPO / "results/vgp500/v1/figs/fig_deficit_ranking.png"
-L = 0.0187
+L = 0.0165
 
 rows = []
 with open(DEF) as fh:
@@ -66,7 +66,7 @@ for i in range(10):
                  xytext=(3, 5), textcoords="offset points", fontsize=7.5)
 axA.set_yscale("log")
 axA.set_xlabel("species rank (closest to the plateau at rank 1)")
-axA.set_ylabel("realized fraction of the limit  π / L   (L = 0.0187)")
+axA.set_ylabel("realized fraction of the limit  π / L   (L = 0.0165)")
 axA.set_title(f"A.  The neutrality-deficit ranking (n = {len(rows)} screened species)")
 axA.legend(fontsize=7.5, loc="lower left")
 axA.axhline(1.0, color="black", ls=":", lw=1)

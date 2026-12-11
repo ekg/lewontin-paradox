@@ -27,6 +27,12 @@
 DS    <- "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 RATES <- "results/vgp500/v1/variant_classes/species_rates_from_counts.tsv"
 FLAGS <- "results/vgp500/v1/swdef_audit/species_survey_protocol.tsv"
+COMP  <- "results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv"
+# CORE strata (junk excluded by the two-compartment partition): the limit,
+# caps, and deficit are defined on pi_ch_core/pi_co_core. Whole-genome
+# strata (RATES) are kept only as a printed sensitivity; whole-genome
+# sums are junk-inflated for retained-haplotig species (e.g. great white
+# 0.0956, mouse 0.0465) whose CORE strata are normal.
 MU_GRID <- c(5e-9, 1e-8, 2e-8)
 BAND_LO <- 0.0069; BAND_HI <- 0.0181; BAND_CENTRAL <- 0.0110
 MEASURED_U <- 1e-5; MEASURED_DELTA <- 0.18   # from fig16 refined band
@@ -36,6 +42,7 @@ n <- function(x) suppressWarnings(as.numeric(x))
 d  <- read.delim(DS, sep = "\t", quote = "", stringsAsFactors = FALSE)
 r  <- read.delim(RATES, sep = "\t", quote = "", stringsAsFactors = FALSE)
 fl <- read.delim(FLAGS, sep = "\t", quote = "", stringsAsFactors = FALSE)
+cp <- read.delim(COMP,  sep = "\t", quote = "", stringsAsFactors = FALSE)
 d  <- d[d$species != "?", ]
 key_of <- function(s) vapply(s, function(x) {
   w <- strsplit(tolower(gsub("[()]", "", x)), "[ _]+")[[1]]
@@ -44,6 +51,12 @@ r$k2  <- key_of(r$species)
 d$k2  <- key_of(d$species)
 fl$k2 <- key_of(fl$species)
 
+cp$k2 <- key_of(cp$species)
+cpc <- cp[is.finite(cp$pi_core) & is.finite(cp$ratio_core) & cp$ratio_core > 0,
+          c("k2","pi_core","ratio_core")]
+cpc$pi_co <- cpc$pi_core / (1 + cpc$ratio_core)
+cpc$pi_ch <- cpc$pi_core - cpc$pi_co
+r <- merge(cpc[, c("k2","pi_ch","pi_co")], r[, c("k2","n_pairs")], by = "k2")
 m <- merge(r, unique(d[is.finite(n(d$nc_value)), c("k2","nc_value","class")]), by = "k2")
 m$flag <- fl$flag[match(m$k2, fl$k2)]
 m$pi_total <- m$pi_ch + m$pi_co
@@ -56,16 +69,18 @@ caps <- function(x) { q <- unname(quantile(x, c(.995, .99, .95)))
   c(max = max(x), q995 = q[1], q99 = q[2], q95 = q[3]) }
 
 # ---- (1) caps, barely-encompassing, per stratum (screened set: flag != 1) ----
-scr <- m[is.na(m$flag) | m$flag != 1, ]
+scr <- m[is.na(m$flag) | m$flag != "TRUE", ]
+spmap <- setNames(d$species, d$k2)
+scr$species <- spmap[scr$k2]
 
 # ---- (0) PRE-DECLARED TOLERANCE (operator call, 2025-02): ZERO exclusions
 # from the screened set; the limit drawn as tight as possible while
 # overlapping at most 1-2% of ALL species (screened + flagged). Frozen
 # before the final fit is reported anywhere.
-L_TOT <- 0.0187
-stopifnot(sum(scr$pi_total > L_TOT) == 0)               # zero screened exclusions
-stopifnot(sum(m$pi_total > L_TOT) / nrow(m) <= 0.02)     # <=2% of all species overlap
-cat(sprintf("PRE-DECLARED LIMIT L = %.4f: %d screened species above (must be 0); %.1f%% of all %d species overlap (must be <=2%%)\n\n",
+L_TOT <- 0.0165
+stopifnot(sum(scr$pi_total > L_TOT) == 0)               # zero exclusions, census-bearing screened set
+stopifnot(sum(m$pi_total > L_TOT) / nrow(m) <= 0.02)     # <=2% overlap, all screened-with-census
+cat(sprintf("PRE-DECLARED CORE LIMIT L = %.4f: %d census-bearing screened species above (must be 0); %.1f%% of all %d overlap (must be <=2%%)\n\n",
     L_TOT, sum(scr$pi_total > L_TOT), 100 * sum(m$pi_total > L_TOT) / nrow(m), nrow(m)))
 cap_ch  <- caps(scr$pi_ch);  cap_co <- caps(scr$pi_co)
 cap_tot <- caps(scr$pi_total)

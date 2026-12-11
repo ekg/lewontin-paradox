@@ -1,192 +1,194 @@
 k2	species	class	nc	pi_total	realized_frac	deficit
-spea_bombifrons	Spea bombifrons (plains spadefoot toad)	Amphibia	550000	0.01867199	0.998502139037433	0.000651000426569865
-mantella_aurantiaca	Mantella aurantiaca (frogs & toads)	Amphibia	7866	0.01806545	0.966066844919786	0.0149928224712191
-peromyscus_maniculatus	Peromyscus maniculatus sonoriensis (North American deer mouse)	Mammalia	400586824	0.0168078	0.898812834224599	0.0463307348809372
-tachyglossus_aculeatus	Tachyglossus aculeatus (Australian echidna)	Mammalia	2299996.17852466	0.01648443	0.881520320855615	0.0547676718686405
-sardina_pilchardus	Sardina pilchardus (European sardine)	Actinopterygii	29547600000	0.01624637	0.868789839572192	0.0610852667648198
-fringilla_coelebs	Fringilla coelebs (chaffinch)	Aves	48580457	0.01617211	0.86481871657754	0.0630749198660484
-ascaphus_truei	Ascaphus truei (coastal tailed frog)	Amphibia	505000	0.01612269	0.862175935828877	0.0644041028954651
-passerculus_sandwichensis	Passerculus sandwichensis (Savannah sparrow)	Aves	599661514	0.01594336	0.852586096256684	0.0692617539880129
-scomber_japonicus	Scomber japonicus (chub mackerel)	Actinopterygii	2179340000	0.0158202	0.846	0.0726296369609765
-electrona_antarctica	Electrona antarctica (ray-finned fishes)	Actinopterygii	8.83e+12	0.01539725	0.823382352941176	0.0843984452112526
-trachurus_trachurus	Trachurus trachurus (Atlantic horse mackerel)	Teleostei	611500000	0.01521686	0.813735828877005	0.0895165615501518
-gymnoscopelus_braueri	Gymnoscopelus braueri (bony fishes)	Teleostei	2.07e+12	0.01452359	0.77666256684492	0.109767626227542
-lampetra_fluviatilis	Lampetra fluviatilis (European river lamprey)	Petromyzonti	10000	0.01427596	0.763420320855615	0.11723628410659
-amblyraja_radiata	Amblyraja radiata (thorny skate)	Elasmobranchii	63100000	0.01410693	0.75438128342246	0.122409095200714
-sprattus_sprattus	Sprattus sprattus (European sprat)	Teleostei	1.38667e+11	0.01394576	0.74576256684492	0.127399419607979
-taeniopygia_guttata	Taeniopygia guttata (zebra finch)	Aves	47805757	0.01352191	0.72309679144385	0.140803565531981
-catharus_ustulatus	Catharus ustulatus (Swainson's thrush)	Aves	301610196	0.01337312	0.715140106951872	0.145608864890966
-podargus_strigoides	Podargus strigoides (tawny frogmouth)	Aves	721978	0.01316773	0.704156684491979	0.152330693643418
-geothlypis_trichas	Geothlypis trichas (common yellowthroat)	Aves	73754462	0.01248814	0.667814973262032	0.17534384773721
-haemorhous_mexicanus	Haemorhous mexicanus (house finch)	Aves	82119779	0.01238294	0.662189304812834	0.17901783792747
-caprimulgus_europaeus	Caprimulgus europaeus (Eurasian nightjar)	Aves	3583151	0.01236159	0.661047593582888	0.179767271397376
-artibeus_lituratus	Artibeus lituratus (great fruit-eating bat)	Mammalia	221849344.651197	0.01206534	0.645205347593583	0.19030204174687
-solea_solea	Solea solea (common sole)	Actinopterygii	39281700	0.01172745	0.627136363636364	0.202638016528506
-microtus_pennsylvanicus	Microtus pennsylvanicus (meadow vole)	Mammalia	266011483.486862	0.01166358	0.623720855614973	0.205009734019947
-protomyctophum_bolini	Protomyctophum bolini (ray-finned fishes)	Actinopterygii	1.03e+12	0.01141381	0.610364171122995	0.214410967746931
-pleuronectes_platessa	Pleuronectes platessa (European plaice)	Actinopterygii	163479000	0.01112936	0.595152941176471	0.225371415828031
-amblyopsis_spelaea	Amblyopsis spelaea (northern cavefish)	Teleostei	5600	0.01022832	0.546968983957219	0.262037299769194
-sylvia_borin	Sylvia borin (garden warbler)	Aves	13552732	0.00991472	0.530198930481283	0.275561152662045
-vespertilio_murinus	Vespertilio murinus (particolored bat)	Mammalia	590261331.454702	0.00985869	0.527202673796791	0.278022395811149
-tadarida_brasiliensis	Tadarida brasiliensis (Brazilian free-tailed bat)	Mammalia	9e+06	0.00965524	0.516322994652406	0.287078533042503
-pogoniulus_pusillus	Pogoniulus pusillus (Red-fronted tinkerbird)	Aves	1009991	0.0095296	0.509604278074866	0.292766934800436
-scomber_scombrus	Scomber scombrus (Atlantic mackerel)	Actinopterygii	1675960000	0.00940214	0.502788235294118	0.298614892892647
-rhinolophus_affinis	Rhinolophus affinis (intermediate horseshoe bat)	Mammalia	109693496.869425	0.00936621	0.500866844919786	0.300277715655164
-cyanocitta_cristata	Cyanocitta cristata (blue jay)	Aves	47457226	0.00935323	0.500172727272727	0.300879992569276
-apodemus_sylvaticus	Apodemus sylvaticus (European woodmouse)	Mammalia	109021151.486659	0.00929278	0.496940106951872	0.303695950879802
-sorex_araneus	Sorex araneus (European shrew)	Mammalia	21100000	0.00923112	0.493642780748663	0.306587209918951
-elgaria_multicarinata	Elgaria multicarinata webbii (lizards & snakes)	Reptilia	1e+05	0.00912936	0.488201069518717	0.31140127349407
-acipenser_ruthenus	Acipenser ruthenus (sterlet)	Chondrostei	8e+05	0.009039	0.483368983957219	0.315721220143479
-hirundo_rustica	Hirundo rustica (Barn swallow)	Aves	1076122004	0.00898984	0.480740106951872	0.318089644251041
-pagrus_pagrus	Pagrus pagrus (common seabream)	Actinopterygii	262338	0.00895604	0.478932620320856	0.319725581953258
-cuculus_canorus	Cuculus canorus (common cuckoo)	Aves	27722550	0.00886503	0.474065775401069	0.324161396908371
-cynocephalus_volans	Cynocephalus volans (Philippine flying lemur)	Mammalia	532692.729004884	0.00879618	0.470383957219251	0.327547498602761
-podarcis_filfolensis	Podarcis filfolensis (Filfola wall lizard)	Reptilia	250000	0.00864326	0.462206417112299	0.335164029222303
-leuciscus_leuciscus	Leuciscus leuciscus (common dace)	Teleostei	10000	0.00860297	0.460051871657754	0.337193198090882
-gadus_morhua	Gadus morhua (Atlantic cod)	Actinopterygii	53498200	0.008532	0.456256684491979	0.340790759759108
-myotis_mystacinus	Myotis mystacinus (whiskered bat)	Mammalia	65115242.9333557	0.00838789	0.448550267379679	0.348188880106361
-thunnus_maccoyii	Thunnus maccoyii (southern bluefin tuna)	Teleostei	4115380	0.00836214	0.447173262032086	0.349524172248378
-phyllostomus_discolor	Phyllostomus discolor (pale spear-nosed bat)	Mammalia	315207899	0.00832886	0.445393582887701	0.351256044456309
-sylvia_atricapilla	Sylvia atricapilla (blackcap)	Aves	25867223	0.0083234	0.445101604278075	0.351540840388653
-gallinula_chloropus	Gallinula chloropus (common moorhen)	Aves	39632507	0.00831491	0.444647593582888	0.351984053728394
-thunnus_albacares	Thunnus albacares (yellowfin tuna)	Teleostei	14225000	0.00827614	0.442574331550802	0.3540137779124
-sciurus_carolinensis	Sciurus carolinensis (gray squirrel)	Mammalia	2700000	0.00812532	0.434509090909091	0.362001132701272
-heterohyrax_brucei	Heterohyrax brucei (yellow-spotted hyrax)	Mammalia	3416762.61094524	0.00804984	0.430472727272727	0.366054358194428
-tamandua_tetradactyla	Tamandua tetradactyla (southern tamandua)	Mammalia	3603643.20968065	0.0080036	0.428	0.368556230986828
-netta_rufina	Netta rufina (red-crested pochard)	Aves	13807326	0.00783491	0.418979144385027	0.377807594465504
-dryobates_pubescens	Dryobates pubescens (Downy woodpecker)	Aves	28459924	0.00782551	0.418476470588235	0.378328955785336
-plecotus_auritus	Plecotus auritus (brown big-eared bat)	Mammalia	113673213.655569	0.00752891	0.40261550802139	0.395109500887
-heliangelus_exortis	Heliangelus exortis (birds)	Aves	16937	0.00749252	0.400669518716578	0.397213695642468
-oryctolagus_cuniculus	Oryctolagus cuniculus (rabbit)	Mammalia	248012.24249886	0.00748028	0.400014973262032	0.397923751963614
-stenella_coeruleoalba	Stenella coeruleoalba (striped dolphin)	Mammalia	2e+06	0.00738031	0.394668983957219	0.403767002374454
-rhinolophus_trifoliatus	Rhinolophus trifoliatus (Trefoil horseshoe bat)	Mammalia	33801935.5886557	0.00737705	0.394494652406417	0.403958879516983
-aegotheles_albertisi	Aegotheles albertisi (birds)	Aves	37592	0.00736387	0.393789839572192	0.404735493567775
-aspidoscelis_tigris	Aspidoscelis tigris stejnegeri (lizards & snakes)	Reptilia	1e+06	0.00718041	0.383979144385027	0.415692363456613
-vanellus_vanellus	Vanellus vanellus (northern lapwing)	Aves	43487298	0.0071254	0.38103743315508	0.419032357095719
-sterna_hirundo	Sterna hirundo (Common tern)	Aves	27073614	0.00705009	0.377010160427807	0.423646945395613
-thamnophis_elegans	Thamnophis elegans (Western terrestrial garter snake)	Reptilia	1e+05	0.00702139	0.375475401069519	0.425418510137071
-amazona_ochrocephala	Amazona ochrocephala (yellow-crowned parrot)	Aves	5892270	0.00696906	0.372677005347594	0.428667402949771
-myotis_nattereri	Myotis nattereri (Natterer's bat)	Mammalia	172447032.869253	0.00695616	0.371987165775401	0.429472043798413
-caloenas_nicobarica	Caloenas nicobarica (Nicobar pigeon)	Aves	1236360	0.00684686	0.366142245989305	0.436350158740609
-chlamydotis_macqueenii	Chlamydotis macqueenii (Macqueen's bustard)	Aves	3064183	0.00681225	0.364291443850267	0.438551028956417
-trichosurus_vulpecula	Trichosurus vulpecula (common brushtail)	Mammalia	3021486.3863954	0.00678683	0.362932085561497	0.440174635639799
-lepisosteus_oculatus	Lepisosteus oculatus (spotted gar)	Teleostei	8198	0.00666661	0.35650320855615	0.447936557110965
-monodelphis_domestica	Monodelphis domestica (gray short-tailed opossum)	Mammalia	28730208.2857429	0.00666421	0.35637486631016	0.44809293260292
-pipistrellus_pipistrellus	Pipistrellus pipistrellus (common pipistrelle)	Mammalia	188194288.129717	0.0066593	0.356112299465241	0.448413026332377
-pseudophryne_corroboree	Pseudophryne corroboree (corroboree frog)	Amphibia	100	0.00663185	0.354644385026738	0.45020691180927
-hipposideros_larvatus	Hipposideros larvatus (bats)	Mammalia	128129803.901667	0.00658382	0.352075935828877	0.453363657673013
-eudromia_elegans	Eudromia elegans (elegant crested-tinamou)	Aves	1365122	0.00652082	0.348706951871658	0.457539394380822
-alosa_sapidissima	Alosa sapidissima (American shad)	Teleostei	1e+06	0.00645109	0.34497807486631	0.462208505701088
-desmodus_rotundus	Desmodus rotundus (common vampire bat)	Mammalia	58716822.1454614	0.00628239	0.335956684491979	0.473716713380319
-erithacus_rubecula	Erithacus rubecula (European robin)	Aves	21261776	0.00620436	0.331783957219251	0.479144617285726
-merops_nubicus	Merops nubicus (carmine bee-eater)	Aves	14274802	0.00615833	0.329322459893048	0.4823786492608
-centroberyx_gerrardi	Centroberyx gerrardi (bight redfish)	Actinopterygii	2718140	0.00615356	0.329067379679144	0.482715167014342
-nyctibius_grandis	Nyctibius grandis (birds)	Aves	754622	0.0060431	0.323160427807487	0.490581825611085
-rhea_pennata	Rhea pennata (lesser rhea)	Aves	909831	0.0059775	0.319652406417112	0.495322021748687
-mustela_nivalis	Mustela nivalis (least weasel)	Mammalia	103042983.889264	0.00587309	0.314068983957219	0.502974950457055
-scophthalmus_maximus	Scophthalmus maximus (turbot)	Actinopterygii	545218	0.00565923	0.302632620320856	0.519084261832305
-bucephala_clangula	Bucephala clangula (common goldeneye)	Aves	26171669	0.00565867	0.302602673796791	0.519127238870459
-chelonia_mydas	Chelonia mydas (Green sea turtle)	Reptilia	570926	0.00562509	0.300806951871658	0.521712131096978
-muntiacus_reevesi	Muntiacus reevesi (Reeves' muntjac)	Mammalia	1344781.45306408	0.00561615	0.300328877005348	0.522402907823881
-lycodopsis_pacificus	Lycodopsis pacificus (blackbelly eelpout)	Teleostei	22800000	0.00559761	0.29933743315508	0.523838969774737
-chionomys_nivalis	Chionomys nivalis (European snow vole)	Mammalia	1402065.00290074	0.00549391	0.293791978609626	0.531960065908367
-jaculus_jaculus	Jaculus jaculus (lesser Egyptian jerboa)	Mammalia	408369599.929708	0.00548188	0.293148663101604	0.532912082065642
-falco_naumanni	Falco naumanni (lesser kestrel)	Aves	13382449	0.00547831	0.292957754010695	0.533195002590783
-coregonus_lavaretus	Coregonus lavaretus (common whitefish)	Actinopterygii	10000	0.00547075	0.292553475935829	0.533794737509571
-gallus_gallus	Gallus gallus (chicken)	Aves	6435471	0.00542478	0.290095187165775	0.537459476315173
-antrozous_pallidus	Antrozous pallidus (pallid bat)	Mammalia	550000	0.00512668	0.274154010695187	0.562005396287714
-phoenicopterus_ruber	Phoenicopterus ruber ruber (American Flamingo)	Aves	32497706	0.00503541	0.269273262032086	0.569806768491305
-gasterosteus_aculeatus	Gasterosteus aculeatus (three-spined stickleback)	Actinopterygii	1e+06	0.00501959	0.268427272727273	0.571173361106496
-hemiprocne_comata	Hemiprocne comata (birds)	Aves	1293314	0.00499185	0.26694385026738	0.573580079772194
-cyclopterus_lumpus	Cyclopterus lumpus (lumpfish)	Actinopterygii	5.3e+07	0.00498723	0.26669679144385	0.573982209156816
-trogon_surrucura	Trogon surrucura (Suruca trogon)	Aves	1060386	0.00488116	0.261024598930481	0.583318562867228
-arvicola_amphibius	Arvicola amphibius (Eurasian water vole)	Mammalia	114863642.972274	0.00484039	0.258844385026738	0.586961251498632
-sebastes_fasciatus	Sebastes fasciatus (Acadian redfish)	Actinopterygii	99657500	0.00480437	0.256918181818182	0.590205160101518
-sciurus_vulgaris	Sciurus vulgaris (Eurasian red squirrel)	Mammalia	287000	0.00478372	0.255813903743315	0.592075854873384
-nycticebus_coucang	Nycticebus coucang (slow loris)	Mammalia	4725068.8733209	0.00472973	0.252926737967914	0.597005257100373
-aythya_fuligula	Aythya fuligula (tufted duck)	Aves	35898153	0.00472605	0.252729946524064	0.597343294528082
-aythya_marila	Aythya marila (greater scaup)	Aves	23833080	0.00471701	0.252246524064171	0.598174809591154
-marmota_flaviventris	Marmota flaviventris (yellow-bellied marmot)	Mammalia	1284548.26813948	0.00466159	0.249282887700535	0.603307533097935
-apus_apus	Apus apus (common swift)	Aves	129654873	0.00466112	0.249257754010695	0.603351322598341
-takifugu_rubripes	Takifugu rubripes (torafugu)	Teleostei	533889	0.00455843	0.243766310160428	0.613026316447085
-rattus_norvegicus	Rattus norvegicus (Norway rat)	Mammalia	121255362.198324	0.00455204	0.243424598930481	0.613635536870277
-gavia_stellata	Gavia stellata (red-throated loon)	Aves	23610546	0.00452765	0.242120320855615	0.615968759236064
-streptopelia_turtur	Streptopelia turtur (birds)	Aves	15583780	0.00452581	0.24202192513369	0.616145288840813
-callithrix_jacchus	Callithrix jacchus (white-tufted-ear marmoset)	Mammalia	10000	0.00445995	0.2385	0.622511616623867
-pipistrellus_pygmaeus	Pipistrellus pygmaeus (soprano pipistrelle)	Mammalia	16615951.7474395	0.004331	0.231604278074866	0.635253422806657
-lagopus_muta	Lagopus muta (rock ptarmigan)	Aves	6439782	0.0042982	0.229850267379679	0.638554986708313
-rhinolophus_ferrumequinum	Rhinolophus ferrumequinum (greater horseshoe bat)	Mammalia	129686506.209862	0.00427581	0.228652941176471	0.640823207891451
-bucorvus_abyssinicus	Bucorvus abyssinicus (Abyssinian ground-hornbill)	Aves	362164	0.00426451	0.228048663101604	0.641972469396724
-cariama_cristata	Cariama cristata (Red-legged seriema)	Aves	1733231	0.00415467	0.22217486631016	0.653305072488722
-pseudorca_crassidens	Pseudorca crassidens (false killer whale)	Mammalia	59157	0.00413778	0.221271657754011	0.655074210425721
-pluvialis_apricaria	Pluvialis apricaria (birds)	Aves	18894447	0.00406418	0.217335828877005	0.662868672202664
-colius_striatus	Colius striatus (speckled mousebird)	Aves	10163858	0.00399897	0.213848663101604	0.669893460438318
-chiroxiphia_lanceolata	Chiroxiphia lanceolata (lance-tailed manakin)	Aves	902067	0.00399883	0.213841176470588	0.669908664926421
-loxodonta_africana	Loxodonta africana (African savanna elephant)	Mammalia	441683.5	0.00398169	0.212924598930481	0.671774162128435
-calypte_anna	Calypte anna (Anna's hummingbird)	Aves	20616809	0.00393806	0.210591443850267	0.676559277804383
-balaenoptera_musculus	Balaenoptera musculus (blue whale)	Mammalia	5000	0.00392234	0.209750802139037	0.678296369646382
-archocentrus_centrarchus	Archocentrus centrarchus (flier cichlid)	Teleostei	10000	0.0038393	0.205310160427808	0.687589557650633
-alca_torda	Alca torda (razorbill)	Aves	11239062	0.00381739	0.204138502673797	0.690075075040207
-rhynchonycteris_naso	Rhynchonycteris naso (proboscis bat)	Mammalia	207762344.26087	0.00381731	0.20413422459893	0.690084176526461
-osmerus_mordax	Osmerus mordax (rainbow smelt)	Actinopterygii	1e+06	0.00371434	0.198627807486631	0.701959951245433
-hippoglossus_hippoglossus	Hippoglossus hippoglossus (Atlantic halibut)	Teleostei	103438	0.00371339	0.198577005347594	0.702071042994879
-mustela_erminea	Mustela erminea (ermine)	Mammalia	54618951.6022456	0.00370208	0.197972192513369	0.703395807143073
-rhinopoma_microphyllum	Rhinopoma microphyllum (Greater mouse-tailed bat)	Mammalia	163534585.119989	0.00369547	0.19761871657754	0.704171925530749
-aselliscus_stoliczkanus	Aselliscus stoliczkanus (Stoliczka's trident bat)	Mammalia	19174799.6696226	0.00367416	0.196479144385027	0.706683541772999
-diceros_bicornis	Diceros bicornis minor (black rhinoceros)	Mammalia	4880	0.00365416	0.195409625668449	0.709054047210234
-canis_lupus	Canis lupus (wolf)	Mammalia	223607	0.00360647	0.19285935828877	0.714759282623376
-grampus_griseus	Grampus griseus (Risso's dolphin)	Mammalia	350000	0.00358821	0.191882887700535	0.716963754334915
-gopherus_flavomarginatus	Gopherus flavomarginatus (Mexican gopher tortoise)	Reptilia	2500	0.00355387	0.190046524064171	0.721140069199814
-ornithorhynchus_anatinus	Ornithorhynchus anatinus (platypus)	Mammalia	103308.705	0.00347493	0.18582513368984	0.730895546076533
-balearica_regulorum	Balearica regulorum gibbericeps (East African grey crowned-crane)	Aves	1152401	0.00343385	0.183628342245989	0.736060286473134
-corynorhinus_townsendii	Corynorhinus townsendii (Townsend's big-eared bat)	Mammalia	1e+05	0.00343085	0.183467914438503	0.736439875829888
-erethizon_dorsatum	Erethizon dorsatum (North American porcupine)	Mammalia	6193363.9091591	0.00340769	0.182229411764706	0.739381526724981
-acanthisitta_chloris	Acanthisitta chloris (rifleman)	Aves	1011749	0.00337395	0.18042513368984	0.743702964230338
-saccopteryx_bilineata	Saccopteryx bilineata (greater sac-winged bat)	Mammalia	274072189.29613	0.00331012	0.177011764705882	0.751997868231124
-dasypus_novemcinctus	Dasypus novemcinctus (nine-banded armadillo)	Mammalia	5073414.71395362	0.00327257	0.175003743315508	0.756952661691521
-ctenodactylus_gundi	Ctenodactylus gundi (northern gundi)	Mammalia	448530.662181476	0.00325552	0.174091978609626	0.759221238795541
-vulpes_vulpes	Vulpes vulpes (red fox)	Mammalia	3989515.76191956	0.00316367	0.169180213903743	0.771650430273888
-leucopleurus_acutus	Leucopleurus acutus (Atlantic white-sided dolphin)	Mammalia	225000	0.00315815	0.168885026737968	0.772408853053833
-elephas_maximus	Elephas maximus indicus (Asiatic elephant)	Mammalia	46557.56	0.00315332	0.168626737967914	0.773073561198555
-melopsittacus_undulatus	Melopsittacus undulatus (budgerigar)	Aves	59367095	0.00312508	0.167116577540107	0.776980467059975
-globicephala_melas	Globicephala melas (long-finned pilot whale)	Mammalia	1e+06	0.00309368	0.16543743315508	0.781366216831029
-phaethon_aethereus	Phaethon aethereus (birds)	Aves	30177130	0.00302598	0.161817112299465	0.790975553278393
-eretmochelys_imbricata	Eretmochelys imbricata (hawksbill sea turtle)	Reptilia	20000	0.00300867	0.160891443850267	0.793467050912893
-hippopotamus_amphibius	Hippopotamus amphibius kiboko (hippopotamus)	Mammalia	122270	0.00297363	0.159017647058824	0.798554676968894
-phalacrocorax_aristotelis	Phalacrocorax aristotelis (European shag)	Aves	7664287	0.00290485	0.155339572192513	0.808717895233284
-corvus_moneduloides	Corvus moneduloides (New Caledonian crow)	Aves	221690	0.00284183	0.151969518716578	0.818243511928215
-manis_pentadactyla	Manis pentadactyla (Chinese pangolin)	Mammalia	24624.9360254474	0.00283371	0.151535294117647	0.81948620375989
-morus_bassanus	Morus bassanus (northern gannet)	Aves	34544376	0.00282461	0.151048663101604	0.820883114218344
-lepidochelys_olivacea	Lepidochelys olivacea (Pacific ridley)	Reptilia	841309	0.00268362	0.143509090909091	0.843120586688878
-emys_orbicularis	Emys orbicularis (European pond turtle)	Reptilia	41600	0.00260197	0.139142780748663	0.856539321578251
-canis_lupus	Canis lupus baileyi (Mexican gray wolf)	Mammalia	223607	0.00239822	0.128247058823529	0.891952586070792
-lepidochelys_kempii	Lepidochelys kempii (Atlantic ridley)	Reptilia	22341	0.0023715	0.126818181818182	0.896818477548609
-theristicus_caerulescens	Theristicus caerulescens (plumbeous ibis)	Aves	816777	0.00236446	0.126441711229947	0.898109635161673
-rhynchocyon_petersi	Rhynchocyon petersi (black and rufous elephant shrew)	Mammalia	259684.220835884	0.00236164	0.126290909090909	0.8986279105195
-pterocles_gutturalis	Pterocles gutturalis (yellow-throated sandgrouse)	Aves	279013	0.00233402	0.124813903743315	0.903737033382236
-tapirus_indicus	Tapirus indicus (Asiatic tapir)	Mammalia	3750	0.00229741	0.12285614973262	0.91060309943546
-caretta_caretta	Caretta caretta (loggerhead turtle)	Reptilia	51500	0.00228712	0.122305882352941	0.912552654885318
-cygnus_columbianus	Cygnus columbianus (tundra swan)	Aves	21449052	0.00227891	0.121866844919786	0.914114432420263
-ciconia_maguari	Ciconia maguari (birds)	Aves	3257772	0.00223383	0.11945614973262	0.922791487385905
-strigops_habroptila	Strigops habroptila (Kakapo)	Aves	164	0.00216433	0.115739572192513	0.936518127249594
-phaethornis_superciliosus	Phaethornis superciliosus (long-tailed hermit)	Aves	1585588	0.00213218	0.114020320855615	0.943017741216232
-myotis_emarginatus	Myotis emarginatus (Geoffroy's bat)	Mammalia	31518491.9169282	0.00207511	0.110968449197861	0.954800483258605
-tetrao_urogallus	Tetrao urogallus (western capercaillie)	Aves	637262	0.00202213	0.108135294117647	0.966032534179739
-pipistrellus_nathusii	Pipistrellus nathusii (Nathusius's pipistrelle)	Mammalia	71477274	0.00198532	0.106166844919786	0.974011088871391
-cyclura_pinguis	Cyclura pinguis (lizards & snakes)	Reptilia	391	0.0019345	0.103449197860963	0.985272872479235
-fundulus_diaphanus	Fundulus diaphanus (banded killifish)	Actinopterygii	1e+06	0.0019244	0.102909090909091	0.987546258305972
-dromiciops_gliroides	Dromiciops gliroides (monito del monte)	Mammalia	1903984.5372447	0.00186602	0.0997871657754011	1.00092531233337
-rhineura_floridana	Rhineura floridana (Florida worm lizard)	Reptilia	505000	0.00185135	0.0990026737967914	1.00435307611446
-cygnus_olor	Cygnus olor (mute swan)	Aves	7234055	0.00169024	0.0903871657754011	1.04389323134569
-rhinolophus_hipposideros	Rhinolophus hipposideros (lesser horseshoe bat)	Mammalia	85318646.9301113	0.00164436	0.0879336898395722	1.05584470276203
-natator_depressus	Natator depressus (flatback sea turtle)	Reptilia	23000	0.00160816	0.0859978609625668	1.06551235089256
-anniella_stebbinsi	Anniella stebbinsi (lizards & snakes)	Squamata	55000	0.00158568	0.0847957219251337	1.07162605801658
-lycaon_pictus	Lycaon pictus (African hunting dog)	Mammalia	6600	0.00141589	0.0757160427807487	1.12081209205893
-arvicanthis_niloticus	Arvicanthis niloticus (Nile rat)	Mammalia	269730673.520094	0.00140482	0.075124064171123	1.12422092501048
-falco_rusticolus	Falco rusticolus (gyrfalcon)	Aves	33950	0.00138952	0.0743058823529412	1.12897680437804
-talpa_europaea	Talpa europaea (European mole)	Mammalia	23564393.703623	0.00135357	0.072383422459893	1.14036088626918
-grus_americana	Grus americana (Whooping crane)	Aves	446204	0.00124948	0.0668171122994652	1.17511229762197
-halichoerus_grypus	Halichoerus grypus (gray seal)	Mammalia	650000	0.00124854	0.0667668449197861	1.17543914595166
-meles_meles	Meles meles (Eurasian badger)	Mammalia	537872.737570092	0.00116444	0.0622695187165775	1.20572449094381
-tursiops_truncatus	Tursiops truncatus (common bottlenose dolphin)	Mammalia	750000	0.00066427	0.0355224598930481	1.44949696741523
-sternotherus_odoratus	Sternotherus odoratus (turtles)	Reptilia	10000	1.13e-05	0.00060427807486631	3.21876316305308
+spea_bombifrons	Spea bombifrons (plains spadefoot toad)	Amphibia	550000	0.0164266984602145	0.995557482437242	0.00193365920806286
+electrona_antarctica	Electrona antarctica (ray-finned fishes)	Actinopterygii	8.83e+12	0.01496613728093	0.907038623086667	0.0423742196253717
+peromyscus_maniculatus	Peromyscus maniculatus sonoriensis (North American deer mouse)	Mammalia	400586824	0.0144829128143142	0.877752291776618	0.0566280279353657
+tachyglossus_aculeatus	Tachyglossus aculeatus (Australian echidna)	Mammalia	2299996.17852466	0.014348209071707	0.869588428588303	0.0606862479393373
+mantella_aurantiaca	Mantella aurantiaca (frogs & toads)	Amphibia	7866	0.0142642335787757	0.864499004774285	0.063235502356843
+gymnoscopelus_braueri	Gymnoscopelus braueri (bony fishes)	Teleostei	2.07e+12	0.0122255097209148	0.740939983085745	0.130216968903668
+fringilla_coelebs	Fringilla coelebs (chaffinch)	Aves	48580457	0.011844781513383	0.717865546265636	0.143956889995753
+scomber_japonicus	Scomber japonicus (chub mackerel)	Actinopterygii	2179340000	0.0116886167302748	0.708401013956048	0.149720825862537
+solea_solea	Solea solea (common sole)	Actinopterygii	39281700	0.0112309819549541	0.680665573027521	0.16706621475794
+caprimulgus_europaeus	Caprimulgus europaeus (Eurasian nightjar)	Aves	3583151	0.0111867768353113	0.677986474867352	0.168778969774625
+ascaphus_truei	Ascaphus truei (coastal tailed frog)	Amphibia	505000	0.0108746426065082	0.659069248879285	0.181068951375449
+sardina_pilchardus	Sardina pilchardus (European sardine)	Actinopterygii	29547600000	0.0108616818982612	0.65828375140977	0.181586864580055
+microtus_pennsylvanicus	Microtus pennsylvanicus (meadow vole)	Mammalia	266011483.486862	0.0106280797905414	0.6441260479116	0.191029137988109
+amblyraja_radiata	Amblyraja radiata (thorny skate)	Elasmobranchii	63100000	0.0105685186820092	0.640516283758133	0.193469824769558
+artibeus_lituratus	Artibeus lituratus (great fruit-eating bat)	Mammalia	221849344.651197	0.010346382967197	0.627053513163455	0.202695394608054
+geothlypis_trichas	Geothlypis trichas (common yellowthroat)	Aves	73754462	0.0102540265478643	0.621456154416018	0.206589506711628
+taeniopygia_guttata	Taeniopygia guttata (zebra finch)	Aves	47805757	0.0102279652878239	0.619876684110539	0.207694698787269
+passerculus_sandwichensis	Passerculus sandwichensis (Savannah sparrow)	Aves	599661514	0.010115772523946	0.613077122663394	0.21248488952669
+trachurus_trachurus	Trachurus trachurus (Atlantic horse mackerel)	Teleostei	611500000	0.00994855251244715	0.602942576511948	0.219724047547278
+catharus_ustulatus	Catharus ustulatus (Swainson's thrush)	Aves	301610196	0.0094632020508746	0.573527397022703	0.241445831308333
+sprattus_sprattus	Sprattus sprattus (European sprat)	Teleostei	1.38667e+11	0.00920446619037274	0.557846435780166	0.253485337392106
+podargus_strigoides	Podargus strigoides (tawny frogmouth)	Aves	721978	0.00908857477013466	0.550822713341494	0.258988159781317
+lampetra_fluviatilis	Lampetra fluviatilis (European river lamprey)	Petromyzonti	10000	0.00872053145630296	0.528517057957755	0.276940991218666
+sylvia_borin	Sylvia borin (garden warbler)	Aves	13552732	0.00861733997576937	0.522263028834507	0.282110716919023
+sorex_araneus	Sorex araneus (European shrew)	Mammalia	21100000	0.00849269836428407	0.514708991774792	0.288438244720368
+protomyctophum_bolini	Protomyctophum bolini (ray-finned fishes)	Actinopterygii	1.03e+12	0.008451985775984	0.512241562180848	0.29052518671589
+tadarida_brasiliensis	Tadarida brasiliensis (Brazilian free-tailed bat)	Mammalia	9e+06	0.00830516354770269	0.503343245315314	0.29813575508869
+haemorhous_mexicanus	Haemorhous mexicanus (house finch)	Aves	82119779	0.00822386880220313	0.498416291042614	0.302407770934996
+pleuronectes_platessa	Pleuronectes platessa (European plaice)	Actinopterygii	163479000	0.00802113314030094	0.48612928123036	0.313248219094607
+elgaria_multicarinata	Elgaria multicarinata webbii (lizards & snakes)	Reptilia	1e+05	0.00792570719127579	0.480345890380351	0.318445920571294
+pagrus_pagrus	Pagrus pagrus (common seabream)	Actinopterygii	262338	0.00770394083042581	0.466905504874291	0.330771005652756
+podarcis_filfolensis	Podarcis filfolensis (Filfola wall lizard)	Reptilia	250000	0.00767545805348336	0.465179275968688	0.332379641606796
+hirundo_rustica	Hirundo rustica (Barn swallow)	Aves	1076122004	0.00755716589027222	0.458010053955892	0.339124988525299
+cuculus_canorus	Cuculus canorus (common cuckoo)	Aves	27722550	0.00751384747487328	0.455384695446865	0.34162156922958
+gallinula_chloropus	Gallinula chloropus (common moorhen)	Aves	39632507	0.00727349858037613	0.440818095780371	0.35574058580724
+pogoniulus_pusillus	Pogoniulus pusillus (Red-fronted tinkerbird)	Aves	1009991	0.00714029041647005	0.432744873725458	0.363768068053222
+myotis_mystacinus	Myotis mystacinus (whiskered bat)	Mammalia	65115242.9333557	0.00713424235585169	0.432378324597072	0.36413608563416
+apodemus_sylvaticus	Apodemus sylvaticus (European woodmouse)	Mammalia	109021151.486659	0.00702919230801821	0.426011655031407	0.370578519097785
+cyanocitta_cristata	Cyanocitta cristata (blue jay)	Aves	47457226	0.007011039884501	0.424911508151576	0.371701506474513
+sylvia_atricapilla	Sylvia atricapilla (blackcap)	Aves	25867223	0.00693064384661266	0.420039021006828	0.376710362409809
+heliangelus_exortis	Heliangelus exortis (birds)	Aves	16937	0.00692894361822127	0.419935976861895	0.376816916780772
+vespertilio_murinus	Vespertilio murinus (particolored bat)	Mammalia	590261331.454702	0.00685821111600995	0.415649158546058	0.381273094361351
+gadus_morhua	Gadus morhua (Atlantic cod)	Actinopterygii	53498200	0.00658639051417336	0.399175182677173	0.398836467287962
+thunnus_maccoyii	Thunnus maccoyii (southern bluefin tuna)	Teleostei	4115380	0.00651638216407161	0.394932252367976	0.403477397908229
+sterna_hirundo	Sterna hirundo (Common tern)	Aves	27073614	0.00638300958266102	0.386849065615819	0.412458447787598
+rhinolophus_trifoliatus	Rhinolophus trifoliatus (Trefoil horseshoe bat)	Mammalia	33801935.5886557	0.00627861818581257	0.380522314291671	0.419619870589625
+tamandua_tetradactyla	Tamandua tetradactyla (southern tamandua)	Mammalia	3603643.20968065	0.00627066989486753	0.380040599688941	0.420170005280514
+aegotheles_albertisi	Aegotheles albertisi (birds)	Aves	37592	0.00619549071057855	0.375484285489609	0.425408234073817
+pipistrellus_pipistrellus	Pipistrellus pipistrellus (common pipistrelle)	Mammalia	188194288.129717	0.00611434445168135	0.37056633040493	0.431134043148871
+rhinolophus_affinis	Rhinolophus affinis (intermediate horseshoe bat)	Mammalia	109693496.869425	0.00589302678422996	0.357153138438179	0.447145529214661
+dryobates_pubescens	Dryobates pubescens (Downy woodpecker)	Aves	28459924	0.0058197917465538	0.352714651306291	0.452576499931836
+phyllostomus_discolor	Phyllostomus discolor (pale spear-nosed bat)	Mammalia	315207899	0.00579844566979183	0.351420949684353	0.454172351943991
+scomber_scombrus	Scomber scombrus (Atlantic mackerel)	Actinopterygii	1675960000	0.0057811421189558	0.350372249633685	0.455470298360739
+thunnus_albacares	Thunnus albacares (yellowfin tuna)	Teleostei	14225000	0.00566443422252569	0.343299043789436	0.464327406237955
+leuciscus_leuciscus	Leuciscus leuciscus (common dace)	Teleostei	10000	0.00560388370901864	0.339629315698099	0.468994829922712
+desmodus_rotundus	Desmodus rotundus (common vampire bat)	Mammalia	58716822.1454614	0.00552083654638615	0.334596154326433	0.475479054899049
+trichosurus_vulpecula	Trichosurus vulpecula (common brushtail)	Mammalia	3021486.3863954	0.00543699643008459	0.329514935156642	0.482124896368545
+myotis_nattereri	Myotis nattereri (Natterer's bat)	Mammalia	172447032.869253	0.00543229355041219	0.329229912146193	0.482500713891474
+plecotus_auritus	Plecotus auritus (brown big-eared bat)	Mammalia	113673213.655569	0.00542682790456822	0.328898660882922	0.482937894751889
+cynocephalus_volans	Cynocephalus volans (Philippine flying lemur)	Mammalia	532692.729004884	0.00515978569272765	0.312714284407736	0.504852280260848
+falco_naumanni	Falco naumanni (lesser kestrel)	Aves	13382449	0.00511637841917024	0.310083540555772	0.508521285795943
+heterohyrax_brucei	Heterohyrax brucei (yellow-spotted hyrax)	Mammalia	3416762.61094524	0.00502644218502432	0.304632859698444	0.516223252621732
+erithacus_rubecula	Erithacus rubecula (European robin)	Aves	21261776	0.0049702638517643	0.301228112228139	0.52110449988225
+amblyopsis_spelaea	Amblyopsis spelaea (northern cavefish)	Teleostei	5600	0.00495794862078099	0.300481734592787	0.522181922352277
+antrozous_pallidus	Antrozous pallidus (pallid bat)	Mammalia	550000	0.00484968767422157	0.293920465104338	0.531770173803348
+gallus_gallus	Gallus gallus (chicken)	Aves	6435471	0.00469871344620842	0.284770511891419	0.545504984086712
+aspidoscelis_tigris	Aspidoscelis tigris stejnegeri (lizards & snakes)	Reptilia	1e+06	0.00464024339841483	0.281226872631202	0.550943182664185
+monodelphis_domestica	Monodelphis domestica (gray short-tailed opossum)	Mammalia	28730208.2857429	0.00445613480755669	0.270068776215557	0.568525623517622
+stenella_coeruleoalba	Stenella coeruleoalba (striped dolphin)	Mammalia	2e+06	0.00440606199873765	0.267034060529555	0.573433340296069
+jaculus_jaculus	Jaculus jaculus (lesser Egyptian jerboa)	Mammalia	408369599.929708	0.00438956373358595	0.266034165671876	0.57506258513609
+phoenicopterus_ruber	Phoenicopterus ruber ruber (American Flamingo)	Aves	32497706	0.00438807966546789	0.265944222149569	0.575209440635063
+alosa_sapidissima	Alosa sapidissima (American shad)	Teleostei	1e+06	0.00433183488369126	0.26253544749644	0.580812049923691
+caloenas_nicobarica	Caloenas nicobarica (Nicobar pigeon)	Aves	1236360	0.00433150492109503	0.262515449763335	0.580845132069393
+vanellus_vanellus	Vanellus vanellus (northern lapwing)	Aves	43487298	0.00425768615976476	0.258041585440288	0.588310298409311
+hemiprocne_comata	Hemiprocne comata (birds)	Aves	1293314	0.00424051863904162	0.257001129638886	0.590064967739303
+arvicola_amphibius	Arvicola amphibius (Eurasian water vole)	Mammalia	114863642.972274	0.00407183076305021	0.246777622003043	0.607694225032752
+eudromia_elegans	Eudromia elegans (elegant crested-tinamou)	Aves	1365122	0.00405150495603622	0.245545754911286	0.60986756971621
+acipenser_ruthenus	Acipenser ruthenus (sterlet)	Chondrostei	8e+05	0.00397640482484014	0.240994231808493	0.61799335212937
+mustela_nivalis	Mustela nivalis (least weasel)	Mammalia	103042983.889264	0.00394599603640192	0.23915127493345	0.621327299529269
+lepisosteus_oculatus	Lepisosteus oculatus (spotted gar)	Teleostei	8198	0.00389994321683101	0.236360194959455	0.626425660468557
+streptopelia_turtur	Streptopelia turtur (birds)	Aves	15583780	0.00389914483232075	0.236311808019439	0.626514577015279
+amazona_ochrocephala	Amazona ochrocephala (yellow-crowned parrot)	Aves	5892270	0.00378675584241192	0.229500354085571	0.639216640073165
+chionomys_nivalis	Chionomys nivalis (European snow vole)	Mammalia	1402065.00290074	0.00372391423712826	0.225691771947167	0.646484273722765
+apus_apus	Apus apus (common swift)	Aves	129654873	0.00368289394235471	0.223205693476043	0.651294731716124
+bucorvus_abyssinicus	Bucorvus abyssinicus (Abyssinian ground-hornbill)	Aves	362164	0.00366538304733047	0.222144427110938	0.653364577337926
+chelonia_mydas	Chelonia mydas (Green sea turtle)	Reptilia	570926	0.00364895610880199	0.221148855078908	0.655315304696816
+trogon_surrucura	Trogon surrucura (Suruca trogon)	Aves	1060386	0.0036022655298283	0.218319123019897	0.660908221880045
+rhea_pennata	Rhea pennata (lesser rhea)	Aves	909831	0.00354333585014461	0.214747627281491	0.668071625933265
+sciurus_carolinensis	Sciurus carolinensis (gray squirrel)	Mammalia	2700000	0.0034377432204161	0.208348073964612	0.681210509943479
+netta_rufina	Netta rufina (red-crested pochard)	Aves	13807326	0.00339834683966745	0.2059604145253	0.686216242763092
+alca_torda	Alca torda (razorbill)	Aves	11239062	0.00339388095600934	0.205689754909657	0.68678733930678
+lycodopsis_pacificus	Lycodopsis pacificus (blackbelly eelpout)	Teleostei	22800000	0.00337223631226369	0.204377958319012	0.689565943647876
+chlamydotis_macqueenii	Chlamydotis macqueenii (Macqueen's bustard)	Aves	3064183	0.00333795921044245	0.202300558208633	0.694002918877269
+cariama_cristata	Cariama cristata (Red-legged seriema)	Aves	1733231	0.00325191969137567	0.197086041901556	0.705344132391217
+lagopus_muta	Lagopus muta (rock ptarmigan)	Aves	6439782	0.00321044807194021	0.194572610420619	0.71091829449097
+calypte_anna	Calypte anna (Anna's hummingbird)	Aves	20616809	0.0031930344793262	0.193517241171285	0.713280336009488
+oryctolagus_cuniculus	Oryctolagus cuniculus (rabbit)	Mammalia	248012.24249886	0.00316982963714181	0.192110887099504	0.716448022575787
+takifugu_rubripes	Takifugu rubripes (torafugu)	Teleostei	533889	0.00315962958068561	0.191492701859734	0.717847773144149
+pluvialis_apricaria	Pluvialis apricaria (birds)	Aves	18894447	0.00310054446722424	0.187911785892378	0.726045979944699
+balaenoptera_musculus	Balaenoptera musculus (blue whale)	Mammalia	5000	0.00304480319879572	0.184533527199741	0.733924717011568
+hipposideros_larvatus	Hipposideros larvatus (bats)	Mammalia	128129803.901667	0.00299486445853466	0.181506936880888	0.741106772327474
+bucephala_clangula	Bucephala clangula (common goldeneye)	Aves	26171669	0.00298214641897333	0.180736146604444	0.742954981357469
+scophthalmus_maximus	Scophthalmus maximus (turbot)	Actinopterygii	545218	0.00287226475029216	0.174076651532858	0.759259475812273
+gavia_stellata	Gavia stellata (red-throated loon)	Aves	23610546	0.00275446588865767	0.166937326585313	0.777446545779924
+rhinolophus_ferrumequinum	Rhinolophus ferrumequinum (greater horseshoe bat)	Mammalia	129686506.209862	0.00269707168998302	0.163458890302001	0.7865914537676
+colius_striatus	Colius striatus (speckled mousebird)	Aves	10163858	0.00268980119576185	0.163018254288597	0.787763761897084
+saccopteryx_bilineata	Saccopteryx bilineata (greater sac-winged bat)	Mammalia	274072189.29613	0.00267678700559604	0.162229515490669	0.789870128863531
+mustela_erminea	Mustela erminea (ermine)	Mammalia	54618951.6022456	0.0026728462434488	0.161990681421139	0.790509967702918
+centroberyx_gerrardi	Centroberyx gerrardi (bight redfish)	Actinopterygii	2718140	0.00266501106247581	0.161515821968231	0.791784928088753
+chiroxiphia_lanceolata	Chiroxiphia lanceolata (lance-tailed manakin)	Aves	902067	0.00264697096223385	0.160422482559627	0.794734767178058
+marmota_flaviventris	Marmota flaviventris (yellow-bellied marmot)	Mammalia	1284548.26813948	0.00262470359477676	0.159072945137985	0.79840367815616
+vulpes_vulpes	Vulpes vulpes (red fox)	Mammalia	3989515.76191956	0.0026094719672718	0.158149816198291	0.800931308484992
+gasterosteus_aculeatus	Gasterosteus aculeatus (three-spined stickleback)	Actinopterygii	1e+06	0.00256200438608896	0.155272993096301	0.808904075303052
+balearica_regulorum	Balearica regulorum gibbericeps (East African grey crowned-crane)	Aves	1152401	0.0025245429068718	0.153002600416473	0.815301187895293
+rhynchonycteris_naso	Rhynchonycteris naso (proboscis bat)	Mammalia	207762344.26087	0.0024776552366538	0.150160923433564	0.823443069629731
+aythya_fuligula	Aythya fuligula (tufted duck)	Aves	35898153	0.00245994133828403	0.149087353835396	0.826559193518376
+merops_nubicus	Merops nubicus (carmine bee-eater)	Aves	14274802	0.00244208555943304	0.148005185420184	0.829723068659623
+erethizon_dorsatum	Erethizon dorsatum (North American porcupine)	Mammalia	6193363.9091591	0.00239172244079481	0.144952875199685	0.838773165814513
+hippoglossus_hippoglossus	Hippoglossus hippoglossus (Atlantic halibut)	Teleostei	103438	0.00237875287194167	0.144166840723738	0.841134618581397
+hippopotamus_amphibius	Hippopotamus amphibius kiboko (hippopotamus)	Mammalia	122270	0.00225897852075628	0.136907789136744	0.863571842714248
+muntiacus_reevesi	Muntiacus reevesi (Reeves' muntjac)	Mammalia	1344781.45306408	0.00220401448067654	0.133576635192518	0.874269500650649
+thamnophis_elegans	Thamnophis elegans (Western terrestrial garter snake)	Reptilia	1e+05	0.00219172562797356	0.132831856240822	0.876697758322741
+ornithorhynchus_anatinus	Ornithorhynchus anatinus (platypus)	Mammalia	103308.705	0.00217732320205843	0.131958981942935	0.879561043674368
+pipistrellus_pygmaeus	Pipistrellus pygmaeus (soprano pipistrelle)	Mammalia	16615951.7474395	0.00215031004863075	0.130321821129136	0.884982859786037
+nycticebus_coucang	Nycticebus coucang (slow loris)	Mammalia	4725068.8733209	0.00214710207745431	0.130127398633595	0.885631252073275
+archocentrus_centrarchus	Archocentrus centrarchus (flier cichlid)	Teleostei	10000	0.00213232710472279	0.129231945740775	0.888630116805254
+phaethornis_superciliosus	Phaethornis superciliosus (long-tailed hermit)	Aves	1585588	0.00209045545272625	0.126694269862197	0.897243026975312
+aythya_marila	Aythya marila (greater scaup)	Aves	23833080	0.00204649961938975	0.124030279963015	0.906472276003176
+canis_lupus	Canis lupus (wolf)	Mammalia	223607	0.00203969002536444	0.123617577294815	0.907919772132348
+canis_lupus	Canis lupus (wolf)	Mammalia	223607	0.00203969002536444	0.123617577294815	0.907919772132348
+sciurus_vulgaris	Sciurus vulgaris (Eurasian red squirrel)	Mammalia	287000	0.00203074258982722	0.123075308474377	0.909829067043715
+acanthisitta_chloris	Acanthisitta chloris (rifleman)	Aves	1011749	0.00201951058543565	0.122394580935494	0.912237810310651
+corynorhinus_townsendii	Corynorhinus townsendii (Townsend's big-eared bat)	Mammalia	1e+05	0.00200293031541755	0.121389716085912	0.91581810433425
+pterocles_gutturalis	Pterocles gutturalis (yellow-throated sandgrouse)	Aves	279013	0.00199776744147563	0.121076814634887	0.91693901325799
+coregonus_lavaretus	Coregonus lavaretus (common whitefish)	Actinopterygii	10000	0.00192684963889413	0.116778765993584	0.932636118269599
+grampus_griseus	Grampus griseus (Risso's dolphin)	Mammalia	350000	0.00189633586641486	0.114929446449385	0.9395686850449
+ctenodactylus_gundi	Ctenodactylus gundi (northern gundi)	Mammalia	448530.662181476	0.00186529059003496	0.113047914547573	0.94673744489611
+aselliscus_stoliczkanus	Aselliscus stoliczkanus (Stoliczka's trident bat)	Mammalia	19174799.6696226	0.00180390479230876	0.109327563170228	0.961270331887181
+nyctibius_grandis	Nyctibius grandis (birds)	Aves	754622	0.00176144261961351	0.106754098158395	0.971615443952456
+sebastes_fasciatus	Sebastes fasciatus (Acadian redfish)	Actinopterygii	99657500	0.00167116082301436	0.101282474122082	0.994465698278103
+eretmochelys_imbricata	Eretmochelys imbricata (hawksbill sea turtle)	Reptilia	20000	0.00166441595266146	0.100873694100695	0.996222074560167
+dasypus_novemcinctus	Dasypus novemcinctus (nine-banded armadillo)	Mammalia	5073414.71395362	0.00161550204280986	0.0979092147157491	1.0091764326925
+gopherus_flavomarginatus	Gopherus flavomarginatus (Mexican gopher tortoise)	Reptilia	2500	0.00159534335489976	0.0966874760545309	1.01462977651324
+corvus_moneduloides	Corvus moneduloides (New Caledonian crow)	Aves	221690	0.00151082489550366	0.09156514518204	1.03826981165732
+callithrix_jacchus	Callithrix jacchus (white-tufted-ear marmoset)	Mammalia	10000	0.0015084533404733	0.0914214145741394	1.03895206310586
+rhinopoma_microphyllum	Rhinopoma microphyllum (Greater mouse-tailed bat)	Mammalia	163534585.119989	0.00146774216004464	0.0889540703057358	1.05083417494512
+melopsittacus_undulatus	Melopsittacus undulatus (budgerigar)	Aves	59367095	0.00142964905646383	0.0866453973614442	1.06225450223589
+pseudophryne_corroboree	Pseudophryne corroboree (corroboree frog)	Amphibia	100	0.00141355006545406	0.0856697009366097	1.0671727491702
+canis_lupus	Canis lupus (wolf)	Mammalia	223607	0.00135615999010908	0.0821915145520655	1.08517301668668
+canis_lupus	Canis lupus (wolf)	Mammalia	223607	0.00135615999010908	0.0821915145520655	1.08517301668668
+dromiciops_gliroides	Dromiciops gliroides (monito del monte)	Mammalia	1903984.5372447	0.00133901204130905	0.0811522449278212	1.09069946171231
+pseudorca_crassidens	Pseudorca crassidens (false killer whale)	Mammalia	59157	0.00133250740540839	0.0807580245702054	1.0928143129175
+rhynchocyon_petersi	Rhynchocyon petersi (black and rufous elephant shrew)	Mammalia	259684.220835884	0.00123775964403387	0.0750157360020527	1.12484762538136
+theristicus_caerulescens	Theristicus caerulescens (plumbeous ibis)	Aves	816777	0.00123311096865524	0.0747339981003176	1.12648178334721
+phaethon_aethereus	Phaethon aethereus (birds)	Aves	30177130	0.00121372716503332	0.0735592221232315	1.13336287200294
+cyclopterus_lumpus	Cyclopterus lumpus (lumpfish)	Actinopterygii	5.3e+07	0.00120493738780929	0.0730265083520782	1.13651946397141
+falco_rusticolus	Falco rusticolus (gyrfalcon)	Aves	33950	0.00118978244333056	0.0721080268685188	1.14201638811455
+cygnus_columbianus	Cygnus columbianus (tundra swan)	Aves	21449052	0.00117649645588414	0.0713028155081297	1.1468933209826
+cygnus_olor	Cygnus olor (mute swan)	Aves	7234055	0.00112970291820608	0.0684668435276412	1.16451969360379
+caretta_caretta	Caretta caretta (loggerhead turtle)	Reptilia	51500	0.00107590256767809	0.0652062162229145	1.18571100024011
+tapirus_indicus	Tapirus indicus (Asiatic tapir)	Mammalia	3750	0.00107077185920674	0.0648952641943479	1.18778699517662
+diceros_bicornis	Diceros bicornis minor (black rhinoceros)	Mammalia	4880	0.00101978602561981	0.0618052136739279	1.2089748877864
+grus_americana	Grus americana (Whooping crane)	Aves	446204	0.000975041465634811	0.0590934221596855	1.22846085886054
+morus_bassanus	Morus bassanus (northern gannet)	Aves	34544376	0.000961154414199145	0.0582517826787361	1.23469077938879
+rhinolophus_hipposideros	Rhinolophus hipposideros (lesser horseshoe bat)	Mammalia	85318646.9301113	0.000957341352663288	0.0580206880401993	1.23641712540771
+loxodonta_africana	Loxodonta africana (African savanna elephant)	Mammalia	441683.5	0.00093132408583496	0.0564438839899976	1.24838310942182
+elephas_maximus	Elephas maximus indicus (Asiatic elephant)	Mammalia	46557.56	0.000926516345544868	0.0561525057905981	1.25063085869464
+halichoerus_grypus	Halichoerus grypus (gray seal)	Mammalia	650000	0.000913145200154289	0.0553421333426842	1.25694410357783
+tetrao_urogallus	Tetrao urogallus (western capercaillie)	Aves	637262	0.000849044186793623	0.0514572234420378	1.28855365140072
+emys_orbicularis	Emys orbicularis (European pond turtle)	Reptilia	41600	0.000790167690971749	0.0478889509679848	1.31976467629641
+lepidochelys_olivacea	Lepidochelys olivacea (Pacific ridley)	Reptilia	841309	0.000758356682185427	0.045961011041541	1.33761042635162
+lepidochelys_kempii	Lepidochelys kempii (Atlantic ridley)	Reptilia	22341	0.000752026280659152	0.0455773503429789	1.3412509263007
+leucopleurus_acutus	Leucopleurus acutus (Atlantic white-sided dolphin)	Mammalia	225000	0.000724482764814074	0.0439080463523681	1.35745588599426
+manis_pentadactyla	Manis pentadactyla (Chinese pangolin)	Mammalia	24624.9360254474	0.000701901366388074	0.0425394767507924	1.37120785636185
+osmerus_mordax	Osmerus mordax (rainbow smelt)	Actinopterygii	1e+06	0.000680763263825218	0.0412583796257708	1.38448783243182
+ciconia_maguari	Ciconia maguari (birds)	Aves	3257772	0.000680274906081269	0.0412287821867436	1.38479949317313
+phalacrocorax_aristotelis	Phalacrocorax aristotelis (European shag)	Aves	7664287	0.000678089700192931	0.0410963454662382	1.3861967964795
+lycaon_pictus	Lycaon pictus (African hunting dog)	Mammalia	6600	0.000655760744135903	0.0397430754021759	1.40073852931185
+strigops_habroptila	Strigops habroptila (Kakapo)	Aves	164	0.000636898150691141	0.0385998879206752	1.41341395635164
+globicephala_melas	Globicephala melas (long-finned pilot whale)	Mammalia	1e+06	0.000623455955197504	0.0377852094059093	1.42267816657631
+talpa_europaea	Talpa europaea (European mole)	Mammalia	23564393.703623	0.000549037094474137	0.033274975422675	1.47788225662866
+tursiops_truncatus	Tursiops truncatus (common bottlenose dolphin)	Mammalia	750000	0.000495863667296281	0.0300523434725019	1.5221216561906
+natator_depressus	Natator depressus (flatback sea turtle)	Reptilia	23000	0.000431301249084544	0.0261394696414875	1.58270322831294
+rattus_norvegicus	Rattus norvegicus (Norway rat)	Mammalia	121255362.198324	0.000397942023975893	0.0241176984227814	1.61766413973167
+meles_meles	Meles meles (Eurasian badger)	Mammalia	537872.737570092	0.000242110497258399	0.014673363470206	1.83347032452614
+myotis_emarginatus	Myotis emarginatus (Geoffroy's bat)	Mammalia	31518491.9169282	0.000231242135989789	0.0140146749084721	1.85341697190257
+fundulus_diaphanus	Fundulus diaphanus (banded killifish)	Actinopterygii	1e+06	0.00022354698250645	0.0135483019700879	1.86811513218674
+anniella_stebbinsi	Anniella stebbinsi (lizards & snakes)	Squamata	55000	0.000223458888133379	0.0135429629171745	1.86828631070192
+rhineura_floridana	Rhineura floridana (Florida worm lizard)	Reptilia	505000	0.000198416018897883	0.0120252132665384	1.91990721269555
+arvicanthis_niloticus	Arvicanthis niloticus (Nile rat)	Mammalia	269730673.520094	0.000192309251122602	0.0116551061286425	1.93348376754246
+cyclura_pinguis	Cyclura pinguis (lizards & snakes)	Reptilia	391	9.13225602564362e-05	0.00553470062160219	2.25690586564389
+sternotherus_odoratus	Sternotherus odoratus (turtles)	Reptilia	10000	4.64642543303476e-05	0.00281601541396046	2.55036497233545
+pipistrellus_nathusii	Pipistrellus nathusii (Nathusius's pipistrelle)	Mammalia	71477274	1.81978775817516e-05	0.00110290167162131	2.95746320503562

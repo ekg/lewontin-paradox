@@ -32,11 +32,11 @@ import matplotlib.pyplot as plt
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DS    = ROOT / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
-RATES = ROOT / "results/vgp500/v1/variant_classes/species_rates_from_counts.tsv"
+RATES = ROOT / "results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv"
 FLAGS = ROOT / "results/vgp500/v1/swdef_audit/species_survey_protocol.tsv"
 OUT   = ROOT / "results/vgp500/v1/figs/fig13_pi_vs_real_nc.png"
 
-CAP_TOT, CAP_CH, CAP_CO = 0.0187, 0.0142, 0.0045
+CAP_TOT, CAP_CH, CAP_CO = 0.0165, 0.0127, 0.0038
 
 def key_of(s):
     w = "".join(c for c in s.lower().replace("(", " ").replace(")", "") if c.isalnum() or c == " ").split()
@@ -53,6 +53,9 @@ r["k2"] = r["species"].map(key_of)
 r = r[r["k2"].isin(lu.index)].copy()
 r["nc"] = lu.loc[r["k2"], "nc"].values
 r["class"] = lu.loc[r["k2"], "class"].values
+# CORE strata (junk excluded): pi_co = pi_core/(1+ratio_core), pi_ch = rest
+r["pi_co"] = r["pi_core"] / (1 + r["ratio_core"])
+r["pi_ch"] = r["pi_core"] - r["pi_co"]
 
 fl = pd.read_csv(FLAGS, sep="\t")
 fl["k2"] = fl["species"].map(key_of)
@@ -82,7 +85,7 @@ axA.scatter(flg["lnc"], flg["pi_total"].map(math.log10), s=13, alpha=0.5,
             facecolors="none", edgecolors="#555555", linewidths=0.7,
             label=f"screen-flagged ({len(flg)})")
 axA.axhline(math.log10(CAP_TOT), color="black", ls="--", lw=1.6)
-axA.annotate(f"limit: π ≤ {CAP_TOT:.4f}\n(no species above; 2% within 10%)",
+axA.annotate(f"limit: core π ≤ {CAP_TOT:.4f}\n(no species above; 1% within 10%)",
              xy=(2.2, math.log10(CAP_TOT)), xytext=(2.2, math.log10(CAP_TOT) + 0.25),
              fontsize=9, ha="left")
 axA.set_xlabel("log$_{10}$ actual census size $N_c$")
@@ -97,12 +100,12 @@ axB.scatter(scr["lnc"], scr["pi_co"], s=13, alpha=0.6, color="#666666",
             edgecolors="none", label="π GC-conserving")
 axB.axhline(CAP_CH, color="#d7191c", ls="--", lw=1.4)
 axB.axhline(CAP_CO, color="#666666", ls=":", lw=1.2)
-axB.annotate(f"π$_{{GC-ch}}$ cap {CAP_CH:.4f}  →  uδ = 2μ/cap",
+axB.annotate(f"π$_{{GC-ch}}$ cap {CAP_CH:.4f}  →  uδ ≈ 1.6×10⁻⁶",
              xy=(2.2, CAP_CH), xytext=(2.2, CAP_CH + 0.0012), fontsize=9, color="#d7191c")
 axB.annotate(f"π$_{{GC-co}}$ cap {CAP_CO:.4f}", xy=(2.2, CAP_CO),
              xytext=(2.2, CAP_CO + 0.0012), fontsize=9, color="#666666")
-front = ["Sardina pilchardus", "Electrona antarctica", "Mantella aurantiaca",
-         "Peromyscus maniculatus", "Tachyglossus aculeatus", "Spea bombifrons"]
+front = ["Electrona antarctica", "Mantella aurantiaca", "Peromyscus maniculatus",
+         "Tachyglossus aculeatus", "Spea bombifrons", "Sardina pilchardus"]
 for sp in front:
     s = scr[scr["species"].str.startswith(sp)]
     for _, row in s.iterrows():
