@@ -518,9 +518,12 @@ quotient RETIRED (maxima from different species) -> frontier species
 1.14-1.33× own nulls (median 1.21) + CpG-free sensitivity 10-26%.
 Clade-uniformity RETIRED -> core cap_ch fish 0.0112 / mammalia 0.0122 /
 aves 0.0095 (implied uδ 8.95e-7 / 8.23e-7 / 1.05e-6). "Nothing
-silently excluded" with set flow 515→463→370→357→354 core→193
-strata+census; median 19% qualified census-bearing screened; 2/354
-exceed L (both census-less), L=sample max+margin (tolerance rule).
+silently excluded" with committed set flow 515→463 primary→279
+census-bearing→275 strata∩census→193 screened census-bearing core
+(194 with nulls); exceedance measured on the screened vertebrate
+survey with core strata regardless of census (2/354, both census-less);
+median 19% qualified census-bearing screened; L=sample
+max+margin (tolerance rule).
 [prose: LANDED; abstract re-read by reviewer before posting].
 
 R4. Envelope wording: q90 rises (+0.065/decade p=0.006 pooled; core
