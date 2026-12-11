@@ -322,16 +322,17 @@ consistency claim is now the full-range one, and the remaining budget
 is explicit. The direction of one candidate must be stated correctly:
 underestimating $u$ (silent conversions leave no molecular footprint)
 lowers the true ceiling further and therefore *worsens* the central gap;
-the bias cannot run downward to rescue the agreement. The survey's own
-estimator calibration closes part of it: on the 19-species
-published-$pi$ concordance subset the wild-only median ratio is $1.33$
-(10/16 within 0.7--1.5×; full-set median 1.37), and dividing the cap by
-that factor brings it to $0.0127 \/ 1.33 approx 0.0096$ -- still
-$1.71 times$ the corrected central -- the discrepancy reduced from
-$approx 2.3 times$ to $approx 1.7 times$, not a point agreement. The concordance subset contains no frontier species
-(published-$pi$ species are moderate-diversity), so the frontier height
-cannot be directly checked by concordance; the factor $approx 1.4$
-enters the budget with that limitation, not as a correction. The remainder is the $mu$ definition (W/S-stratum versus
+the bias cannot run downward to rescue the agreement. The
+calibration factor is estimable from the 19-species published-$pi$
+concordance subset ($approx 1.4$ wild-only on the strata-bearing set;
+median 1.33; 10/16 within 0.7--1.5×; full-set median 1.37), and
+dividing the cap by that factor brings it to $0.0127 \/ 1.33 approx
+0.0096$ -- still $1.71 times$ the corrected central: the discrepancy
+reduced from $approx 2.3 times$ to $approx 1.7 times$, not a point
+agreement. But no frontier species has a published population estimate,
+so the frontier height itself is uncalibrated by direct comparison --
+the factor enters the budget with that limitation, not as a correction.
+The remainder is the $mu$ definition (W/S-stratum versus
 genome-wide), CpG inflation of the measured $pi_(c h)$ ($approx
 10$--$26%$ on the CpG-free sensitivity), species-varying $u$ and $delta$
 (Clessin et al. 2025), and -- the open compressor -- the class-blind
@@ -590,11 +591,12 @@ a plateau approached from below, with the cap's owner open.
 The limit is the sample maximum of the census-bearing screened set
 plus a margin; the "pre-declaration" is a tolerance rule, so zero
 census-bearing overlap is definitional, and the non-tautological result
-is the exceedance on the full screened vertebrate set ($2 slash 354 =
-0.56%$, Coilia and Nannobrachium, both census-less). The set flow is
-515 species $arrow$ 463 primary $arrow$ 370 screened $arrow$ 357
-vertebrates; 354 carry core strata, and 193 have strata and census for
-the limit fit. The caps themselves are $pi_"ch" approx 0.0127$ and
+is the exceedance on the screened vertebrate survey with core strata
+regardless of census ($2 slash 354 = 0.56%$, Coilia and Nannobrachium,
+both census-less). The committed set flow is 515 species $arrow$ 463
+primary $arrow$ 279 census-bearing $arrow$ 275 with strata and census
+$arrow$ 193 screened census-bearing core (the limit set; 194 with
+species-specific composition nulls). The caps themselves are $pi_"ch" approx 0.0127$ and
 $pi_"co" approx 0.0038$, summing to the total cap $approx 0.0164$. Per-clade maxima vary, and no uniformity is claimed: core $pi_"ch"$
 maxima are fish 0.0112, mammalia 0.0122, aves 0.0095 (implied $u delta$
 at $mu = 10^(-8)$: $8.95 times 10^(-7)$, $8.23 times 10^(-7)$,
