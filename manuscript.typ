@@ -94,10 +94,12 @@ surrounding sequence to account for the compression in both classes?
   shows the discriminating prediction at the single-site scale: through
   the crossover, the GC-changing component saturates at $X dot mu \/ (u delta)$ while the
   GC-conserving component keeps its $4 N_e mu$ scaling — the strata
-  decouple. _Panel C_ shows how the measured-parameter band arises: the
-  ceiling as a function of $delta$ for the measured $u$ range
-  (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
-  high-$N_c$ pile median (0.0056) marked. _Panel D_ is the tract-level
+  decouple. _Panel C_ shows the W/S ceiling $mu \/ (u delta)$ as a
+  function of $delta$ over the full measured ranges ($u$ 7.0--8.75
+  $times 10^(-6)$ per bp per generation, $delta$ 0.08--0.28), spanning
+  $[0.004, 0.018]$ at $mu = 10^(-8)$, with the central value 0.0056
+  marked (total-$pi$ equivalent $approx 0.0074$ at $f_(c h) approx
+  0.76$). _Panel D_ is the tract-level
   reading, as a 2x2: two short pairs side by side, each two haplotypes
   times two sites in one conversion tract. Site 1 is always the G/A W/S
   mismatch; biased repair always favors the G-bearing (top) haplotype's
