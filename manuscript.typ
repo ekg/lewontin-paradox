@@ -98,12 +98,15 @@ surrounding sequence to account for the compression in both classes?
   ceiling as a function of $delta$ for the measured $u$ range
   (7.0 and 8.75 $times 10^(-6)$ per bp per generation), with the observed
   high-$N_c$ pile median (0.0056) marked. _Panel D_ is the tract-level
-  reading: a two-mismatch phase-reversal example — the allele transmitted
-  at the second site rides along with whichever homolog repair favors at
-  the first, regardless of the second site's GC class; reversing the
-  phase reverses the rider; a GC-conserving site shares the event's
-  genealogy — the assumption that changes when repair acts on tracts
-  rather than at single sites (Lesecque et al. 2013; Liu et al. 2017).],
+  reading, as a 2x2: two short pairs side by side, each two haplotypes
+  times two sites in one conversion tract. Site 1 is always the G/A W/S
+  mismatch; biased repair always favors the G-bearing (top) haplotype's
+  tract. At site 2 (the GC-conserving neighbor), the left pair carries C
+  on the top haplotype -- C rides with it; the right pair carries G -- G
+  rides with it. Same repair bias at the W/S site, different conserving
+  allele riding: transmission at the neighboring site is coupled to the
+  biased resolution, not biased itself (Lesecque et al. 2013; Liu et al.
+  2017).],
 ) <fig_theory>
 
 == The shape of the paper
@@ -828,7 +831,7 @@ small; birds null; range 0.386–0.457 across 89 species spanning eleven
 orders of $N_c$), so the composition route to the ceiling is absent as
 well.
 
-== Within-genome recombination gradients: the compressor's local face
+== Within-genome recombination gradients: the local face of both forces
 
 Within a single genome, recombination's local effects on diversity are
 the compressor's local face, and the three species for which a
@@ -838,7 +841,11 @@ recombination map could be joined to our assemblies -- zebra finch
 three-spined stickleback (_Gasterosteus aculeatus_; a dense linkage map,
 #link("https://doi.org/10.1038/s41437-022-00585-3")[Kivikoski et al. 2022];
 assembly of #link("https://doi.org/10.1093/jhered/esx058")[Peichel et al. 2017]), and chicken (_Gallus gallus_; pedigree linkage maps,
-#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]) -- give a three-way test. Each map was lifted onto the same
+#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]) -- give a three-way test, with the pooled and
+within-chromosome estimates reported side by side before interpretation
+(the three joined input tables are committed so the comparison is
+rerunnable on identical windows: analysis_recomb/swdef/). Each map was
+lifted onto the same
 assembly our windows are keyed on by whole-genome alignment (the
 stickleback reference was verified to be the map's exact build); the
 statistics are per-window $pi_"ch"$ and $pi_"co"$ and their ratio,
@@ -851,25 +858,37 @@ ountable sequence per 3 Mb window, so windows cannot shrink much below
 this scale without losing countable substitutions -- and a small genome
 then yields few windows per chromosome.
 
-Both strata rise with recombination, class-blindly: partial-GC finch
-$pi_"ch"$ $+0.24$ / $pi_"co"$ $+0.22$ (both $p < 4 times 10^(-6)$);
-chicken $+0.34$ / $+0.28$ (both $p < 3 times 10^(-6)$); stickleback
-n.s. after the GC control. This is the relief of linked selection (the
-class-blind compressor) by recombination -- the local face of the
-force the census-axis survey measures between species. No local W/S
-suppression appears anywhere: the single-site gBGC local prediction
-($pi_"ch"$ depletes where recombination is intense) is rejected in all
-three species. And the class-ratio association that had read as a local
-gBGC footprint is GC-content covariance, not conversion: the finch's
-raw ratio-rho correlation ($-0.20$, $p = 5.8 times 10^(-4)$) falls to
-$+0.002$ ($p = 0.97$) under the GC control; stickleback $-0.06$ ($p =
-0.64$); chicken $+0.03$ ($p = 0.70$).
+The decomposition runs on four findings. (1) Both strata rise with
+recombination, class-blindly: pooled partial-GC finch $pi_"ch"$ $+0.24$ /
+$pi_"co"$ $+0.22$ (both $p < 4 times 10^(-6)$); within-chromosome GC-
+adjusted finch $pi_"ch"$ $+0.3022$ / $pi_"co"$ $+0.3029$ ($p = 2.3
+times 10^(-7)$ and $1.3 times 10^(-7)$) -- identical to three decimals;
+chicken pooled $+0.34$ / $+0.28$ (both $p < 3 times 10^(-6)$),
+within-chromosome $pi_"ch"$ $+0.12$ ($p = 0.046$), $pi_"co"$ $+0.05$
+n.s., ratio $+0.06$ n.s.; stickleback null/weak both ways (within-chr
+$pi_"ch"$ $+0.21$ $p = 0.06$). This is the relief of linked selection
+(the class-blind compressor) by recombination -- the local face of the
+force the census-axis survey measures between species. (2) No local
+W/S magnitude suppression appears anywhere: the single-site gBGC local
+prediction ($pi_"ch"$ depletes where recombination is intense) is
+rejected in all three species. (3) The pooled class-ratio association
+that had read as a local gBGC footprint is GC-content covariance, not
+conversion: the finch's raw ratio-rho correlation ($-0.20$, $p = 5.8
+times 10^(-4)$) falls to $+0.002$ ($p = 0.97$) under the GC control;
+stickleback $-0.06$ ($p = 0.64$); chicken $+0.03$ ($p = 0.70$).
+(4) The within-chromosome ratio footprint is real in the finch:
+$-0.2289$ ($p = 4.3 times 10^(-4)$), GC-adjusted -- a composition-level
+signature on top of the class-blind magnitude lift, which is exactly the
+tract-coupling reading: proportional suppression of both strata
+(magnitude) with a differential W/S residue (composition).
 
-The triad leaves the tract-coupling reading open at the local scale:
-locally, the relief of linked selection dominates (both classes lift
-with recombination), while the compression is a genome-wide
-integration in which the conversion-mediated shortening could dominate
--- whether it does so quantitatively is the open question (section 9).
+The finch now shows the cleanest local gBGC evidence in the paper, and
+it is a composition-level signature (the ratio) on top of a class-blind
+magnitude lift -- both faces of the paper's two forces visible together
+in one species at fine scale. The chicken's pooled signal is mostly
+between-chromosome; the stickleback is null/weak both ways. The local
+scale leaves the quantitative integration of the compression open
+(section 9).
 
 == Reference anchors: yeast and insects live in different regimes
 
