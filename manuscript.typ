@@ -94,31 +94,25 @@ ceiling*: a bound on diversity at directly affected sites, not a claim
 that typical diversity is flat.
 
 #figure(
-  image("results/vgp500/v1/figs/fig_theory_ceiling.png", width: 100%),
-  caption: [The formalism, visualized. _Panel A_ shows the crossover
-  family: $pi_(W/S)$ (log-log) against $N_e$ for a grid of $u delta$
-  values, using the smooth form $H(N_e) = 4 N_e mu \/ (1 + 4 N_e u delta)$
-  — neutral slope-1 rise below the crossover $N_e approx 1 \/ (4 u delta)$,
-  flattening to the W/S ceiling $mu \/ (u delta)$ above it. _Panel B_
-  shows the discriminating prediction at the single-site scale: through
-  the crossover, the GC-changing component saturates at $X dot mu \/ (u delta)$ while the
-  GC-conserving component keeps its $4 N_e mu$ scaling — the strata
-  decouple. _Panel C_ shows the W/S ceiling $mu \/ (u delta)$ as a
-  function of $delta$ over the full measured ranges ($u$ 7.0--8.75
-  $times 10^(-6)$ per bp per generation, $delta$ 0.08--0.28), spanning
-  $[0.004, 0.018]$ at $mu = 10^(-8)$, with the observed high-$N_c$
-  pile median (0.0056) marked; the central W/S ceiling is 0.0071
-  (total-$pi$ equivalent $approx 0.0093$ at $f_(c h) approx 0.76$).
-  _Panel D_ is the tract-level
-  reading, as a 2x2: two short pairs side by side, each two haplotypes
-  times two sites in one conversion tract. Site 1 is always the G/A W/S
-  mismatch; biased repair always favors the G-bearing (top) haplotype's
-  tract. At site 2 (the GC-conserving neighbor), the left pair carries C
-  on the top haplotype -- C rides with it; the right pair carries G -- G
-  rides with it. Same repair bias at the W/S site, different conserving
-  allele riding: transmission at the neighboring site is coupled to the
-  biased resolution, not biased itself (Lesecque et al. 2013; Liu et al.
-  2017).],
+  image("results/vgp500/v1/figs/fig02_theory.pdf", width: 100%),
+  caption: [The formalism, visualised. _Panel A:_ the crossover family. For a
+  grid of $u delta$ at $mu = 10^(-8)$, $pi$ at W/S sites follows
+  $4 N_e mu \/ (1 + 4 N_e u delta)$: slope one below the crossover
+  $N_e = 1 \/ (4 u delta)$, then flat at $mu \/ (u delta)$; the dashed line is
+  the neutral expectation $4 N_e mu$. _Panel B:_ the single-site prediction.
+  Through the crossover the GC-changing stratum saturates while the
+  GC-conserving stratum keeps scaling, so the two decouple -- the prediction
+  the survey tests. _Panel C:_ where the measured parameters put the ceiling.
+  $mu \/ (u delta)$ against the per-conversion GC bias $delta$ for the two
+  measured conversion-coverage rates; the shaded strip is the measured $delta$
+  range and the horizontal lines are the measured central value (dashed,
+  $0.0071$) and the fitted ceiling (dotted, $0.0122$). _Panel D:_ repair acts
+  on tracts. Two identical conversion tracts, each with the same G/A mismatch
+  at site 1 where biased repair favours the upper copy; at the GC-conserving
+  site 2 the upper copy carries C in the left tract and G in the right, so a
+  different allele rides along in each. Transmission at the neighbour is
+  coupled to the biased resolution, not biased itself. Vector figure; code
+  `analysis/fig02_theory.R`.],
 ) <fig_theory>
 
 Everything that suppresses diversity then has a defined place. Linked
@@ -557,15 +551,18 @@ is not decisive (weights 0.71 vs 0.29), as expected for a proxy axis
 treated ordinally.
 
 #figure(
-  image("results/vgp500/v1/figs/fig01_money_plot.png", width: 100%),
-  caption: [$pi$ vs adult body mass (inverse census-size proxy) for the 434
-  triage-passing species with mass data, colored by class. Black:
-  two-segment fit; dashed: core-strata limit 0.0165; Coilia (0.0218)
-  and Nannobrachium (0.0179) exceed it on whole-genome survey $pi$
-  (both census-less). The measured W/S-stratum range $[0.004, 0.018]$ at
-  $mu = 10^(-8)$ converts to the total-$pi$ interval $[0.0053, 0.0237]$
-  (central equivalent $approx 0.0093$ at $f_(c h) approx 0.76$), quoted
-  in text/caption; the interval is not drawn.],
+  image("results/vgp500/v1/figs/fig03_mass.pdf", width: 100%),
+  caption: [Body mass as a census proxy, with the proxy made explicit.
+  _Panel A:_ core $pi$ against adult body mass for the 414 species with mass
+  data; the dashed line is the empirical limit $L$. Typical diversity falls
+  with mass while the upper edge does not. _Panel B:_ mass against the
+  *measured* census size, for the 261 species that have both (Spearman
+  $rho = -0.48$, $p = 9 times 10^(-17)$): this is what "inverse proxy" means
+  empirically, and it is a rank relation, not a linear one. _Panel C:_ mass
+  against the derived coalescent $N_e$ ($rho = -0.38$, $p = 2 times
+  10^(-15)$), the axis the theory would prefer -- but this $N_e$ is itself
+  computed from $pi$, so panel C reads as compression, not as independent
+  demography. Vector figure; code `analysis/fig03_mass.R`.],
 )
 
 The strongest single piece of evidence is class-internal. Within fishes
@@ -701,20 +698,17 @@ Jensen (2022), cited not measured -- and it is the open-compressor
 question made quantitative.
 
 #figure(
-  image("results/vgp500/v1/figs/fig_deficit_ranking.png", width: 100%),
-  caption: [The neutrality deficit: distance below Lewontin's Plateau.
-  _Panel A:_ every screened species ($n = 193$, census-bearing screened
-  set) as one point, ordered by realized fraction of the empirical
-  limit $L = 0.0165$ on core strata (the census-bearing sample maximum
-  plus a margin); frontier species labeled. _Panel B:_ $D =
-  -log_(10)(pi \/ L)$, log units below the empirical upper edge, against
-  $log_(10)$ census size: the deficit falls with census size (Spearman
-  $rho = -0.435$); the same species' deficit from census-neutrality is
-  annotated -- orders of magnitude larger -- the plateau-deficit is
-  what needs explaining. The deficit measures distance below the
-  empirical plateau, not evidence for any particular ceiling
-  mechanism; candidate forces are selection, demography, structure and
-  census error (the Charlesworth & Jensen catalog).],
+  image("results/vgp500/v1/figs/fig04_deficit.pdf", width: 100%),
+  caption: [The neutrality deficit: distance below the plateau. _Panel A:_
+  every species with census data, ranked by its realised fraction of the
+  empirical limit $L$; the median species realises $approx 16%$ of $L$, and
+  one species lies at $L$. _Panel B:_ the deficit $-log_(10)(pi \/ L)$
+  against census size ($rho = -0.47$, $p = 7 times 10^(-17)$): small-census
+  species sit farthest below, so the distance is structured rather than
+  uniform. The deficit measures distance below the empirical plateau, not
+  evidence for any particular mechanism; candidate forces are selection,
+  demography, structure and census error. Vector figure; code
+  `analysis/fig04_remaining.R`.],
 ) <fig_deficit>
 
 *Every genome is two-speed.* Rather than excluding suspect windows, we
@@ -749,20 +743,18 @@ census, and the median survey $pi$ is 0.0049 over the primary set; every
 downstream regression states which compartment or set it uses.
 
 #figure(
-  image("results/vgp500/v1/figs/fig06_two_speed_genome.png", width: 100%),
-  caption: [The two-speed genome, tested. _Panel A:_ the fast fringe's
-  share of aligned sequence falls with census size — selection tightens
-  the genome in large populations — while saturated junk concentrates at
-  low census sizes (core, fringe, and junk as separate series). _Panel
-  B:_ the stratum scatter — $pi_"ch"$ against $pi_"co"$ per species
-  (core and fringe markers) with the identity line: the class mix is
-  conserved along the cloud (within-clade bulk slopes 0.9-1.0; the
-  stratified test). _Panel C:_ the class ratio ($pi_"ch" \/ pi_"co"$) on
-  the census axis with within-clade PGLS slope annotations: mammals $+0.014$ per
-  decade ($p = 0.035$, the anti-gBGC mutation-spectrum signal); fishes
-  $-0.007$ ($p = 0.039$, gBGC direction); birds null ($p = 0.31$).
-  Derived-$N_e$ axes are retired: the census axis is the honest axis for
-  a $pi$-derived response (see Notation).],
+  image("results/vgp500/v1/figs/fig05_two_speed.pdf", width: 100%),
+  caption: [The two-speed genome. _Panel A:_ the fast fringe as a fraction of
+  each species' aligned sequence against census size; black points are
+  per-decade medians for decades with at least 20 species. The share falls
+  with census size, though weakly in the raw scatter ($rho = -0.17$; the
+  phylogenetic regression in the text is the analysis). _Panel B:_ the same
+  species measured three ways -- heterozygosity within its own orthologous
+  core, its fast fringe, and its saturated-junk windows -- with each grey line
+  joining one species across its own compartments. The ordering is
+  consistent: the fringe carries roughly an order of magnitude more diversity
+  than the core, and junk more again. Vector figure; code
+  `analysis/fig04_remaining.R`.],
 ) <fig_two_speed>
 
 == The compression on actual census sizes
@@ -778,13 +770,17 @@ below the diagonal. $N_c$ — however crude — is the only exogenous size
 axis in the paper; every $N_e$ is derived from $pi$.
 
 #figure(
-  image("results/vgp500/v1/figs/fig15_ne_vs_nc.png", width: 100%),
-  caption: [The compression portrait: derived $N_e$ from GC-conserving
-  heterozygosity against compiled census size $N_c$, log-log, with the
-  identity line. $N_e$ spans 1.63 orders against $N_c$'s 11.24; Spearman
-  $rho = 0.46$; census-tail species labeled. $N_e$ here is a monotone
-  transform of the same polymorphism data as $pi$ — not an independent
-  demographic variable, and never an x-axis for $pi$-derived responses.],
+  image("results/vgp500/v1/figs/fig06_ne_vs_nc.pdf", width: 100%),
+  caption: [The compression, on the derived axis. Derived coalescent $N_e$
+  (from GC-conserving heterozygosity) against actual census size, log-log,
+  with the identity line. $N_e$ spans $approx 3$ orders while census spans
+  $approx 11$; $rho = 0.46$. The census tail -- pelagic fishes at
+  $N_c approx 10^(10)$--$10^(13)$ -- sits at the top of the $N_e$ range,
+  indistinguishable from a songbird. This axis is a monotone transform of the
+  same $pi$ data, so it restates the plateau in coalescent units; it is not
+  independent evidence about demography, and it is never used as an $x$ axis
+  for $pi$-derived responses. Vector figure; code
+  `analysis/fig04_remaining.R`.],
 ) <fig_ne_nc>
 
 == Conversion intensity against a coalescent effective size
@@ -836,17 +832,16 @@ signal nearly untouched -- a bound, not a masked re-count, which
 remains the definitive version on the limits list.
 
 #figure(
-  image("results/vgp500/v1/figs/fig20_ne_vs_gbgc.png", width: 100%),
-  caption: [Pairwise GC asymmetry against the pair-level $N_e$
-  difference. Each point is one focal-species/closest-relative pair
-  (CpG-excluded, canonical orientation, one row per pair); the analysis
-  unit is the pair, not the focal branch. The pooled PGLS on $Delta
-  log_(10) N_e$ is $+0.054$ per decade ($p = 3.7 times 10^(-9)$, $n =
-  325$ pairs); the clustered two-row sensitivity is $+0.036$ ($p =
-  0.0018$). Per-clade slopes are shown for exploration only and are
-  method-dependent (fish is the only clade surviving both versions).
-  A pair-level census axis is infeasible -- outgroup census values are
-  mostly absent -- so no census-axis version is shown.],
+  image("results/vgp500/v1/figs/fig07_conversion.pdf", width: 100%),
+  caption: [Conversion intensity against the coalescent axis. Each point is
+  one focal-species/closest-relative pair (CpG-excluded substitution
+  asymmetry, canonical orientation, one row per pair); the predictor is the
+  difference in log $N_e$ between the two species, because a single relative
+  cannot assign a change to the focal branch. The black line is an ordinary
+  least-squares fit shown for orientation (slope $+0.042$ per decade,
+  $p = 1 times 10^(-3)$, $n = 349$); the analysis statistic is the pooled
+  phylogenetic regression reported in the text (Methods). The dashed line is
+  the no-bias null. Vector figure; code `analysis/fig04_remaining.R`.],
 ) <fig_gbgc_ne>
 
 == The stratified test: a prediction at the single-site scale
