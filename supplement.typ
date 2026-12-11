@@ -131,9 +131,10 @@
   caption: [The pile-up below the limit, small-bodied species only
     (mass < 100 g — the high-census side of the mass proxy). Histogram
     of log₁₀ π (36 bins). The dashed vertical line is the
-    measured limit π ≤ 0.0187 from the limit fit (main-text Fig. 4;
-    `analysis/limit_fit.R`): the barely-encompassing cap of the screened
-    set, which no species in this subset exceeds. The distribution
+    measured core-strata limit π ≤ 0.0165 from the limit fit
+    (main-text Fig. 4; `analysis/limit_fit.R`; the histogram shows
+    survey π including unclassified windows, so the line marks where the
+    classifiable-strata envelope sits). The distribution
     packs against the region below the limit rather than spreading to
     it — most species sit far below (only ~2% of the screened survey
     within 10% of the cap), the selection gap of the main text.],
@@ -146,7 +147,7 @@
     sensitivity set (red diamonds with black outline) — the assemblies
     flagged during screening for segmental-duplication or direction
     anomalies and excluded from the primary set. The horizontal dashed
-    line is the measured limit π ≤ 0.0187 as in Suppl. Fig. 10. The
+    line is the measured core-strata limit π ≤ 0.0165 as in Suppl. Fig. 10. The
     point: the excluded set sits inside the same envelope as the
     primary cloud — nothing excluded was about to escape the limit; the
     screen removed technical noise, not biology.],

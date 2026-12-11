@@ -73,3 +73,23 @@ write.table(m[, c("k2", "pi_snv", "pi_pub", "r", "captive")],
             "results/vgp500/v1/swdef_audit/height_concordance.tsv",
             sep = "\t", row.names = FALSE, quote = FALSE)
 cat("\nwrote swdef_audit/height_concordance.tsv\n")
+
+# ---- (R6) concordance-subset plateau/cap for the height budget ----
+cp <- read.delim("results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv",
+                 sep = "\t", quote = "", stringsAsFactors = FALSE)
+cp$k2 <- key_of(cp$species)
+core <- cp[is.finite(cp$pi_core) & is.finite(cp$ratio_core) & cp$ratio_core > 0,
+           c("k2","pi_core","ratio_core")]
+core$pi_co <- core$pi_core / (1 + core$ratio_core)
+core$pi_ch <- core$pi_core - core$pi_co
+mm <- merge(height_concordance <- read.delim(
+  "results/vgp500/v1/swdef_audit/height_concordance.tsv", sep="\t", stringsAsFactors=FALSE
+)[, c("k2","r","captive")], core, by = "k2")
+cat(sprintf("\n(R6) concordance subset with core strata: n = %d (wild-only %d)\n",
+    nrow(mm), sum(!mm$captive)))
+w6 <- mm[!mm$captive, ]
+cat(sprintf("  wild-only: core pi_ch max %.4f | median core pi_total %.4f | median ratio %.2f\n",
+    max(w6$pi_ch), median(w6$pi_core), median(w6$r)))
+cat("  NOTE: the subset contains NO frontier species (published-pi species are\n")
+cat("  moderate-diversity), so the frontier height cannot be directly checked\n")
+cat("  by concordance; the factor (~1.4) enters the budget with this limitation.\n")

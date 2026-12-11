@@ -86,7 +86,7 @@ ax.axvline(bx, color="grey", ls=":", lw=1)
 # limit from the limit fit (analysis/limit_fit.R): barely-encompassing cap, one flat line.
 # The old 27-point scenario band (3 orders wide, vacuous) is retired; the
 # measured-parameter band [0.0069, 0.0181] lives in text/caption only.
-LIMIT_TOT = 0.0187
+LIMIT_TOT = 0.0165   # core-strata limit (limit_fit.R); the old 0.0187 was the whole-genome-strata version
 ax.axhline(math.log10(LIMIT_TOT), color="black", ls="--", lw=1.4,
            label=f"measured limit π ≤ {LIMIT_TOT:.4f} (no species above)")
 ax.set_xlabel("log10 adult body mass (g)  [inverse census-size proxy]")
@@ -275,7 +275,7 @@ save(fig, "fig10_order_bubbles.png")
 fig, ax = plt.subplots(figsize=(8, 5))
 small = [r["pi"] for r in usable if math.log10(r["mass"]) < 2.0]
 ax.hist([math.log10(p) for p in small], bins=36, color="#76b7b2", alpha=0.7)
-for v, lab, ls in [(LIMIT_TOT, "measured limit 0.0187", "--")]:
+for v, lab, ls in [(LIMIT_TOT, "measured core limit 0.0165", "--")]:
     ax.axvline(math.log10(v), ls=ls, color="black", lw=1)
     ax.text(math.log10(v), ax.get_ylim()[1] * 0.95, f" {lab}", fontsize=7, rotation=90, va="top")
 ax.set_xlabel("log10 π (species under 100 g — the high-Nc side)")
