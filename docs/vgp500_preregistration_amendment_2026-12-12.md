@@ -18,8 +18,10 @@ decade (p = 0.006; `analysis/envelope_fit.R`, `swdef_audit/envelope_census.tsv`)
 P1 as written is therefore **not confirmed**, and the paper says so.
 
 What the data support instead, adopted **post hoc** and declared as such: the
-**per-bin maximum envelope is flat** (maxima 0.015–0.019 across the sampled
-census range; no species above the pre-declared core limit L = 0.0165). The
+**per-bin maximum envelope on CORE strata is flat** (screened census-bearing
+bins with n ≥ 4: maxima ≈ 0.0069–0.0164; the two census-less exceeders reach
+0.0195, inside the pre-declared 1–2% overlap; no census-bearing screened
+species above the pre-declared core limit L = 0.0165). The
 flat maximum is the *limit* estimand — a bound — while the rising q90 is the
 *bulk approach* to it (the neutrality-deficit structure: the median species
 realizes ~19% of the limit; the deficit falls with census, Spearman −0.435).
@@ -44,8 +46,10 @@ generation, giving `Δp = 2uδ·pq` (the drive-to-selection factor of 2;
 
 P2's magnitude comparison is restated as a **height budget**: at `μ = 10⁻⁸`,
 `u ∈ [7, 8.75]×10⁻⁶`, `δ ∈ [0.08, 0.28]` (the full measured CI), the corrected
-ceiling spans `[0.004, 0.018]`, which contains the core cap (0.0127), the
-total cap (0.0165), and the survey pile (0.0049). The earlier point-estimate
+W/S-stratum ceiling spans `[0.004, 0.018]`. The total-π quantities compare
+against the stratum-converted interval (÷ f_ch ≈ 0.76): the core cap (0.0127),
+the total cap (0.0165), and the survey pile (0.0049) all sit within the
+measured parameters' full ranges once the stratum conversion is stated. The earlier point-estimate
 agreement ("within 12%") used the half-force convention and is withdrawn.
 Budget items: the within-individual-vs-published concordance (wild-only median
 r = 1.33, closing ~1/3 of the central gap), CpG inflation of `π_ch` (10–26%),
