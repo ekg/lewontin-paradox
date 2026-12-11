@@ -57,6 +57,16 @@ caps <- function(x) { q <- unname(quantile(x, c(.995, .99, .95)))
 
 # ---- (1) caps, barely-encompassing, per stratum (screened set: flag != 1) ----
 scr <- m[is.na(m$flag) | m$flag != 1, ]
+
+# ---- (0) PRE-DECLARED TOLERANCE (operator call, 2025-02): ZERO exclusions
+# from the screened set; the limit drawn as tight as possible while
+# overlapping at most 1-2% of ALL species (screened + flagged). Frozen
+# before the final fit is reported anywhere.
+L_TOT <- 0.0187
+stopifnot(sum(scr$pi_total > L_TOT) == 0)               # zero screened exclusions
+stopifnot(sum(m$pi_total > L_TOT) / nrow(m) <= 0.02)     # <=2% of all species overlap
+cat(sprintf("PRE-DECLARED LIMIT L = %.4f: %d screened species above (must be 0); %.1f%% of all %d species overlap (must be <=2%%)\n\n",
+    L_TOT, sum(scr$pi_total > L_TOT), 100 * sum(m$pi_total > L_TOT) / nrow(m), nrow(m)))
 cap_ch  <- caps(scr$pi_ch);  cap_co <- caps(scr$pi_co)
 cap_tot <- caps(scr$pi_total)
 cat("=== barely-encompassing caps (screened n =", nrow(scr), ") ===\n")
@@ -124,6 +134,32 @@ if (!is.null(cl_out)) {
               sep = "\t", row.names = FALSE, quote = FALSE)
   cat("wrote limit_fit_clades.tsv\n")
 }
+
+# ---- (6) THE DEFICIT METRIC: how far below the plateau is each species? ----
+# deficit D = -log10(pi_total / L) in log units (0 = at the plateau); the
+# census-neutrality deficit Dc = -log10(pi_total / (4*Nc*mu)) (0 = Ne = Nc).
+# Selection + demography + structure + census error all contribute (the
+# Charlesworth & Jensen catalog); mu-variation is checked via the Rgc-style
+# sensitivity in sign_structure.R.
+cat("\n=== the neutrality-deficit metric (screened set) ===\n")
+scr$deficit <- -log10(scr$pi_total / L_TOT)
+scr$realized_frac <- scr$pi_total / L_TOT
+ord <- order(-scr$realized_frac)
+top <- head(scr[ord, c("species","class","nc","pi_total","realized_frac","deficit")], 10)
+cat("closest to the plateau (realized fraction of the limit):\n"); print(top, row.names = FALSE, digits = 3)
+cat(sprintf("\ndeficit distribution (log units below L): median %.2f, q25 %.2f, q75 %.2f, max %.2f\n",
+    median(scr$deficit), quantile(scr$deficit, .25), quantile(scr$deficit, .75), max(scr$deficit)))
+cat(sprintf("within 10%% of the plateau: %d species; within 25%%: %d; within 50%%: %d (of %d)\n",
+    sum(scr$realized_frac > 0.9), sum(scr$realized_frac > 0.75), sum(scr$realized_frac > 0.5), nrow(scr)))
+# quick correlates (rank-based; PGLS versions in the figure script)
+for (v in c("nc")) {
+  r <- cor(scr$deficit, log10(scr[[v]]), method = "spearman", use = "complete.obs")
+  cat(sprintf("spearman(deficit, log10 %s) = %.3f\n", v, r))
+}
+def_out <- scr[ord, c("k2","species","class","nc","pi_total","realized_frac","deficit")]
+write.table(def_out, "results/vgp500/v1/swdef_audit/deficit_ranking.tsv",
+            sep = "\t", row.names = FALSE, quote = FALSE)
+cat("wrote deficit_ranking.tsv\n")
 
 caps_out <- data.frame(stratum = c("pi_ch","pi_co","pi_total"),
                        max = c(cap_ch[["max"]], cap_co[["max"]], cap_tot[["max"]]),
