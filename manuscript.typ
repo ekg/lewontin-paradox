@@ -754,16 +754,16 @@ remains the definitive version on the limits list.
 
 #figure(
   image("results/vgp500/v1/figs/fig20_ne_vs_gbgc.png", width: 100%),
-  caption: [Pairwise GC asymmetry between each focal species and its
-  closest relative, CpG-excluded; the analysis unit is the pair, not the
-  focal branch. _Panel A (display):_ asymmetry against actual census
-  size; _Panel B (display):_ asymmetry against $N_e$ derived from
-  GC-conserving heterozygosity (the coalescent proxy, not an independent
-  baseline). The fitted result quoted in the text is the pooled PGLS on
-  the pair-level $N_e$-difference ($+0.054$ per decade, $p = 3.7 times
-  10^(-9)$, $n = 325$ pairs); per-clade slopes are exploratory and
-  method-dependent (fish the only clade surviving both PGLS and the
-  clustered sensitivity).],
+  caption: [Pairwise GC asymmetry against the pair-level $N_e$
+  difference. Each point is one focal-species/closest-relative pair
+  (CpG-excluded, canonical orientation, one row per pair); the analysis
+  unit is the pair, not the focal branch. The pooled PGLS on $Delta
+  log_(10) N_e$ is $+0.054$ per decade ($p = 3.7 times 10^(-9)$, $n =
+  325$ pairs); the clustered two-row sensitivity is $+0.036$ ($p =
+  0.0018$). Per-clade slopes are shown for exploration only and are
+  method-dependent (fish is the only clade surviving both versions).
+  A pair-level census axis is infeasible -- outgroup census values are
+  mostly absent -- so no census-axis version is shown.],
 ) <fig_gbgc_ne>
 
 == The stratified test: a prediction at the single-site scale
