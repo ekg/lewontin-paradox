@@ -540,8 +540,13 @@ R5. Figure/caption sync: fig06 panel C now PGLS (caption says PGLS,
 birds n.s.); supplement figs 11-12 now core 0.0165 (verified);
 vgp500_fig13_nc.py comments 0.0187/0.0142 -> implementer;
 analysis_ne/results.md stale +0.158/aves-null -> implementer archive;
-fig20 REBUILT pair-level (f16e791) — caption to be finalized against
-the regenerated figure [implementer: confirm design; guide: caption].
+fig20 REBUILT pair-level (f16e791), caption finalized; Fig 6 caption
+"PGLS slope annotations" (figure annotates, does not draw fits);
+supplement Figs 11-12 verified core 0.0165; Fig 19 STALE (old
+per-species contrast diagnostics; main text now pooled pairwise ΔNe
+PGLS) — retire recommended (pair-level contrast/LOO diagnostics would
+be a new analysis, not a sync); supplement becomes S1-S11
+[implementer: execute retire].
 
 R6. Estimator calibration (5b): within-individual heterozygosity is not
 population π; current-backbone 19-species concordance median 1.37,
