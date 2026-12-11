@@ -264,8 +264,12 @@ small-Ne mammals); birds = poly(n.s.) + asym(+) = substitution-level gBGC
 without the polymorphism gradient. Replace +0.101 with +0.075 (p=0.005)
 everywhere. [DM, chat]
 
-D3. Contributions statement: census-size compilation is misattributed — fix.
-[M3, open]
+D3. Contributions statement: RESOLVED (operator attribution, 2025-02) —
+all authors wrote the manuscript; E.G. conceived the study, designed the
+theoretical model and data analysis, and compiled the census sizes;
+Shuo Cao developed the alignments from which the within-genome diversity
+is derived. Statement kept general; specifics live in Methods. [resolved;
+guide to execute in manuscript.typ]
 
 D4. Proc B formatting: DONE — abstract halved to ~225 words (four
 must-survive numbers kept: L=0.0165 core zero exclusions, two-cap
