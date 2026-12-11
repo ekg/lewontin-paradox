@@ -6,7 +6,7 @@
 # systematically over-estimates pi relative to population-based published
 # values, the cap and the pile scale down by the same factor, which may
 # reconcile the cap with the corrected measured-parameter ceiling
-# mu/(u*delta) ~ 0.0056.
+# mu/(u*delta) = 0.0071 at mu = 1e-8 (u = 7.875e-6 midpoint, delta = 0.178).
 #
 # Method: recompute the survey/published ratio on the CURRENT swdef
 # backbone (the audit's pi_def is pre-swdef), flag captive/inbred-likely
@@ -58,9 +58,9 @@ if (any(m$captive)) print(m[m$captive, c("k2", "pi_snv", "pi_pub", "r")], row.na
 
 # the height budget: cap and pile under the wild-only calibration
 r_wild <- median(w$r)
-cap_ch <- 0.0127; pile <- 0.0049; ceiling_meas <- 0.0056
+cap_ch <- 0.0127; pile <- 0.0049; ceiling_meas <- 0.0071
 cat(sprintf("\n=== height budget under the wild-only calibration factor r = %.2f ===\n", r_wild))
-cat(sprintf("  core cap_ch 0.0127 -> calibrated %.4f  (vs corrected measured ceiling 0.0056)\n",
+cat(sprintf("  core cap_ch 0.0127 -> calibrated %.4f  (vs corrected measured ceiling 0.0071)\n",
     cap_ch / r_wild))
 cat(sprintf("  survey pile median 0.0049 -> calibrated %.4f\n", pile / r_wild))
 cat(sprintf("  reconciliation: calibrated cap is %.2fx the measured ceiling\n",
