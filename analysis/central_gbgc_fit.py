@@ -11,13 +11,16 @@ FACE CONVENTION (committed, matches limit_fit.R / the Lean ceiling):
 H(N) = 4*N*mu/(1 + 4*N*u*delta) is the W/S-STRATUM diversity under
 neutral+gBGC (Lean: wsDiversityWeak/Strong). The theory bounds the W/S
 stratum only (the GC-conserving stratum is untouched by gBGC), so the
-one-sided fit is run on pi_ch:  H(N_c) >= pi_ch,i. The total inherits
-on the W/S FACE ONLY; the binding species's own total pi is the
-species-specific equivalent (no constant-share total conversion; the
-median diversity share 0.8347 is used only for descriptive CENTRAL
-share; a constant-share conversion is a comparison on the total face, not a bound,
-because shares vary (the old
-ch-share), NOT via multiplication.
+one-sided fit is run on pi_ch:  H(N_c) >= pi_ch,i. The fit is reported
+on the W/S FACE ONLY. Total equivalents of envelope claims are
+SPECIES-SPECIFIC (the binding species's own total pi), never a constant
+share, because a single share cannot convert a W/S bound into a total
+bound (frontier diversity shares: Spea 0.7706, Electrona 0.7469,
+Peromyscus 0.8386). The median diversity share 0.8347 (pi_ch/pi_total
+over the 275 census species; the old 0.76 was the composition-null
+substitution fraction, a different quantity) is used only for
+DESCRIPTIVE CENTRAL equivalents. The empirical total limit L = 0.0165
+stands directly (measured, not converted).
 
 THE FIT. For a fixed mu the curve is strictly decreasing in u*delta for
 every N. The tightest curve that puts every point of a chosen set at or
@@ -208,7 +211,7 @@ free_rows = [
 res = pd.concat([res, pd.DataFrame(free_rows)], ignore_index=True)
 res = res[["subset", "nc_min", "n", "u_delta", "mu", "ceiling_ws",
            "ceiling_total", "binding_species", "binding_nc", "binding_pi",
-           "max_ratio", "mean_log_slack", "n_binding"]]
+           "binding_pi_total", "max_ratio", "mean_log_slack", "n_binding"]]
 res.to_csv(TSV, sep="\t", index=False)
 print(f"nonviolator all-census fit: u*delta={nv_fit['u_delta']:.3g}, "
       f"binding {nv_fit['binding_species']}")
