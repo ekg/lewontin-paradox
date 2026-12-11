@@ -85,8 +85,8 @@ ax.plot(xs_fit, ys_fit, color="black", lw=2, label="two-segment fit")
 ax.axvline(bx, color="grey", ls=":", lw=1)
 # limit from the limit fit (analysis/limit_fit.R): barely-encompassing cap, one flat line.
 # The old 27-point scenario band (3 orders wide, vacuous) is retired; the
-# measured-parameter interval (total-pi face [0.0053, 0.0237], central 0.0093,
-# from W/S [0.004, 0.018] / f_ch 0.76) lives in text/caption only — no band
+# measured-parameter interval (total-pi face [0.0048, 0.0216], central 0.0085,
+# from W/S [0.004, 0.018] / median f_ch 0.8347) lives in text/caption only — no band
 # is drawn in these figures; the only drawn line is the core limit 0.0165.
 LIMIT_TOT = 0.0165   # core-strata limit (limit_fit.R); the old 0.0187 was the whole-genome-strata version
 ax.axhline(math.log10(LIMIT_TOT), color="black", ls="--", lw=1.4,

@@ -309,8 +309,9 @@ where the bracket spans the full measured parameter ranges ($u$
 transmission CI at the same $mu$). The pre-declared scenario-grid band
 $[0.0007, 0.27]$ is retained as the sensitivity test. The observed
 high-$N_c$ pile is *total* $pi$, not W/S-stratum: with the GC-changing
-fraction $f_(c h) approx 0.76$, the total-$pi$ equivalent of the
-central W/S ceiling is $approx 0.0071 \/ 0.76 approx 0.0093$, and the
+fraction (median $f_(c h) = 0.835$ over the census-bearing species), the
+total-$pi$ equivalent of the central W/S ceiling is $approx 0.0071 \/ 0.835
+approx 0.0085$, and the
 pile (median $pi approx 0.0049$) sits below it -- consistent with the
 bound, not evidence of agreement at the two-significant-digit level.
 
@@ -318,8 +319,8 @@ The core cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9
 times 10^(-7)$ at the same $mu$ -- a factor $approx 1.78$ *below* the
 measured central $1.40 times 10^(-6)$. The W/S cap $0.0127$ compares
 directly against the full W/S interval $[0.004, 0.018]$ and sits inside
-it; converting that interval to total $pi$ by $f_(c h) approx 0.76$
-gives $[0.0053, 0.0237]$ (central equivalent $0.0093$): the total cap
+it; converting that interval to total $pi$ at the survey median
+$f_(c h) = 0.835$ gives $[0.0048, 0.0216]$ (central equivalent $0.0085$): the total cap
 (0.0165) sits inside, and the pile sits just below it. The
 point-central agreement is gone; full-range consistency is the claim,
 and the remaining budget is explicit. The direction of one candidate
@@ -360,41 +361,46 @@ compressor, coinciding in magnitude with $mu_(S arrow W) \/ (u delta)$.
 
 == The ceiling fitted to the upper quantile
 
-The neutral-plus-gBGC expectation reaches the census axis through the
-substitution $N_e := N_c$, giving one free parameter,
-$4 N_c mu \/ (1 + 4 N_c u delta)$ at $mu = 10^(-8)$, a curve that rises and
-then flattens. A ceiling is an upper envelope, so we fit it to an upper
-quantile of the observed diversity rather than to the middle of the cloud
-(Methods); each species is weighted by $log_(10) N_c$, a mild preference
-for the more equilibrated large-census populations, which leaves 257 of
-275 species effectively in play. The fit is made on total core $pi$
-(Fig. 1B), the quantity the survey and the paradox are both about, so no
-conversion enters it. Its asymptote is $A = 0.015$, which is $0.91 L$:
-the fitted ceiling and the empirical limit are the same number to within
-one part in ten.
+Two objects are distinguished here, because they live on different axes.
+The theory's prediction is a W/S-stratum quantity: $4 N_e mu \/ (1 + 4 N_e u
+delta)$ at $mu = 10^(-8)$, rising with slope one and flattening at
+$mu \/ (u delta)$. Total core $pi$ also contains the GC-conserving stratum,
+which gBGC does not act on at the single-site scale, so a curve of that shape
+fitted to total $pi$ is a *phenomenological envelope* sharing the functional
+form, not the prediction itself. Both are reported, and the face of each is
+stated.
 
-Fitting to the median instead ($tau = 0.5$) returns $A = 0.0037$, far
-below the limit, because a bound fitted to a typical value tracks the
-typical value. The estimate rises with the quantile level and converges
-by $tau = 0.99$ (Supplementary Table 1); the same fit on the theory's own
-stratum, with its cumulative distribution, is Supplementary Fig. 17.
+_On total core $pi$_ (Fig. 1B), the quantity the survey and the paradox are
+both about, we fit that form to an upper quantile rather than to the middle
+of the cloud (Methods); each species is weighted by $log_(10) N_c$, a mild
+preference for the more equilibrated large-census populations, which leaves
+257 of 275 species effectively in play. The fitted asymptote is $A = 0.015$,
+which is $0.91 L$: the envelope and the empirical limit are the same number
+to within one part in ten. Fitting to the median instead ($tau = 0.5$)
+returns $A = 0.0037$, far below the limit, because a bound fitted to a
+typical value tracks the typical value; the estimate converges as the
+quantile level rises (Supplementary Table 1).
 
-On the theory's own stratum the same fit gives the W/S ceiling
+_On the theory's own stratum_, the same procedure returns the W/S ceiling
 $mu \/ (u delta) = 0.0122$, i.e. $u delta = 8.2 times 10^(-7)$ (Methods;
-Supplementary Fig. 12). The measured-parameter central value is
-$mu \/ (u delta) = 0.0071$ at $u delta = 1.40 times 10^(-6)$, spanning
-$[0.004, 0.018]$ over the full measured ranges, which converts to
-$[0.005, 0.022]$ -- central $0.009$ -- on the total-$pi$ axis at the
-median GC-changing share $f_("ch") = 0.835$. The empirical envelope is
-therefore $approx 1.7$--$1.8$ times the measured-parameter central
-prediction, and the prediction's band contains it. Equivalently: the
-data's envelope implies a conversion strength about two-thirds of the
-measured central value. Three routes agree on that factor -- the cap at
-the frontier ($u delta = 7.9 times 10^(-7)$), the high-census one-sided
-envelope ($8.2 times 10^(-7)$) and this quantile fit ($8.2 times
-10^(-7)$) -- so the height budget is not an artifact of one estimator,
-and it does not close: the frontier sits a little above the central
-measured prediction, inside the measured uncertainty.
+Supplementary Figs. 12 and 17). Its total-$pi$ equivalent at the median
+diversity share $f_("ch") = 0.835$ is $0.0146$ -- close to, but not
+identical with, the descriptive total-face asymptote of $0.015$, which is
+what one expects when a stratum prediction and a two-stratum envelope are
+compared.
+
+The measured-parameter central value is $mu \/ (u delta) = 0.0071$ at
+$u delta = 1.40 times 10^(-6)$, spanning $[0.004, 0.018]$ over the full
+measured ranges; on the total-$pi$ axis at $f_("ch") = 0.835$ that is
+$0.0085$, spanning $[0.0048, 0.0216]$. The empirical envelope is therefore
+$approx 1.7$--$1.8$ times the measured-parameter central prediction, and the
+prediction's band contains it. Equivalently, the data's envelope implies a
+conversion strength about two-thirds of the measured central value. Three
+routes agree on that factor -- the cap at the frontier ($u delta = 7.9 times
+10^(-7)$), the high-census one-sided envelope ($8.2 times 10^(-7)$) and this
+quantile fit ($8.2 times 10^(-7)$) -- so the height budget is not an artifact
+of one estimator, and it does not close: the frontier sits a little above the
+central measured prediction, inside the measured uncertainty.
 
 == The census-axis fit and its substitution
 
@@ -405,10 +411,13 @@ envelope makes the limits of that substitution explicit: 33 species
 every species below the curve, and their current censuses are small
 while their long-term effective sizes are not. In the high-census
 regime ($N_c >= 10^7$; 82 screened species, 109 overall) the tight
-envelope is $u delta = 8.23 times 10^(-7)$, with W/S ceiling $0.01215$
-and total-$pi$ equivalent $0.0160$ at $f_(c h) = 0.76$, binding on
-_Peromyscus maniculatus_ and with every point in the regime on or below
-it. That value is consistent with the cap-implied $u delta = 7.9 times
+envelope is $u delta = 8.23 times 10^(-7)$, with W/S ceiling $0.01215$,
+binding on _Peromyscus maniculatus_ and with every point in the regime on
+or below it. We quote W/S quantities on their own face: converting that
+ceiling to total $pi$ would require each species' own GC-changing share
+(0.747 for Electrona to 0.839 for Peromyscus), so a single-share total
+ceiling would not bound the survey. The total-face quantity we do use,
+$L = 0.0165$, is measured directly and needs no conversion. That value is consistent with the cap-implied $u delta = 7.9 times
 10^(-7)$. The fitted W/S ceiling $0.01215$ is $1.71 times$ the central
 ceiling $0.0071$, while $u delta = 8.23 times 10^(-7)$ is $1.70 times$
 *below* the measured central $u delta = 1.40 times 10^(-6)$ -- the same
@@ -994,7 +1003,7 @@ The survey establishes that per-bin maxima above $N_c approx 10^4$ are
 approximately flat and not one clade's artifact, and that the W/S cap
 ($0.0127$) lies inside the measured W/S range $[0.004, 0.018]$, while
 the total upper edge ($0.0165$) lies inside its stratum-converted
-equivalent $[0.0053, 0.0237]$. That is consistency, not ownership. It
+equivalent $[0.0048, 0.0216]$. That is consistency, not ownership. It
 does not establish who owns the edge. The single-site mechanism predicts that the GC-changing stratum
 should stop growing while the GC-conserving stratum continues; the bulk
 shows the opposite, with both strata scaling together. At the frontier
@@ -1229,14 +1238,14 @@ all-census fit is infeasible: 33 species (20 screened) have
 $pi_(c h) > 4 N_c mu$, so no positive $u delta$ exists. Dropping the
 33 witnesses does not restore a global fit -- the tight fit over the
 remaining 242 species is $u delta = 3.35 times 10^(-7)$, with W/S
-ceiling 0.0298 and total-$pi$ equivalent 0.0392, $4.2 times$ *below*
+ceiling 0.0298, $4.2 times$ *below*
 the measured central $u delta = 1.40 times 10^(-6)$ and $4.2 times$
 *above* the central ceiling 0.0071; mid-census species constrain it.
 For the high-census regime the tight fit is $u delta = 8.23 times
 10^(-7)$ at $N_c >= 10^7$ (82 screened species; all 109 give the same
 value), binding on _Peromyscus maniculatus_ ($pi_(c h) = 0.012145$ at
-$N_c = 4.0 times 10^8$), with W/S ceiling $mu \/ (u delta) = 0.01215$
-and total-$pi$ equivalent $0.0160$ at $f_(c h) = 0.76$. This is
+$N_c = 4.0 times 10^8$), with W/S ceiling $mu \/ (u delta) = 0.01215$.
+This is
 consistent with the height budget, not an independent estimate: the
 high-census arm constrains the ratio $mu \/ (u delta)$, and the
 substitution remains an assumption even there. A free-$mu$,

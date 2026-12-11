@@ -7,7 +7,7 @@
 # Why A plots pi_GC-ch and not the survey total of Fig 1: the theory bounds the
 # GC-changing stratum only, so the fit must be on that stratum. Panel A shows
 # the GC-conserving stratum faintly behind it so the reader can see that the
-# two differ by the GC-conserving share (f_ch ~ 0.76) and are not two different
+# two differ by the GC-conserving share (median f_ch 0.835) and are not two different
 # surveys.
 
 source("analysis/theme_lewontin.R")

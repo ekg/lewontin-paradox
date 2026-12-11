@@ -12,7 +12,11 @@ H(N) = 4*N*mu/(1 + 4*N*u*delta) is the W/S-STRATUM diversity under
 neutral+gBGC (Lean: wsDiversityWeak/Strong). The theory bounds the W/S
 stratum only (the GC-conserving stratum is untouched by gBGC), so the
 one-sided fit is run on pi_ch:  H(N_c) >= pi_ch,i. The total inherits
-via total_ceiling = W/S_ceiling / f_ch with f_ch = 0.76 (the frontier
+on the W/S FACE ONLY; the binding species's own total pi is the
+species-specific equivalent (no constant-share total conversion; the
+median diversity share 0.8347 is used only for descriptive CENTRAL
+share; a constant-share conversion is a comparison on the total face, not a bound,
+because shares vary (the old
 ch-share), NOT via multiplication.
 
 THE FIT. For a fixed mu the curve is strictly decreasing in u*delta for
@@ -68,7 +72,7 @@ FLAGS = ROOT / "results/vgp500/v1/swdef_audit/species_survey_protocol.tsv"
 OUT = ROOT / "results/vgp500/v1/figs/fig_central_gbgc_fit.png"
 TSV = ROOT / "results/vgp500/v1/swdef_audit/central_gbgc_fit.tsv"
 MU = 1e-8
-F_CH = 0.76
+F_CH = 0.8347   # median diversity share pi_ch/pi_total
 THRESHOLDS = [1e4, 1e5, 1e6, 1e7, 1e8]
 
 def key_of(s):
@@ -107,10 +111,14 @@ def fit_subset(d):
     i = d.ud_max.idxmin()
     ud = d.loc[i, "ud_max"]
     out = {"u_delta": ud, "binding_species": d.loc[i, "species_full"],
-           "binding_nc": d.loc[i, "nc"], "binding_pi": d.loc[i, "pi_ch"]}
+           "binding_nc": d.loc[i, "nc"], "binding_pi": d.loc[i, "pi_ch"],
+           "binding_pi_total": d.loc[i, "pi_total"]}
     if ud > 0:
         f = curve(d.nc.values, ud)
-        out.update(ceiling_ws=MU / ud, ceiling_total=(MU / ud) / F_CH,
+        # W/S FACE ONLY is the fitted object. binding_pi_total is the
+        # SPECIES-SPECIFIC total equivalent of the envelope touch-point;
+        # NO constant share converts a W/S bound into a total bound.
+        out.update(ceiling_ws=MU / ud,
                    max_ratio=float(np.max(d.pi_ch.values / f)),
                    mean_log_slack=float(np.mean(np.log(f / d.pi_ch.values))),
                    n_binding=int(np.sum(np.isclose(d.pi_ch.values, f,
@@ -138,9 +146,10 @@ ud_fit = fit.u_delta
 high = r[(r.flag != 1) & (r.nc >= 1e7)]
 viol = r[r.ud_max <= 0]
 print(res[["subset","nc_min","n","u_delta","ceiling_ws","ceiling_total",
-           "binding_species","max_ratio"]].to_string(index=False))
+           "binding_species","binding_pi_total","max_ratio"]].to_string(index=False))
 print(f"\nfigure fit (W/S face): u*delta = {ud_fit:.4g}, W/S ceiling {fit.ceiling_ws:.4g}, "
-      f"total ceiling {fit.ceiling_total:.4g} (= W/S / f_ch), binding {fit.binding_species}")
+      f"binding {fit.binding_species} (its own total pi = {fit.binding_pi_total:.4g} "
+      f"-- species-specific equivalent; no constant-share conversion)")
 n_scr = int(((r.pi_ch > 4*r.nc*MU) & (r.flag != 1)).sum())
 print(f"pi_ch > 4*Nc*mu (substitution-infeasible): {len(viol)} all / {n_scr} screened")
 # authoritative witness table (pi_ch face) — replaces the earlier draft's
@@ -185,13 +194,13 @@ free_rows = [
     {"subset": "all_free_mu", "nc_min": 0, "n": len(r),
      "u_delta": free["u_delta"], "mu": free["mu"],
      "ceiling_total": free["A_total"],
-     "ceiling_ws": F_CH * free["A_total"],
+     "ceiling_ws": F_CH * free["A_total"],   # descriptive total-face back-conversion
      "binding_species": free["binding"],
      "max_ratio": free["max_ratio"]},
     {"subset": "nonviolators", "nc_min": 0, "n": len(nv),
      "u_delta": nv_fit["u_delta"], "mu": MU,
      "ceiling_ws": nv_fit.get("ceiling_ws", np.nan),
-     "ceiling_total": nv_fit.get("ceiling_total", np.nan),
+     "binding_pi_total": nv_fit.get("binding_pi_total", np.nan),
      "binding_species": nv_fit["binding_species"],
      "binding_nc": nv_fit.get("binding_nc", np.nan),
      "binding_pi": nv_fit.get("binding_pi", np.nan),
@@ -259,7 +268,7 @@ ax2.set_title("B.  Free-μ envelope of total π — non-identifiability, not sup
 ax2.text(0.03, 0.03,
          f"μ = {free['mu']:.2g}  (≈{free['mu']/1e-8:.0f}× $10^{{-8}}$)\n"
          f"uδ = {free['u_delta']:.2g}  (≈{free['u_delta']/1.4e-6:.0f}× cited central)\n"
-         f"W/S = $f_{{ch}}$·A = {F_CH*A:.4g}",
+         f"W/S = 0.835·A = {F_CH*A:.4g} (median share)",
          transform=ax2.transAxes, fontsize=8.2, va="bottom",
          bbox=dict(boxstyle="round,pad=0.35", fc="white", ec="#999999", alpha=0.92))
 ax2.legend(fontsize=7.5, loc="lower left", framealpha=0.92)

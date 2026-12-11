@@ -50,7 +50,19 @@ CEIL_WS_CENTRAL <- 0.0071    # measured-parameter W/S central, mu_SW = 1e-8
 CEIL_WS_LO      <- 0.004
 CEIL_WS_HI      <- 0.018
 CEIL_FIT_WS     <- 0.012176  # quantile fit at tau = 0.99
-F_CH            <- 0.76
+# ---- f_ch convention (reviewer catch 2026-12-12): TWO DIFFERENT QUANTITIES ----
+# F_CH_CENTRAL: the DIVERSITY SHARE pi_ch/pi_total, median 0.8347 (IQR
+#   0.8156-0.8481) among the 275 census species (0.8206 over all 458).
+#   This is the CENTRAL conversion: total equivalent = W/S / 0.835.
+#   (The old F_CH = 0.76 was the composition-null SUBSTITUTION fraction,
+#   median f_gc_changing -- a different quantity; do not use it for
+#   diversity-share conversions.)
+# F_CH_FRONTIER_CONSERVATIVE: declared conservative constant 0.75 for
+#   total ENVELOPE statements at the frontier (a single median share is
+#   not a bound: Spea 0.7706, Electrona 0.7469, Peromyscus 0.8386).
+#   Say it is conservative, or convert species-specifically.
+F_CH_CENTRAL                 <- 0.8347
+F_CH_FRONTIER_CONSERVATIVE   <- 0.75
 
 ## ---- theme --------------------------------------------------------------
 theme_lewontin <- function(base_size = 8, base_family = "sans") {

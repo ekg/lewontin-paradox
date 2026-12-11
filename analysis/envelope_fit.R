@@ -11,7 +11,7 @@
 # Result: the per-bin MAXIMA are flat (0.015-0.019 across the census
 # range); the q90 envelope RISES gently (+0.065/decade, p=0.006) — the
 # bulk approaches from below (the deficit structure). The corrected
-# measured-parameter band, total-pi face [0.0053, 0.0237] central 0.0093 (genic
+# measured-parameter band, total-pi face [0.0048, 0.0216] central 0.0085 (genic
 # normalization). The ceiling holds as a BOUND. It is not thereby
 # the compressor of the bulk: across the cloud the GC-changing stratum
 # scales like the GC-conserving one (ws_stratified_ceiling.R), so gBGC
@@ -26,16 +26,18 @@
 #   (2) weighted regression of the bin q90 on log10(census): slope and CI,
 #   (3) the envelope top vs the measured-parameter ceiling band
 #       [0.0035, 0.0090] (mu/(u*delta) over the refined u,delta grid,
-#       W/S central 0.0071 / f_ch 0.76), corrected genic normalization.
+#       W/S central 0.0071 / median diversity share f_ch 0.8347), corrected genic normalization.
 #
 # Usage: Rscript analysis/envelope_fit.R
 suppressPackageStartupMessages({ library(quantreg) })
 
 DS    <- "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT   <- "results/vgp500/v1/swdef_audit/envelope_census.tsv"
-BAND_LO <- 0.0053; BAND_HI <- 0.0237; BAND_CENTRAL <- 0.0093
+BAND_LO <- 0.0048; BAND_HI <- 0.0216; BAND_CENTRAL <- 0.0085
 # total-pi face: W/S ceiling [0.004, 0.018] central 0.0071 at mu = 1e-8,
-# divided by the frontier ch-share f_ch = 0.76 (envelope maxima are total-pi).
+# divided by the MEDIAN diversity share f_ch = 0.8347 (envelope maxima are total-pi).
+# NOTE: a constant-share conversion is a comparison on the total face, not a bound;
+# shares vary (0.747 for Electrona to 0.839 for Peromyscus).
 
 d <- read.delim(DS, sep = "\t", quote = "", stringsAsFactors = FALSE)
 d$nc <- suppressWarnings(as.numeric(d$nc_value))

@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 DS = Path(__file__).resolve().parent.parent / "results/vgp500/v1/dataset/analysis_dataset_primary_swdef.tsv"
 OUT = Path("/moosefs/erikg/lewontin-paradox/results/vgp500/v1/figs/fig16_nc_floor_pileup.png")
 
-BAND_LO, BAND_HI, CENTRAL = 0.0053, 0.0237, 0.0093  # total-pi face: W/S [0.004,0.018] / f_ch 0.76
+BAND_LO, BAND_HI, CENTRAL = 0.0048, 0.0216, 0.0085  # total-pi face: W/S [0.004,0.018] / median f_ch 0.8347
 NC_MIN = 1e7
 
 pis = []

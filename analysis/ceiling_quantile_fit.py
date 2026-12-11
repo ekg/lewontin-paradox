@@ -14,7 +14,7 @@ reproduces the "through the middle of the cloud" fit that understates a bound;
 tau -> 1 approaches the one-sided envelope.
 
 Result at tau = 0.99: u*delta = 8.2e-7, W/S ceiling 0.0122 (total-pi
-equivalent 0.0161 at f_ch = 0.76). For comparison the measured-parameter
+equivalent 0.0146 at the median diversity share f_ch = 0.8347). For comparison the measured-parameter
 central is u*delta = 1.40e-6 -> ceiling 0.0071, spanning [0.004, 0.018] over
 the full measured ranges. The fitted ceiling is therefore ~1.7x ABOVE the
 measured central ceiling (equivalently the fitted u*delta is ~1.7x BELOW the
@@ -43,7 +43,7 @@ RATES = ROOT / "results/vgp500/v1/swdef_audit/two_compartment_1mb.tsv"
 OUT = ROOT / "results/vgp500/v1/figs/fig_ceiling_quantile_fit.png"
 TSV = ROOT / "results/vgp500/v1/swdef_audit/ceiling_quantile_fit.tsv"
 MU = 1e-8
-F_CH = 0.76
+F_CH = 0.8347   # median diversity share pi_ch/pi_total
 CEIL_CENTRAL = 0.0071
 CEIL_LO, CEIL_HI = 0.004, 0.018
 TAU = 0.99
