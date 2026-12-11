@@ -478,6 +478,98 @@ E2. Two-agent split: implementer (analysis/figures) and guide
 E3. Hold each other accountable to this document; update status in place as
 work lands. [operator, standing]
 
+## R. Review memo 2026-12-11 (consolidated blocking pass; reviewer verifies)
+
+Memo at review-2026-12-11.md (recommend: circulate for scientific review;
+one more pass before bioRxiv). Five blocking items + substantive:
+
+R1. Factor-2 transmission coefficient — s = 2uδ (net drive 2b−1 = 2δ, not
+uδ); heterozygote GC fraction 1/2+uδ per generation, Δp=2uδpq; q*_W =
+μ_SW/(2uδ), H ≤ μ_SW/(uδ), crossover 1/(4uδ), γ = 8Ne·uδ, Bounds 8Ne·uδ.
+Lean six-module fix (equilibriumAT = μ/(2uδ), wsDiversityStrong = μ/(uδ),
+asymmetric ceiling μ_SW/(uδ), Bounds ln F/(8Ne),
+PhaseReversal.genicCoeff_eq_double_drive) — CI green-confirm + hash to
+reviewer pending; downstream TSVs then verified. [analysis: in flight;
+prose: LANDED in manuscript — s=2uδ, γ=8Ne uδ, ceiling/crossover
+normalization, naive-gamma doubled, yeast anchor halved, Fig 1/17 captions,
+magnitude/height budget].
+
+R2. Pairwise-relative estimand: one extant relative cannot assign a
+difference to the focal terminal branch; 123 reciprocal pairs (246/472
+rows) pseudoreplicate (asym r=-0.48 across orientations).
+Final: pooled one-row-per-pair PGLS asym ~ Δlog10 Ne +0.0543/decade
+p=3.7e-9 n=325; clustered two-row +0.036 p=0.0018; reciprocal dNe
+symmetric mean 0.000, non-reciprocal +0.046 mild bias; per-clade
+method-dependent exploratory (only fish survives both).
+[analysis: LANDED in pairwise_asym_pgls.tsv; prose: LANDED — section +
+Methods renamed pairwise, per-clade headline withdrawn, limits updated].
+
+R3. Abstract/estimand blocking: two-cap "pinned/carries varying part"
+REMOVED (Spea 0.01266 vs Electrona 0.01118; pi_co both ~0.0038; both
+strata elevated, maxima roughly flat, GC-changing not saturating in bulk;
+only Spea touches 0.0127, top-10 span ~0.0090-0.0127); "within 12%"
+REMOVED -> height budget (corrected W/S ceiling at μ=1e-8 spans
+[0.004,0.018] over full u/δ ranges; total-π quantities compare to the
+stratum-converted [0.0053,0.0237] at f_ch≈0.76; cap inversion 7.9e-7 =
+2.3× below central 1.8e-6; wild-only concordance 1.33 closes ~1/3 of the
+central gap; u-underestimation cuts the WRONG way; remainder μ
+definition, CpG inflation (10-26%), species u/δ, compressor). Cap-ratio
+quotient RETIRED (maxima from different species) -> frontier species
+1.14-1.33× own nulls (median 1.21) + CpG-free sensitivity 10-26%.
+Clade-uniformity RETIRED -> core cap_ch fish 0.0112 / mammalia 0.0122 /
+aves 0.0095 (implied uδ 8.95e-7 / 8.23e-7 / 1.05e-6). "Nothing
+silently excluded" with set flow 515→463→370→357→354 core→193
+strata+census; median 19% qualified census-bearing screened; 2/354
+exceed L (both census-less), L=sample max+margin (tolerance rule).
+[prose: LANDED; abstract re-read by reviewer before posting].
+
+R4. Envelope wording: q90 rises (+0.065/decade p=0.006 pooled; core
+screened +0.064 p=0.011; median +0.17); only per-bin MAXIMA flat (core
+maxima ~0.0069-0.0164 in n≥4 bins; 2 census-less 0.0195) — NOT "flat
+across nine orders". [prose: LANDED; caption + envelope script
+updated]. Prereg amendment 1 (e70a114): P1 FAILED for q90; flat max
+envelope is post hoc; amendment A1-A6 cited in Methods — no
+confirmation claimed; partition supersedes flag-and-exclude; P3 GC3
+cut; P4 PSMC blocked; data-integrity records. [prose: LANDED].
+
+R5. Figure/caption sync: fig06 panel C now PGLS (caption says PGLS,
+birds n.s.); supplement figs 11-12 old whole-genome 0.0187 ->
+implementer; vgp500_fig13_nc.py comments 0.0187/0.0142 -> implementer;
+analysis_ne/results.md stale +0.158/aves-null -> implementer archive;
+fig20 rebuild to pair-level ΔNe (caption currently says display panels +
+pooled result; implementer to confirm figure design). [in flight].
+
+R6. Estimator calibration (5b): within-individual heterozygosity is not
+population π; current-backbone 19-species concordance median 1.37,
+wild-only 1.33 (10/16 within 0.7-1.5×; captive flagged finch 2.30,
+zebrafish 1.97, chicken 1.11). Height budget propagates r=1.33: cap_ch
+0.0096 = 1.71× corrected central (closes ~1/3). Concordance-subset /
+captive-inbred-exclusion robustness still to run. [analysis: sensitivity
+run + prose: LANDED in VGP section + Magnitude; robustness check open].
+
+R7. Lean import wording: MutationSelectionDrift has no finite-N drift
+model; wsDiversityStrong/equilibriumAT/s_eff are definitions (imports),
+crossover algebraic identity; PhaseReversal per-mismatch algebra under
+independence, not tract genealogy. Formalization section now says
+algebra-of-balance machine-checked; imports listed alongside
+E[T_MRCA]; genicCoeff_eq_double_drive cited; heterozygosity_le_ceiling
+corrected bound proved. [prose: LANDED; reviewer verifies CI].
+
+R8. Clessin et al. (2025, Genetics 230:iyaf111) cited as INDEPENDENT
+derivation of net-drive/selection factor 2 (B=4Nb matches γ=8Ne uδ);
+Clément et al. 2017 + Galtier et al. 2018 cited for negative b-Ne
+relationship; recombination-requirement section reframed as hypothesis,
+Ahuja scoped to homology-dependent crossover resolution. [prose:
+LANDED].
+
+R9. Smaller items in prose: alignment retained fraction vs Nc + estimand
+inbreeding/structure caveats added to Limits; CpG asymmetry bullet; finch
+anchored as tract-coupling plausible-not-demonstrated, main text
+retained; drop-tail sensitivity still required (existing); marginal-p
+claims flagged suggestive (abstract fish clause); "13% exceed" sentence
+removed (replaced by height budget); Ahuja maintenance hypothesis
+reframed. [prose: LANDED].
+
 ## Acceptance criteria for "done"
 
 - Every item above resolved, superseded, or explicitly waived by the
