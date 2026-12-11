@@ -370,24 +370,6 @@ compressor, coinciding in magnitude with $mu_(S arrow W) \/ (u delta)$.
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/ObservableFraction.lean")[`ObservableFraction.lean`],
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/Bounds.lean")[`Bounds.lean`].)
 
-== Where the measured central value falls in the observed distribution
-
-The measured-parameter W/S ceiling at $mu_(S arrow W) = 10^(-8)$ is
-$mu \/ (u delta) = 0.0071$ (central), with the measured ranges spanning
-$[0.004, 0.018]$. Locating that central value in the observed
-distribution of $pi_(c h)$ shows that it does not behave as a hard
-bound: it sits near the 90th percentile (89.7% of species below it
-weighted by $log_(10) N_c$, 91.8% unweighted), 23 of 275 species exceed
-it, and the exceedance rises with the census tier from 8.6% at
-$N_c >= 10^4$ to 24.4% at $>= 10^8$ -- a central prediction exceeded
-preferentially by large populations, i.e. set too low for them rather
-than approached from below. The observed envelope is correspondingly
-higher: the tight high-census envelope is $0.012155$ and the survey
-maximum $0.012659$, $approx 1.7$--$1.8$ times the measured central
-value, and both lie inside the measured range $[0.004, 0.018]$. The
-percentile view therefore restates the height budget rather than
-resolving it. Full numbers and figure: Supplementary Fig. 14.
-
 == The census-axis fit and its substitution
 
 The neutral-plus-gBGC expectation reaches the census axis only through
@@ -646,12 +628,15 @@ mammals $+0.060$, $p = 0.029$; fishes $+0.082$, $p = 1.1 times 10^(-4)$,
 $n = 30$). Every corrected slope
 sits one to two orders of magnitude below the neutral expectation of
 unity: the compression of $N_e$ relative to $N_c$ is phylogenetically
-real, in every class, on both trees. On the W/S face the
-measured-parameter central value sits near the 90th percentile of
-observed $pi_(c h)$ and is exceeded preferentially by high-census
-species (Supplementary Fig. 14), so that central prediction is set $approx 1.7$--$1.8$
-times below the observed envelope, while the envelope itself stays
-inside the full measured range $[0.004, 0.018]$. The height budget
+real, in every class, on both trees. On the W/S face the measured-parameter
+central value is not itself a bound: 23 of 275 species exceed it (8.4%;
+10.4% of the weighted mass, near the 90th percentile), and the excess
+concentrates at high census rather than diminishing with it. The upper
+envelope is $approx 1.8$ times higher -- $0.012155$ from the
+high-census one-sided fit of the next section, and $0.012659$ as the
+survey maximum, which is fit-free; only _Spea bombifrons_ exceeds the
+fitted envelope -- and the envelope stays inside the full measured range
+$[0.004, 0.018]$ (Supplementary Fig. 14). The height budget
 below quantifies the factor: $approx 1.78$ before estimator
 calibration and $1.35$ after. The reading consistent with all of this
 is a plateau approached from below, with the envelope's owner open.
