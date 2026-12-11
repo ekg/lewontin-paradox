@@ -675,6 +675,25 @@ scaling rescues a global census-axis bound; the low-census points are
 the binding constraint. Scripts/tables: central_gbgc_scaling_fit.py +
 TSV; new supplement S13. [guide: committed; reviewer verification]
 
+## Operating rule (operator, standing)
+
+V1. The operator directs. The reviewer and the implementer supply facts and
+perspective that the guide reports back; their recommendations do NOT
+override an operator instruction, and placement/framing decisions that the
+operator has made are not to be reversed on a subagent's say-so. The guide
+relays their catches (rounding errors, estimator degeneracy) and states its
+own view, then acts on the operator's call.
+
+V2. The central figure is the neutral+gBGC ceiling fitted to the upper
+quantile of observed W/S diversity (analysis/ceiling_quantile_fit.py;
+main Fig 3). tau=0.99 with log10 Nc weights (ESS 257/275) gives
+u*d = 8.2e-7, W/S ceiling 0.0122, total-pi equivalent 0.0160 -- ~1.7x the
+measured-parameter central 0.0071 and inside the measured range
+[0.004, 0.018]. The one-sided/free-mu substitution diagnostic moved to the
+supplement (S12); the percentile tier accounting stays at S14. The
+honest caveat that 0.0071 is not itself a bound (23/275, ~p90, excess at
+high census) is carried in the Results and in Fig 3C.
+
 ## Acceptance criteria for "done"
 
 - Every item above resolved, superseded, or explicitly waived by the
