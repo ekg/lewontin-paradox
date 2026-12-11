@@ -382,7 +382,11 @@ delta — the mechanistic seed of the selection-like framing). CI green:
 (joint repair frequency, linkage persistence, coalescence at coupled
 sites) explicitly documented as OUT OF SCOPE in the module header.
 [done; operator timing question moot — the lemma is in before the
-colleague review]
+colleague review]. GUIDE EXECUTION: formalization section updated in
+manuscript.typ (19 modules; the PhaseReversal lemma set named and
+one-lined; the suggested sentence woven in; the joint-transmission
+program scoped as the open next module — the seed of the extension,
+not the extension).
 
 ## G. Second read-through (scientific review pass; owner: shared)
 
