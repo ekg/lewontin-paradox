@@ -680,7 +680,7 @@ downstream regression states which compartment or set it uses.
   (core and fringe markers) with the identity line: the class mix is
   conserved along the cloud (within-clade bulk slopes 0.9-1.0; the
   stratified test). _Panel C:_ the class ratio ($pi_"ch" \/ pi_"co"$) on
-  the census axis with within-clade PGLS fits: mammals $+0.014$ per
+  the census axis with within-clade PGLS slope annotations: mammals $+0.014$ per
   decade ($p = 0.035$, the anti-gBGC mutation-spectrum signal); fishes
   $-0.007$ ($p = 0.039$, gBGC direction); birds null ($p = 0.31$).
   Derived-$N_e$ axes are retired: the census axis is the honest axis for
