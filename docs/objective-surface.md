@@ -614,6 +614,48 @@ denominators (W/S cap 0.0127 in [0.004,0.018]; total edge 0.0165 in
 converted [0.0053,0.0237]) — agreement, not ownership. Mirror fixes in
 cover letter. [guide: compiled clean; reviewer final verification]
 
+## U. Central-figure restoration + one-sided fit audit (operator: the fit figure was missing)
+
+U1. The previous Hill-form census fit (commit cf5cdc3,
+analysis/vgp500_fig18_plateau.py; superseded) was located and diagnosed:
+it was an unconstrained least-squares fit to the cloud, not the
+one-sided upper-bound fit the theory requires; later figure
+reorganizations dropped it entirely. The current central fit is
+analysis/central_gbgc_fit.py (commits d44abb7 + c78bbb3) with the
+committed face convention: H(N)=4Nμ/(1+4N uδ) is W/S-stratum, fitted to
+π_ch, not total π; total ceiling = W/S/f_ch, not ×f_ch. [done]
+
+U2. Fit semantics (fixed μ=1e-8, tightest one-sided envelope: largest
+uδ with all points below): all-census is INFEASIBLE — 33 species (20
+screened) have π_ch > 4Ncμ, extreme witness corroboree frog (Nc=100,
+π_ch≈0.0011, implied Ne ~ 3e4). This is a failure of the N_e:=N_c
+substitution at low census (bottlenecks, admixture, current census <<
+long-term Ne), NOT of the ceiling, which constrains via Ne. Dropping
+the witnesses does not rescue the global fit: tight uδ on the
+remaining 242 = 3.35e-7, W/S ceiling 0.0298, total 0.0392 (4.2× below
+the measured central 0.0071). [done, committed TSV]
+
+U3. High-census fit: Nc >= 1e7 (n=82 screened; all 109 gives the same
+value) tight uδ = 8.23e-7, W/S ceiling 0.01215, total-equivalent
+0.01599 at f_ch=0.76, binding Peromyscus maniculatus (π_ch 0.012145 at
+Nc=4.0e8); all points in the regime on/below. Consistent with the
+height budget's cap-implied 7.9e-7 and measured central 1.40e-6 — not
+an independent parameter estimate (the substitution remains an
+assumption even at high census). [done]
+
+U4. Free-μ total envelope (Panel B): A=0.016458≈L, K=1064,
+uδ=2.35e-4, μ=3.87e-6 (≈387× the 1e-8 scale; uδ≈168× central); W/S
+equivalent f_ch·A=0.0125. Non-identifiability/parameter cost, not
+support. [done]
+
+U5. Placement: main-text figure at the Magnitude section
+(observation-first Fig 1 and theory Fig 2 preserved; the fit is too
+central to omit from the main text, contrary to the supplementary-only
+suggestion) and supplement S12 with full formula/caption. The prose
+states the substitution/non-identifiability caveats: the figure is a
+diagnostic of the N_e:=N_c substitution, not a test of the
+ceiling-through-N_e itself. [guide: DONE; reviewer final verification]
+
 ## Acceptance criteria for "done"
 
 - Every item above resolved, superseded, or explicitly waived by the
