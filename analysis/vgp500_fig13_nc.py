@@ -3,19 +3,20 @@
 # and its limit on the census axis.
 #
 # Panel A: log10 pi(SNV) vs log10 actual census size, all species with
-#          census (flagged species marked), the barely-encompassing
-#          limit pi_total <= 0.0187 (screened-set cap) as ONE flat line.
+#          census (flagged species marked), the core-strata limit
+#          pi_total <= 0.0165 as ONE flat line.
 #          No scenario band, no neutral line, no crossover fit: the
 #          envelope is flat (analysis/envelope_fit.R), the limit is flat.
-# Panel B: the two-cap decomposition. pi_ch (GC-changing, the stratum
-#          gBGC touches) vs pi_co (GC-conserving) by census: pi_ch is
-#          pinned at cap 0.0127 regardless of census; pi_co carries the
-#          variation up to its own cap 0.0045. Frontier species labeled.
+# Panel B: pi by GC stratum vs census. Neutral statement: both strata
+#          are elevated at the frontier and the per-stratum maxima are
+#          approximately flat across census (frontier pi_ch spans
+#          0.0112-0.0142; caps 0.0127 / 0.0038). Frontier species labeled.
 #
 # Caps, approach profile, and the u*delta inversion come from
 # analysis/limit_fit.R (outputs: swdef_audit/limit_fit.tsv,
-# udelta_space.tsv). u*delta implied by cap_ch: 2*mu/0.0142 =
-# 1.4e-6 at mu=1e-8, inside the measured-parameter range.
+# udelta_space.tsv). u*delta implied by cap_ch: mu/0.0127 =
+# 7.9e-7 at mu=1e-8 (the cap-implied value; the measured-parameter
+# central is 1.40e-6, full range implied u*delta 5.56e-7-2.50e-6).
 #
 # Data: species strata recomputed from counts
 #       (variant_classes/species_rates_from_counts.tsv; the legacy
@@ -100,7 +101,7 @@ axB.scatter(scr["lnc"], scr["pi_co"], s=13, alpha=0.6, color="#666666",
             edgecolors="none", label="π GC-conserving")
 axB.axhline(CAP_CH, color="#d7191c", ls="--", lw=1.4)
 axB.axhline(CAP_CO, color="#666666", ls=":", lw=1.2)
-axB.annotate(f"π$_{{GC-ch}}$ cap {CAP_CH:.4f}  →  uδ ≈ 1.6×10⁻⁶",
+axB.annotate(f"π$_{{GC-ch}}$ cap {CAP_CH:.4f}  →  uδ = 7.9×10⁻⁷ (μ = 10⁻⁸)",
              xy=(2.2, CAP_CH), xytext=(2.2, CAP_CH + 0.0012), fontsize=9, color="#d7191c")
 axB.annotate(f"π$_{{GC-co}}$ cap {CAP_CO:.4f}", xy=(2.2, CAP_CO),
              xytext=(2.2, CAP_CO + 0.0012), fontsize=9, color="#666666")
@@ -113,7 +114,7 @@ for sp in front:
                      xytext=(3, 3), textcoords="offset points", fontsize=7.5)
 axB.set_xlabel("log$_{10}$ actual census size $N_c$")
 axB.set_ylabel("within-individual π (SNV)")
-axB.set_title("B.  Two caps: π$_{GC-ch}$ pinned flat; π$_{GC-co}$ carries the rest")
+axB.set_title("B.  π by GC stratum: both elevated at the frontier; maxima ≈ flat across census")
 axB.legend(fontsize=7.5, loc="upper right", framealpha=0.9)
 
 fig.suptitle("Lewontin's Plateau and its limit: the ceiling binds at every census size, "
