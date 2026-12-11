@@ -16,29 +16,37 @@ but not flat scaling (Achaz & Schertzer 2023). Charlesworth & Jensen
 sufficient.
 
 This paper resolves the framing rather than the forces: the flattening
-is not a mystery to be explained away — it is the expectation of
-neutral theory once always-on GC-biased gene conversion is included.
-The standard mutation–selection–drift balance at W/S sites under gBGC
-saturates to a diversity ceiling $2 mu_(S arrow W) \/ (u delta)$, at the
-level the measured parameters give (~0.01). The paper derives this
-ceiling, machine-checks it in a 17-module Lean 4 library, and
-confronts it with a uniform within-individual survey of 527 phased
-assembly pairs spanning 515 species (509 vertebrates; VGP-500) — one
-pipeline, one alignment modality, nothing excluded.
+is not a mystery to be explained away — neutral theory with always-on
+GC-biased gene conversion predicts a W/S-stratum ceiling
+$mu_(S arrow W) \/ (u delta)$: 0.0071 at the measured central
+parameters (midpoints of the cited conversion and bias ranges), 0.004
+to 0.018 over their full ranges at $mu_(S arrow W) = 10^(-8)$. The
+paper derives this ceiling, machine-checks the algebra in a 19-module
+Lean 4 library (with the modeling assumptions explicitly imported),
+and confronts it with a uniform within-individual heterozygosity survey
+of 527 phased assembly pairs spanning 515 species (509 vertebrates;
+VGP-500) — one pipeline, one alignment modality, nothing silently
+excluded.
 
-The survey measures the plateau directly on actual census sizes: the
-upper envelope of diversity is flat across nine orders of census size
-and sits at the predicted height. The limit, pre-declared to exclude
-zero census-bearing species of the screened set, is L ~ 0.0165 on core
-strata; the fitted cap implies u-delta ~ 1.6e-6 at mu = 1e-8, within
-12% of the measured-parameter central value. The bound binds as a sum
-of two caps — the GC-changing stratum of every top-diversity species
-pinned at the cap regardless of census size or clade, the
-GC-conserving stratum carrying the variation — and the neutrality
-deficit (every species' distance below the plateau) is structured: it
-falls with census size, and the census-tail lanternfish is among the
-closest to neutral. Who sets the class-blind cap is the open question
-the survey frames.
+The survey measures the plateau directly on actual census sizes:
+per-bin maxima above $N_c ~ 10^4$ are approximately flat while the q90
+envelope rises. The limit, L ~ 0.0165 on core strata, is the
+census-bearing sample maximum plus a margin; 2 of 354 screened
+vertebrates exceed it (0.56%, both census-less). Both strata are
+elevated at the frontier; the GC-changing stratum does not saturate in
+the bulk, so the stratified test rejects the single-site mechanism and
+the tract-coupled rescue is a hypothesis. The core cap implies
+u-delta = μ_S→W / cap_ch ~ 7.9e-7 at μ = 1e-8, a factor ~1.78 below
+the measured central 1.40e-6, with the total-pi quantities compared
+against the f_ch-converted interval (0.0053–0.0237 at f_ch ~ 0.76).
+The neutrality deficit (every species' distance below the plateau) is
+structured: the median census-bearing screened species realizes ~19%
+of the limit, it falls with census size, and the census-tail
+lanternfish, at ~90%, is among the closest to neutral. Whether a
+transmission bias whose direction is set by GC-changing mismatches can
+shorten genealogies across enough surrounding sequence to account for
+the compression in both classes is the open question the survey
+frames.
 
 All analysis code, the machine-checked Lean formalization, and
 per-species result tables are archived at

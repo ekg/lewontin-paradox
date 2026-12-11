@@ -289,11 +289,17 @@ right; operator eyeball requested at the read-through (implementer
 flag). The E.G. expansion (measurement pipeline + Lean formalization)
 reads as a fair unpacking of "theoretical model and data analysis."
 
-D4. Proc B formatting: DONE — abstract halved to ~225 words (four
-must-survive numbers kept: L=0.0165 core zero exclusions, two-cap
-sentence, u-delta 1.6e-6 within 12% of measured central, deficit close
-with lanternfish ~90% at Nc 10^12); keywords line added after the
-abstract block; cover-letter.md drafted at repo root (operator sign-off
+D4. Proc B formatting: DONE — abstract halved then corrected through
+the review rounds (current form ~300 words; all four blocking
+overclaims removed: two-cap, 12% central agreement, clade-uniform
+height, terminal-branch/every-clade). Current abstract anchors: L =
+0.0165 sample-max + margin (2/354 exceed, both census-less); central
+W/S ceiling 0.0071 at measured midpoints (uδ=1.40e-6) and full range
+[0.004,0.018] at μ=1e-8, total-π converted [0.0053,0.0237]; cap/central
+1.78, calibrated 1.35 (no fractional claim); pairwise ΔNe PGLS
++0.054/decade; deficit close (19% qualified census-bearing screened,
+lanternfish ~90%). Keywords line added; cover-letter.md drafted at
+repo root and updated to the same convention (operator sign-off
 pending). Data-availability statement present. [done: guide; operator
 sign-off on cover letter pending]
 
