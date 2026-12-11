@@ -370,11 +370,19 @@ martingale/marginal-Kingman caveat: the Wiuf-Hein result is for UNBIASED
 conversion; the biased-ARG marginal at coupled sites is the open theory
 extension. [open: shared c]
 
-F7. Lean: two-mismatch phase-reversal lemma (the seed of the
-extension); the biased-ARG extension program (frequency of joint repair,
-persistence of linkage, effect on coalescence) as the formalization's
-next module -- flagged open, not over-claimed. [open: shared -- operator
-decision on timing vs bioRxiv]
+F7. Lean: two-mismatch phase-reversal lemma — DONE (operator: "why not
+fix the lean"; commit 270d015). PhaseReversal.lean: phaseReversal
+(orientation irrelevance: P(recipient ends strong) = b at both phases),
+netGain_oppositePair (an opposite-phase pair nets 2*delta),
+tractGain_decomposition (kW/kS tract: drift + bias decomposition),
+balancedTract_gain (phase balance cancels drift; gain 2k*delta),
+biasTerm_eq_selectionCoeff (the bias term IS GBGC.selectionCoeff u
+delta — the mechanistic seed of the selection-like framing). CI green:
+19 modules, no sorry, no axioms. The biased-ARG extension program
+(joint repair frequency, linkage persistence, coalescence at coupled
+sites) explicitly documented as OUT OF SCOPE in the module header.
+[done; operator timing question moot — the lemma is in before the
+colleague review]
 
 ## G. Second read-through (scientific review pass; owner: shared)
 
