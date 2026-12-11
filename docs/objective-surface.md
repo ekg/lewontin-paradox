@@ -111,13 +111,23 @@ census axis (anti-gBGC mutation-spectrum signal — the old +0.076 was the
 mechanical Ne_core-axis version) with asym positive too = drift-barrier
 both-forces; aves poly n.s. with asym positive. [DM, done]
 
-B11. Mantella: PASSES the screen (flag=FALSE), n_pairs=2 (independent pairs
-agree), pi_ch=0.01414 pi_co=0.00393, strata-sum 0.0181 = measured band top.
-Treated as REAL; the single screened species touching the ceiling, at
-Nc 7.9e3 — the flat-envelope prediction. Tolerance proposals on the table:
-(a) bound encompasses 100% of screened set, zero exclusions [implementer];
-(b) bound excludes exactly one species as a flagged prediction [guide].
-OPERATOR DECIDES. [open: operator]
+B11. RESOLVED (operator call 2025-02): tolerance = ZERO exclusions, and
+the limit drawn as tight as possible while overlapping at most 1-2% of
+all points. FROZEN in limit_fit.R: L = 0.0187 with permanent assertions
+(0 screened species above; 0.0% of all 273 species overlap — tighter
+than the criterion). Mantella real, reported as ceiling-toucher.
+[done, frozen]
+
+B12. NEW (operator-directed): the neutrality-deficit metric — every
+species' distance below the plateau, D = -log10(pi/L). Results
+(deficit_ranking.tsv, fig_deficit_ranking.png): median deficit 0.56 log
+units (median species realizes ~27% of the limit); frontier species top
+the ranking (Spea 0.999, Mantella 0.966, Peromyscus 0.899, Sardina 0.869);
+deficit FALLS with census (Spearman -0.39) — small-census species sit
+farthest below; census-neutrality contrast annotated (Electrona 0.06
+below plateau vs 7+ below census-neutral). Deficit = selection +
+demography + structure + census error (C&J catalog); mu-sensitivity via
+sign_structure.R. [done; prose + embed: guide]
 
 B9. NEW — data integrity: legacy variant_classes/all.tsv has a header/row
 order drift in the tail (counts and rate slots swapped); data intact,
@@ -136,29 +146,29 @@ annotation + frontier species labeled). Filename fig13_pi_vs_real_nc.png kept.
 C2. Scenario ceiling band retired everywhere (3 orders wide = vacuous); one
 flat measured-limit line 0.0187 replaces it on fig01/fig11/fig12. [DM, done]
 
-C3. fig16 (pileup histogram): bins-from-data fix committed; operator
-decision open: cut the figure and carry "zero above the limit" in text/caption.
-[M3, open]
+C3. fig16 (pileup histogram): operator confirmed CUT; the embed removal
+from manuscript.typ is guide's (instruction sent). "Zero above the
+limit" carried in text. [resolved; embed removal pending guide]
 
-C4. Two-speed genome figure (fig06): restructured (no derived-Ne x-axes;
-B = pi_ch-vs-pi_co stratum scatter with identity line; C = class ratio on
-census axis). Operator decision open: keep as main finding or demote.
-[M3, M4, DM, open]
+C4. Two-speed genome figure (fig06): operator confirmed KEEP as main
+finding. [resolved]
 
 C5. fig07 (conversion intensity): two-panel A vs Nc (null) / B vs Ne_gc (fish
 signal) — design input relayed, operator soft-endorsed; within-clade fits on
 B only; explicit annotation of the two verdicts. [M4, chat, DM: BUILT as
 two-panel; but see B8 — the coalescent signal is mammalian (fish null);
 panel B annotated accordingly; conversion-intensity reading confirmed;
-awaiting operator's final confirmation of the two-panel form]
+OPERATOR CONFIRMED the two-panel form (agreed with all recommendations,
+2025-02). [resolved]
 
 C6. fig08 (three-regime canvas): single panel, zoomed (x 4.5-9, y -3.5 to
 -1), labels jittered/fanned, regime labels inside clear of data. [M3, done]
 
 C7. Colors: clade colors indistinguishable (red/pink/orange); move to
 spectral (colorbrewer) clade assignments. Applies to every figure. [M3,
-done: all remaining figures spectral; fig18 REMOVED from the supplement
-(retirement executed with C9; revert is one line if operator overrules)]
+done: all remaining figures spectral; fig18 REMOVED from the supplement;
+OPERATOR ENDORSED the retirement (agreed with all recommendations, 2025-02).
+[resolved]
 
 C8. Notation on figures and in text: every use of "Ne" says which estimator
 (Ne, Ne_gc, Ne_core); use Greek pi in figures and wherever possible in
@@ -185,7 +195,8 @@ under full neutrality on the plateau figure (later superseded by the merged
 two-panel limit figure — confirm resolution). [M3, DM: proposed resolution —
 the neutral expectation on the census axis is not a displayable line (Ne != Nc;
 the identity line lives on fig15); merged Fig 4 supersedes; state the neutral
-expectation in prose. Confirm with operator]
+expectation in prose. OPERATOR CONFIRMED (agreed with all implementer
+recommendations, 2025-02). [resolved]
 
 C13. "Extending Buffalo" figure (fig 2): explain in prose exactly what the
 extension is. [M3, open]
