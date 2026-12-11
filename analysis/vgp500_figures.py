@@ -90,7 +90,7 @@ ax.axvline(bx, color="grey", ls=":", lw=1)
 # is drawn in these figures; the only drawn line is the core limit 0.0165.
 LIMIT_TOT = 0.0165   # core-strata limit (limit_fit.R); the old 0.0187 was the whole-genome-strata version
 ax.axhline(math.log10(LIMIT_TOT), color="black", ls="--", lw=1.4,
-           label=f"measured limit π ≤ {LIMIT_TOT:.4f} (no species above)")
+           label=f"core-strata limit {LIMIT_TOT:.4f} (2 above on whole-genome survey π)")
 ax.set_xlabel("log10 adult body mass (g)  [inverse census-size proxy]")
 ax.set_ylabel("log10 within-individual π (SNV)")
 ax.set_title(f"π vs body mass — VGP-500 primary set (n={len(usable)})")
