@@ -267,10 +267,13 @@ everywhere. [DM, chat]
 D3. Contributions statement: census-size compilation is misattributed — fix.
 [M3, open]
 
-D4. Proc B formatting: CONCRETE AND OPEN — abstract is 392 words vs the
-~200-word Proc B guidance (needs halving); keywords absent; no cover
-letter file. Data-availability statement present. [open: guide (abstract
-cut, keywords) + operator (cover letter sign-off)]
+D4. Proc B formatting: DONE — abstract halved to ~225 words (four
+must-survive numbers kept: L=0.0165 core zero exclusions, two-cap
+sentence, u-delta 1.6e-6 within 12% of measured central, deficit close
+with lanternfish ~90% at Nc 10^12); keywords line added after the
+abstract block; cover-letter.md drafted at repo root (operator sign-off
+pending). Data-availability statement present. [done: guide; operator
+sign-off on cover letter pending]
 
 D5. Bolding in abstract: remove. [M3, folded into A4]
 
