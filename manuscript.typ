@@ -486,8 +486,9 @@ treated ordinally.
   image("results/vgp500/v1/figs/fig01_money_plot.png", width: 100%),
   caption: [$pi$ vs adult body mass (inverse census-size proxy) for the 434
   triage-passing species with mass data, colored by class. Black:
-  two-segment fit; dashed: measured core limit $pi = 0.0165$ (the
-  census-bearing fit; two census-less species exceed it). The measured W/S-stratum range $[0.004, 0.018]$ at
+  two-segment fit; dashed: core-strata limit 0.0165; Coilia (0.0218)
+  and Nannobrachium (0.0179) exceed it on whole-genome survey $pi$
+  (both census-less). The measured W/S-stratum range $[0.004, 0.018]$ at
   $mu = 10^(-8)$ converts to the total-$pi$ interval $[0.0053, 0.0237]$
   (central equivalent $approx 0.0093$ at $f_(c h) approx 0.76$), quoted
   in text/caption; the interval is not drawn.],
