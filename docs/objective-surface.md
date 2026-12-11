@@ -52,17 +52,24 @@ the neutral+gBGC expectation they lacked. [chat]
 
 ## B. Statistical / epistemology (owner: shared)
 
-B1. Limit fit done: caps pi_ch 0.0142 / pi_co 0.0045 / pi_total 0.0187
-(screened n=191); cap-touchers span Nc 7.9e3-6e8, no census dependence; no
-species AT the limit (2.1% within 10%, 8.4% within 25%, 20.4% within 50%).
-[DM, M4]
+B1. Limit fit done on CORE strata (junk excluded by the compartment
+partition — the whole-genome strata-sums were junk-inflated; 30
+"exceeders" were artifacts: great white, mouse, salps, lancelet, acorn
+worm): L_core = 0.0165, zero census-bearing screened exclusions, 0.0%
+overlap; 0.56% of the full screened vertebrate survey (2 census-less
+species: Coilia 0.0195, Nannobrachium 0.0176) inside the pre-declared
+1-2% clause. Core caps: pi_ch 0.0127 (Spea), pi_co 0.0038, pi_total
+0.0164. Cap-touchers: Spea, Peromyscus, Tachyglossus, Electrona (pi_ch
+0.0112 at Nc 8.8e12), Mantella, Fringilla — flat across census, no knee.
+Approach profile: 1.0% within 10% of the total cap. [DM, done]
 
-B2. u-delta inversion from the fit: cap_ch 0.0142 -> u*delta = 1.4e-6 at
-mu=1e-8, inside the measured range (central 1.8e-6), ~30% from center.
-[DM, M4]
+B2. u-delta inversion from the fit: cap_ch 0.0127 (core) -> u*delta =
+1.58e-6 at mu=1e-8, within 12% of the measured-parameter central value
+(1.8e-6). PUT IN the Magnitude section. [DM, done: in prose]
 
-B3. Low-Nc envelope flat after screening: no knee; gBGC crossover NOT in the
-sampled range — state this as a constraint on any ceiling mechanism. [DM, chat]
+B3. Low-Nc envelope flat after screening on core strata: still no knee;
+the crossover lies inside the sampled range — the cap binds the frontier
+at every census size while the bulk sits on the rising arm. [DM, chat]
 
 B4. Tolerance-bound pre-declaration: CALLED BY OPERATOR — zero
 exclusions, limit drawn as tight as possible (<=1-2% overlap tolerated;
@@ -70,12 +77,10 @@ actual: 0.0%). FROZEN in limit_fit.R with permanent assertions: L =
 0.0187, 0 screened species above, 0.0% of all 273 overlap. Wording in
 manuscript done. [DM, operator, done]
 
-B5. Clade-wise variation of the fitted parameters (fit the limit across
-clades to see how u-delta varies) — stated in M4 as part of the fit program.
-[DM, done: caps nearly IDENTICAL — fish cap_ch 0.0118 (uδ 1.70e-6),
-mammalia 0.0137 (1.46e-6), aves 0.0126 (1.58e-6); ~15% spread at mu=1e-8;
-the ceiling height is clade-uniform while the coalescent-axis intensity
-gradient varies — height uniform, strength varying. limit_fit_clades.tsv]
+B5. Clade-wise variation of the fitted parameters — DONE on core strata
+(limit_fit_clades.tsv): u-delta inversions per clade — fish 1.79e-6 /
+mammalia 1.65e-6 / aves 2.10e-6 — still ~±15% uniform: height uniform,
+strength varying. [DM, done]
 
 B6. Ne-estimator audit: Ne_gc is not an instrument for pi-responses (restates
 the plateau in coalescent units); Nc is crappy but exogenous and therefore

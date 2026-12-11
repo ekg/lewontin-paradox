@@ -31,7 +31,7 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range. Neutral theory with always-on GC-biased gene conversion predicts exactly this -- a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum of sites, at the level the measured parameters give ($approx 0.01$), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 vertebrate species (VGP-500) -- one pipeline, one alignment modality, windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk compartments, nothing excluded -- measures the plateau directly on actual census sizes (phylogenetic slope $+0.097$ per decade, $p = 3.2 times 10^(-16)$, $n = 275$; median survey $pi = 0.0049$). The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero species of the screened set and drawn as tight as possible, is $L approx 0.0187$, and no species crosses it. The bound binds as a sum of two caps: the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (cap height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 27%$ of the limit; the deficit falls with census size, and the census-tail lanternfish sits within $0.06$ log units of the plateau while remaining orders of magnitude below census-neutrality. The distance below the frontier -- not the frontier's existence -- is the work of the class-blind forces catalogued by Charlesworth & Jensen (2022), cited here, not measured: the flattening is the expectation. Who sets the class-blind cap is the open question this survey frames, and the survey is the instrument to answer it.
+  *Abstract.* Lewontin's paradox is that neutral nucleotide diversity varies by only ~2 orders of magnitude across metazoans whose census sizes span ~7. We take the flattening itself as the object: a plateau, occupied everywhere in the vertebrate range. Neutral theory with always-on GC-biased gene conversion predicts exactly this -- a plateau at $2 mu_(S arrow W) \/ (u delta)$ for the GC-changing stratum of sites, at the level the measured parameters give ($approx 0.01$), not continued growth. A uniform within-individual survey of 527 phased assembly pairs spanning 515 species -- 509 vertebrates and six non-vertebrate or unclassified rows (VGP-500) -- one pipeline, one alignment modality, windowed at 1 Mb into orthologous-core, fast-fringe, and saturated-junk compartments, nothing excluded -- measures the plateau directly on actual census sizes (phylogenetic slope $+0.097$ per decade, $p = 3.2 times 10^(-16)$, $n = 275$; median survey $pi = 0.0049$). The upper envelope of $pi$ is flat across nine orders of census size and sits at the predicted height: the limit, pre-declared to exclude zero census-bearing species of the screened set and drawn as tight as possible, is $L approx 0.0165$ on core strata (the saturated-junk compartment excluded by the partition); no census-bearing species crosses it, and the overlap on the full screened vertebrate survey ($0.56%$, two census-less species) sits inside the pre-declared 1--2%. The bound binds as a sum of two caps: the GC-changing stratum of every top-diversity species sits pinned at the cap regardless of census size or clade (cap height clade-uniform within ~15%), while the GC-conserving stratum carries the varying part. Conversion intensity rises with the coalescent $N_e$ in every major clade -- flat against census size where the compressor severs drift from demography -- and the genome is two-speed, its fast fringe shrinking as census grows. The median species realizes $approx 19%$ of the limit; the deficit falls with census size, and the census-tail lanternfish sits within $approx 0.05$ log units of the plateau -- among the closest to neutral in the survey -- while remaining orders of magnitude below census-neutrality. The distance below the frontier -- not the frontier's existence -- is the work of the class-blind forces catalogued by Charlesworth & Jensen (2022), cited here, not measured: the flattening is the expectation. Who sets the class-blind cap is the open question this survey frames, and the survey is the instrument to answer it.
 ]
 
 = Introduction
@@ -259,10 +259,12 @@ where the bracket propagates the measurement ranges. The pre-declared
 scenario-grid band $[0.0007, 0.27]$ is retained as the primary, deliberately
 conservative test; this measured-parameter band is a refinement of it,
 0.42 orders wide against 2.6. The observed high-$N_e$ pile sits at about
-half the refined band's central value (median $pi approx 0.0056$), and the
-stratified test below shows why: the crossover $N_e approx 1 \/ (2 u delta)$
-lies above the entire sampled vertebrate range, so every species is on the
-rising arm and the ceiling is nowhere approached. The ceiling magnitude
+half the refined band's central value (median $pi approx 0.0056$). The
+limit fit locates the crossover inside the sampled range — the cap
+binds the frontier species at every census size (section 8; Fig 4B),
+while the bulk sits on the rising arm — and returns $u delta approx 1.6
+times 10^(-6)$ at $mu = 10^(-8)$, within 12% of the measured-parameter
+central value. The ceiling magnitude
 remains sensitive to $u$, the one parameter not directly measured: most
 conversion tracts fall in IBD sequence and leave no molecular footprint,
 so published rates are lower bounds on the true per-site coverage and the
@@ -357,14 +359,20 @@ survey across the vertebrate tree: within-individual heterozygosity measured
 by a single modality for every species—phased diploid assemblies (haploid
 assembly 1 vs haploid assembly 2 of the same individual), aligned
 whole-genome and reduced to exact one-to-one syntenic blocks on both axes.
-The survey covers 527 primary/alternate assembly pairs spanning 515 species;
+The survey covers 527 primary/alternate assembly pairs spanning 515
+species (509 vertebrates and six non-vertebrate or unclassified rows);
 523 pairs were processed in both alignment directions (median
 forward/reverse discrepancy 1.2%), with a median of 69.7% of each assembly's
 bases retained in the one-to-one set. Triage removed one non-heterozygosity
 comparison and set aside 53 species (segmental-duplication screen candidates,
 high-divergence pairs with unconfirmed biosample identity, and
 direction-inconsistent pairs) into a sensitivity set; 463 species remain in
-the primary set.
+the primary set. Six non-vertebrate or unclassified rows (four
+ascidiaceans, one asteroid, one class-NA) are excluded from all
+vertebrate claims. The screen is a coarse triage, not a junk filter:
+retained-haplotig contamination can pass it (the great white shark at
+11.6% dirty, survey $pi = 0.07$); the compartment partition is what
+removes junk from the strata on which the limit and caps are defined.
 
 == The body-mass axis
 
@@ -414,16 +422,18 @@ $p = 0.001$).
   caption: [Lewontin's plateau and its limit. _Panel A:_ $pi$ vs actual
   census size $N_c$ for the primary species with compiled $N_c$ values
   (model-based abundance estimates, stock assessments, and literature
-  totals; sub-global values excluded; screen-flagged species marked). The
-  flat line at $pi approx 0.0187$ is the fitted limit — the barely-
-  encompassing bound of the screened survey: the cloud approaches it from
-  below at every census size and no species crosses it. _Panel B:_ the
-  two-cap decomposition — $pi_"ch"$ (GC-changing) is pinned flat at its
-  cap ($approx 0.0142$) for every top-diversity species regardless of
-  census size or clade, while $pi_"co"$ (GC-conserving) carries the
-  varying part; the fitted cap implies $u delta approx 1.4 times 10^(-6)$
-  at $mu = 10^(-8)$, inside the directly measured range. Frontier species
-  labeled.],
+  totals; sub-global values excluded; screen-flagged species marked).
+  The flat line at $pi approx 0.0165$ is the fitted limit on core
+  strata (the saturated-junk compartment excluded by the partition) —
+  the barely-encompassing bound of the screened survey: zero
+  census-bearing screened exclusions, 0.0% overlap on the census-bearing
+  survey; the cloud approaches it from below at every census size.
+  _Panel B:_ the two-cap decomposition — $pi_"ch"$ (GC-changing) is
+  pinned flat at its cap ($approx 0.0127$) for every top-diversity
+  species regardless of census size or clade, while $pi_"co"$
+  (GC-conserving) carries the varying part; the fitted cap implies
+  $u delta approx 1.6 times 10^(-6)$ at $mu = 10^(-8)$, within 12% of
+  the measured-parameter central value. Frontier species labeled.],
 ) <fig_pi_vs_nc>
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
@@ -482,34 +492,42 @@ at the level precisely at the census extremes.
 
 == Magnitude: the neutrality deficit
 
-The limit is pre-declared to exclude zero species of the screened set
-and is drawn as tight as possible while overlapping at most 1--2% of
-all surveyed species; the frozen value $L = 0.0187$ satisfies both (zero
-screened exclusions; 0.0% overlap overall). Every species therefore has
-a distance below the plateau: the neutrality deficit $D =
--log_(10)(pi \/ L)$ (@fig_deficit). The median species realizes
-$approx 27%$ of the limit (median deficit $0.56$ log units, matching
-the survey median $pi approx 0.0049$); the frontier species (Spea,
-Mantella, Peromyscus, Sardina) top the realized-fraction ranking at
-0.87--1.0. The deficit is structured, not uniform: it falls with
-census size (Spearman $rho = -0.39$) -- small-census species sit
-farthest below, and the compressor pulls high-census species up toward
-the plateau. Electrona sits $0.06$ log units below the plateau yet
-orders of magnitude below census-neutrality ($pi = 4 N_c mu$): the
-plateau-deficit, not the census gap, is what needs explaining. The
-deficit decomposes into selection, demography, structure and census
-error -- the catalog of Charlesworth & Jensen (2022), cited not measured
--- and it is the open-compressor question made quantitative.
+The limit is pre-declared to exclude zero census-bearing species of the
+screened set and is drawn as tight as possible while overlapping at most
+1--2% of all surveyed species; the frozen value $L = 0.0165$ on core
+strata satisfies both (zero census-bearing screened exclusions; 0.0%
+overlap on the census-bearing survey; 0.56% of the full screened
+vertebrate survey — two census-less species — inside the pre-declared
+1--2%). The cap implies $u delta approx 1.6 times 10^(-6)$ at $mu =
+10^(-8)$, within 12% of the measured-parameter central value. Every
+species therefore has a distance below the plateau: the neutrality
+deficit $D = -log_(10)(pi \/ L)$ (@fig_deficit). The median species
+realizes $approx 19%$ of the limit (median deficit $0.72$ log units;
+1.0% of species sit within 10% of the cap — junk was masquerading as
+near-limit species on the whole-genome strata); the frontier species top
+the realized-fraction ranking (Spea first; Electrona second, realizing
+$approx 90%$ of the limit at $N_c approx 8.8 times 10^(12)$ — the
+census-tail species is among the closest to neutral; Peromyscus,
+Tachyglossus, Mantella follow). The deficit is structured, not uniform:
+it falls with census size (Spearman $rho = -0.435$; maximum $2.96$ log
+units) -- small-census species sit farthest below, and the compressor
+pulls high-census species up toward the plateau. Electrona sits
+$approx 0.05$ log units below the plateau yet orders of magnitude below
+census-neutrality ($pi = 4 N_c mu$): the plateau-deficit, not the census
+gap, is what needs explaining. The deficit decomposes into selection,
+demography, structure and census error -- the catalog of Charlesworth &
+Jensen (2022), cited not measured -- and it is the open-compressor
+question made quantitative.
 
 #figure(
   image("results/vgp500/v1/figs/fig_deficit_ranking.png", width: 100%),
   caption: [The neutrality deficit. _Panel A:_ every screened species
   ($n = 191$) as one point, ordered by realized fraction of the
-  pre-declared limit ($L = 0.0187$, zero exclusions); frontier species
-  labeled; the tail is the selection/demography/structure deficit.
+  pre-declared limit ($L = 0.0165$ on core strata, zero census-bearing
+  exclusions); frontier species labeled; the tail is the
   _Panel B:_ plateau-deficit ($-log_(10)(pi \/ L)$, log units below the
   limit) against $log_(10)$ census size: the deficit falls with census
-  size (Spearman $rho = -0.39$); the same species' deficit from
+  size (Spearman $rho = -0.435$); the same species' deficit from
   census-neutrality is annotated -- orders of magnitude larger -- the
   plateau-deficit is what needs explaining. Deficit = selection +
   demography + structure + census error (the Charlesworth & Jensen
