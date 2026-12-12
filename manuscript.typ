@@ -38,15 +38,15 @@
 #v(0.6em)
 
 #block(inset: (x: 0.6em, y: 0.4em), stroke: (left: 1.5pt + luma(40)))[
-  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity -- linked selection, demography, structure, census error -- move species below the gBGC ceiling in the single-site account; they do not set the theoretical ceiling. Fitting that curve to an upper quantile of the observed GC-changing diversity puts the W/S ceiling at $0.0122$ ($u delta = 8.2 times 10^(-7)$): $approx 1.7$ times the measured-parameter central value $0.0071$ and inside the measured range, so the frontier sits slightly above the central prediction rather than at it. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
+  *Abstract.* Lewontin's paradox may be a pattern rather than a paradox. In a uniform survey of within-individual heterozygosity from 527 phased assembly pairs spanning 515 species, diversity rises toward an upper edge at the low-census end, and that edge is approximately flat above $N_c approx 10^4$. We call this upper limit *Lewontin's Plateau*. Neutral theory with always-on GC-biased gene conversion supplies a candidate explanation for it: at GC-changing sites, mutation--selection--drift balance caps heterozygosity at $pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, an $N_e$-independent ceiling. Forces that suppress diversity—linked selection, demography, structure, census error—move species below the gBGC ceiling in the single-site account; they do not set the theoretical ceiling. Fitting that curve to an upper quantile of the observed GC-changing diversity puts the W/S ceiling at $0.0122$ ($u delta = 8.2 times 10^(-7)$): $approx 1.7$ times the measured-parameter central value $0.0071$ and inside the measured range, so the frontier sits slightly above the central prediction rather than at it. But the GC-changing stratum does not saturate in the bulk, so the single-site mechanism does not account for the compression of typical diversity in the sampled range. Repair biases a mismatch, but inheritance transmits a tract; biased conversion can therefore affect neighboring GC-conserving variation as well. How far that coupling extends, and whether it accounts for the height of the plateau, is the question the survey leaves open.
 ]
 
 #text(size: 9pt, fill: luma(90))[Keywords: Lewontin's paradox of variation; nucleotide diversity; GC-biased gene conversion; effective population size; census size; vertebrate genomes; population genomics]
 
 = Introduction
 
-Lewontin's paradox -- census sizes spanning roughly seven orders of
-magnitude while neutral diversity spans about two -- may be a pattern
+Lewontin's paradox, that census sizes span roughly seven orders of
+magnitude while neutral diversity spans about two, may be a pattern
 rather than a paradox (#link("https://archive.org/details/geneticbasisofev00lewo")[Lewontin 1974],
 _The Genetic Basis of Evolutionary Change_). In a uniform
 survey of phased assembly pairs, diversity rises toward an upper edge at
@@ -54,8 +54,8 @@ the low-$N_c$ end, and that edge is approximately flat above
 $N_c approx 10^4$ (@fig_pi_vs_nc). A plains spadefoot toad
 with an estimated census of $5.5 times 10^5$ has core heterozygosity
 $0.0164$; an Antarctic lanternfish with an estimated census of
-$8.8 times 10^(12)$ has $0.0150$. These are not typical values -- they
-are among the highest in the survey -- and they sit at opposite ends of
+$8.8 times 10^(12)$ has $0.0150$. These are not typical values. They
+are among the highest in the survey, and they sit at opposite ends of
 the census axis. The empirical object is therefore a rise to an upper
 edge, not a featureless narrow range.
 
@@ -91,10 +91,10 @@ that typical diversity is flat.
   image("results/vgp500/v1/figs/fig02_theory.pdf", width: 100%),
   caption: [The formalism. _A:_ $pi$ at W/S sites against $N_e$ for a grid of
   $u delta$, with the neutral expectation dashed. _B:_ the single-site
-  prediction -- the GC-changing stratum saturates while the GC-conserving
+  prediction—the GC-changing stratum saturates while the GC-conserving
   stratum keeps scaling. _C:_ $mu \/ (u delta)$ against $delta$ for the two
   measured conversion rates, with the measured $delta$ range shaded.
-  _D:_ repair acts on tracts -- the same bias at site 1 carries a different
+  _D:_ repair acts on tracts—the same bias at site 1 carries a different
   conserved allele at site 2.],
 ) <fig_theory>
 
@@ -120,8 +120,8 @@ the height of the plateau, is the open question.
 
 The next sections derive the ceiling and its magnitude at the
 single-site scale, confront it with compiled data and the VGP-500
-survey -- separating the upper edge from the bulk and testing the
-single-site prediction -- and machine-check the algebra. The empirical
+survey—separating the upper edge from the bulk and testing the
+single-site prediction—and machine-check the algebra. The empirical
 upper edge is real. Whether gBGC sets its height, alone or through
 tract-coupled inheritance, is what the paper asks.
 
@@ -155,7 +155,7 @@ below cannot come from conversion alone—it exists only because the
 repair bias $delta > 0$ breaks this neutrality. The bias also breaks the
 neutrality of the reshuffling itself: within a conversion tract, the
 genealogy of a GC-conserving site is coupled to the direction repair
-takes at a nearby GC-changing mismatch -- the marginal genealogy at a
+takes at a nearby GC-changing mismatch—the marginal genealogy at a
 single site remains Kingman under unbiased conversion, but the joint
 genealogies within tracts are biased, with consequences for both
 classes' diversity that the single-site calculation leaves out (the
@@ -180,7 +180,7 @@ $ s_"eff" = 2 u dot delta, quad gamma = 8 N_e u delta, $
 
 where $u = c dot L$ is the per-site conversion-coverage rate (the
 probability a site lies in a conversion tract per generation). This is
-*linear in* $N_e$—selection-like—so gBGC compresses the large-$N_e$
+*linear in* $N_e$, hence selection-like, so gBGC compresses the large-$N_e$
 end of the diversity–size relationship (the right direction for the
 paradox), in contrast to classic background selection, which for strong
 deleterious selection is $N_e$-*independent* and thus does not compress
@@ -217,7 +217,7 @@ conversion maintains, keeping the genome in a "recombino-genic" state
 and, with it, the GC-biased repair machinery ($delta > 0$) and high
 conversion rates ($u$). This is a hypothesis for why the parameters
 that make the saturation bite are maintained, not a separate
-diversity-reducing force -- and it is now testable: Clessin et al.
+diversity-reducing force—and it is now testable: Clessin et al.
 (2025) derive the same normalization ($B = 4 N_b$ for a net excess
 $b$) and find weak stabilizing selection on gBGC around a positive value
 set by mutational bias and selective constraints, predicting a
@@ -272,7 +272,7 @@ cannot constrain *total* diversity below ~0.4--0.5, because
 GC-conserving transversions remain. That is correct for complete W/S
 suppression; our ceiling is the finite-$u delta$ mutation--selection--drift
 balance. The total-$pi$ frontier is an empirical sum of per-stratum
-maxima -- a decomposition we examine, not a demonstrated mechanism
+maxima—a decomposition we examine, not a demonstrated mechanism
 (the tract-coupled reading); the quantitative division of labor between
 the cap and the compressor is the open question. (Lean:
 #link("https://github.com/ekg/lewontin-paradox/blob/main/lean/src/LewontinParadox/AsymmetricMutation.lean")[`AsymmetricMutation.lean`]
@@ -313,11 +313,11 @@ high-$N_c$ pile is *total* $pi$, not W/S-stratum: with the GC-changing
 fraction (median $f_(c h) = 0.835$ over the census-bearing species), the
 total-$pi$ equivalent of the central W/S ceiling is $approx 0.0071 \/ 0.835
 approx 0.0085$, and the
-pile (median $pi approx 0.0049$) sits below it -- consistent with the
+pile (median $pi approx 0.0049$) sits below it—consistent with the
 bound, not evidence of agreement at the two-significant-digit level.
 
 The core cap implies $u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9
-times 10^(-7)$ at the same $mu$ -- a factor $approx 1.78$ *below* the
+times 10^(-7)$ at the same $mu$—a factor $approx 1.78$ *below* the
 measured central $1.40 times 10^(-6)$. The W/S cap $0.0127$ compares
 directly against the full W/S interval $[0.004, 0.018]$ and sits inside
 it; converting that interval to total $pi$ at the survey median
@@ -332,16 +332,16 @@ agreement. The calibration factor is estimable from the 19-species
 published-$pi$ concordance subset ($approx 1.4$ wild-only on the
 strata-bearing set; median 1.33; 10/16 within 0.7--1.5×; full-set median
 1.37), and dividing the cap by that factor brings it to $0.0127 \/
-1.33 approx 0.0096$ -- $1.35 times$ the corrected central $0.0071$: the
+1.33 approx 0.0096$—$1.35 times$ the corrected central $0.0071$: the
 discrepancy reduced from $approx 1.78 times$ to $approx 1.35 times$,
 not a point agreement. But no frontier species has a published
 population estimate, so the frontier height itself is uncalibrated by
-direct comparison -- the factor enters the budget with that limitation,
+direct comparison—the factor enters the budget with that limitation,
 not as a correction. The remainder is the $mu$ definition (W/S-stratum
 versus genome-wide, including the $0.6 times (1.2$--$1.45) times
 10^(-8)$ GC → AT estimate), CpG inflation of the measured $pi_(c h)$
 ($approx 10$--$26%$ on the CpG-free sensitivity), species-varying $u$
-and $delta$ (Clessin et al. 2025), and -- the open compressor -- the
+and $delta$ (Clessin et al. 2025), and, as the open compressor, the
 class-blind forces owning the cap. Quantifying $u$ across the genome
 (e.g., UK Biobank local-heterozygosity versus detected-tract-rate
 regressions, or the multi-individual IBD inference of Browning &
@@ -350,7 +350,7 @@ Browning 2025) remains the key remaining empirical input.
 The implied crossover $N_e^* approx 1 \/ (4 u delta) approx 1.8 times
 10^(5)$ from the measured central parameters (cap-implied $N_e^* approx
 "cap"_(c h) \/ (4 mu) approx 3.2 times 10^(5)$) sits above most of the
-sampled derived-$N_e$ range -- yet cap-touchers exist at
+sampled derived-$N_e$ range—yet cap-touchers exist at
 derived $N_e$ far below it: Mantella's derived $N_e approx 8 times
 10^(4)$ is four times below the cap-implied crossover, yet it sits at the
 cap. Either the true coalescent $N_e$ of cap-touchers is much higher than
@@ -385,7 +385,7 @@ quantile level rises (Supplementary Table 1).
 _On the theory's own stratum_, the same procedure returns the W/S ceiling
 $mu \/ (u delta) = 0.0122$, i.e. $u delta = 8.2 times 10^(-7)$ (Methods;
 Supplementary Figs. 12 and 17). Its total-$pi$ equivalent at the median
-diversity share $f_("ch") = 0.835$ is $0.0146$ -- close to, but not
+diversity share $f_("ch") = 0.835$ is $0.0146$—close to, but not
 identical with, the descriptive total-face asymptote of $0.015$, which is
 what one expects when a stratum prediction and a two-stratum envelope are
 compared.
@@ -397,9 +397,9 @@ $0.0085$, spanning $[0.0048, 0.0216]$. The empirical envelope is therefore
 $approx 1.7$--$1.8$ times the measured-parameter central prediction, and the
 prediction's band contains it. Equivalently, the data's envelope implies a
 conversion strength about two-thirds of the measured central value. Three
-routes agree on that factor -- the cap at the frontier ($u delta = 7.9 times
+routes agree on that factor—the cap at the frontier ($u delta = 7.9 times
 10^(-7)$), the high-census one-sided envelope ($8.2 times 10^(-7)$) and this
-quantile fit ($8.2 times 10^(-7)$) -- so the height budget is not an artifact
+quantile fit ($8.2 times 10^(-7)$)—so the height budget is not an artifact
 of one estimator, and it does not close: the frontier sits a little above the
 central measured prediction, inside the measured uncertainty.
 
@@ -421,7 +421,7 @@ ceiling would not bound the survey. The total-face quantity we do use,
 $L = 0.0165$, is measured directly and needs no conversion. That value is consistent with the cap-implied $u delta = 7.9 times
 10^(-7)$. The fitted W/S ceiling $0.01215$ is $1.71 times$ the central
 ceiling $0.0071$, while $u delta = 8.23 times 10^(-7)$ is $1.70 times$
-*below* the measured central $u delta = 1.40 times 10^(-6)$ -- the same
+*below* the measured central $u delta = 1.40 times 10^(-6)$—the same
 modest tension the percentile comparison shows, stated in both
 directions. A free-$mu$ envelope recovers the empirical limit
 only at parameter values hundreds of times the measured ones, which is
@@ -490,7 +490,7 @@ under-identified: the essential, discriminating test is *W/S-stratified*
 $pi$ (the saturation should be sharp at W/S sites and absent at non-W/S
 sites, a qualitative prediction not defeated by scatter) together with
 *GC-content saturation* (gBGC's hallmark: equilibrium GC plateaus with
-$N_e$) — and both are what the primary survey below measures. (Code and fits: `analysis/extend_buffalo.py`; data
+$N_e$)—and both are what the primary survey below measures. (Code and fits: `analysis/extend_buffalo.py`; data
 from #link("https://github.com/vsbuffalo/paradox_variation")[`vsbuffalo/paradox_variation`].
 Fits and figure: Supplementary Fig. 15.)
 
@@ -523,8 +523,8 @@ quantity in Lewontin's paradox carries factor-$approx 2$ uncertainty:
 on the current backbone's 19-species published-$pi$ concordance subset,
 the survey/published ratio has median 1.37, wild-only 1.33 (10/16
 within 0.7--1.5×; captive/domestic flagged zebra finch 2.30, zebrafish
-1.97, chicken 1.11). The audit cuts both ways -- published values from
-lab or bottlenecked populations, a wild-caught VGP individual -- which is
+1.97, chicken 1.11). The audit cuts both ways—published values from
+lab or bottlenecked populations, a wild-caught VGP individual—which is
 why the height comparison is expressed as a budget rather than a point
 agreement, and why the plateau/cap result should be checked on the
 concordance subset and after removing likely captive or inbred
@@ -584,7 +584,7 @@ $p = 0.006$). The frontier is not one-stratum: Spea (GC-changing 0.01266,
 GC-conserving 0.00377) and Electrona (0.01118 and 0.00379) show almost
 all their difference in the GC-changing stratum, while both strata are
 elevated in both species. The core cap implies
-$u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$ --
+$u delta = mu_(S arrow W) \/ "cap"_(c h) approx 7.9 times 10^(-7)$—
 a height budget, not a point-central agreement.
 
 On the actual-$N_c$ axis, $pi$ rises with $N_c$ overall (power-law slope
@@ -635,10 +635,10 @@ real, in every class, on both trees. On the W/S face the measured-parameter
 central value is not itself a bound: 23 of 275 species exceed it (8.4%;
 10.4% of the weighted mass, near the 90th percentile), and the excess
 concentrates at high census rather than diminishing with it. The upper
-envelope is $approx 1.8$ times higher -- $0.012155$ from the
+envelope is $approx 1.8$ times higher—$0.012155$ from the
 high-census one-sided fit of the next section, and $0.012659$ as the
 survey maximum, which is fit-free; only _Spea bombifrons_ exceeds the
-fitted envelope -- and the envelope stays inside the full measured range
+fitted envelope—and the envelope stays inside the full measured range
 $[0.004, 0.018]$ (Supplementary Fig. 14). The height budget
 below quantifies the factor: $approx 1.78$ before estimator
 calibration and $1.35$ after. The reading consistent with all of this
@@ -660,26 +660,26 @@ maxima are fish 0.0112, mammalia 0.0122, aves 0.0095 (implied $u delta$
 at $mu = 10^(-8)$: $8.95 times 10^(-7)$, $8.23 times 10^(-7)$,
 $1.05 times 10^(-6)$). Frontier species individually sit 1.14--1.33 times their own
 species-specific composition nulls (median 1.21), and the CpG-free
-sensitivity drops frontier ratios 10--26% (Branta 5.39 $arrow$ 3.97) --
+sensitivity drops frontier ratios 10--26% (Branta 5.39 $arrow$ 3.97)—
 together consistent with CpG-inclusion inflation of $pi_"ch"$ (the null
 is CpG-excluded, as is the divergence asymmetry; $pi_"ch"$ is not).
 Every species therefore has a distance below the plateau: the neutrality
 deficit $D = -log_(10)(pi \/ L)$ (@fig_deficit). The median census-bearing screened species
 realizes $approx 19%$ of the limit (median deficit $0.72$ log units;
-1.0% of species sit within 10% of the cap — junk was masquerading as
+1.0% of species sit within 10% of the cap—junk was masquerading as
 near-limit species on the whole-genome strata); the frontier species top
 the realized-fraction ranking (Spea first; Electrona second, realizing
-$approx 90%$ of the limit at $N_c approx 8.8 times 10^(12)$ — the
+$approx 90%$ of the limit at $N_c approx 8.8 times 10^(12)$—the
 census-tail species is among the closest to neutral; Peromyscus,
 Tachyglossus, Mantella follow). The deficit is structured, not uniform:
 it falls with census size (Spearman $rho = -0.435$; maximum $2.96$ log
-units) -- small-census species sit farthest below, and the compressor
+units)—small-census species sit farthest below, and the compressor
 pulls high-census species up toward the plateau. Electrona sits
 $approx 0.05$ log units below the plateau yet orders of magnitude below
 census-neutrality ($pi = 4 N_c mu$): the plateau-deficit, not the census
 gap, is what needs explaining. The deficit decomposes into selection,
-demography, structure and census error -- the catalog of Charlesworth &
-Jensen (2022), cited not measured -- and it is the open-compressor
+demography, structure and census error—the catalog of Charlesworth &
+Jensen (2022), cited not measured—and it is the open-compressor
 question made quantitative.
 
 #figure(
@@ -739,7 +739,7 @@ restated in coalescent units, not an independent discovery: $N_e$ here is
 the survey's $pi$ rescaled by a constant, so its weak correlation with
 $N_c$ (Spearman $rho approx 0.46$; slope $+0.087$ per decade) is the
 compression portrait (@fig_ne_nc), and the census-tail species sit far
-below the diagonal. $N_c$ — however crude — is the only exogenous size
+below the diagonal. $N_c$, however crude, is the only exogenous size
 axis in the paper; every $N_e$ is derived from $pi$.
 
 #figure(
@@ -756,7 +756,7 @@ engages, GC-biased conversion intensity should rise with $N_e$. Testing
 it requires an $N_e$ axis. An $N_e$ built from sites where the
 directional gBGC force acts is circular by construction. Heterozygosity
 at GC-conserving sites is immune to the directional force at the
-single-site scale -- but under the tract-level reading it is one of the
+single-site scale—but under the tract-level reading it is one of the
 quantities that can respond to biased tract transmission; it remains
 informative as a measure of realized local coalescent history, and
 treating it as an independent demographic baseline would assume away the
@@ -769,7 +769,7 @@ constant placeholder ($mu = 10^(-8)$) enters as a log-scale offset and
 cancels from every slope. This yields a coalescent-$N_e$ scale for 510
 species without a population-size trajectory. The divergence statistic is *pairwise GC asymmetry*: a CpG-excluded
 substitution asymmetry between the two species of each comparison, not a
-terminal-branch assignment to the focal species -- one extant relative
+terminal-branch assignment to the focal species—one extant relative
 cannot assign a difference to the focal terminal branch. We therefore
 analyze one row per pair, on the official VGP Phase 1 tree, with the
 coalescent-$N_e$ difference between the compared species as the
@@ -782,7 +782,7 @@ The pooled PGLS slope is $+0.0543$ per decade of $N_e$-difference
 ($p = 3.7 times 10^(-9)$, $n = 325$ pairs); a clustered two-row
 sensitivity gives $+0.036$ ($p = 0.0018$). Reciprocal rows are symmetric
 in $Delta log_(10) N_e$ (mean 0.000); non-reciprocal rows average
-$+0.046$ -- a mild nearest-relative bias worth stating, not a
+$+0.046$—a mild nearest-relative bias worth stating, not a
 retraction. Per-clade slopes are method-dependent and exploratory:
 canonical PGLS gives fish $+0.0745$ ($p = 0.002$), aves $+0.0498$
 ($p = 0.001$), mammalia n.s.; the clustered version gives fish $+0.050$
@@ -794,7 +794,7 @@ withdrawn.
 A bound-based contamination check (analysis/contamination_check.R)
 puts realistic polymorphism contamination at a median 4% of observed
 asymmetry (worst 6.7%), with the high-asymmetry species that drive the
-signal nearly untouched -- a bound, not a masked re-count, which
+signal nearly untouched—a bound, not a masked re-count, which
 remains the definitive version on the limits list.
 
 #figure(
@@ -807,7 +807,7 @@ remains the definitive version on the limits list.
 == The stratified test: a prediction at the single-site scale
 
 The mechanism can compress diversity only at sites where the GC class
-can flip -- under the single-site assumption. Its discriminating
+can flip—under the single-site assumption. Its discriminating
 prediction is stratum-specific: the GC-changing component of standing
 diversity must stop growing with population size while the
 GC-conserving component (immune to the directional force at the
@@ -832,7 +832,7 @@ fingerprint at the frontier rather than in the bulk: the maxima of the
 GC-changing stratum are approximately flat, but only Spea touches
 $pi_"ch" = 0.0127$ and the top-diversity species span $approx
 0.0090$--$0.0127$ (@fig_pi_vs_nc, panel B), while the bulk scales
-proportionally -- a mostly-below-cap cloud.
+proportionally—a mostly-below-cap cloud.
 
 The single-site assumption is, however, exactly what the tract-level
 reading calls into question. What repair biases is the direction at a
@@ -842,19 +842,19 @@ site rides along with whichever homolog repair favors at the first,
 regardless of the second site's GC class; reversing the phase reverses
 the rider. The second site can therefore show no consistent preference
 for either allele even though its transmission repeatedly depends on
-biased repair nearby -- a GC-specific molecular bias with genealogical
+biased repair nearby—a GC-specific molecular bias with genealogical
 consequences across both classes. Lesecque et al. (2013) found in a
 yeast crossover dataset that the mismatches at the ends of a conversion
 tract predict which donor haplotype is copied, carrying the internal
 mismatches with it regardless of base composition; a later tetrad
 analysis found no overall GC bias in its yeast data (Liu et al. 2017),
 so the prevalence and strength of the mechanism remain empirical
-questions -- but the tract-level hypothesis has a concrete molecular
+questions—but the tract-level hypothesis has a concrete molecular
 precedent. Under this reading the near-one-to-one scaling of the stratum
 scatter (@fig_two_speed, panel B) is compatible with both classes
 sharing the genealogical consequences of biased tract transmission;
 their coupling also arises under ordinary shared demography, so the
-figure leaves those explanations open -- and the ratio itself can erase
+figure leaves those explanations open—and the ratio itself can erase
 the effect it is used to look for: if biased tract transmission shortens
 the genealogy shared by nearby GC-changing and GC-conserving variants,
 both classes lose diversity together and the shared reduction cancels
@@ -885,13 +885,13 @@ well.
 
 Within a single genome, recombination's local effects on diversity are
 the compressor's local face, and the three species for which a
-recombination map could be joined to our assemblies -- zebra finch
+recombination map could be joined to our assemblies—zebra finch
 (_Taeniopygia guttata_; population LDhelmet maps,
 #link("https://doi.org/10.1126/science.aad0843")[Singhal et al. 2015]),
 three-spined stickleback (_Gasterosteus aculeatus_; a dense linkage map,
 #link("https://doi.org/10.1038/s41437-022-00585-3")[Kivikoski et al. 2022];
 assembly of #link("https://doi.org/10.1093/jhered/esx058")[Peichel et al. 2017]), and chicken (_Gallus gallus_; pedigree linkage maps,
-#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010]) -- give a three-way test, with the pooled and
+#link("https://doi.org/10.1186/1471-2156-11-11")[Elferink et al. 2010])—give a three-way test, with the pooled and
 within-chromosome estimates reported side by side before interpretation
 (the three joined input tables are committed so the comparison is
 rerunnable on identical windows: analysis_recomb/swdef/). Each map was
@@ -905,19 +905,19 @@ within-chromosome centered, and centered with window GC content
 partialled out (analysis/f6b_within_genome_triad.R). A practical
 caution: the one-to-one blocks carry on the order of 1--3 Mb of
 ountable sequence per 3 Mb window, so windows cannot shrink much below
-this scale without losing countable substitutions -- and a small genome
+this scale without losing countable substitutions—and a small genome
 then yields few windows per chromosome.
 
 The decomposition runs on four findings. (1) Both strata rise with
 recombination, class-blindly: pooled partial-GC finch $pi_"ch"$ $+0.24$ /
 $pi_"co"$ $+0.22$ (both $p < 4 times 10^(-6)$); within-chromosome GC-
 adjusted finch $pi_"ch"$ $+0.3022$ / $pi_"co"$ $+0.3029$ ($p = 2.3
-times 10^(-7)$ and $1.3 times 10^(-7)$) -- identical to three decimals;
+times 10^(-7)$ and $1.3 times 10^(-7)$)—identical to three decimals;
 chicken pooled $+0.34$ / $+0.28$ (both $p < 3 times 10^(-6)$),
 within-chromosome $pi_"ch"$ $+0.12$ ($p = 0.046$), $pi_"co"$ $+0.05$
 n.s., ratio $+0.06$ n.s.; stickleback null/weak both ways (within-chr
 $pi_"ch"$ $+0.21$ $p = 0.06$). This is the relief of linked selection
-(the class-blind compressor) by recombination -- the local face of the
+(the class-blind compressor) by recombination—the local face of the
 force the census-axis survey measures between species. (2) No local
 W/S magnitude suppression appears anywhere: the single-site gBGC local
 prediction ($pi_"ch"$ depletes where recombination is intense) is
@@ -927,7 +927,7 @@ conversion: the finch's raw ratio-rho correlation ($-0.20$, $p = 5.8
 times 10^(-4)$) falls to $+0.002$ ($p = 0.97$) under the GC control;
 stickleback $-0.06$ ($p = 0.64$); chicken $+0.03$ ($p = 0.70$).
 (4) The within-chromosome ratio footprint is real in the finch:
-$-0.2289$ ($p = 4.3 times 10^(-4)$), GC-adjusted -- a composition-level
+$-0.2289$ ($p = 4.3 times 10^(-4)$), GC-adjusted—a composition-level
 signature on top of the class-blind magnitude lift, which is exactly the
 tract-coupling reading: proportional suppression of both strata
 (magnitude) with a differential W/S residue (composition). The sign is
@@ -937,7 +937,7 @@ transform-invariant, and finer windows await the raw LDhelmet map.
 
 The finch now shows the cleanest local gBGC evidence in the paper, and
 it is a composition-level signature (the ratio) on top of a class-blind
-magnitude lift -- both faces of the paper's two forces visible together
+magnitude lift—both faces of the paper's two forces visible together
 in one species at fine scale, but it is one species: the stickleback
 ($-0.123$, $p = 0.48$) and chicken ($+0.043$, $p = 0.66$) are null at
 the same 6 Mb scale, and the chicken's pooled signal is mostly
@@ -991,7 +991,7 @@ upper edge: the approximately flat set of per-bin maxima of core
 heterozygosity above $N_c approx 10^4$, with $L = 0.0165$ the
 census-bearing sample maximum plus a margin. The *gBGC ceiling* is the
 theoretical strong-gBGC mutation--selection--drift balance at W/S sites:
-$pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$ --
+$pi_(W/S)^max = mu_(S arrow W) \/ (u delta)$, independent of $N_e$—
 an upper bound on the GC-changing stratum; whether it bounds total
 $pi$ is the question. The *bulk* is everything below the edge: typical
 diversity rises with census size, and the median and upper quantiles
@@ -1020,8 +1020,8 @@ error move species below the frontier within the single-site model;
 they do not set the theoretical ceiling, and whether one owns the
 empirical edge is open. The recombination requirement explains why the bias and conversion rate are
 maintained, not why the cap has its observed height. The decisive
-theoretical step is tract-level -- the frequency of joint repair, the
-persistence of linkage, and coalescence at coupled sites -- and the
+theoretical step is tract-level—the frequency of joint repair, the
+persistence of linkage, and coalescence at coupled sites—and the
 decisive empirical steps are correspondingly specific: CpG-free caps,
 more than one individual per species, pair-level asymmetry, and
 within-genome recombination maps. Until those land, the plateau is a
@@ -1072,7 +1072,7 @@ construction and now testable against the same 515-species dataset:
   statistic).
 
 - *CpG asymmetry in the strata:* the polymorphism $pi_"ch"$ includes
-  CpG transitions -- the fastest W→S class -- while the divergence
+  CpG transitions (the fastest W→S class) while the divergence
   asymmetry excludes CpG and the composition nulls are CpG-excluded
   approximations; the measured cap_ch therefore carries CpG
   hypermutability that the pure gBGC-tract theory object does not, and
@@ -1081,10 +1081,10 @@ construction and now testable against the same 515-species dataset:
 - *Effective $u$* remains the one unmeasured parameter of the ceiling;
   the core cap implies $u delta approx 7.9 times 10^(-7)$ at $mu =
   10^(-8)$, a factor $approx 1.78$ below the measured central $1.40 times
-  10^(-6)$ -- yet inside the full measured parameter range $[0.004,
+  10^(-6)$—yet inside the full measured parameter range $[0.004,
   0.018]$. The implied crossover sits above most of the sampled
   derived-$N_e$ range ($N_e^* approx 1 \/ (4 u delta) approx 1.8 times
-  10^(5)$ from the measured central parameters) -- yet cap-touchers
+  10^(5)$ from the measured central parameters)—yet cap-touchers
   exist at derived $N_e$ far below it (Mantella), so either their true
   coalescent $N_e$ is much higher than the GC-conserving-derived value,
   or the cap's owner is the class-blind compressor. Underestimating $u$
@@ -1124,7 +1124,7 @@ phase pair inside one tract nets the recipient $2 delta$ expected GC (neutral-
 drift contributions cancel, the pure bias doubles); the general $k_W$/$k_S$
 tract decomposition ($E["recipient GC gain"] = (k_W - k_S)/2 + (k_W + k_S) delta$);
 under phase balance the drift term cancels exactly and the gain is the pure
-bias $2k dot delta$ -- the bias term is phase-blind, the drift term is not,
+bias $2k dot delta$—the bias term is phase-blind, the drift term is not,
 which is why gBGC survives orientation averaging as a selection-like force;
 the per-covered-site drive $u dot delta$ is exactly half the genic
 coefficient: `genicCoeff_eq_double_drive` records $s_"eff" = 2 u dot delta$
@@ -1132,7 +1132,7 @@ coefficient: `genicCoeff_eq_double_drive` records $s_"eff" = 2 u dot delta$
 and `AsymmetricMutation.heterozygosity_le_ceiling` proves the corrected
 bound $pi_(W/S) <= mu_(S arrow W) \/ (u delta)$. The joint-transmission
 program at coupled sites (the frequency of joint repair, the persistence
-of linkage, coalescence at coupled sites) remains the open next module --
+of linkage, coalescence at coupled sites) remains the open next module—
 the seed of the extension, not the extension. The Kingman mean
 $E[T_"MRCA"] = 2 N_e$ is the single imported probabilistic hypothesis.
 Alongside it stand the *modeling inputs* of the balance:
@@ -1143,7 +1143,7 @@ those definitions; `PhaseReversal` proves per-mismatch algebra under an
 independence assumption, not tract-level genealogical coupling (the two
 phase probabilities are defined identically). What is machine-checked is
 the algebra of the stated balance, the asymmetric-mutation bounds, and
-the phase-reversal combinatorics -- not the empirical adequacy of the
+the phase-reversal combinatorics—not the empirical adequacy of the
 balance itself. The build is reproducible from two committed lock
 files (`lean-toolchain` for the Lean release, `lake-manifest.json` for the
 exact Mathlib commit) and is enforced rather than asserted: CI runs the same
@@ -1171,7 +1171,7 @@ $N_e = pi \/ (4 mu)$ with $mu = 10^(-8)$. $N_e"gc"$ means the effective size
 derived from GC-conserving heterozygosity only:
 $pi_"gc" = (n_"AT" + n_"CG") \/ n_"aligned"$, $N_e"gc" = pi_"gc" \/ (4 mu_"gc")$ —
 the sites the directional conversion bias cannot act on at the
-single-site scale -- the axis is immune to the directional force, though
+single-site scale—the axis is immune to the directional force, though
 under tract-level coupling it may inherit the genealogical consequences
 of biased transmission nearby; it remains the best available proxy for
 the coalescent $N_e$. $N_e"core"$ means the effective size derived from the
@@ -1237,7 +1237,7 @@ $ u delta <= mu \/ pi_(c h,i) - 1 \/ (4 N_(c,i)) quad "for every" i, $
 and the optimum is the minimum right-hand side over the set. The
 all-census fit is infeasible: 33 species (20 screened) have
 $pi_(c h) > 4 N_c mu$, so no positive $u delta$ exists. Dropping the
-33 witnesses does not restore a global fit -- the tight fit over the
+33 witnesses does not restore a global fit—the tight fit over the
 remaining 242 species is $u delta = 3.35 times 10^(-7)$, with W/S
 ceiling 0.0298, $4.2 times$ *below*
 the measured central $u delta = 1.40 times 10^(-6)$ and $4.2 times$
@@ -1270,7 +1270,7 @@ curve, and the remaining parameters minimize mean log-slack. The
 free-$b$ fit returns $b = 2.276$, $A = 0.01269$ (so $u delta = 7.9
 times 10^(-7)$), $K = 1.08 times 10^(3)$, and $a = 0.0393$, implying
 $N_e = 1.8 times 10^(12)$ at $N_c = 10^6$ and $N_e = 8.0 times
-10^(25)$ at $N_c = 10^(12)$ -- an effective size orders of magnitude
+10^(25)$ at $N_c = 10^(12)$—an effective size orders of magnitude
 above census, the opposite of the measured $N_e$–$N_c$ compression.
 Fixing $b = 1$ requires $N_e = 2{,}479 N_c$ everywhere; fixing
 $b = 0.087$ (the slope of the derived-$N_e$–census regression) drives

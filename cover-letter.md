@@ -1,13 +1,13 @@
-# Cover letter — Proceedings of the Royal Society B
+# Cover letter—Proceedings of the Royal Society B
 
 Dear Editors,
 
 We are pleased to submit "Lewontin's Plateau" for consideration as a
 research article in *Proceedings of the Royal Society B*.
 
-Lewontin's paradox of variation — neutral nucleotide diversity varying
+Lewontin's paradox of variation—neutral nucleotide diversity varying
 by only about two orders of magnitude across metazoans whose census
-sizes span seven — has stood for fifty years as a central tension in
+sizes span seven—has stood for fifty years as a central tension in
 population genetics. The leading proposed resolutions have been shown
 quantitatively insufficient: linked selection cannot flatten the
 relationship (Buffalo 2021), and weak genetic draft gives a sub-linear
@@ -26,8 +26,8 @@ sites, mutation--selection--drift balance caps heterozygosity at
 mu_(S→W) / (u delta), an N_e-independent gBGC ceiling. The paper
 derives this ceiling, machine-checks the algebra in a 19-module Lean 4
 library (with the modeling assumptions explicitly imported), and
-confronts it with the survey. Forces that suppress diversity -- linked
-selection, demography, structure, census error -- move species below
+confronts it with the survey. Forces that suppress diversity—linked
+selection, demography, structure, census error—move species below
 the gBGC ceiling in the single-site account; they do not set it. The ceiling governs the GC-changing stratum as an
 upper bound; whether it governs total pi is part of the open question.
 
@@ -36,8 +36,8 @@ the cited conversion and bias ranges), 0.004 to 0.018 over their full
 ranges at mu_(S→W) = 1e-8. The core cap implies u-delta = mu_(S→W) /
 cap_ch ~ 7.9e-7, a factor ~1.78 below the measured central 1.40e-6,
 with total-pi quantities compared against the f_ch-converted interval
-(0.0048–0.0216 at f_ch 0.835). The neutrality deficit -- every
-species' distance below the plateau -- is structured: the median
+(0.0048–0.0216 at f_ch 0.835). The neutrality deficit—every
+species' distance below the plateau—is structured: the median
 census-bearing screened species realizes ~19% of the limit, the deficit
 falls with census size, and the census-tail lanternfish, at ~90%, is
 among the closest to neutral. But the GC-changing stratum does not
